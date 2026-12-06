@@ -1,0 +1,42 @@
+{
+  "id": "train/office_building/office_building_512",
+  "location_id": "office_building_512",
+  "category": "office_building",
+  "source_split": "train",
+  "image": "images/train/office_building/office_building_512.jpg",
+  "metadata": "metadata/train/office_building/office_building_512.json",
+  "source_image_url": "https://spacenet-dataset.s3.amazonaws.com/Hosted-Datasets/fmow/fmow-rgb/train/office_building/office_building_512/office_building_512_1_rgb.jpg",
+  "source_metadata_url": "https://spacenet-dataset.s3.amazonaws.com/Hosted-Datasets/fmow/fmow-rgb/train/office_building/office_building_512/office_building_512_1_rgb.json",
+  "source_sha256": "1c4992f918000a3f2b989aa208de84fa383ac328bf5bada88934910876a2c908",
+  "source_metadata_sha256": "ee70ffd257f775b714a70bc87682e9bee41be21612066d9dd9427954cf1a7b44",
+  "image_sha256": "8548268c6c2b02ec8e2efa3ed8bdf52c3f204d338d516041053c0b1791a881be",
+  "source_bytes": 471899,
+  "crop_box": [
+    544,
+    526,
+    720,
+    702
+  ],
+  "source_dimensions": [
+    1273,
+    1267
+  ],
+  "country_code": "VEN",
+  "timestamp": "2017-01-03T15:41:08Z",
+  "gsd_m": 0.39497805,
+  "cloud_cover": 12,
+  "modification": "Largest visible target box, square 1.2x context clipped to bounds, RGB 224x224 LANCZOS, JPEG quality 95",
+  "target_annotation_id": 42756,
+  "target_box": [
+    559,
+    551,
+    146,
+    126
+  ],
+  "target_box_in_crop": [
+    0.08522727272727272,
+    0.14204545454545456,
+    0.8295454545454546,
+    0.7159090909090909
+  ]
+}

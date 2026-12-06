@@ -1,0 +1,43 @@
+{
+  "id": "train/lake_or_pond/lake_or_pond_100",
+  "location_id": "lake_or_pond_100",
+  "category": "lake_or_pond",
+  "source_split": "train",
+  "image": "images/train/lake_or_pond/lake_or_pond_100.jpg",
+  "metadata": "metadata/train/lake_or_pond/lake_or_pond_100.json",
+  "source_image_url": "https://spacenet-dataset.s3.amazonaws.com/Hosted-Datasets/fmow/fmow-rgb/train/lake_or_pond/lake_or_pond_100/lake_or_pond_100_1_rgb.jpg",
+  "source_metadata_url": "https://spacenet-dataset.s3.amazonaws.com/Hosted-Datasets/fmow/fmow-rgb/train/lake_or_pond/lake_or_pond_100/lake_or_pond_100_1_rgb.json",
+  "source_sha256": "c912d29f9cd1bb1fbddb5fe72ee9c46726b1803ee78434a2d9d985aef17f3a62",
+  "source_metadata_sha256": "d78c3fe559debc82a16af21f374d5b64452451128a25ddd1b10fdd313b7bfba9",
+  "image_sha256": "1c90ffc4e6b2bd04def135b8740bc6750c30cd4b055801a69282625716b1b7d4",
+  "source_bytes": 51895,
+  "crop_box": [
+    367,
+    198,
+    499,
+    330
+  ],
+  "source_dimensions": [
+    852,
+    538
+  ],
+  "country_code": "BEL",
+  "timestamp": "2014-08-05T11:33:43Z",
+  "gsd_m": 0.588152229786,
+  "cloud_cover": 7,
+  "modification": "Largest visible target box, square 1.2x context clipped to bounds, RGB 224x224 LANCZOS, JPEG quality 95",
+  "split": "val",
+  "target_annotation_id": 45076,
+  "target_box": [
+    389,
+    209,
+    88,
+    110
+  ],
+  "target_box_in_crop": [
+    0.16666666666666666,
+    0.08333333333333333,
+    0.6666666666666666,
+    0.8333333333333334
+  ]
+}

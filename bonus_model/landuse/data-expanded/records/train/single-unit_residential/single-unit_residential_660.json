@@ -1,0 +1,42 @@
+{
+  "id": "train/single-unit_residential/single-unit_residential_660",
+  "location_id": "single-unit_residential_660",
+  "category": "single-unit_residential",
+  "source_split": "train",
+  "image": "images/train/single-unit_residential/single-unit_residential_660.jpg",
+  "metadata": "metadata/train/single-unit_residential/single-unit_residential_660.json",
+  "source_image_url": "https://spacenet-dataset.s3.amazonaws.com/Hosted-Datasets/fmow/fmow-rgb/train/single-unit_residential/single-unit_residential_660/single-unit_residential_660_0_rgb.jpg",
+  "source_metadata_url": "https://spacenet-dataset.s3.amazonaws.com/Hosted-Datasets/fmow/fmow-rgb/train/single-unit_residential/single-unit_residential_660/single-unit_residential_660_0_rgb.json",
+  "source_sha256": "0e464b2fadb33df1b2942a7556d6ccc4333ff039ac23779065b9b2c15c79bd33",
+  "source_metadata_sha256": "7adec1c29128649f8fcfc7afe98478dfe308e0a8a56a297fe7db23740c27a07b",
+  "image_sha256": "5807589b09db5056666591e9b6a3b7712344fceab7fbbbd8709f7cde94d1f68f",
+  "source_bytes": 162438,
+  "crop_box": [
+    446,
+    369,
+    527,
+    450
+  ],
+  "source_dimensions": [
+    977,
+    832
+  ],
+  "country_code": "LBY",
+  "timestamp": "2017-04-16T09:12:27Z",
+  "gsd_m": 0.5130757,
+  "cloud_cover": 0,
+  "modification": "Largest visible target box, square 1.2x context clipped to bounds, RGB 224x224 LANCZOS, JPEG quality 95",
+  "target_annotation_id": 36675,
+  "target_box": [
+    453,
+    383,
+    67,
+    53
+  ],
+  "target_box_in_crop": [
+    0.08641975308641975,
+    0.1728395061728395,
+    0.8271604938271605,
+    0.654320987654321
+  ]
+}

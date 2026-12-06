@@ -1,0 +1,42 @@
+{
+  "id": "train/multi-unit_residential/multi-unit_residential_1030",
+  "location_id": "multi-unit_residential_1030",
+  "category": "multi-unit_residential",
+  "source_split": "train",
+  "image": "images/train/multi-unit_residential/multi-unit_residential_1030.jpg",
+  "metadata": "metadata/train/multi-unit_residential/multi-unit_residential_1030.json",
+  "source_image_url": "https://spacenet-dataset.s3.amazonaws.com/Hosted-Datasets/fmow/fmow-rgb/train/multi-unit_residential/multi-unit_residential_1030/multi-unit_residential_1030_0_rgb.jpg",
+  "source_metadata_url": "https://spacenet-dataset.s3.amazonaws.com/Hosted-Datasets/fmow/fmow-rgb/train/multi-unit_residential/multi-unit_residential_1030/multi-unit_residential_1030_0_rgb.json",
+  "source_sha256": "ef9d1222678d322db43ef59271a2b3f0d5991844b7a7952e425c3b2dd68a6e9d",
+  "source_metadata_sha256": "c71525d2bf4c1343f4d928215b285336785766c36d16ded54d0afea74551eaf2",
+  "image_sha256": "d77a8ad57507ba6722e8a440a2c74bee20824edc3257696feb000d17cf429b74",
+  "source_bytes": 374817,
+  "crop_box": [
+    574,
+    416,
+    678,
+    519
+  ],
+  "source_dimensions": [
+    1429,
+    1156
+  ],
+  "country_code": "DZA",
+  "timestamp": "2015-06-24T10:25:04Z",
+  "gsd_m": 0.351842701435,
+  "cloud_cover": 0,
+  "modification": "Largest visible target box, square 1.2x context clipped to bounds, RGB 224x224 LANCZOS, JPEG quality 95",
+  "target_annotation_id": 75910,
+  "target_box": [
+    583,
+    427,
+    86,
+    81
+  ],
+  "target_box_in_crop": [
+    0.08653846153846154,
+    0.10679611650485436,
+    0.8269230769230769,
+    0.7864077669902912
+  ]
+}

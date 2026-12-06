@@ -1,0 +1,42 @@
+{
+  "id": "val/single-unit_residential/single-unit_residential_90",
+  "location_id": "single-unit_residential_90",
+  "category": "single-unit_residential",
+  "source_split": "val",
+  "image": "images/val/single-unit_residential/single-unit_residential_90.jpg",
+  "metadata": "metadata/val/single-unit_residential/single-unit_residential_90.json",
+  "source_image_url": "https://spacenet-dataset.s3.amazonaws.com/Hosted-Datasets/fmow/fmow-rgb/val/single-unit_residential/single-unit_residential_90/single-unit_residential_90_0_rgb.jpg",
+  "source_metadata_url": "https://spacenet-dataset.s3.amazonaws.com/Hosted-Datasets/fmow/fmow-rgb/val/single-unit_residential/single-unit_residential_90/single-unit_residential_90_0_rgb.json",
+  "source_sha256": "49997a71ab87e783281bc07a6109547232143f62de442670a971d0cc2c0afc9f",
+  "source_metadata_sha256": "d574732b2227bc2293594225356f2ec870be434d8bc665a561273910c6faf7f2",
+  "image_sha256": "d1664d24026229c5cd401dd5ea07872215e6b3182e328a9ef5c9b361fe06a546",
+  "source_bytes": 334439,
+  "crop_box": [
+    577,
+    495,
+    661,
+    579
+  ],
+  "source_dimensions": [
+    1279,
+    1090
+  ],
+  "country_code": "DZA",
+  "timestamp": "2017-03-24T10:35:16Z",
+  "gsd_m": 0.39315647,
+  "cloud_cover": 0,
+  "modification": "Largest visible target box, square 1.2x context clipped to bounds, RGB 224x224 LANCZOS, JPEG quality 95",
+  "target_annotation_id": 32558,
+  "target_box": [
+    584,
+    512,
+    70,
+    50
+  ],
+  "target_box_in_crop": [
+    0.08333333333333333,
+    0.20238095238095238,
+    0.8333333333333334,
+    0.5952380952380952
+  ]
+}

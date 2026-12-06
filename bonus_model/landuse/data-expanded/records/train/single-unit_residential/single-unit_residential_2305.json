@@ -1,0 +1,42 @@
+{
+  "id": "train/single-unit_residential/single-unit_residential_2305",
+  "location_id": "single-unit_residential_2305",
+  "category": "single-unit_residential",
+  "source_split": "train",
+  "image": "images/train/single-unit_residential/single-unit_residential_2305.jpg",
+  "metadata": "metadata/train/single-unit_residential/single-unit_residential_2305.json",
+  "source_image_url": "https://spacenet-dataset.s3.amazonaws.com/Hosted-Datasets/fmow/fmow-rgb/train/single-unit_residential/single-unit_residential_2305/single-unit_residential_2305_0_rgb.jpg",
+  "source_metadata_url": "https://spacenet-dataset.s3.amazonaws.com/Hosted-Datasets/fmow/fmow-rgb/train/single-unit_residential/single-unit_residential_2305/single-unit_residential_2305_0_rgb.json",
+  "source_sha256": "98d1543baf73052d73b86b88b839cbefbd9cba0f63a58b0a51fd1465895dc479",
+  "source_metadata_sha256": "af1dd709e624547aef53c9b85c74e67e9d09b32cc226faf387f6a9155fe87deb",
+  "image_sha256": "4cb6d7ba1833b869a2199b4097ff7589bc5f9047368d3208a1f3c9044fbb3f9d",
+  "source_bytes": 272542,
+  "crop_box": [
+    535,
+    370,
+    598,
+    433
+  ],
+  "source_dimensions": [
+    1188,
+    788
+  ],
+  "country_code": "FRA",
+  "timestamp": "2015-06-04T11:41:40Z",
+  "gsd_m": 0.419595807791,
+  "cloud_cover": 0,
+  "modification": "Largest visible target box, square 1.2x context clipped to bounds, RGB 224x224 LANCZOS, JPEG quality 95",
+  "target_annotation_id": 155860,
+  "target_box": [
+    540,
+    382,
+    53,
+    39
+  ],
+  "target_box_in_crop": [
+    0.07936507936507936,
+    0.19047619047619047,
+    0.8412698412698413,
+    0.6190476190476191
+  ]
+}

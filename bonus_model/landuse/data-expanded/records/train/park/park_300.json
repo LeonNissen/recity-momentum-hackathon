@@ -1,0 +1,43 @@
+{
+  "id": "train/park/park_300",
+  "location_id": "park_300",
+  "category": "park",
+  "source_split": "train",
+  "image": "images/train/park/park_300.jpg",
+  "metadata": "metadata/train/park/park_300.json",
+  "source_image_url": "https://spacenet-dataset.s3.amazonaws.com/Hosted-Datasets/fmow/fmow-rgb/train/park/park_300/park_300_0_rgb.jpg",
+  "source_metadata_url": "https://spacenet-dataset.s3.amazonaws.com/Hosted-Datasets/fmow/fmow-rgb/train/park/park_300/park_300_0_rgb.json",
+  "source_sha256": "a6a8d4d31318ff1ca6012db78c0c93d2b055fde3e98e73eced0290795ea5974e",
+  "source_metadata_sha256": "a6ca2499d835f2b8171800095963e35dcfe2cc0b0b5a912814edae23bc3afbd9",
+  "image_sha256": "7cde041a7dbd2b5c822d2d4c3059119615b2b1f63f41ee7903681d4e5e4f1518",
+  "source_bytes": 180900,
+  "crop_box": [
+    172,
+    131,
+    831,
+    789
+  ],
+  "source_dimensions": [
+    1015,
+    905
+  ],
+  "country_code": "AUS",
+  "timestamp": "2010-01-26T23:58:22Z",
+  "gsd_m": 0.490692973137,
+  "cloud_cover": 0,
+  "modification": "Largest visible target box, square 1.2x context clipped to bounds, RGB 224x224 LANCZOS, JPEG quality 95",
+  "split": "train",
+  "target_annotation_id": 28685,
+  "target_box": [
+    227,
+    189,
+    549,
+    542
+  ],
+  "target_box_in_crop": [
+    0.0834597875569044,
+    0.08814589665653495,
+    0.8330804248861912,
+    0.8237082066869301
+  ]
+}

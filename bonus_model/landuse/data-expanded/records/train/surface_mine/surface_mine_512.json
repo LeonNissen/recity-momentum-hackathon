@@ -1,0 +1,42 @@
+{
+  "id": "train/surface_mine/surface_mine_512",
+  "location_id": "surface_mine_512",
+  "category": "surface_mine",
+  "source_split": "train",
+  "image": "images/train/surface_mine/surface_mine_512.jpg",
+  "metadata": "metadata/train/surface_mine/surface_mine_512.json",
+  "source_image_url": "https://spacenet-dataset.s3.amazonaws.com/Hosted-Datasets/fmow/fmow-rgb/train/surface_mine/surface_mine_512/surface_mine_512_0_rgb.jpg",
+  "source_metadata_url": "https://spacenet-dataset.s3.amazonaws.com/Hosted-Datasets/fmow/fmow-rgb/train/surface_mine/surface_mine_512/surface_mine_512_0_rgb.json",
+  "source_sha256": "b2fb2b27c468f2935edc56645656695c2a426991e6cd76ebca846d0510ff9519",
+  "source_metadata_sha256": "5073cefa89a9a52fc3ab814f6a8b7ecdb9d32205f7d14f751bbe33b7d8b1b080",
+  "image_sha256": "571af35f8ca46c72ee625d39839086ff1a74e192ab2ea5599422472d433e4de3",
+  "source_bytes": 152366,
+  "crop_box": [
+    86,
+    23,
+    757,
+    655
+  ],
+  "source_dimensions": [
+    979,
+    655
+  ],
+  "country_code": "USA",
+  "timestamp": "2010-11-11T18:17:32Z",
+  "gsd_m": 0.490405499935,
+  "cloud_cover": 0,
+  "modification": "Largest visible target box, square 1.2x context clipped to bounds, RGB 224x224 LANCZOS, JPEG quality 95",
+  "target_annotation_id": 41318,
+  "target_box": [
+    160,
+    79,
+    523,
+    559
+  ],
+  "target_box_in_crop": [
+    0.11028315946348734,
+    0.08860759493670886,
+    0.7794336810730254,
+    0.884493670886076
+  ]
+}

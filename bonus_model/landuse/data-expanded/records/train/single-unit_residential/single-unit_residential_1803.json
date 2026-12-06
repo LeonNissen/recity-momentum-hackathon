@@ -1,0 +1,42 @@
+{
+  "id": "train/single-unit_residential/single-unit_residential_1803",
+  "location_id": "single-unit_residential_1803",
+  "category": "single-unit_residential",
+  "source_split": "train",
+  "image": "images/train/single-unit_residential/single-unit_residential_1803.jpg",
+  "metadata": "metadata/train/single-unit_residential/single-unit_residential_1803.json",
+  "source_image_url": "https://spacenet-dataset.s3.amazonaws.com/Hosted-Datasets/fmow/fmow-rgb/train/single-unit_residential/single-unit_residential_1803/single-unit_residential_1803_1_rgb.jpg",
+  "source_metadata_url": "https://spacenet-dataset.s3.amazonaws.com/Hosted-Datasets/fmow/fmow-rgb/train/single-unit_residential/single-unit_residential_1803/single-unit_residential_1803_1_rgb.json",
+  "source_sha256": "0f933015364bd19cd9d43c8e268de01532f2f6a01d3156e8b1edfe081a94a274",
+  "source_metadata_sha256": "8af30bdc555041d77d467119c974b9491bf7c0a77f34cd8569e2ea882946e8d8",
+  "image_sha256": "37532d44ff7e4c4cace369077aa9d1cd67c3661ed4d4dfe3f10b4d2ce24385d5",
+  "source_bytes": 209576,
+  "crop_box": [
+    522,
+    415,
+    630,
+    523
+  ],
+  "source_dimensions": [
+    1020,
+    940
+  ],
+  "country_code": "BRA",
+  "timestamp": "2014-03-14T13:44:47Z",
+  "gsd_m": 0.490110635757,
+  "cloud_cover": 2,
+  "modification": "Largest visible target box, square 1.2x context clipped to bounds, RGB 224x224 LANCZOS, JPEG quality 95",
+  "target_annotation_id": 150522,
+  "target_box": [
+    546,
+    424,
+    61,
+    90
+  ],
+  "target_box_in_crop": [
+    0.2222222222222222,
+    0.08333333333333333,
+    0.5648148148148148,
+    0.8333333333333334
+  ]
+}

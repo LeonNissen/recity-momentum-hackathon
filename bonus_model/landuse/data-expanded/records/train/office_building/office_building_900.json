@@ -1,0 +1,43 @@
+{
+  "id": "train/office_building/office_building_900",
+  "location_id": "office_building_900",
+  "category": "office_building",
+  "source_split": "train",
+  "image": "images/train/office_building/office_building_900.jpg",
+  "metadata": "metadata/train/office_building/office_building_900.json",
+  "source_image_url": "https://spacenet-dataset.s3.amazonaws.com/Hosted-Datasets/fmow/fmow-rgb/train/office_building/office_building_900/office_building_900_0_rgb.jpg",
+  "source_metadata_url": "https://spacenet-dataset.s3.amazonaws.com/Hosted-Datasets/fmow/fmow-rgb/train/office_building/office_building_900/office_building_900_0_rgb.json",
+  "source_sha256": "9e348bd5c8154359adbdcde30792d59f4c2f64c5cf70f96fcf4c51e041020a6d",
+  "source_metadata_sha256": "4745aad8a164896c0a60a6b8099ef25af70ad5cb76740206a31dad4a6652e65e",
+  "image_sha256": "141ad1846fcc51db69e7a8c5eda01061805b089f3500ce6a299989c6eea3d31e",
+  "source_bytes": 150212,
+  "crop_box": [
+    278,
+    234,
+    518,
+    474
+  ],
+  "source_dimensions": [
+    785,
+    690
+  ],
+  "country_code": "CHN",
+  "timestamp": "2009-04-10T02:46:30Z",
+  "gsd_m": 0.669526219368,
+  "cloud_cover": 2,
+  "modification": "Largest visible target box, square 1.2x context clipped to bounds, RGB 224x224 LANCZOS, JPEG quality 95",
+  "split": "train",
+  "target_annotation_id": 80295,
+  "target_box": [
+    298,
+    274,
+    200,
+    159
+  ],
+  "target_box_in_crop": [
+    0.08333333333333333,
+    0.16666666666666666,
+    0.8333333333333334,
+    0.6625
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "train/lake_or_pond/lake_or_pond_180",
+  "location_id": "lake_or_pond_180",
+  "category": "lake_or_pond",
+  "source_split": "train",
+  "image": "images/train/lake_or_pond/lake_or_pond_180.jpg",
+  "metadata": "metadata/train/lake_or_pond/lake_or_pond_180.json",
+  "source_image_url": "https://spacenet-dataset.s3.amazonaws.com/Hosted-Datasets/fmow/fmow-rgb/train/lake_or_pond/lake_or_pond_180/lake_or_pond_180_1_rgb.jpg",
+  "source_metadata_url": "https://spacenet-dataset.s3.amazonaws.com/Hosted-Datasets/fmow/fmow-rgb/train/lake_or_pond/lake_or_pond_180/lake_or_pond_180_1_rgb.json",
+  "source_sha256": "12e63efa2ea481097291f4db07bda2844f22fe306d4d48989b470fdf92fc0ad9",
+  "source_metadata_sha256": "36ec71acf6c006b34c8bfe785a2a7d98f004d1c5cbb1feca9a5ce21b6b843a9e",
+  "image_sha256": "b59005477a11841dd5e02d2dd0670e8d8806d39599de09b30159f488f02bd9ac",
+  "source_bytes": 139009,
+  "crop_box": [
+    357,
+    229,
+    635,
+    507
+  ],
+  "source_dimensions": [
+    991,
+    683
+  ],
+  "country_code": "CHE",
+  "timestamp": "2014-08-17T10:25:44Z",
+  "gsd_m": 0.43236079812,
+  "cloud_cover": 0,
+  "modification": "Largest visible target box, square 1.2x context clipped to bounds, RGB 224x224 LANCZOS, JPEG quality 95",
+  "split": "val",
+  "target_annotation_id": 73337,
+  "target_box": [
+    380,
+    290,
+    232,
+    156
+  ],
+  "target_box_in_crop": [
+    0.08273381294964029,
+    0.21942446043165467,
+    0.8345323741007195,
+    0.5611510791366906
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "train/single-unit_residential/single-unit_residential_2390",
+  "location_id": "single-unit_residential_2390",
+  "category": "single-unit_residential",
+  "source_split": "train",
+  "image": "images/train/single-unit_residential/single-unit_residential_2390.jpg",
+  "metadata": "metadata/train/single-unit_residential/single-unit_residential_2390.json",
+  "source_image_url": "https://spacenet-dataset.s3.amazonaws.com/Hosted-Datasets/fmow/fmow-rgb/train/single-unit_residential/single-unit_residential_2390/single-unit_residential_2390_1_rgb.jpg",
+  "source_metadata_url": "https://spacenet-dataset.s3.amazonaws.com/Hosted-Datasets/fmow/fmow-rgb/train/single-unit_residential/single-unit_residential_2390/single-unit_residential_2390_1_rgb.json",
+  "source_sha256": "2b63a3a67e745c61a2024669f7d7921b862a73cfd43555d6ded006156f62fa87",
+  "source_metadata_sha256": "6d293b2bcd098e215dd4ed55f0ab9ba53a405c6696b4ec8d4b88f1dc252a93e7",
+  "image_sha256": "a0dc50dcbf69d7f24afd43b62aef9180b00f0377133aa9ebebf863f942143827",
+  "source_bytes": 139396,
+  "crop_box": [
+    375,
+    306,
+    473,
+    403
+  ],
+  "source_dimensions": [
+    846,
+    678
+  ],
+  "country_code": "NZL",
+  "timestamp": "2015-09-26T22:08:29Z",
+  "gsd_m": 0.579306840897,
+  "cloud_cover": 0,
+  "modification": "Largest visible target box, square 1.2x context clipped to bounds, RGB 224x224 LANCZOS, JPEG quality 95",
+  "split": "train",
+  "target_annotation_id": 159312,
+  "target_box": [
+    387,
+    314,
+    74,
+    81
+  ],
+  "target_box_in_crop": [
+    0.12244897959183673,
+    0.08247422680412371,
+    0.7551020408163265,
+    0.8350515463917526
+  ]
+}

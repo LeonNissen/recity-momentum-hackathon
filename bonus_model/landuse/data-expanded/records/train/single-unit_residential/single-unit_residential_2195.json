@@ -1,0 +1,43 @@
+{
+  "id": "train/single-unit_residential/single-unit_residential_2195",
+  "location_id": "single-unit_residential_2195",
+  "category": "single-unit_residential",
+  "source_split": "train",
+  "image": "images/train/single-unit_residential/single-unit_residential_2195.jpg",
+  "metadata": "metadata/train/single-unit_residential/single-unit_residential_2195.json",
+  "source_image_url": "https://spacenet-dataset.s3.amazonaws.com/Hosted-Datasets/fmow/fmow-rgb/train/single-unit_residential/single-unit_residential_2195/single-unit_residential_2195_0_rgb.jpg",
+  "source_metadata_url": "https://spacenet-dataset.s3.amazonaws.com/Hosted-Datasets/fmow/fmow-rgb/train/single-unit_residential/single-unit_residential_2195/single-unit_residential_2195_0_rgb.json",
+  "source_sha256": "53700a240ff0d9b48ddcce7eb392ae99442ff291935d1b422020f940baec10f8",
+  "source_metadata_sha256": "b31f27fe4c8db75c6815fa7a4176d1273c78f9e4f0ce3230f108ce40ae786c2d",
+  "image_sha256": "cf4931afdad20001643b4b19aacc0ef12e84ad9b75d451bbfccbedc362c2268f",
+  "source_bytes": 152888,
+  "crop_box": [
+    441,
+    243,
+    559,
+    361
+  ],
+  "source_dimensions": [
+    986,
+    596
+  ],
+  "country_code": "GBR",
+  "timestamp": "2011-04-25T11:27:53Z",
+  "gsd_m": 0.498523056507,
+  "cloud_cover": 6,
+  "modification": "Largest visible target box, square 1.2x context clipped to bounds, RGB 224x224 LANCZOS, JPEG quality 95",
+  "split": "train",
+  "target_annotation_id": 155000,
+  "target_box": [
+    456,
+    253,
+    88,
+    98
+  ],
+  "target_box_in_crop": [
+    0.1271186440677966,
+    0.0847457627118644,
+    0.7457627118644068,
+    0.8305084745762712
+  ]
+}

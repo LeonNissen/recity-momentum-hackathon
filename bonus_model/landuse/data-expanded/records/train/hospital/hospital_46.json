@@ -1,0 +1,43 @@
+{
+  "id": "train/hospital/hospital_46",
+  "location_id": "hospital_46",
+  "category": "hospital",
+  "source_split": "train",
+  "image": "images/train/hospital/hospital_46.jpg",
+  "metadata": "metadata/train/hospital/hospital_46.json",
+  "source_image_url": "https://spacenet-dataset.s3.amazonaws.com/Hosted-Datasets/fmow/fmow-rgb/train/hospital/hospital_46/hospital_46_0_rgb.jpg",
+  "source_metadata_url": "https://spacenet-dataset.s3.amazonaws.com/Hosted-Datasets/fmow/fmow-rgb/train/hospital/hospital_46/hospital_46_0_rgb.json",
+  "source_sha256": "0c3103677711c9ffa901a380914acccc3aa31d28c66ab1160d0d37c7b06ed92c",
+  "source_metadata_sha256": "e217b23619c8fbf0acd76564224760dc442247c5485961ecd1d1fb57c8ae632b",
+  "image_sha256": "c1ea49e9d0f93d5e53109ad67e3cae343c36a9b5703c71c483aa816d628c7062",
+  "source_bytes": 92188,
+  "crop_box": [
+    233,
+    97,
+    497,
+    361
+  ],
+  "source_dimensions": [
+    816,
+    506
+  ],
+  "country_code": "RUS",
+  "timestamp": "2015-07-21T04:27:38Z",
+  "gsd_m": 0.608744740486,
+  "cloud_cover": 2,
+  "modification": "Largest visible target box, square 1.2x context clipped to bounds, RGB 224x224 LANCZOS, JPEG quality 95",
+  "split": "train",
+  "target_annotation_id": 4455,
+  "target_box": [
+    269,
+    119,
+    192,
+    220
+  ],
+  "target_box_in_crop": [
+    0.13636363636363635,
+    0.08333333333333333,
+    0.7272727272727273,
+    0.8333333333333334
+  ]
+}

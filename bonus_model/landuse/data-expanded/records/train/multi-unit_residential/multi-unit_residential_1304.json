@@ -1,0 +1,43 @@
+{
+  "id": "train/multi-unit_residential/multi-unit_residential_1304",
+  "location_id": "multi-unit_residential_1304",
+  "category": "multi-unit_residential",
+  "source_split": "train",
+  "image": "images/train/multi-unit_residential/multi-unit_residential_1304.jpg",
+  "metadata": "metadata/train/multi-unit_residential/multi-unit_residential_1304.json",
+  "source_image_url": "https://spacenet-dataset.s3.amazonaws.com/Hosted-Datasets/fmow/fmow-rgb/train/multi-unit_residential/multi-unit_residential_1304/multi-unit_residential_1304_0_rgb.jpg",
+  "source_metadata_url": "https://spacenet-dataset.s3.amazonaws.com/Hosted-Datasets/fmow/fmow-rgb/train/multi-unit_residential/multi-unit_residential_1304/multi-unit_residential_1304_0_rgb.json",
+  "source_sha256": "852d1546246b29a4a7eae5996add8cd38516eb4a64002ddee5143364d3c60c2d",
+  "source_metadata_sha256": "315ee2118f8ee6b8acc550ccb1fc23f04faea02957bd54543d5715168f7e2947",
+  "image_sha256": "ef89f2a72d19d40b8bf431ed0018da89b2500b71d56b879fe53aa09767656ac6",
+  "source_bytes": 333116,
+  "crop_box": [
+    586,
+    420,
+    818,
+    652
+  ],
+  "source_dimensions": [
+    1356,
+    1052
+  ],
+  "country_code": "TUR",
+  "timestamp": "2015-11-18T09:18:53Z",
+  "gsd_m": 0.3717058599,
+  "cloud_cover": 0,
+  "modification": "Largest visible target box, square 1.2x context clipped to bounds, RGB 224x224 LANCZOS, JPEG quality 95",
+  "split": "train",
+  "target_annotation_id": 102425,
+  "target_box": [
+    605,
+    472,
+    194,
+    128
+  ],
+  "target_box_in_crop": [
+    0.08189655172413793,
+    0.22413793103448276,
+    0.8362068965517241,
+    0.5517241379310345
+  ]
+}

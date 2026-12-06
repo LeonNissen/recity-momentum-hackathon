@@ -1,0 +1,43 @@
+{
+  "id": "train/construction_site/construction_site_512",
+  "location_id": "construction_site_512",
+  "category": "construction_site",
+  "source_split": "train",
+  "image": "images/train/construction_site/construction_site_512.jpg",
+  "metadata": "metadata/train/construction_site/construction_site_512.json",
+  "source_image_url": "https://spacenet-dataset.s3.amazonaws.com/Hosted-Datasets/fmow/fmow-rgb/train/construction_site/construction_site_512/construction_site_512_3_rgb.jpg",
+  "source_metadata_url": "https://spacenet-dataset.s3.amazonaws.com/Hosted-Datasets/fmow/fmow-rgb/train/construction_site/construction_site_512/construction_site_512_3_rgb.json",
+  "source_sha256": "9b14db2d34e00b76ef7c37baeac28db1827d6b88adf61bdd596386501506eb2f",
+  "source_metadata_sha256": "4170154b594036ec1540724f75d354d4bfb1523d8c8cd25af81d51e09aa59705",
+  "image_sha256": "bd57ccca255a705d3d335e12dbbfc0e5583630ba5499423c3f9ea927f319c984",
+  "source_bytes": 84161,
+  "crop_box": [
+    121,
+    9,
+    729,
+    453
+  ],
+  "source_dimensions": [
+    814,
+    453
+  ],
+  "country_code": "RUS",
+  "timestamp": "2010-04-06T08:10:12Z",
+  "gsd_m": 0.621107041836,
+  "cloud_cover": 0,
+  "modification": "Largest visible target box, square 1.2x context clipped to bounds, RGB 224x224 LANCZOS, JPEG quality 95",
+  "split": "train",
+  "target_annotation_id": 87622,
+  "target_box": [
+    172,
+    202,
+    506,
+    222
+  ],
+  "target_box_in_crop": [
+    0.08388157894736842,
+    0.4346846846846847,
+    0.8322368421052632,
+    0.5
+  ]
+}

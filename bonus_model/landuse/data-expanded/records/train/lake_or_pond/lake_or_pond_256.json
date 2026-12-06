@@ -1,0 +1,43 @@
+{
+  "id": "train/lake_or_pond/lake_or_pond_256",
+  "location_id": "lake_or_pond_256",
+  "category": "lake_or_pond",
+  "source_split": "train",
+  "image": "images/train/lake_or_pond/lake_or_pond_256.jpg",
+  "metadata": "metadata/train/lake_or_pond/lake_or_pond_256.json",
+  "source_image_url": "https://spacenet-dataset.s3.amazonaws.com/Hosted-Datasets/fmow/fmow-rgb/train/lake_or_pond/lake_or_pond_256/lake_or_pond_256_0_rgb.jpg",
+  "source_metadata_url": "https://spacenet-dataset.s3.amazonaws.com/Hosted-Datasets/fmow/fmow-rgb/train/lake_or_pond/lake_or_pond_256/lake_or_pond_256_0_rgb.json",
+  "source_sha256": "56de505e6da384938acf2042d6de49f4168a9e932b15b4cbb35ad78532832397",
+  "source_metadata_sha256": "e72f32779d2ecdc1bdcd036c96045cbe13165acd2b2f356814ab3df9d4390157",
+  "image_sha256": "dd0ea9ff609f5874734b4b1ec34b912e76086d56787b14c768e23a30096b1853",
+  "source_bytes": 127016,
+  "crop_box": [
+    25,
+    0,
+    987,
+    779
+  ],
+  "source_dimensions": [
+    987,
+    779
+  ],
+  "country_code": "AUS",
+  "timestamp": "2014-09-22T00:46:23Z",
+  "gsd_m": 0.505061805248,
+  "cloud_cover": 0,
+  "modification": "Largest visible target box, square 1.2x context clipped to bounds, RGB 224x224 LANCZOS, JPEG quality 95",
+  "split": "train",
+  "target_annotation_id": 93459,
+  "target_box": [
+    112,
+    129,
+    874,
+    487
+  ],
+  "target_box_in_crop": [
+    0.09043659043659044,
+    0.16559691912708602,
+    0.9085239085239085,
+    0.6251604621309371
+  ]
+}

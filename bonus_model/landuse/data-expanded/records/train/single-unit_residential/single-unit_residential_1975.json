@@ -1,0 +1,43 @@
+{
+  "id": "train/single-unit_residential/single-unit_residential_1975",
+  "location_id": "single-unit_residential_1975",
+  "category": "single-unit_residential",
+  "source_split": "train",
+  "image": "images/train/single-unit_residential/single-unit_residential_1975.jpg",
+  "metadata": "metadata/train/single-unit_residential/single-unit_residential_1975.json",
+  "source_image_url": "https://spacenet-dataset.s3.amazonaws.com/Hosted-Datasets/fmow/fmow-rgb/train/single-unit_residential/single-unit_residential_1975/single-unit_residential_1975_0_rgb.jpg",
+  "source_metadata_url": "https://spacenet-dataset.s3.amazonaws.com/Hosted-Datasets/fmow/fmow-rgb/train/single-unit_residential/single-unit_residential_1975/single-unit_residential_1975_0_rgb.json",
+  "source_sha256": "06daca305a7780adfd87a6ac905b925f6c086b391651fee4402c415bb1f0d226",
+  "source_metadata_sha256": "a1f0a2143930cf5e373aab5497ea17562a3e91e92939104c702531911e4a3381",
+  "image_sha256": "b6140eca1a4029f2a89123ce1bd1dcb4369e96e5cadde22a6d07dda801334a0d",
+  "source_bytes": 318940,
+  "crop_box": [
+    492,
+    245,
+    1144,
+    897
+  ],
+  "source_dimensions": [
+    1594,
+    1136
+  ],
+  "country_code": "CHN",
+  "timestamp": "2016-02-20T02:33:28Z",
+  "gsd_m": 0.314830750227,
+  "cloud_cover": 0,
+  "modification": "Largest visible target box, square 1.2x context clipped to bounds, RGB 224x224 LANCZOS, JPEG quality 95",
+  "split": "train",
+  "target_annotation_id": 155852,
+  "target_box": [
+    546,
+    428,
+    544,
+    286
+  ],
+  "target_box_in_crop": [
+    0.08282208588957055,
+    0.28067484662576686,
+    0.8343558282208589,
+    0.4386503067484663
+  ]
+}

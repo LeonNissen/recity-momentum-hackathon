@@ -1,0 +1,42 @@
+{
+  "id": "train/single-unit_residential/single-unit_residential_1973",
+  "location_id": "single-unit_residential_1973",
+  "category": "single-unit_residential",
+  "source_split": "train",
+  "image": "images/train/single-unit_residential/single-unit_residential_1973.jpg",
+  "metadata": "metadata/train/single-unit_residential/single-unit_residential_1973.json",
+  "source_image_url": "https://spacenet-dataset.s3.amazonaws.com/Hosted-Datasets/fmow/fmow-rgb/train/single-unit_residential/single-unit_residential_1973/single-unit_residential_1973_0_rgb.jpg",
+  "source_metadata_url": "https://spacenet-dataset.s3.amazonaws.com/Hosted-Datasets/fmow/fmow-rgb/train/single-unit_residential/single-unit_residential_1973/single-unit_residential_1973_0_rgb.json",
+  "source_sha256": "5bcad2f10d21b98db79fbad270da5fd9cc4a6a0ca93d77042b2b2b20ed35b904",
+  "source_metadata_sha256": "40ba1520f93c01b690aedf0eb17b6f873f07ac5357484f3e4db37f548b395f29",
+  "image_sha256": "1d6338a066ba2e864e9ed3c14d3a2cc2fc7c55d7f6d4a4ae1c1eae8e27feb0be",
+  "source_bytes": 75600,
+  "crop_box": [
+    341,
+    180,
+    435,
+    274
+  ],
+  "source_dimensions": [
+    798,
+    474
+  ],
+  "country_code": "KAZ",
+  "timestamp": "2003-05-11T06:53:33Z",
+  "gsd_m": 0.619044542313,
+  "cloud_cover": 14,
+  "modification": "Largest visible target box, square 1.2x context clipped to bounds, RGB 224x224 LANCZOS, JPEG quality 95",
+  "target_annotation_id": 158242,
+  "target_box": [
+    349,
+    200,
+    78,
+    54
+  ],
+  "target_box_in_crop": [
+    0.0851063829787234,
+    0.2127659574468085,
+    0.8297872340425532,
+    0.574468085106383
+  ]
+}

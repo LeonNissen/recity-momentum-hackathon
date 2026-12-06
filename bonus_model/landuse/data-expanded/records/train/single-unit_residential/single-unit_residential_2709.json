@@ -1,0 +1,43 @@
+{
+  "id": "train/single-unit_residential/single-unit_residential_2709",
+  "location_id": "single-unit_residential_2709",
+  "category": "single-unit_residential",
+  "source_split": "train",
+  "image": "images/train/single-unit_residential/single-unit_residential_2709.jpg",
+  "metadata": "metadata/train/single-unit_residential/single-unit_residential_2709.json",
+  "source_image_url": "https://spacenet-dataset.s3.amazonaws.com/Hosted-Datasets/fmow/fmow-rgb/train/single-unit_residential/single-unit_residential_2709/single-unit_residential_2709_0_rgb.jpg",
+  "source_metadata_url": "https://spacenet-dataset.s3.amazonaws.com/Hosted-Datasets/fmow/fmow-rgb/train/single-unit_residential/single-unit_residential_2709/single-unit_residential_2709_0_rgb.json",
+  "source_sha256": "51b4c1e23012707d1c4a944ac6bf69440f881cad981b0ebbceb0d7cffb5d2ce7",
+  "source_metadata_sha256": "17bc45acc8ea2e6e7ea71b9839423a056ba22db98bcc56997f45587c00500217",
+  "image_sha256": "11d37d7a6d20a57e3348ab362fefa86960abf97ffdaaf65fd7147c31666f3301",
+  "source_bytes": 172624,
+  "crop_box": [
+    438,
+    436,
+    498,
+    496
+  ],
+  "source_dimensions": [
+    928,
+    934
+  ],
+  "country_code": "UGA",
+  "timestamp": "2017-02-09T08:17:29Z",
+  "gsd_m": 0.5375947,
+  "cloud_cover": 4,
+  "modification": "Largest visible target box, square 1.2x context clipped to bounds, RGB 224x224 LANCZOS, JPEG quality 95",
+  "split": "train",
+  "target_annotation_id": 152099,
+  "target_box": [
+    443,
+    447,
+    50,
+    38
+  ],
+  "target_box_in_crop": [
+    0.08333333333333333,
+    0.18333333333333332,
+    0.8333333333333334,
+    0.6333333333333333
+  ]
+}

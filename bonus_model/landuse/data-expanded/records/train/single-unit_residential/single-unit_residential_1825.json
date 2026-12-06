@@ -1,0 +1,42 @@
+{
+  "id": "train/single-unit_residential/single-unit_residential_1825",
+  "location_id": "single-unit_residential_1825",
+  "category": "single-unit_residential",
+  "source_split": "train",
+  "image": "images/train/single-unit_residential/single-unit_residential_1825.jpg",
+  "metadata": "metadata/train/single-unit_residential/single-unit_residential_1825.json",
+  "source_image_url": "https://spacenet-dataset.s3.amazonaws.com/Hosted-Datasets/fmow/fmow-rgb/train/single-unit_residential/single-unit_residential_1825/single-unit_residential_1825_0_rgb.jpg",
+  "source_metadata_url": "https://spacenet-dataset.s3.amazonaws.com/Hosted-Datasets/fmow/fmow-rgb/train/single-unit_residential/single-unit_residential_1825/single-unit_residential_1825_0_rgb.json",
+  "source_sha256": "7320a08ef3901853b395c8113fccb3eb66344e147b14370e1909ce0f93f9620c",
+  "source_metadata_sha256": "986d2353d87b17dcc5d52472e88276b4c8ddbec02bb016d43fd240d3efccb843",
+  "image_sha256": "40052e94c4324542cbd6e54172d3d9c40816ebcfa7b830f392d317c17cd49ba2",
+  "source_bytes": 147209,
+  "crop_box": [
+    396,
+    349,
+    505,
+    459
+  ],
+  "source_dimensions": [
+    904,
+    806
+  ],
+  "country_code": "AUS",
+  "timestamp": "2010-01-26T23:59:38Z",
+  "gsd_m": 0.553989350796,
+  "cloud_cover": 0,
+  "modification": "Largest visible target box, square 1.2x context clipped to bounds, RGB 224x224 LANCZOS, JPEG quality 95",
+  "target_annotation_id": 157109,
+  "target_box": [
+    405,
+    363,
+    91,
+    82
+  ],
+  "target_box_in_crop": [
+    0.08256880733944955,
+    0.12727272727272726,
+    0.8348623853211009,
+    0.7454545454545455
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "train/barn/barn_315",
+  "location_id": "barn_315",
+  "category": "barn",
+  "source_split": "train",
+  "image": "images/train/barn/barn_315.jpg",
+  "metadata": "metadata/train/barn/barn_315.json",
+  "source_image_url": "https://spacenet-dataset.s3.amazonaws.com/Hosted-Datasets/fmow/fmow-rgb/train/barn/barn_315/barn_315_0_rgb.jpg",
+  "source_metadata_url": "https://spacenet-dataset.s3.amazonaws.com/Hosted-Datasets/fmow/fmow-rgb/train/barn/barn_315/barn_315_0_rgb.json",
+  "source_sha256": "002a768192d8fc64fddf29bcd185062fe538aba76fa21b308cc239a3a52dd4e8",
+  "source_metadata_sha256": "df26e2994babb833d1c90a7e532bdeb18d04dbefcbbd35454b7ea4b2d907c887",
+  "image_sha256": "edd2577e1fecd64111f2495dda807210b1ffc0390f2deb823a2e111cd59f3790",
+  "source_bytes": 139123,
+  "crop_box": [
+    515,
+    278,
+    883,
+    646
+  ],
+  "source_dimensions": [
+    1363,
+    875
+  ],
+  "country_code": "CZE",
+  "timestamp": "2015-05-17T10:21:34Z",
+  "gsd_m": 0.371839404106,
+  "cloud_cover": 10,
+  "modification": "Largest visible target box, square 1.2x context clipped to bounds, RGB 224x224 LANCZOS, JPEG quality 95",
+  "split": "train",
+  "target_annotation_id": 30453,
+  "target_box": [
+    546,
+    340,
+    306,
+    244
+  ],
+  "target_box_in_crop": [
+    0.08423913043478261,
+    0.16847826086956522,
+    0.8315217391304348,
+    0.6630434782608695
+  ]
+}

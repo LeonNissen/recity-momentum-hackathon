@@ -1,0 +1,42 @@
+{
+  "id": "train/single-unit_residential/single-unit_residential_2531",
+  "location_id": "single-unit_residential_2531",
+  "category": "single-unit_residential",
+  "source_split": "train",
+  "image": "images/train/single-unit_residential/single-unit_residential_2531.jpg",
+  "metadata": "metadata/train/single-unit_residential/single-unit_residential_2531.json",
+  "source_image_url": "https://spacenet-dataset.s3.amazonaws.com/Hosted-Datasets/fmow/fmow-rgb/train/single-unit_residential/single-unit_residential_2531/single-unit_residential_2531_1_rgb.jpg",
+  "source_metadata_url": "https://spacenet-dataset.s3.amazonaws.com/Hosted-Datasets/fmow/fmow-rgb/train/single-unit_residential/single-unit_residential_2531/single-unit_residential_2531_1_rgb.json",
+  "source_sha256": "87ed3f6fa2a07e9419e19ff2a6da0807e86dfc3294523431dcea5e0103e55238",
+  "source_metadata_sha256": "007687edaeb16f568f149e681d843375dd001ce4db9e94e86a9669280715897b",
+  "image_sha256": "9b06af14ee0a7e0dce32aa827f25a702880eee2da6dba36a2389fb966a3b5dc9",
+  "source_bytes": 194411,
+  "crop_box": [
+    465,
+    460,
+    506,
+    500
+  ],
+  "source_dimensions": [
+    984,
+    958
+  ],
+  "country_code": "PHL",
+  "timestamp": "2015-05-01T02:48:45Z",
+  "gsd_m": 0.505698502064,
+  "cloud_cover": 6,
+  "modification": "Largest visible target box, square 1.2x context clipped to bounds, RGB 224x224 LANCZOS, JPEG quality 95",
+  "target_annotation_id": 156715,
+  "target_box": [
+    470,
+    463,
+    31,
+    34
+  ],
+  "target_box_in_crop": [
+    0.12195121951219512,
+    0.075,
+    0.7560975609756098,
+    0.85
+  ]
+}

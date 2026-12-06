@@ -1,0 +1,42 @@
+{
+  "id": "train/surface_mine/surface_mine_180",
+  "location_id": "surface_mine_180",
+  "category": "surface_mine",
+  "source_split": "train",
+  "image": "images/train/surface_mine/surface_mine_180.jpg",
+  "metadata": "metadata/train/surface_mine/surface_mine_180.json",
+  "source_image_url": "https://spacenet-dataset.s3.amazonaws.com/Hosted-Datasets/fmow/fmow-rgb/train/surface_mine/surface_mine_180/surface_mine_180_0_rgb.jpg",
+  "source_metadata_url": "https://spacenet-dataset.s3.amazonaws.com/Hosted-Datasets/fmow/fmow-rgb/train/surface_mine/surface_mine_180/surface_mine_180_0_rgb.json",
+  "source_sha256": "38943710d8f363411b9c31425718d54897ee0cc9055bad6a69c944d92a979a22",
+  "source_metadata_sha256": "48abe92aa72ce93a080cae662813d010aabf5c5f00410637710995220f866df1",
+  "image_sha256": "ce290e8a1bd7077bcd378239245824a164694a4faebfd2d29c288fc1d5b5af97",
+  "source_bytes": 130396,
+  "crop_box": [
+    356,
+    248,
+    634,
+    525
+  ],
+  "source_dimensions": [
+    811,
+    635
+  ],
+  "country_code": "TUR",
+  "timestamp": "2005-01-09T09:11:50Z",
+  "gsd_m": 0.620196640491,
+  "cloud_cover": 0,
+  "modification": "Largest visible target box, square 1.2x context clipped to bounds, RGB 224x224 LANCZOS, JPEG quality 95",
+  "target_annotation_id": 18137,
+  "target_box": [
+    387,
+    271,
+    216,
+    231
+  ],
+  "target_box_in_crop": [
+    0.11151079136690648,
+    0.08303249097472924,
+    0.7769784172661871,
+    0.8339350180505415
+  ]
+}

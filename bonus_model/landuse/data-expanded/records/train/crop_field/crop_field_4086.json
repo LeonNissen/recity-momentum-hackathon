@@ -1,0 +1,42 @@
+{
+  "id": "train/crop_field/crop_field_4086",
+  "location_id": "crop_field_4086",
+  "category": "crop_field",
+  "source_split": "train",
+  "image": "images/train/crop_field/crop_field_4086.jpg",
+  "metadata": "metadata/train/crop_field/crop_field_4086.json",
+  "source_image_url": "https://spacenet-dataset.s3.amazonaws.com/Hosted-Datasets/fmow/fmow-rgb/train/crop_field/crop_field_4086/crop_field_4086_0_rgb.jpg",
+  "source_metadata_url": "https://spacenet-dataset.s3.amazonaws.com/Hosted-Datasets/fmow/fmow-rgb/train/crop_field/crop_field_4086/crop_field_4086_0_rgb.json",
+  "source_sha256": "5c29bd28b96004ce0650c8ba4b9e2fea09611bd28bf280dd4cd7d01dc5b8c48e",
+  "source_metadata_sha256": "29e2f17583b88eaaccf56b42576b7790c9ec497e7740d3ee5d1aad1941410fbb",
+  "image_sha256": "f514c4b75d4208fb65da7398e3ea5c8e6cb7fff3e6b39acc021c1d45f3c3b78d",
+  "source_bytes": 92091,
+  "crop_box": [
+    253,
+    250,
+    714,
+    710
+  ],
+  "source_dimensions": [
+    1047,
+    712
+  ],
+  "country_code": "FRA",
+  "timestamp": "2013-04-25T11:40:07Z",
+  "gsd_m": 0.475786477327,
+  "cloud_cover": 0,
+  "modification": "Largest visible target box, square 1.2x context clipped to bounds, RGB 224x224 LANCZOS, JPEG quality 95",
+  "target_annotation_id": 79281,
+  "target_box": [
+    369,
+    288,
+    229,
+    384
+  ],
+  "target_box_in_crop": [
+    0.25162689804772237,
+    0.08260869565217391,
+    0.4967462039045553,
+    0.8347826086956521
+  ]
+}
