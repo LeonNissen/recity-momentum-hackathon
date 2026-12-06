@@ -1,0 +1,56 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261206T055711Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "603c57d92739c426"
+    },
+    "kind": "protected_areas"
+  },
+  "status": "finished",
+  "call_id": "a81063be0ac42ce2",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "a81063be0ac42ce2",
+    "data_version": "2026-12-02b",
+    "summary": "20 protected_areas in 204 km2",
+    "payload": {
+      "kind": "protected_areas",
+      "count": 20,
+      "release": null
+    },
+    "files": [
+      {
+        "name": "protected_areas_7cef3eba.geojson",
+        "media_type": "application/geo+json",
+        "ref": "7cef3eba71516cbf",
+        "download_url": "https://cdn.pangeai.com/private/organizations/AnGg3aFMENeuxDwOtUqkTRRAdaGZiWT9/outputs/hackathon/7cef3eba71516cbf/protected_areas_7cef3eba.geojson?Expires=1796536931&KeyName=pangeai-prod-cdn-signing-key&Signature=1TJ_CvEB3z6xnkMOfjYqJoL59Sw",
+        "url_expires_at": "2026-12-06T06:02:11.383Z"
+      }
+    ],
+    "pending": [],
+    "sources": [
+      {
+        "layer": "protected_areas",
+        "dataset_id": "geopackage/overture_protected_global/overture_protected_global.fgb",
+        "licence": "ODbL 1.0, (c) OpenStreetMap contributors, Overture Maps Foundation"
+      }
+    ],
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [
+    {
+      "path": "data/toolkit/20261206T055711Z-export_features-d69345/protected_areas_7cef3eba.geojson",
+      "sha256": "7cef3eba71516cbff635400cd4dff6ee419cb7f7bcdedfbf5de051729eb550b4",
+      "bytes": 135330,
+      "source_url": "https://cdn.pangeai.com/private/organizations/AnGg3aFMENeuxDwOtUqkTRRAdaGZiWT9/outputs/hackathon/7cef3eba71516cbf/protected_areas_7cef3eba.geojson?Expires=1796536931&KeyName=pangeai-prod-cdn-signing-key&Signature=1TJ_CvEB3z6xnkMOfjYqJoL59Sw"
+    }
+  ],
+  "writer": "df4c6972-67cf-486f-87e3-95116e1fa89c",
+  "note": "",
+  "id": "20261206T055711Z-export_features-d69345"
+}

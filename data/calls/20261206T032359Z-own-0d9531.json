@@ -1,0 +1,112 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T032359Z",
+  "tool": "own",
+  "step": "tools/rehousing.py rules v2, linear program on the 100 m grids, cap 150 residents per ha of built-up + open ground; residents in zone = plan population times the zone's share per cell; built m2 after the plan assumes buildings leave with residents and new homes bring the city average",
+  "sources": [
+    {
+      "path": "data/toolkit/20261205T233555Z-export_grid-d9524d/grid_100m_887c6bed.tif",
+      "sha256": "887c6bed1a0445df73610dbf8c0c84d9039a02283fcd68d7c76bd844b0ad10c7"
+    },
+    {
+      "path": "data/toolkit/20261205T232920Z-export_grid-533b13/grid_100m_8c102908.tif",
+      "sha256": "8c102908ea6e2ff7f820dc51cee172483c363102b5b1fcbe5f8b6f55b04088fd"
+    },
+    {
+      "path": "data/toolkit/20261206T000232Z-export_grid-49f460/grid_100m_07702885.tif",
+      "sha256": "077028852f71c2daea7443461b546225b9b9e63a7dbad5427bb150c24dea4432"
+    },
+    {
+      "path": "data/toolkit/20261205T235536Z-export_features-2fd164/protected_areas_ad37fe62.geojson",
+      "sha256": "ad37fe6278e0c7caf3b77c1c5068a56e18a6c87b78ed5a840ee22a0f961ea7a8"
+    },
+    {
+      "path": "data/toolkit/20261205T235529Z-export_features-c9b39a/railways_6ea22897.geojson",
+      "sha256": "6ea228971c48d91726bb8294817b0668c6cc21bf8e5fbda3f1ed7229c8989468"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "kochi.rehousing.v2.cap150.moved",
+      "value": 98772.9,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.rehousing.v2.cap150.residents_plan",
+      "value": 293206.9,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.rehousing.v2.cap150.union_low_plan",
+      "value": 289019.8,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.rehousing.v2.cap150.near_rail_plan",
+      "value": 110943.7,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.rehousing.v2.cap150.mean_move_km",
+      "value": 2.22,
+      "unit": "km"
+    },
+    {
+      "key": "kochi.rehousing.v2.cap150.share_moved_within_3km",
+      "value": 0.6721,
+      "unit": "share"
+    },
+    {
+      "key": "kochi.rehousing.v2.cap150.flood_river.residents_plan",
+      "value": 108932.0,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.rehousing.v2.cap150.flood_river.built_m2_plan",
+      "value": 8707020.4,
+      "unit": "m2"
+    },
+    {
+      "key": "kochi.rehousing.v2.cap150.flood_coast.residents_plan",
+      "value": 6180.3,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.rehousing.v2.cap150.flood_coast.built_m2_plan",
+      "value": 534484.9,
+      "unit": "m2"
+    },
+    {
+      "key": "kochi.rehousing.v2.cap150.liquefaction.residents_plan",
+      "value": 141954.3,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.rehousing.v2.cap150.liquefaction.built_m2_plan",
+      "value": 12616835.0,
+      "unit": "m2"
+    },
+    {
+      "key": "kochi.rehousing.v2.cap150.landslide.residents_plan",
+      "value": 125901.7,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.rehousing.v2.cap150.landslide.built_m2_plan",
+      "value": 12986914.5,
+      "unit": "m2"
+    },
+    {
+      "key": "kochi.rehousing.v2.cap150.wildfire.residents_plan",
+      "value": 228002.8,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.rehousing.v2.cap150.wildfire.built_m2_plan",
+      "value": 20572518.6,
+      "unit": "m2"
+    }
+  ],
+  "writer": "tools/rehousing.py",
+  "id": "20261206T032359Z-own-0d9531"
+}

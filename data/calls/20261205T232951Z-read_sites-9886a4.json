@@ -1,0 +1,266 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T232951Z",
+  "tool": "read_sites",
+  "arguments": {
+    "sites_ref": "f9418c9d27a7b753",
+    "layers": [
+      "hot_days",
+      "cooling_degree_days",
+      "population",
+      "built_surface",
+      "land_cover",
+      "tree_height",
+      "greenness",
+      "water_occurrence",
+      "elevation",
+      "slope"
+    ]
+  },
+  "status": "finished",
+  "call_id": "c99d789a5e50f516",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "c99d789a5e50f516",
+    "data_version": "2026-12-02b",
+    "summary": "read 1 sites at 10 layers",
+    "payload": {
+      "sites": [
+        {
+          "id": "Hamburg, Germany",
+          "properties": {
+            "admin_level": 4,
+            "country": "Germany",
+            "display_name": "Hamburg, Germany",
+            "source": "locationiq"
+          },
+          "outside_boundary": null,
+          "area_m2": 980903098.5312015,
+          "residents": null,
+          "built_m2": null,
+          "values": {
+            "hot_days": {
+              "value": null,
+              "min": 0.6739071011543274,
+              "mean": 2.8837390605666053,
+              "max": 3.8718578815460205,
+              "p90": 3.8718578815460205,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "cooling_degree_days": {
+              "value": null,
+              "min": 321.5595703125,
+              "mean": 383.02774983701795,
+              "max": 423.3433837890625,
+              "p90": 416.74505615234375,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "population": {
+              "value": null,
+              "min": 0,
+              "mean": 1804555.5421540306,
+              "max": 406.8809814453125,
+              "p90": 64.9740219116211,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "built_surface": {
+              "value": null,
+              "min": 0,
+              "mean": 106557960.03660884,
+              "max": 10000,
+              "p90": 3392,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "land_cover": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": {
+                "tree cover": 0.3399767491316886,
+                "grassland": 0.15843681461031756,
+                "cropland": 0.03706522183684785,
+                "built-up": 0.18085257531739848,
+                "bare": 0.0018808054408957942,
+                "water": 0.27772706884179454,
+                "wetland": 0.004060764821057121
+              },
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "tree_height": {
+              "value": null,
+              "min": 0,
+              "mean": 14.006652573242812,
+              "max": 38,
+              "p90": 24,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "greenness": {
+              "value": null,
+              "min": -0.18410000205039978,
+              "mean": 0.5525832793476877,
+              "max": 0.8202999830245972,
+              "p90": 0.7254999876022339,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "water_occurrence": {
+              "value": null,
+              "min": 0,
+              "mean": 22.903853062616363,
+              "max": 100,
+              "p90": 97,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "elevation": {
+              "value": null,
+              "min": -12,
+              "mean": 13.309095870920387,
+              "max": 131,
+              "p90": 36,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "slope": {
+              "value": null,
+              "min": 0,
+              "mean": 2.8031965830883765,
+              "max": 44.90853500366211,
+              "p90": 7.449345111846924,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            }
+          },
+          "exposure": {
+            "flood_coast": {
+              "modelled": true,
+              "reason": "not modelled for 76.03% of this footprint: nearest storm-tide station 28.8 km away (limit 25 km) (and 6 other reasons)",
+              "unmodelled_share": 0.7602807415748913,
+              "residents_in_zone": 141.38692922057513,
+              "built_m2_in_zone": 22892.238987355962,
+              "zone_share": 0.2396821960315987,
+              "approx": false
+            },
+            "flood_river": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 289233.6716181083,
+              "built_m2_in_zone": 27252592.697423667,
+              "zone_share": 0.2700929194174543,
+              "approx": false
+            },
+            "hot_days": {
+              "modelled": true,
+              "reason": "not modelled for 6.74% of this footprint: no data for this hazard inside the boundary",
+              "unmodelled_share": 0.06737404160859262,
+              "residents_in_zone": 0,
+              "built_m2_in_zone": 0,
+              "zone_share": 0,
+              "approx": false
+            },
+            "landslide": {
+              "modelled": true,
+              "reason": "not modelled for 23.17% of this footprint: no data for this hazard inside the boundary",
+              "unmodelled_share": 0.23169815708459462,
+              "residents_in_zone": 1376.787796089704,
+              "built_m2_in_zone": 86437.48809637949,
+              "zone_share": 0.0020894832733239486,
+              "approx": false
+            },
+            "liquefaction": {
+              "modelled": true,
+              "reason": "not modelled for 24.28% of this footprint: no data for this hazard inside the boundary",
+              "unmodelled_share": 0.24282171989490509,
+              "residents_in_zone": 0,
+              "built_m2_in_zone": 0,
+              "zone_share": 0,
+              "approx": false
+            },
+            "quake_pga": {
+              "modelled": true,
+              "reason": "not modelled for 17.98% of this footprint: no data for this hazard inside the boundary",
+              "unmodelled_share": 0.17977065524434377,
+              "residents_in_zone": 0,
+              "built_m2_in_zone": 0,
+              "zone_share": 0,
+              "approx": false
+            },
+            "wildfire": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 1133229.765574629,
+              "built_m2_in_zone": 72934646.97676012,
+              "zone_share": 0.5299615235429468,
+              "approx": false
+            }
+          }
+        }
+      ],
+      "next_offset": null,
+      "units": {
+        "hot_days": "days per year",
+        "cooling_degree_days": "degree days per year (base 18 C)",
+        "population": "people per hectare (GHSL 100 m Mollweide cell, resampled to lat-lon)",
+        "built_surface": "m2 per hectare (GHSL 100 m Mollweide cell, resampled to lat-lon)",
+        "land_cover": "share of the site (0-1) by class",
+        "tree_height": "m",
+        "greenness": "NDVI",
+        "water_occurrence": "% of months with water, 1984-2021",
+        "elevation": "m",
+        "slope": "degrees"
+      },
+      "total_units": {
+        "population": "people",
+        "built_surface": "m2"
+      }
+    },
+    "files": [],
+    "pending": [],
+    "sources": "OMITTED_IN_LOG_COPY",
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, Hamburg",
+  "id": "20261205T232951Z-read_sites-9886a4"
+}

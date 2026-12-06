@@ -1,0 +1,131 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233809Z",
+  "tool": "check_city",
+  "arguments": {
+    "boundary_ref": "4a94d15d4a4a8879"
+  },
+  "status": "finished",
+  "call_id": "b0ddec488b559a6a",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "b0ddec488b559a6a",
+    "data_version": "2026-12-02b",
+    "payload": {
+      "population_2025": 1932467.344080874,
+      "hazard_check": {
+        "count": 4,
+        "minimum": 2
+      },
+      "hazards": [
+        {
+          "layer": "flood_river",
+          "modelled": true,
+          "residents_in_zone": 142593.0916551488
+        },
+        {
+          "layer": "flood_coast",
+          "modelled": false,
+          "residents_in_zone": null
+        },
+        {
+          "layer": "quake_pga",
+          "modelled": true,
+          "residents_in_zone": 0
+        },
+        {
+          "layer": "liquefaction",
+          "modelled": true,
+          "residents_in_zone": 0
+        },
+        {
+          "layer": "landslide",
+          "modelled": true,
+          "residents_in_zone": 91521.40973006558
+        },
+        {
+          "layer": "wildfire",
+          "modelled": true,
+          "residents_in_zone": 268252.35467308696
+        },
+        {
+          "layer": "hot_days",
+          "modelled": true,
+          "residents_in_zone": 1932467.344080874
+        }
+      ],
+      "land_today": {
+        "green_ha": 53968.667971194234,
+        "biomass_carbon_t": 127840.82367304969
+      }
+    },
+    "pending": []
+  },
+  "numbers": [
+    {
+      "key": "phoenix.residents_2025",
+      "value": 1932467.344080874,
+      "unit": "residents",
+      "pointer": "/payload/population_2025"
+    },
+    {
+      "key": "phoenix.hazards_passing",
+      "value": 4,
+      "unit": "hazards",
+      "pointer": "/payload/hazard_check/count"
+    },
+    {
+      "key": "phoenix.green_ha",
+      "value": 53968.667971194234,
+      "unit": "ha",
+      "pointer": "/payload/land_today/green_ha"
+    },
+    {
+      "key": "phoenix.biomass_carbon_t",
+      "value": 127840.82367304969,
+      "unit": "t C",
+      "pointer": "/payload/land_today/biomass_carbon_t"
+    },
+    {
+      "key": "phoenix.flood_river.residents",
+      "value": 142593.0916551488,
+      "unit": "residents",
+      "pointer": "/payload/hazards/0/residents_in_zone"
+    },
+    {
+      "key": "phoenix.quake_pga.residents",
+      "value": 0,
+      "unit": "residents",
+      "pointer": "/payload/hazards/2/residents_in_zone"
+    },
+    {
+      "key": "phoenix.liquefaction.residents",
+      "value": 0,
+      "unit": "residents",
+      "pointer": "/payload/hazards/3/residents_in_zone"
+    },
+    {
+      "key": "phoenix.landslide.residents",
+      "value": 91521.40973006558,
+      "unit": "residents",
+      "pointer": "/payload/hazards/4/residents_in_zone"
+    },
+    {
+      "key": "phoenix.wildfire.residents",
+      "value": 268252.35467308696,
+      "unit": "residents",
+      "pointer": "/payload/hazards/5/residents_in_zone"
+    },
+    {
+      "key": "phoenix.hot_days.residents",
+      "value": 1932467.344080874,
+      "unit": "residents",
+      "pointer": "/payload/hazards/6/residents_in_zone"
+    }
+  ],
+  "files": [],
+  "writer": "momentum-resilient-city-6d",
+  "note": "#i21. Copied from the tool answer by the agent, value by value. Abridged: residents per hazard, population, hazard count, green and biomass only; built_m2, zone_share, coastal block, sources and caveats omitted. find_place call_id 6d245c247907a3fa. inland; hot_days city-wide",
+  "id": "20261205T233809Z-check_city-70072a"
+}

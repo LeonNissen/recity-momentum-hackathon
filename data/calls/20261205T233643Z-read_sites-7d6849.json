@@ -1,0 +1,264 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233643Z",
+  "tool": "read_sites",
+  "arguments": {
+    "sites_ref": "f15d4421aa619797",
+    "layers": [
+      "hot_days",
+      "cooling_degree_days",
+      "population",
+      "built_surface",
+      "land_cover",
+      "tree_height",
+      "greenness",
+      "water_occurrence",
+      "elevation",
+      "slope"
+    ]
+  },
+  "status": "finished",
+  "call_id": "949040f1cc7c2524",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "949040f1cc7c2524",
+    "data_version": "2026-12-02b",
+    "summary": "read 1 sites at 10 layers",
+    "payload": {
+      "sites": [
+        {
+          "id": "Charleston, Charleston County, South Carolina, USA",
+          "properties": {
+            "admin_level": 8,
+            "country": "USA",
+            "display_name": "Charleston, Charleston County, South Carolina, USA",
+            "source": "locationiq"
+          },
+          "outside_boundary": null,
+          "area_m2": 330289575.22137564,
+          "residents": null,
+          "built_m2": null,
+          "values": {
+            "hot_days": {
+              "value": null,
+              "min": 55.33613586425781,
+              "mean": 61.437217383713254,
+              "max": 64.35334777832031,
+              "p90": 64.35334777832031,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "cooling_degree_days": {
+              "value": null,
+              "min": 2243.80712890625,
+              "mean": 2252.565406623291,
+              "max": 2274.272705078125,
+              "p90": 2267.1357421875,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "population": {
+              "value": null,
+              "min": 0,
+              "mean": 145401.64646603516,
+              "max": 621.273681640625,
+              "p90": 14.508708953857422,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "built_surface": {
+              "value": null,
+              "min": 0,
+              "mean": 20499121.69328937,
+              "max": 9518,
+              "p90": 2421,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "land_cover": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": {
+                "tree cover": 0.44023029397524815,
+                "grassland": 0.06547579776679094,
+                "cropland": 0.0015110853525967323,
+                "built-up": 0.10018686200733035,
+                "bare": 0.004512448501297681,
+                "water": 0.189938734433664,
+                "wetland": 0.19814477796307217
+              },
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "tree_height": {
+              "value": null,
+              "min": 0,
+              "mean": 16.58516548501199,
+              "max": 34,
+              "p90": 25,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "greenness": {
+              "value": null,
+              "min": -0.17479999363422394,
+              "mean": 0.5196631185948333,
+              "max": 0.8378999829292297,
+              "p90": 0.7612000107765198,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "water_occurrence": {
+              "value": null,
+              "min": 0,
+              "mean": 20.62842445912775,
+              "max": 100,
+              "p90": 98,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "elevation": {
+              "value": null,
+              "min": -13,
+              "mean": 5.7185887776238475,
+              "max": 36,
+              "p90": 16,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "slope": {
+              "value": null,
+              "min": 0,
+              "mean": 2.5006517049357053,
+              "max": 27.388071060180664,
+              "p90": 6.587751388549805,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            }
+          },
+          "exposure": {
+            "flood_river": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 9038.786614788636,
+              "built_m2_in_zone": 2137315.36333928,
+              "zone_share": 0.2734110385609697,
+              "approx": false
+            },
+            "flood_coast": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 45510.412940198155,
+              "built_m2_in_zone": 7764806.7643324835,
+              "zone_share": 0.5638335233080157,
+              "approx": false
+            },
+            "quake_pga": {
+              "modelled": true,
+              "reason": "not modelled for 0.01% of this footprint: no data for this hazard inside the boundary",
+              "unmodelled_share": 0.00013296536100093626,
+              "residents_in_zone": 145401.64646603516,
+              "built_m2_in_zone": 20499121.69328937,
+              "zone_share": 0.9998670346389991,
+              "approx": false
+            },
+            "liquefaction": {
+              "modelled": true,
+              "reason": "not modelled for 8.17% of this footprint: no data for this hazard inside the boundary",
+              "unmodelled_share": 0.08171787186402213,
+              "residents_in_zone": 119919.53894206985,
+              "built_m2_in_zone": 16602096.592980493,
+              "zone_share": 0.7191327511954195,
+              "approx": false
+            },
+            "landslide": {
+              "modelled": true,
+              "reason": "not modelled for 2.66% of this footprint: no data for this hazard inside the boundary",
+              "unmodelled_share": 0.02662783604457486,
+              "residents_in_zone": 0,
+              "built_m2_in_zone": 0,
+              "zone_share": 0,
+              "approx": false
+            },
+            "wildfire": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 126014.4104931826,
+              "built_m2_in_zone": 18502124.762665845,
+              "zone_share": 0.5011690294239148,
+              "approx": false
+            },
+            "hot_days": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 145401.64646603516,
+              "built_m2_in_zone": 20499121.69328937,
+              "zone_share": 1,
+              "approx": false
+            }
+          }
+        }
+      ],
+      "next_offset": null,
+      "units": {
+        "hot_days": "days per year",
+        "cooling_degree_days": "degree days per year (base 18 C)",
+        "population": "people per hectare (GHSL 100 m Mollweide cell, resampled to lat-lon)",
+        "built_surface": "m2 per hectare (GHSL 100 m Mollweide cell, resampled to lat-lon)",
+        "land_cover": "share of the site (0-1) by class",
+        "tree_height": "m",
+        "greenness": "NDVI",
+        "water_occurrence": "% of months with water, 1984-2021",
+        "elevation": "m",
+        "slope": "degrees"
+      },
+      "total_units": {
+        "population": "people",
+        "built_surface": "m2"
+      }
+    },
+    "files": [],
+    "pending": [],
+    "sources": "omitted in this copy",
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, Charleston SC",
+  "id": "20261205T233643Z-read_sites-7d6849"
+}

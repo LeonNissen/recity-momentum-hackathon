@@ -1,0 +1,532 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T113116Z",
+  "tool": "own",
+  "step": "tools/hazards/compare.py: numbers read from the simulation result files of tools/hazards/ and from results/exposure.csv, lined up as today against the plan raster named in tools/hazards/cities.json; no arithmetic",
+  "sources": [
+    {
+      "path": "data/hazards/seattle/cloudburst.json",
+      "sha256": "1976c8a66b21cb01c55b7a0f95df7a70e122a7ec0773842ed6284fe6d13c3e54"
+    },
+    {
+      "path": "data/hazards/seattle/coast_flood.json",
+      "sha256": "f73c4cd7b03b65c7e9d1bc60827dd497b239b06c103e8e071704e00af3c2c123"
+    },
+    {
+      "path": "data/hazards/seattle/evacuation.json",
+      "sha256": "26c243acd86d356214ac67ea79906edc8a41961ec10a7f5aa78b4c23c45e8df8"
+    },
+    {
+      "path": "data/hazards/seattle/grid_design.json",
+      "sha256": "1ebad11808ac77ac27dac4f2d86130a19ee8688c3096febeb999ed32eac912bd"
+    },
+    {
+      "path": "data/hazards/seattle/landslide_runout.json",
+      "sha256": "6ebe51979c3cd25d98b05758d4d6862200fbc045657c159a5c3554a96304dca4"
+    },
+    {
+      "path": "data/hazards/seattle/physical_coast.json",
+      "sha256": "d27e92ddb1f37f110db13ae2877fa78b8026d41a81de993b6821a4b2dd99e888"
+    },
+    {
+      "path": "data/hazards/seattle/physical_river.json",
+      "sha256": "0d43b39c3a7480029c937a172cee8eaa86d70d6f5dbdf780b748cb6ce4c1fd63"
+    },
+    {
+      "path": "data/hazards/seattle/river_flood.json",
+      "sha256": "6dc1bc60fb41ff95d7372dd6c9bbddb077fae04723983d8040bbcd315d89180b"
+    },
+    {
+      "path": "data/rehousing/seattle-plan-compact_sponge.tif",
+      "sha256": "d3461518a1c6ff99e71cd8ccb37fd061092981692f673f227e4ee3b1e790622d"
+    },
+    {
+      "path": "results/exposure.csv",
+      "sha256": "20a96533718b3c0fa7993a2125995c9b693aaa519d4e5d6c878c8e92ea83f772"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "seattle.compare.river.rp10.residents.today",
+      "value": 5494,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.river.rp10.residents.new_city",
+      "value": 1,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.river.rp10.buildings.today",
+      "value": 5193,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.compare.river.rp10.buildings.new_city",
+      "value": 2397,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.compare.river.rp100.residents.today",
+      "value": 9303,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.river.rp100.residents.new_city",
+      "value": 1,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.river.rp100.buildings.today",
+      "value": 7635,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.compare.river.rp100.buildings.new_city",
+      "value": 3267,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.compare.river.rp500.residents.today",
+      "value": 11872,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.river.rp500.residents.new_city",
+      "value": 1,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.river.rp500.buildings.today",
+      "value": 8883,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.compare.river.rp500.buildings.new_city",
+      "value": 3464,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.compare.coast.level098cm.residents.today",
+      "value": 954,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.coast.level098cm.residents.new_city",
+      "value": 0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.coast.level098cm.buildings.today",
+      "value": 144,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.compare.coast.level098cm.buildings.new_city",
+      "value": 54,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.compare.coast.level352cm.residents.today",
+      "value": 2727,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.coast.level352cm.residents.new_city",
+      "value": 814,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.coast.level352cm.buildings.today",
+      "value": 2183,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.compare.coast.level352cm.buildings.new_city",
+      "value": 1412,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.compare.physical_river.residents_in_water.today",
+      "value": 5448.353,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.physical_river.residents_in_water.new_city",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.physical_river.buildings_in_water.today",
+      "value": 5548,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.compare.physical_river.buildings_in_water.new_city",
+      "value": 2611.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.compare.physical_coast.residents_in_water.today",
+      "value": 2126.574,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.physical_coast.residents_in_water.new_city",
+      "value": 2.357,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.physical_coast.buildings_in_water.today",
+      "value": 1147,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.compare.physical_coast.buildings_in_water.new_city",
+      "value": 557.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.compare.runout.r162c87.residents_reached.today",
+      "value": 41.9390921741724,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.runout.r162c87.residents_reached.new_city",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.runout.r162c87.buildings_reached.today",
+      "value": 7,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.compare.runout.r162c87.buildings_reached.new_city",
+      "value": 5.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.compare.runout.r255c84.residents_reached.today",
+      "value": 79.89754310436547,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.runout.r255c84.residents_reached.new_city",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.runout.r255c84.buildings_reached.today",
+      "value": 63,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.compare.runout.r255c84.buildings_reached.new_city",
+      "value": 0.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.compare.runout.r117c150.residents_reached.today",
+      "value": 56.809514194726944,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.runout.r117c150.residents_reached.new_city",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.runout.r117c150.buildings_reached.today",
+      "value": 19,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.compare.runout.r117c150.buildings_reached.new_city",
+      "value": 6.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.compare.cloudburst.residents.today",
+      "value": 975,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.cloudburst.residents.new_city",
+      "value": 619,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.cloudburst.buildings.today",
+      "value": 389,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.compare.cloudburst.buildings.new_city",
+      "value": 171,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.compare.cloudburst.residents_in_box.today",
+      "value": 37547,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.cloudburst.residents_in_box.new_city",
+      "value": 24316,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.evacuation.residents.today",
+      "value": 4937,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.evacuation.residents.new_city",
+      "value": 0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.evacuation.cars.today",
+      "value": 1975,
+      "unit": "cars"
+    },
+    {
+      "key": "seattle.compare.evacuation.cars.new_city",
+      "value": 0,
+      "unit": "cars"
+    },
+    {
+      "key": "seattle.compare.evacuation.shelters3.minutes95.today",
+      "value": 62.6,
+      "unit": "minutes"
+    },
+    {
+      "key": "seattle.compare.evacuation.shelters8.minutes95.today",
+      "value": 49.0,
+      "unit": "minutes"
+    },
+    {
+      "key": "seattle.compare.grid.worst_single_loss.dark.today",
+      "value": 95939,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.grid.worst_single_loss.dark.new_city",
+      "value": 104034,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.grid.worst_single_loss.dark_microgrids.today",
+      "value": 0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.grid.worst_single_loss.dark_microgrids.new_city",
+      "value": 0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.grid.worst_double_loss.dark.today",
+      "value": 188778,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.grid.worst_double_loss.dark.new_city",
+      "value": 194758,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.grid.worst_double_loss.dark_microgrids.today",
+      "value": 0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.grid.worst_double_loss.dark_microgrids.new_city",
+      "value": 0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.grid.liquefaction_zone.dark.today",
+      "value": 75006,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.grid.liquefaction_zone.dark.new_city",
+      "value": 46331,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.grid.liquefaction_zone.dark_microgrids.today",
+      "value": 75006,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.grid.liquefaction_zone.dark_microgrids.new_city",
+      "value": 46331,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.grid.landslide_zone.dark.today",
+      "value": 146005,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.grid.landslide_zone.dark.new_city",
+      "value": 142487,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.grid.landslide_zone.dark_microgrids.today",
+      "value": 69655,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.grid.landslide_zone.dark_microgrids.new_city",
+      "value": 62343,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.grid.flood_river_zone.dark.today",
+      "value": 16488,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.grid.flood_river_zone.dark.new_city",
+      "value": 4168,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.grid.flood_river_zone.dark_microgrids.today",
+      "value": 16488,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.grid.flood_river_zone.dark_microgrids.new_city",
+      "value": 4168,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.grid.wildfire_zone.dark.today",
+      "value": 18013,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.grid.wildfire_zone.dark.new_city",
+      "value": 17870,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.grid.wildfire_zone.dark_microgrids.today",
+      "value": 18013,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.grid.wildfire_zone.dark_microgrids.new_city",
+      "value": 17870,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.zone.flood_river.residents.today",
+      "value": 11079,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.zone.flood_river.residents.new_city",
+      "value": 0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.zone.flood_river.buildings.today",
+      "value": 8357,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.compare.zone.flood_river.buildings.new_city",
+      "value": 3279,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.compare.zone.flood_coast.residents.today",
+      "value": 2872,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.zone.flood_coast.residents.new_city",
+      "value": 0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.zone.flood_coast.buildings.today",
+      "value": 2022,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.compare.zone.flood_coast.buildings.new_city",
+      "value": 1108,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.compare.zone.liquefaction.residents.today",
+      "value": 81020,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.zone.liquefaction.residents.new_city",
+      "value": 0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.zone.liquefaction.buildings.today",
+      "value": 30330,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.compare.zone.liquefaction.buildings.new_city",
+      "value": 3250,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.compare.zone.landslide.residents.today",
+      "value": 149575,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.zone.landslide.residents.new_city",
+      "value": 0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.zone.landslide.buildings.today",
+      "value": 70241,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.compare.zone.landslide.buildings.new_city",
+      "value": 2638,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.compare.zone.wildfire.residents.today",
+      "value": 15836,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.zone.wildfire.residents.new_city",
+      "value": 0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.compare.zone.wildfire.buildings.today",
+      "value": 9104,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.compare.zone.wildfire.buildings.new_city",
+      "value": 654,
+      "unit": "buildings"
+    }
+  ],
+  "writer": "tools/hazards",
+  "id": "20261206T113116Z-own-bf6872"
+}

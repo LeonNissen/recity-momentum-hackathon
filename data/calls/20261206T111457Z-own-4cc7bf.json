@@ -1,0 +1,432 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T111457Z",
+  "tool": "own",
+  "step": "tools/rationale.py style sponge: designer.py plan, scorecard numbers, and counterfactual plans with one rule switched off each (rail, buildings, edge, flood); tools/protect.py for refuge reach and the wildfire ring",
+  "sources": [
+    {
+      "path": "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+      "sha256": "53b88e3520e482cfa50c0eb98a316011a7aa2fd35a17687139f6c66b1847bcf1"
+    },
+    {
+      "path": "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+      "sha256": "3040dc4dc5e13a989b45c3f509decaa4c77c3c34d442c805960bea1badc1374d"
+    },
+    {
+      "path": "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+      "sha256": "072491dc4340cd1618e49ed9daef813c0a7cc67931beef5b3b3bfebb07605245"
+    },
+    {
+      "path": "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+      "sha256": "2428dfe45d2b036b7a4f7bc0ee4a1ba8b339cbaf8cca44620268ed138d07e058"
+    },
+    {
+      "path": "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+      "sha256": "451870225d71c5cecbfd0e2f52e8825977ed2397d2d069c583a4947ed704d5f2"
+    },
+    {
+      "path": "data/toolkit/20261206T024800Z-export_features-ea847c/substations_fc315b3e.geojson",
+      "sha256": "fc315b3e1341a4b4da150a0b72416f58a6738f93cecc19fcc792be3b20ee62f4"
+    },
+    {
+      "path": "data/toolkit/20261206T024759Z-export_features-6f56dd/railways_e69b56d7.geojson",
+      "sha256": "e69b56d771da8073217f573885bd796d6cbe42d1d877f90355120a6869cffe70"
+    },
+    {
+      "path": "tools/styles.json",
+      "sha256": "81b4fe2c1f9e2780c4117eaa5d6290ed437fefcb0926aac40dafb9926960b2d5"
+    },
+    {
+      "path": "tools/scorecard_constants.json",
+      "sha256": "504786cca345a45803549ca24f85658b9e07c6ef644fb19b8c98137ffc191590"
+    },
+    {
+      "path": "tools/energy_constants.json",
+      "sha256": "d87b950988eb39d69be1028ecfdedb17073ea3e015a1a3d49a0ae6242f308976"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "seattle.why.sponge.flood_river.today",
+      "value": 11079,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.why.sponge.flood_river.plan",
+      "value": 2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.why.sponge.flood_coast.today",
+      "value": 2872,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.why.sponge.flood_coast.plan",
+      "value": 0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.why.sponge.liquefaction.today",
+      "value": 81020,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.why.sponge.liquefaction.plan",
+      "value": 628,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.why.sponge.landslide.today",
+      "value": 149575,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.why.sponge.landslide.plan",
+      "value": 6163,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.why.sponge.moved.plan",
+      "value": 220858,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.why.sponge.freed_ha.plan",
+      "value": 1546.3,
+      "unit": "ha"
+    },
+    {
+      "key": "seattle.why.sponge.freed_in_flood_ha.plan",
+      "value": 212.5,
+      "unit": "ha"
+    },
+    {
+      "key": "seattle.why.sponge.green_300m.today",
+      "value": 0.9371,
+      "unit": "share"
+    },
+    {
+      "key": "seattle.why.sponge.green_300m.plan",
+      "value": 0.9645,
+      "unit": "share"
+    },
+    {
+      "key": "seattle.why.sponge.measure_root_forest_with_terraces_ha.plan",
+      "value": 870.5,
+      "unit": "ha"
+    },
+    {
+      "key": "seattle.why.sponge.measure_groundwater_canals_and_ponds_ha.plan",
+      "value": 398.0,
+      "unit": "ha"
+    },
+    {
+      "key": "seattle.why.sponge.measure_wetland_and_pond_chain_ha.plan",
+      "value": 138.6,
+      "unit": "ha"
+    },
+    {
+      "key": "seattle.why.sponge.measure_firebreak_orchard_and_meadow_ha.plan",
+      "value": 42.2,
+      "unit": "ha"
+    },
+    {
+      "key": "seattle.why.sponge.measure_tidal_marsh_ha.plan",
+      "value": 26.8,
+      "unit": "ha"
+    },
+    {
+      "key": "seattle.why.sponge.measure_salt_marsh_ha.plan",
+      "value": 5.2,
+      "unit": "ha"
+    },
+    {
+      "key": "seattle.why.sponge.far_cells.plan",
+      "value": 0,
+      "unit": "cells"
+    },
+    {
+      "key": "seattle.why.sponge.far_cells.without",
+      "value": 82,
+      "unit": "cells"
+    },
+    {
+      "key": "seattle.why.sponge.mean_move_km.plan",
+      "value": 0.94,
+      "unit": "km"
+    },
+    {
+      "key": "seattle.why.sponge.within_3km.plan",
+      "value": 0.9666,
+      "unit": "share"
+    },
+    {
+      "key": "seattle.why.sponge.rail_500m.today",
+      "value": 0.3177,
+      "unit": "share"
+    },
+    {
+      "key": "seattle.why.sponge.rail_500m.plan",
+      "value": 0.3177,
+      "unit": "share"
+    },
+    {
+      "key": "seattle.why.sponge.rail_500m.without",
+      "value": 0.3125,
+      "unit": "share"
+    },
+    {
+      "key": "seattle.why.sponge.floors.plan",
+      "value": 5,
+      "unit": "floors"
+    },
+    {
+      "key": "seattle.why.sponge.density_cap.plan",
+      "value": 160,
+      "unit": "residents/ha"
+    },
+    {
+      "key": "seattle.why.sponge.new_ground_ha.plan",
+      "value": 2213.5,
+      "unit": "ha"
+    },
+    {
+      "key": "seattle.why.sponge.dry_rooftop_mwp.today",
+      "value": 2997.4,
+      "unit": "MWp"
+    },
+    {
+      "key": "seattle.why.sponge.dry_rooftop_mwp.plan",
+      "value": 2419.5,
+      "unit": "MWp"
+    },
+    {
+      "key": "seattle.why.sponge.battery_mwh.today",
+      "value": 3267.1,
+      "unit": "MWh"
+    },
+    {
+      "key": "seattle.why.sponge.battery_mwh.plan",
+      "value": 4493.7,
+      "unit": "MWh"
+    },
+    {
+      "key": "seattle.why.sponge.shade_gwh.today",
+      "value": 24.36,
+      "unit": "GWh/a"
+    },
+    {
+      "key": "seattle.why.sponge.shade_gwh.plan",
+      "value": 19.33,
+      "unit": "GWh/a"
+    },
+    {
+      "key": "seattle.why.sponge.largest_rise.plan",
+      "value": 0,
+      "unit": "m2"
+    },
+    {
+      "key": "seattle.why.sponge.largest_rise.without",
+      "value": 0,
+      "unit": "m2"
+    },
+    {
+      "key": "seattle.why.sponge.arrived_in_flood.plan",
+      "value": 0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.why.sponge.arrived_in_flood.without",
+      "value": 0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.why.sponge.stress_flood_margin.plan",
+      "value": 0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.why.sponge.stress_wildfire_margin.plan",
+      "value": 0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.why.sponge.stress_flood_margin_all.today",
+      "value": 46032,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.why.sponge.stress_flood_margin_all.plan",
+      "value": 12155,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.why.sponge.stress_liquefaction_lower.today",
+      "value": 560728,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.why.sponge.stress_liquefaction_lower.plan",
+      "value": 558970,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.why.sponge.stress_landslide_lower.today",
+      "value": 653859,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.why.sponge.stress_landslide_lower.plan",
+      "value": 644579,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.why.sponge.trees_ha.plan",
+      "value": 245.9,
+      "unit": "ha"
+    },
+    {
+      "key": "seattle.why.sponge.heritage_cells_emptied.plan",
+      "value": 0,
+      "unit": "cells"
+    },
+    {
+      "key": "seattle.why.sponge.heritage_cells_emptied.without",
+      "value": 174,
+      "unit": "cells"
+    },
+    {
+      "key": "seattle.why.sponge.heritage_landslide.today",
+      "value": 149575,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.why.sponge.heritage_landslide.plan",
+      "value": 6163,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.why.sponge.heritage_landslide.without",
+      "value": 6163,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.why.sponge.heritage_liquefaction.today",
+      "value": 81020,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.why.sponge.heritage_liquefaction.plan",
+      "value": 628,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.why.sponge.heritage_liquefaction.without",
+      "value": 628,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.why.sponge.heritage_flood_river.today",
+      "value": 11079,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.why.sponge.heritage_flood_river.plan",
+      "value": 2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.why.sponge.heritage_flood_river.without",
+      "value": 2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.why.sponge.heritage_built_landslide.today",
+      "value": 12553120,
+      "unit": "m2"
+    },
+    {
+      "key": "seattle.why.sponge.heritage_built_landslide.plan",
+      "value": 2332699,
+      "unit": "m2"
+    },
+    {
+      "key": "seattle.why.sponge.heritage_built_landslide.without",
+      "value": 2188407,
+      "unit": "m2"
+    },
+    {
+      "key": "seattle.why.sponge.heritage_built_liquefaction.today",
+      "value": 9613133,
+      "unit": "m2"
+    },
+    {
+      "key": "seattle.why.sponge.heritage_built_liquefaction.plan",
+      "value": 4625737,
+      "unit": "m2"
+    },
+    {
+      "key": "seattle.why.sponge.heritage_built_liquefaction.without",
+      "value": 4462707,
+      "unit": "m2"
+    },
+    {
+      "key": "seattle.why.sponge.stay_ground.today",
+      "value": 211573,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.why.sponge.stay_ground.plan",
+      "value": 6786,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.why.sponge.stay_in_reach.today",
+      "value": 0.6672,
+      "unit": "share"
+    },
+    {
+      "key": "seattle.why.sponge.stay_in_reach.plan",
+      "value": 0.8589,
+      "unit": "share"
+    },
+    {
+      "key": "seattle.why.sponge.fire_ring_ha.today",
+      "value": 554.8,
+      "unit": "ha"
+    },
+    {
+      "key": "seattle.why.sponge.fire_ring_ha.plan",
+      "value": 1.4,
+      "unit": "ha"
+    },
+    {
+      "key": "seattle.why.sponge.fire_beside_ring.today",
+      "value": 7570,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.why.sponge.fire_beside_ring.plan",
+      "value": 1,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.why.sponge.receiving_open_ground.plan",
+      "value": 0.0,
+      "unit": "ha"
+    },
+    {
+      "key": "seattle.why.sponge.wildfire.today",
+      "value": 15836,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.why.sponge.wildfire.plan",
+      "value": 14,
+      "unit": "residents"
+    }
+  ],
+  "writer": "tools/rationale.py",
+  "id": "20261206T111457Z-own-4cc7bf"
+}

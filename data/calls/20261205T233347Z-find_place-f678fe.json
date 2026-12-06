@@ -1,0 +1,49 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233347Z",
+  "tool": "find_place",
+  "arguments": {
+    "name": "Seattle, Washington",
+    "country": "US"
+  },
+  "status": "finished",
+  "call_id": "3b9055663fa916ab",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "3b9055663fa916ab",
+    "data_version": "2026-12-02b",
+    "summary": "Seattle, King County, Washington, USA: 373 km2",
+    "payload": {
+      "candidates": [
+        {
+          "ref": "c5eb1ec14f218590",
+          "display_name": "Seattle, King County, Washington, USA",
+          "country": "USA",
+          "admin_level": 8,
+          "source": "locationiq",
+          "area_km2": 373.39561289047117,
+          "bbox": [
+            -122.459696,
+            47.4810022,
+            -122.224433,
+            47.7341503
+          ],
+          "preview": "omitted in this copy"
+        }
+      ]
+    },
+    "files": [],
+    "pending": [],
+    "sources": "omitted in this copy",
+    "caveats": [
+      "If this is not the place you meant, call find_place again with country or admin_level (2 country, 4 state or region, and 5 to 10 for districts and cities, which vary by country)."
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "scout of 8 US cities; logged copy omits the sources list and the preview polygon",
+  "id": "20261205T233347Z-find_place-f678fe"
+}

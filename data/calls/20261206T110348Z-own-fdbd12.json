@@ -1,0 +1,76 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T110348Z",
+  "tool": "own",
+  "step": "earthquake_loss.py: conditional PGA-proxy fragility loss estimate; see manifest assumptions",
+  "sources": [
+    {
+      "path": "data/rehousing/seattle-plan-compact_sponge.tif",
+      "sha256": "d3461518a1c6ff99e71cd8ccb37fd061092981692f673f227e4ee3b1e790622d"
+    },
+    {
+      "path": "data/siting/seattle-shelters.geojson",
+      "sha256": "f3fd5cb15729d9a1711c3e1265d539390dafd318d1b73815dc601347dd32f879"
+    },
+    {
+      "path": "data/siting/seattle-stops.geojson",
+      "sha256": "01d319fac8f60439c1b601380e4a8cf1b4005964b9451f640ceedcf5b23f4adb"
+    },
+    {
+      "path": "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+      "sha256": "53b88e3520e482cfa50c0eb98a316011a7aa2fd35a17687139f6c66b1847bcf1"
+    },
+    {
+      "path": "data/toolkit/20261206T024800Z-export_features-ea847c/substations_fc315b3e.geojson",
+      "sha256": "fc315b3e1341a4b4da150a0b72416f58a6738f93cecc19fcc792be3b20ee62f4"
+    },
+    {
+      "path": "data/toolkit/20261206T024832Z-export_features-a93409/buildings_fcd05e8e.geojson",
+      "sha256": "fcd05e8e2cd475fe89d9740eed4f98960672602374a7d2cb7ad50ef74e9b44be"
+    },
+    {
+      "path": "data/toolkit/20261206T024833Z-export_features-4e7b80/buildings_fbaa13a0.geojson",
+      "sha256": "fbaa13a0731e9a871bec12350259a28b4a88d4bd7079ab2a72b3b84cb21459c5"
+    },
+    {
+      "path": "data/toolkit/20261206T024833Z-export_features-7e30f9/buildings_45212d2b.geojson",
+      "sha256": "45212d2b8c8257ba4801ff15ec44948b2fbbece2dbca2e21e21148f0cd258177"
+    },
+    {
+      "path": "data/toolkit/20261206T024834Z-export_features-48cd2b/buildings_25d49a9b.geojson",
+      "sha256": "25d49a9bebfee33952c544860fefc15fee43230eba8f1953a43ea4141e99afdc"
+    },
+    {
+      "path": "tools/hazards/cities.json",
+      "sha256": "8ed3f066d284fd4b6d05690fd7a94a1e130799a5fac25d568e41c5057f5edfa7"
+    },
+    {
+      "path": "tools/hazards/earthquake_loss.py",
+      "sha256": "49e3f2a610baecfc582d894eb5259600a4799a886146e958c2b49c84f42fbe0b"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "seattle.sim.earthquake_loss.residents_today_moderate_or_worse",
+      "value": 405824.477,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.earthquake_loss.buildings_today_moderate_or_worse",
+      "value": 131719.191,
+      "unit": "building equivalents"
+    },
+    {
+      "key": "seattle.sim.earthquake_loss.residents_plan_moderate_or_worse",
+      "value": 400373.339,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.earthquake_loss.buildings_plan_moderate_or_worse",
+      "value": 85481.86,
+      "unit": "building equivalents"
+    }
+  ],
+  "writer": "tools/hazards",
+  "id": "20261206T110348Z-own-fdbd12"
+}

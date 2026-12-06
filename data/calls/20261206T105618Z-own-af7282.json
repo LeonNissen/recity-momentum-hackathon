@@ -1,0 +1,1203 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T105618Z",
+  "tool": "own",
+  "step": "tools/siting.py on the plan of style compact_sponge (tools/designer.py): greedy maximal coverage on the 100 m grid, straight-line reach 800 m for shelters on buildable ground outside all five zones until 90% of residents are covered, and 500 m for stops on passenger rail lines at least 800 m apart while a stop adds 500 residents; shade proxy = residents on cells with under 10% tree cover",
+  "sources": [
+    {
+      "path": "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+      "sha256": "53b88e3520e482cfa50c0eb98a316011a7aa2fd35a17687139f6c66b1847bcf1"
+    },
+    {
+      "path": "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+      "sha256": "3040dc4dc5e13a989b45c3f509decaa4c77c3c34d442c805960bea1badc1374d"
+    },
+    {
+      "path": "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+      "sha256": "072491dc4340cd1618e49ed9daef813c0a7cc67931beef5b3b3bfebb07605245"
+    },
+    {
+      "path": "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+      "sha256": "2428dfe45d2b036b7a4f7bc0ee4a1ba8b339cbaf8cca44620268ed138d07e058"
+    },
+    {
+      "path": "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+      "sha256": "451870225d71c5cecbfd0e2f52e8825977ed2397d2d069c583a4947ed704d5f2"
+    },
+    {
+      "path": "data/toolkit/20261206T024800Z-export_features-ea847c/substations_fc315b3e.geojson",
+      "sha256": "fc315b3e1341a4b4da150a0b72416f58a6738f93cecc19fcc792be3b20ee62f4"
+    },
+    {
+      "path": "data/toolkit/20261206T024759Z-export_features-6f56dd/railways_e69b56d7.geojson",
+      "sha256": "e69b56d771da8073217f573885bd796d6cbe42d1d877f90355120a6869cffe70"
+    },
+    {
+      "path": "tools/styles.json",
+      "sha256": "81b4fe2c1f9e2780c4117eaa5d6290ed437fefcb0926aac40dafb9926960b2d5"
+    },
+    {
+      "path": "data/variants/seattle-before-zero-built-up/plan.tar.gz",
+      "sha256": "cc2bcefd3f7a055626cb2d4ed63f52272d691320530a4657052bfc65545b0d0e"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "seattle.siting.compact_sponge.shelters.count",
+      "value": 86,
+      "unit": "sites"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelters.residents_covered_plan",
+      "value": 660842.4,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelters.residents_covered_today",
+      "value": 551516.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelters.sites_for_zone_residents",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelters.zone_residents",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelters.zone_residents_covered",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelters.zone_residents_covered_by_the_coverage_sites",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelters.largest_load_plan",
+      "value": 32751.5,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.stops.count",
+      "value": 22,
+      "unit": "stops"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.stops.residents_within_reach_plan",
+      "value": 146176.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.stops.residents_within_reach_today",
+      "value": 97433.7,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shade.residents_on_low_tree_cells_plan",
+      "value": 186057.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shade.residents_on_low_tree_cells_today",
+      "value": 151862.9,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S01.residents_within_reach",
+      "value": 35065.6,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S01.residents_added",
+      "value": 35065.6,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S02.residents_within_reach",
+      "value": 22426.5,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S02.residents_added",
+      "value": 22426.5,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S03.residents_within_reach",
+      "value": 27448.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S03.residents_added",
+      "value": 27448.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S04.residents_within_reach",
+      "value": 15452.6,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S04.residents_added",
+      "value": 15452.6,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S05.residents_within_reach",
+      "value": 20752.9,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S05.residents_added",
+      "value": 20752.9,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S06.residents_within_reach",
+      "value": 22848.3,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S06.residents_added",
+      "value": 20442.1,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S07.residents_within_reach",
+      "value": 19425.6,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S07.residents_added",
+      "value": 19425.6,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S08.residents_within_reach",
+      "value": 16353.3,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S08.residents_added",
+      "value": 16353.3,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S09.residents_within_reach",
+      "value": 15308.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S09.residents_added",
+      "value": 15308.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S10.residents_within_reach",
+      "value": 16863.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S10.residents_added",
+      "value": 16863.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S11.residents_within_reach",
+      "value": 14477.6,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S11.residents_added",
+      "value": 14477.6,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S12.residents_within_reach",
+      "value": 13135.8,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S12.residents_added",
+      "value": 13135.8,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S13.residents_within_reach",
+      "value": 15367.9,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S13.residents_added",
+      "value": 15367.9,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S14.residents_within_reach",
+      "value": 14578.9,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S14.residents_added",
+      "value": 14578.9,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S15.residents_within_reach",
+      "value": 14293.9,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S15.residents_added",
+      "value": 14293.9,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S16.residents_within_reach",
+      "value": 13487.3,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S16.residents_added",
+      "value": 13487.3,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S17.residents_within_reach",
+      "value": 12386.1,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S17.residents_added",
+      "value": 12386.1,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S18.residents_within_reach",
+      "value": 9197.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S18.residents_added",
+      "value": 8416.9,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S19.residents_within_reach",
+      "value": 12542.6,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S19.residents_added",
+      "value": 12542.6,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S20.residents_within_reach",
+      "value": 10498.5,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S20.residents_added",
+      "value": 10498.5,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S21.residents_within_reach",
+      "value": 10549.9,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S21.residents_added",
+      "value": 10371.3,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S22.residents_within_reach",
+      "value": 14313.7,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S22.residents_added",
+      "value": 9185.8,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S23.residents_within_reach",
+      "value": 9985.1,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S23.residents_added",
+      "value": 9904.7,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S24.residents_within_reach",
+      "value": 10105.7,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S24.residents_added",
+      "value": 9948.7,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S25.residents_within_reach",
+      "value": 10267.1,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S25.residents_added",
+      "value": 10150.5,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S26.residents_within_reach",
+      "value": 10507.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S26.residents_added",
+      "value": 10175.3,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S27.residents_within_reach",
+      "value": 9336.7,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S27.residents_added",
+      "value": 9336.7,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S28.residents_within_reach",
+      "value": 7659.7,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S28.residents_added",
+      "value": 7659.7,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S29.residents_within_reach",
+      "value": 10706.4,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S29.residents_added",
+      "value": 9688.8,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S30.residents_within_reach",
+      "value": 9060.5,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S30.residents_added",
+      "value": 8562.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S31.residents_within_reach",
+      "value": 8121.6,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S31.residents_added",
+      "value": 8121.6,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S32.residents_within_reach",
+      "value": 8157.6,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S32.residents_added",
+      "value": 7532.8,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S33.residents_within_reach",
+      "value": 8156.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S33.residents_added",
+      "value": 8116.8,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S34.residents_within_reach",
+      "value": 7895.8,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S34.residents_added",
+      "value": 7845.8,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S35.residents_within_reach",
+      "value": 9274.5,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S35.residents_added",
+      "value": 7753.9,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S36.residents_within_reach",
+      "value": 8302.1,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S36.residents_added",
+      "value": 7765.5,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S37.residents_within_reach",
+      "value": 9930.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S37.residents_added",
+      "value": 7355.1,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S38.residents_within_reach",
+      "value": 7481.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S38.residents_added",
+      "value": 7334.9,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S39.residents_within_reach",
+      "value": 6721.3,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S39.residents_added",
+      "value": 6721.3,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S40.residents_within_reach",
+      "value": 6768.1,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S40.residents_added",
+      "value": 6768.1,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S41.residents_within_reach",
+      "value": 6446.7,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S41.residents_added",
+      "value": 6229.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S42.residents_within_reach",
+      "value": 12589.5,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S42.residents_added",
+      "value": 6462.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S43.residents_within_reach",
+      "value": 7563.9,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S43.residents_added",
+      "value": 6534.4,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S44.residents_within_reach",
+      "value": 6367.3,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S44.residents_added",
+      "value": 6293.4,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S45.residents_within_reach",
+      "value": 6072.8,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S45.residents_added",
+      "value": 6072.8,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S46.residents_within_reach",
+      "value": 5975.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S46.residents_added",
+      "value": 5649.7,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S47.residents_within_reach",
+      "value": 5128.4,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S47.residents_added",
+      "value": 4642.4,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S48.residents_within_reach",
+      "value": 9635.6,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S48.residents_added",
+      "value": 5816.1,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S49.residents_within_reach",
+      "value": 11820.7,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S49.residents_added",
+      "value": 5020.4,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S50.residents_within_reach",
+      "value": 5592.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S50.residents_added",
+      "value": 5393.4,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S51.residents_within_reach",
+      "value": 14440.4,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S51.residents_added",
+      "value": 11726.7,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S52.residents_within_reach",
+      "value": 5235.9,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S52.residents_added",
+      "value": 5235.9,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S53.residents_within_reach",
+      "value": 19199.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S53.residents_added",
+      "value": 5104.5,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S54.residents_within_reach",
+      "value": 5882.6,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S54.residents_added",
+      "value": 4600.7,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S55.residents_within_reach",
+      "value": 10496.3,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S55.residents_added",
+      "value": 3714.1,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S56.residents_within_reach",
+      "value": 8618.6,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S56.residents_added",
+      "value": 4239.1,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S57.residents_within_reach",
+      "value": 12698.5,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S57.residents_added",
+      "value": 4546.6,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S58.residents_within_reach",
+      "value": 5210.3,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S58.residents_added",
+      "value": 3843.7,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S59.residents_within_reach",
+      "value": 6108.4,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S59.residents_added",
+      "value": 5382.5,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S60.residents_within_reach",
+      "value": 5403.8,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S60.residents_added",
+      "value": 4793.3,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S61.residents_within_reach",
+      "value": 3373.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S61.residents_added",
+      "value": 3373.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S62.residents_within_reach",
+      "value": 6071.6,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S62.residents_added",
+      "value": 3520.5,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S63.residents_within_reach",
+      "value": 6607.4,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S63.residents_added",
+      "value": 3608.3,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S64.residents_within_reach",
+      "value": 5217.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S64.residents_added",
+      "value": 3293.7,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S65.residents_within_reach",
+      "value": 6338.1,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S65.residents_added",
+      "value": 3496.3,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S66.residents_within_reach",
+      "value": 6726.6,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S66.residents_added",
+      "value": 2891.6,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S67.residents_within_reach",
+      "value": 3775.8,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S67.residents_added",
+      "value": 27.8,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S68.residents_within_reach",
+      "value": 2677.1,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S68.residents_added",
+      "value": 1397.5,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S69.residents_within_reach",
+      "value": 2297.9,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S69.residents_added",
+      "value": 459.8,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S70.residents_within_reach",
+      "value": 1899.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S70.residents_added",
+      "value": 14.6,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S71.residents_within_reach",
+      "value": 13342.5,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S71.residents_added",
+      "value": 947.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S72.residents_within_reach",
+      "value": 1862.7,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S72.residents_added",
+      "value": 1862.7,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S73.residents_within_reach",
+      "value": 7940.3,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S73.residents_added",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S74.residents_within_reach",
+      "value": 3223.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S74.residents_added",
+      "value": 2394.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S75.residents_within_reach",
+      "value": 10393.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S75.residents_added",
+      "value": 2921.3,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S76.residents_within_reach",
+      "value": 1766.3,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S76.residents_added",
+      "value": 1454.5,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S77.residents_within_reach",
+      "value": 3373.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S77.residents_added",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S78.residents_within_reach",
+      "value": 2875.4,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S78.residents_added",
+      "value": 1466.7,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S79.residents_within_reach",
+      "value": 8717.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S79.residents_added",
+      "value": 152.5,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S80.residents_within_reach",
+      "value": 5955.7,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S80.residents_added",
+      "value": 696.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S81.residents_within_reach",
+      "value": 12655.6,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S81.residents_added",
+      "value": 707.4,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S82.residents_within_reach",
+      "value": 12551.6,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S82.residents_added",
+      "value": 265.8,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S83.residents_within_reach",
+      "value": 7321.4,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S83.residents_added",
+      "value": 1632.5,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S84.residents_within_reach",
+      "value": 4335.7,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S84.residents_added",
+      "value": 1653.9,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S85.residents_within_reach",
+      "value": 3306.5,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S85.residents_added",
+      "value": 2223.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S86.residents_within_reach",
+      "value": 8786.8,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelter.S86.residents_added",
+      "value": 57.4,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.stop.T01.residents_within_reach",
+      "value": 15975.8,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.stop.T01.residents_added",
+      "value": 15975.8,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.stop.T02.residents_within_reach",
+      "value": 15894.4,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.stop.T02.residents_added",
+      "value": 15894.4,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.stop.T03.residents_within_reach",
+      "value": 12979.8,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.stop.T03.residents_added",
+      "value": 12979.8,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.stop.T04.residents_within_reach",
+      "value": 11854.8,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.stop.T04.residents_added",
+      "value": 11854.8,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.stop.T05.residents_within_reach",
+      "value": 4007.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.stop.T05.residents_added",
+      "value": 4007.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.stop.T06.residents_within_reach",
+      "value": 11625.5,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.stop.T06.residents_added",
+      "value": 10188.6,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.stop.T07.residents_within_reach",
+      "value": 9612.5,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.stop.T07.residents_added",
+      "value": 9612.5,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.stop.T08.residents_within_reach",
+      "value": 8941.7,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.stop.T08.residents_added",
+      "value": 8894.5,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.stop.T09.residents_within_reach",
+      "value": 8442.9,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.stop.T09.residents_added",
+      "value": 8442.9,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.stop.T10.residents_within_reach",
+      "value": 8566.9,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.stop.T10.residents_added",
+      "value": 8566.9,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.stop.T11.residents_within_reach",
+      "value": 6040.1,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.stop.T11.residents_added",
+      "value": 6040.1,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.stop.T12.residents_within_reach",
+      "value": 3744.5,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.stop.T12.residents_added",
+      "value": 3744.5,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.stop.T13.residents_within_reach",
+      "value": 3372.9,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.stop.T13.residents_added",
+      "value": 3372.9,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.stop.T14.residents_within_reach",
+      "value": 3376.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.stop.T14.residents_added",
+      "value": 3376.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.stop.T15.residents_within_reach",
+      "value": 3053.6,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.stop.T15.residents_added",
+      "value": 3053.6,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.stop.T16.residents_within_reach",
+      "value": 4120.8,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.stop.T16.residents_added",
+      "value": 3700.9,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.stop.T17.residents_within_reach",
+      "value": 4538.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.stop.T17.residents_added",
+      "value": 4538.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.stop.T18.residents_within_reach",
+      "value": 2518.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.stop.T18.residents_added",
+      "value": 2453.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.stop.T19.residents_within_reach",
+      "value": 3032.3,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.stop.T19.residents_added",
+      "value": 3006.1,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.stop.T20.residents_within_reach",
+      "value": 2109.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.stop.T20.residents_added",
+      "value": 2109.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.stop.T21.residents_within_reach",
+      "value": 1539.9,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.stop.T21.residents_added",
+      "value": 1539.9,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.stop.T22.residents_within_reach",
+      "value": 2824.1,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.stop.T22.residents_added",
+      "value": 2824.1,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.stop.T23.residents_within_reach",
+      "value": null,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.siting.compact_sponge.stop.T23.residents_added",
+      "value": null,
+      "unit": "residents"
+    }
+  ],
+  "writer": "tools/siting.py",
+  "id": "20261206T105618Z-own-af7282"
+}

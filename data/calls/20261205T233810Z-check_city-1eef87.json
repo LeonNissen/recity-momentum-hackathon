@@ -1,0 +1,137 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233810Z",
+  "tool": "check_city",
+  "arguments": {
+    "boundary_ref": "77595c464152c01b"
+  },
+  "status": "finished",
+  "call_id": "8477343c3e211fcc",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "8477343c3e211fcc",
+    "data_version": "2026-12-02b",
+    "payload": {
+      "population_2025": 3946654.700061456,
+      "hazard_check": {
+        "count": 4,
+        "minimum": 2
+      },
+      "hazards": [
+        {
+          "layer": "flood_river",
+          "modelled": true,
+          "residents_in_zone": 215737.54240577886
+        },
+        {
+          "layer": "flood_coast",
+          "modelled": true,
+          "residents_in_zone": 1166.8376984747715
+        },
+        {
+          "layer": "quake_pga",
+          "modelled": true,
+          "residents_in_zone": 3946654.700061456
+        },
+        {
+          "layer": "liquefaction",
+          "modelled": true,
+          "residents_in_zone": 139739.03230413146
+        },
+        {
+          "layer": "landslide",
+          "modelled": true,
+          "residents_in_zone": 573161.2491340934
+        },
+        {
+          "layer": "wildfire",
+          "modelled": true,
+          "residents_in_zone": 608202.0430823882
+        },
+        {
+          "layer": "hot_days",
+          "modelled": true,
+          "residents_in_zone": 0
+        }
+      ],
+      "land_today": {
+        "green_ha": 43620.50303337687,
+        "biomass_carbon_t": 1411500.2342233853
+      }
+    },
+    "pending": []
+  },
+  "numbers": [
+    {
+      "key": "los_angeles.residents_2025",
+      "value": 3946654.700061456,
+      "unit": "residents",
+      "pointer": "/payload/population_2025"
+    },
+    {
+      "key": "los_angeles.hazards_passing",
+      "value": 4,
+      "unit": "hazards",
+      "pointer": "/payload/hazard_check/count"
+    },
+    {
+      "key": "los_angeles.green_ha",
+      "value": 43620.50303337687,
+      "unit": "ha",
+      "pointer": "/payload/land_today/green_ha"
+    },
+    {
+      "key": "los_angeles.biomass_carbon_t",
+      "value": 1411500.2342233853,
+      "unit": "t C",
+      "pointer": "/payload/land_today/biomass_carbon_t"
+    },
+    {
+      "key": "los_angeles.flood_river.residents",
+      "value": 215737.54240577886,
+      "unit": "residents",
+      "pointer": "/payload/hazards/0/residents_in_zone"
+    },
+    {
+      "key": "los_angeles.flood_coast.residents",
+      "value": 1166.8376984747715,
+      "unit": "residents",
+      "pointer": "/payload/hazards/1/residents_in_zone"
+    },
+    {
+      "key": "los_angeles.quake_pga.residents",
+      "value": 3946654.700061456,
+      "unit": "residents",
+      "pointer": "/payload/hazards/2/residents_in_zone"
+    },
+    {
+      "key": "los_angeles.liquefaction.residents",
+      "value": 139739.03230413146,
+      "unit": "residents",
+      "pointer": "/payload/hazards/3/residents_in_zone"
+    },
+    {
+      "key": "los_angeles.landslide.residents",
+      "value": 573161.2491340934,
+      "unit": "residents",
+      "pointer": "/payload/hazards/4/residents_in_zone"
+    },
+    {
+      "key": "los_angeles.wildfire.residents",
+      "value": 608202.0430823882,
+      "unit": "residents",
+      "pointer": "/payload/hazards/5/residents_in_zone"
+    },
+    {
+      "key": "los_angeles.hot_days.residents",
+      "value": 0,
+      "unit": "residents",
+      "pointer": "/payload/hazards/6/residents_in_zone"
+    }
+  ],
+  "files": [],
+  "writer": "momentum-resilient-city-6d",
+  "note": "#i21. Copied from the tool answer by the agent, value by value. Abridged: residents per hazard, population, hazard count, green and biomass only; built_m2, zone_share, coastal block, sources and caveats omitted. find_place call_id ad1750a7c63229d9. quake city-wide",
+  "id": "20261205T233810Z-check_city-1eef87"
+}

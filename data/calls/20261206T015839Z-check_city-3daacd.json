@@ -1,0 +1,387 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261206T015839Z",
+  "tool": "check_city",
+  "arguments": {
+    "boundary_ref": "c5eb1ec14f218590"
+  },
+  "status": "finished",
+  "call_id": "91365d9e4bb2bf67",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "91365d9e4bb2bf67",
+    "data_version": "2026-12-02b",
+    "summary": "709,946 residents (meets the 100,000 lock); 4 of 6 hazards reach the threshold",
+    "payload": {
+      "coastal": {
+        "level_m": 3.517,
+        "level_min_m": 3.517,
+        "modelled": true,
+        "reason": null,
+        "sea_cell_residents": 1747.563129001558,
+        "sea_level_m": 0.976,
+        "sea_level_point_km": 5.608067785447633,
+        "storm_tide_m": 2.541,
+        "storm_tide_station_km": 6.34562485962078,
+        "unmodelled_resident_share": 0
+      },
+      "hazard_check": {
+        "count": 4,
+        "minimum": 2,
+        "passes": true,
+        "unknown": 0
+      },
+      "hazards": [
+        {
+          "built_m2_in_zone": 6632921.537123787,
+          "city_wide": false,
+          "comparison": "yes",
+          "layer": "flood_river",
+          "meets_threshold": true,
+          "modelled": true,
+          "reason": null,
+          "residents_in_zone": 11079.263685180005,
+          "unmodelled_resident_share": 0,
+          "zone_share": 0.0656736858209423
+        },
+        {
+          "built_m2_in_zone": 1944458.4647028635,
+          "city_wide": false,
+          "comparison": "yes",
+          "layer": "flood_coast",
+          "meets_threshold": false,
+          "modelled": true,
+          "reason": null,
+          "residents_in_zone": 2871.886704864644,
+          "unmodelled_resident_share": 0,
+          "zone_share": 0.3292571049361788
+        },
+        {
+          "built_m2_in_zone": 54088637.73932706,
+          "city_wide": true,
+          "comparison": "via liquefaction",
+          "layer": "quake_pga",
+          "meets_threshold": true,
+          "modelled": true,
+          "reason": null,
+          "residents_in_zone": 709946.1059659275,
+          "unmodelled_resident_share": 0,
+          "zone_share": 0.9997496535157696
+        },
+        {
+          "built_m2_in_zone": 9613132.885209339,
+          "city_wide": false,
+          "comparison": "yes",
+          "layer": "liquefaction",
+          "meets_threshold": true,
+          "modelled": true,
+          "reason": "not modelled for 3.2% of residents: no data for this hazard inside the boundary",
+          "residents_in_zone": 81020.40165786896,
+          "unmodelled_resident_share": 0.03203901952457733,
+          "zone_share": 0.10639003079117255
+        },
+        {
+          "built_m2_in_zone": 12553120.152831024,
+          "city_wide": false,
+          "comparison": "yes",
+          "layer": "landslide",
+          "meets_threshold": true,
+          "modelled": true,
+          "reason": "not modelled for 0.01% of residents: no data for this hazard inside the boundary",
+          "residents_in_zone": 149575.2203088627,
+          "unmodelled_resident_share": 1.0037332676127164e-07,
+          "zone_share": 0.20008030595013626
+        },
+        {
+          "built_m2_in_zone": 1650794.3663595945,
+          "city_wide": false,
+          "comparison": "yes",
+          "layer": "wildfire",
+          "meets_threshold": true,
+          "modelled": true,
+          "reason": null,
+          "residents_in_zone": 15836.355390386485,
+          "unmodelled_resident_share": 0,
+          "zone_share": 0.05026003702454714
+        },
+        {
+          "built_m2_in_zone": 0,
+          "city_wide": false,
+          "comparison": "no, city-wide",
+          "layer": "hot_days",
+          "meets_threshold": false,
+          "modelled": true,
+          "reason": null,
+          "residents_in_zone": 0,
+          "unmodelled_resident_share": 0,
+          "zone_share": 0
+        }
+      ],
+      "land_today": {
+        "biomass_carbon_t": 823117.6913368448,
+        "green_ha": 10665.59510106245,
+        "soil_carbon_t": null
+      },
+      "official_cover": null,
+      "population_2025": 709946.1059659275,
+      "population_check": {
+        "minimum": 100000,
+        "passes": true
+      }
+    },
+    "files": [],
+    "pending": [],
+    "sources": [
+      {
+        "dataset_id": "tiff/jrc_glofas_floodhazard_global_90m/jrc_glofas_floodhazard_global_90m.vrt",
+        "layer": "flood_river",
+        "licence": "JRC global river flood hazard v2.1; reported CC BY 4.0, terms not read"
+      },
+      {
+        "dataset_id": "tiff/jrc_surfacewater_global_30m/jrc_surfacewater_global_30m.vrt",
+        "layer": "flood_river",
+        "licence": "JRC global river flood hazard v2.1; reported CC BY 4.0, terms not read"
+      },
+      {
+        "dataset_id": "tiff/dem_glo30_global_30m/dem_glo30_global_30m.vrt",
+        "layer": "flood_coast",
+        "licence": "Derived from Copernicus GLO-30 DEM, COAST-RP (CC BY 4.0) and IPCC AR6 sea level (CC BY 4.0)"
+      },
+      {
+        "dataset_id": "tiff/jrc_surfacewater_global_30m/jrc_surfacewater_global_30m.vrt",
+        "layer": "flood_coast",
+        "licence": "Derived from Copernicus GLO-30 DEM, COAST-RP (CC BY 4.0) and IPCC AR6 sea level (CC BY 4.0)"
+      },
+      {
+        "dataset_id": "tiff/esa_worldcover_2021_v200_global_10m/esa_worldcover_2021_v200_global_10m.vrt",
+        "layer": "flood_coast",
+        "licence": "Derived from Copernicus GLO-30 DEM, COAST-RP (CC BY 4.0) and IPCC AR6 sea level (CC BY 4.0)"
+      },
+      {
+        "dataset_id": "geopackage/ipcc_ar6_global_sea_level.fgb",
+        "layer": "sea_level_2100",
+        "licence": "IPCC AR6 sea-level projections (Garner et al.), CC BY 4.0 with the required acknowledgement"
+      },
+      {
+        "dataset_id": "geopackage/coast_rp_storm_tide.fgb",
+        "layer": "storm_tide_rp1000",
+        "licence": "COAST-RP (4TU.ResearchData), CC BY 4.0"
+      },
+      {
+        "dataset_id": "tiff/gem_seismic_hazard_2023_global_5km/gem_gshm_2023_pga_475y_rock.tif",
+        "layer": "quake_pga",
+        "licence": "GEM Global Seismic Hazard Map 2023, CC BY-NC-SA 4.0 (non-commercial)"
+      },
+      {
+        "dataset_id": "tiff/liquefaction_susceptibility_global_1km/liquefaction_susceptibility_global_1km.tif",
+        "layer": "liquefaction",
+        "licence": "Zorn and Koks global liquefaction susceptibility (Zenodo 2583746), ODbL 1.0 (share-alike)"
+      },
+      {
+        "dataset_id": "tiff/nasa_landslide_susceptibility_global_1km/nasa_landslide_susceptibility_global_1km.tif",
+        "layer": "landslide",
+        "licence": "NASA global landslide susceptibility (Stanley and Kirschbaum); licence not stated by the publisher"
+      },
+      {
+        "dataset_id": "tiff/global_wui_2020_10m/global_wui_2020_10m.vrt",
+        "layer": "wildfire",
+        "licence": "Global WUI 2020 (Schug et al., Zenodo 7941460), CC BY 4.0; NASA MODIS MCD64A1, CC0"
+      },
+      {
+        "dataset_id": "tiff/burned_area_2017_global_500m/burned_area_2017_global_500m.vrt",
+        "layer": "wildfire",
+        "licence": "Global WUI 2020 (Schug et al., Zenodo 7941460), CC BY 4.0; NASA MODIS MCD64A1, CC0"
+      },
+      {
+        "dataset_id": "tiff/burned_area_2018_global_500m/burned_area_2018_global_500m.vrt",
+        "layer": "wildfire",
+        "licence": "Global WUI 2020 (Schug et al., Zenodo 7941460), CC BY 4.0; NASA MODIS MCD64A1, CC0"
+      },
+      {
+        "dataset_id": "tiff/burned_area_2019_global_500m/burned_area_2019_global_500m.vrt",
+        "layer": "wildfire",
+        "licence": "Global WUI 2020 (Schug et al., Zenodo 7941460), CC BY 4.0; NASA MODIS MCD64A1, CC0"
+      },
+      {
+        "dataset_id": "tiff/burned_area_2020_global_500m/burned_area_2020_global_500m.vrt",
+        "layer": "wildfire",
+        "licence": "Global WUI 2020 (Schug et al., Zenodo 7941460), CC BY 4.0; NASA MODIS MCD64A1, CC0"
+      },
+      {
+        "dataset_id": "tiff/burned_area_2021_global_500m/burned_area_2021_global_500m.vrt",
+        "layer": "wildfire",
+        "licence": "Global WUI 2020 (Schug et al., Zenodo 7941460), CC BY 4.0; NASA MODIS MCD64A1, CC0"
+      },
+      {
+        "dataset_id": "tiff/burned_area_2022_global_500m/burned_area_2022_global_500m.vrt",
+        "layer": "wildfire",
+        "licence": "Global WUI 2020 (Schug et al., Zenodo 7941460), CC BY 4.0; NASA MODIS MCD64A1, CC0"
+      },
+      {
+        "dataset_id": "tiff/burned_area_2023_global_500m/burned_area_2023_global_500m.vrt",
+        "layer": "wildfire",
+        "licence": "Global WUI 2020 (Schug et al., Zenodo 7941460), CC BY 4.0; NASA MODIS MCD64A1, CC0"
+      },
+      {
+        "dataset_id": "tiff/burned_area_2024_global_500m/burned_area_2024_global_500m.vrt",
+        "layer": "wildfire",
+        "licence": "Global WUI 2020 (Schug et al., Zenodo 7941460), CC BY 4.0; NASA MODIS MCD64A1, CC0"
+      },
+      {
+        "dataset_id": "tiff/nexgddp_hd35_ssp585_2041_2060/nexgddp_hd35_ssp585_2041_2060.vrt",
+        "layer": "hot_days",
+        "licence": "NASA NEX-GDDP-CMIP6, processed by PangeAI; CC0 since Sept 2022 (earlier copies CC BY-SA 4.0)"
+      },
+      {
+        "dataset_id": "tiff/ghsl_pop_2025_global_100m/ghsl_pop_2025_global_100m.vrt",
+        "layer": "population",
+        "licence": "JRC GHSL R2023A; licence ambiguous, publisher terms not read"
+      },
+      {
+        "dataset_id": "tiff/ghsl_built_2025_global_100m/ghsl_built_2025_global_100m.vrt",
+        "layer": "built_surface",
+        "licence": "JRC GHSL R2023A; licence ambiguous, publisher terms not read"
+      },
+      {
+        "dataset_id": "tiff/esa_worldcover_2021_v200_global_10m/esa_worldcover_2021_v200_global_10m.vrt",
+        "layer": "land_cover",
+        "licence": "ESA WorldCover 2021 v200, CC BY 4.0"
+      },
+      {
+        "dataset_id": "tiff/jrc_surfacewater_global_30m/jrc_surfacewater_global_30m.vrt",
+        "layer": "water_occurrence",
+        "licence": "JRC Global Surface Water v1.4, credit EC JRC/Google"
+      },
+      {
+        "dataset_id": "tiff/biomass_carbon_2010_global_300m/biomass_carbon_2010_global_300m.vrt",
+        "layer": "biomass",
+        "licence": "NASA ORNL DAAC (Spawn and Gibbs 2020), openly shared, no named licence"
+      }
+    ],
+    "caveats": [
+      "defences not modelled; GLO-30 is a surface model on EGM2008, not mean sea level",
+      "cells are 5 km across, so a city covers only a few of them",
+      "cells are 1 km across, so a city covers only a few of them",
+      "cells are 1 km across, so a city covers only a few of them",
+      "band 3 is the models' p90; band 1 the median, band 2 the p10; cells are 27.8 km across, so a city covers only a few of them",
+      "GHSL values are per 1 ha source cell; counts weight by pixel area",
+      "zone_share is a share of the boundary's area, not of residents; for flood_coast the sea counts as in the zone."
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [
+    {
+      "key": "seattle.residents_2025",
+      "value": 709946.1059659275,
+      "unit": "residents",
+      "pointer": "/payload/population_2025"
+    },
+    {
+      "key": "seattle.hazards_passing",
+      "value": 4,
+      "unit": "hazards",
+      "pointer": "/payload/hazard_check/count"
+    },
+    {
+      "key": "seattle.green_ha",
+      "value": 10665.59510106245,
+      "unit": "ha",
+      "pointer": "/payload/land_today/green_ha"
+    },
+    {
+      "key": "seattle.biomass_carbon_t",
+      "value": 823117.6913368448,
+      "unit": "t C",
+      "pointer": "/payload/land_today/biomass_carbon_t"
+    },
+    {
+      "key": "seattle.flood_river.residents",
+      "value": 11079.263685180005,
+      "unit": "residents",
+      "pointer": "/payload/hazards/0/residents_in_zone"
+    },
+    {
+      "key": "seattle.flood_river.built_m2",
+      "value": 6632921.537123787,
+      "unit": "m2",
+      "pointer": "/payload/hazards/0/built_m2_in_zone"
+    },
+    {
+      "key": "seattle.flood_coast.residents",
+      "value": 2871.886704864644,
+      "unit": "residents",
+      "pointer": "/payload/hazards/1/residents_in_zone"
+    },
+    {
+      "key": "seattle.flood_coast.built_m2",
+      "value": 1944458.4647028635,
+      "unit": "m2",
+      "pointer": "/payload/hazards/1/built_m2_in_zone"
+    },
+    {
+      "key": "seattle.quake_pga.residents",
+      "value": 709946.1059659275,
+      "unit": "residents",
+      "pointer": "/payload/hazards/2/residents_in_zone"
+    },
+    {
+      "key": "seattle.quake_pga.built_m2",
+      "value": 54088637.73932706,
+      "unit": "m2",
+      "pointer": "/payload/hazards/2/built_m2_in_zone"
+    },
+    {
+      "key": "seattle.liquefaction.residents",
+      "value": 81020.40165786896,
+      "unit": "residents",
+      "pointer": "/payload/hazards/3/residents_in_zone"
+    },
+    {
+      "key": "seattle.liquefaction.built_m2",
+      "value": 9613132.885209339,
+      "unit": "m2",
+      "pointer": "/payload/hazards/3/built_m2_in_zone"
+    },
+    {
+      "key": "seattle.landslide.residents",
+      "value": 149575.2203088627,
+      "unit": "residents",
+      "pointer": "/payload/hazards/4/residents_in_zone"
+    },
+    {
+      "key": "seattle.landslide.built_m2",
+      "value": 12553120.152831024,
+      "unit": "m2",
+      "pointer": "/payload/hazards/4/built_m2_in_zone"
+    },
+    {
+      "key": "seattle.wildfire.residents",
+      "value": 15836.355390386485,
+      "unit": "residents",
+      "pointer": "/payload/hazards/5/residents_in_zone"
+    },
+    {
+      "key": "seattle.wildfire.built_m2",
+      "value": 1650794.3663595945,
+      "unit": "m2",
+      "pointer": "/payload/hazards/5/built_m2_in_zone"
+    },
+    {
+      "key": "seattle.hot_days.residents",
+      "value": 0,
+      "unit": "residents",
+      "pointer": "/payload/hazards/6/residents_in_zone"
+    },
+    {
+      "key": "seattle.hot_days.built_m2",
+      "value": 0,
+      "unit": "m2",
+      "pointer": "/payload/hazards/6/built_m2_in_zone"
+    }
+  ],
+  "files": [],
+  "writer": "momentum-resilient-city-bd",
+  "note": "tool_use_id toolu_014g3S5zk1bTWmqgoEz1zVTD",
+  "id": "20261206T015839Z-check_city-3daacd"
+}

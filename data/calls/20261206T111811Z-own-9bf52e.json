@@ -1,0 +1,114 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T111811Z",
+  "tool": "own",
+  "step": "Sourced N1 cellular automaton wildfire stress scenario; toolkit inputs, assumed Seattle mapping and wind; not scored exposure",
+  "sources": [
+    {
+      "path": "data/rehousing/seattle-plan-compact_sponge.tif",
+      "sha256": "d3461518a1c6ff99e71cd8ccb37fd061092981692f673f227e4ee3b1e790622d"
+    },
+    {
+      "path": "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+      "sha256": "53b88e3520e482cfa50c0eb98a316011a7aa2fd35a17687139f6c66b1847bcf1"
+    },
+    {
+      "path": "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+      "sha256": "3040dc4dc5e13a989b45c3f509decaa4c77c3c34d442c805960bea1badc1374d"
+    },
+    {
+      "path": "data/toolkit/20261206T024759Z-export_features-6f56dd/railways_e69b56d7.geojson",
+      "sha256": "e69b56d771da8073217f573885bd796d6cbe42d1d877f90355120a6869cffe70"
+    },
+    {
+      "path": "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+      "sha256": "451870225d71c5cecbfd0e2f52e8825977ed2397d2d069c583a4947ed704d5f2"
+    },
+    {
+      "path": "data/toolkit/20261206T024832Z-export_features-a93409/buildings_fcd05e8e.geojson",
+      "sha256": "fcd05e8e2cd475fe89d9740eed4f98960672602374a7d2cb7ad50ef74e9b44be"
+    },
+    {
+      "path": "data/toolkit/20261206T024833Z-export_features-4e7b80/buildings_fbaa13a0.geojson",
+      "sha256": "fbaa13a0731e9a871bec12350259a28b4a88d4bd7079ab2a72b3b84cb21459c5"
+    },
+    {
+      "path": "data/toolkit/20261206T024833Z-export_features-7e30f9/buildings_45212d2b.geojson",
+      "sha256": "45212d2b8c8257ba4801ff15ec44948b2fbbece2dbca2e21e21148f0cd258177"
+    },
+    {
+      "path": "data/toolkit/20261206T024834Z-export_features-48cd2b/buildings_25d49a9b.geojson",
+      "sha256": "25d49a9bebfee33952c544860fefc15fee43230eba8f1953a43ea4141e99afdc"
+    },
+    {
+      "path": "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+      "sha256": "072491dc4340cd1618e49ed9daef813c0a7cc67931beef5b3b3bfebb07605245"
+    },
+    {
+      "path": "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+      "sha256": "2428dfe45d2b036b7a4f7bc0ee4a1ba8b339cbaf8cca44620268ed138d07e058"
+    },
+    {
+      "path": "data/toolkit/20261206T025014Z-export_grid-09d59c/grid_100m_c3784d3e.tif",
+      "sha256": "c3784d3e46338f0b3045e7311da63d27bf19d0334c4a6bd4fc7d9046d57a5f3b"
+    },
+    {
+      "path": "tools/buildings_after.py",
+      "sha256": "75bb658027f2cadaf6ec3a7716d02c0af2d24b6d487f9ef1cc6944c862e6a58f"
+    },
+    {
+      "path": "tools/designer.py",
+      "sha256": "e82b7ee1318dca93a6f0279fd7fbaa35de4de42ba7173d140cdd18f79394d6ea"
+    },
+    {
+      "path": "tools/hazards/wildfire_spread.py",
+      "sha256": "d319fd63ddb363268e255addd6e45b0b558236dc76d2b8b584794834c62eec30"
+    },
+    {
+      "path": "tools/rehousing.py",
+      "sha256": "a9846c186bc1f9220ae791a39142651788211f76d3bb130a2162d5c06893f83d"
+    },
+    {
+      "path": "tools/scorecard_constants.json",
+      "sha256": "504786cca345a45803549ca24f85658b9e07c6ef644fb19b8c98137ffc191590"
+    },
+    {
+      "path": "tools/styles.json",
+      "sha256": "81b4fe2c1f9e2780c4117eaa5d6290ed437fefcb0926aac40dafb9926960b2d5"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "seattle.sim.wildfire_spread.burned_km2",
+      "value": 10.0626,
+      "unit": "km2"
+    },
+    {
+      "key": "seattle.sim.wildfire_spread.burned_km2_plan",
+      "value": 10.0626,
+      "unit": "km2"
+    },
+    {
+      "key": "seattle.sim.wildfire_spread.residents_affected_today",
+      "value": 44418.98,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.wildfire_spread.residents_affected_plan",
+      "value": 45425.85,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.wildfire_spread.buildings_affected_today",
+      "value": 26921.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.sim.wildfire_spread.buildings_affected_plan",
+      "value": 15030.0,
+      "unit": "buildings"
+    }
+  ],
+  "writer": "tools/hazards",
+  "id": "20261206T111811Z-own-9bf52e"
+}

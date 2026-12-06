@@ -1,0 +1,128 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T092108Z",
+  "tool": "own",
+  "step": "tools/hazards/grid_design.py: outage study of grid_outage.py (population band summed over the cells of dark substations); districts with 5% of the residents or more count as on critical supply instead of dark; battery per district by PyPSA and HiGHS for 20% of the load through 72 h with roof solar",
+  "sources": [
+    {
+      "path": "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+      "sha256": "53b88e3520e482cfa50c0eb98a316011a7aa2fd35a17687139f6c66b1847bcf1"
+    },
+    {
+      "path": "data/toolkit/20261206T024800Z-export_features-ea847c/substations_fc315b3e.geojson",
+      "sha256": "fc315b3e1341a4b4da150a0b72416f58a6738f93cecc19fcc792be3b20ee62f4"
+    },
+    {
+      "path": "data/toolkit/20261206T024805Z-export_features-ee1725/power_lines_d65bb175.geojson",
+      "sha256": "d65bb1752b5a87a025178b7a856f321731cce35562b3fad7b07d6eed4509b85e"
+    },
+    {
+      "path": "data/toolkit/20261206T024832Z-export_features-a93409/buildings_fcd05e8e.geojson",
+      "sha256": "fcd05e8e2cd475fe89d9740eed4f98960672602374a7d2cb7ad50ef74e9b44be"
+    },
+    {
+      "path": "data/toolkit/20261206T024833Z-export_features-4e7b80/buildings_fbaa13a0.geojson",
+      "sha256": "fbaa13a0731e9a871bec12350259a28b4a88d4bd7079ab2a72b3b84cb21459c5"
+    },
+    {
+      "path": "data/toolkit/20261206T024833Z-export_features-7e30f9/buildings_45212d2b.geojson",
+      "sha256": "45212d2b8c8257ba4801ff15ec44948b2fbbece2dbca2e21e21148f0cd258177"
+    },
+    {
+      "path": "data/toolkit/20261206T024834Z-export_features-48cd2b/buildings_25d49a9b.geojson",
+      "sha256": "25d49a9bebfee33952c544860fefc15fee43230eba8f1953a43ea4141e99afdc"
+    },
+    {
+      "path": "data/toolkit/20261206T025014Z-export_grid-09d59c/grid_100m_c3784d3e.tif",
+      "sha256": "c3784d3e46338f0b3045e7311da63d27bf19d0334c4a6bd4fc7d9046d57a5f3b"
+    },
+    {
+      "path": "tools/energy_constants.json",
+      "sha256": "d87b950988eb39d69be1028ecfdedb17073ea3e015a1a3d49a0ae6242f308976"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "seattle.sim.grid_design.microgrids",
+      "value": 7,
+      "unit": "districts"
+    },
+    {
+      "key": "seattle.sim.grid_design.residents_in_microgrid_districts",
+      "value": 520882,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.grid_design.battery_mwh_total",
+      "value": 2190.2,
+      "unit": "MWh"
+    },
+    {
+      "key": "seattle.sim.grid_design.solar_mwp_total",
+      "value": 1978.6,
+      "unit": "MWp"
+    },
+    {
+      "key": "seattle.sim.grid_design.n1_today.today.residents_dark",
+      "value": 95939,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.grid_design.n1_today.design.residents_dark",
+      "value": 0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.grid_design.n1_today.design.residents_on_critical_supply_only",
+      "value": 95939,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.grid_design.n2_today.today.residents_dark",
+      "value": 188778,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.grid_design.n2_today.design.residents_dark",
+      "value": 0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.grid_design.n2_today.design.residents_on_critical_supply_only",
+      "value": 188778,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.grid_design.n1_against_design.today.residents_dark",
+      "value": 32275,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.grid_design.n1_against_design.design.residents_dark",
+      "value": 32275,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.grid_design.n1_against_design.design.residents_on_critical_supply_only",
+      "value": 0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.grid_design.n2_against_design.today.residents_dark",
+      "value": 61403,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.grid_design.n2_against_design.design.residents_dark",
+      "value": 61403,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.grid_design.n2_against_design.design.residents_on_critical_supply_only",
+      "value": 0,
+      "unit": "residents"
+    }
+  ],
+  "writer": "tools/hazards",
+  "id": "20261206T092108Z-own-4492b8"
+}

@@ -1,0 +1,79 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T003241Z",
+  "tool": "own",
+  "step": "tools/citybench.py on the 100 m grids: population band times each zone's in_zone share; union low = largest share per cell, high = sum capped at 1; clear = all five hazards modelled and absent",
+  "sources": [
+    {
+      "path": "data/toolkit/20261206T002349Z-export_grid-9a48d1/grid_100m_501b4cfd.tif",
+      "sha256": "501b4cfdbccccac5ae24af7419d2428365c3ab33f3bc4a0e336b3ccb08305a54"
+    },
+    {
+      "path": "data/toolkit/20261206T002349Z-export_grid-c5c328/grid_100m_5909be54.tif",
+      "sha256": "5909be54781d29787fc6ef9ceb91a26252a59f48bc3fe83b410628175995b4e9"
+    },
+    {
+      "path": "data/toolkit/20261206T002558Z-export_features-755ca6/protected_areas_86d80dad.geojson",
+      "sha256": "86d80dad5dcbec04df55b9356c77a95ccf508d7db3abbb6dcfb9ea2c9946eaee"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "honolulu.bench.union_residents_low",
+      "value": 383679.9,
+      "unit": "residents"
+    },
+    {
+      "key": "honolulu.bench.union_residents_high",
+      "value": 384802.3,
+      "unit": "residents"
+    },
+    {
+      "key": "honolulu.bench.clear_residents",
+      "value": 40440.8,
+      "unit": "residents"
+    },
+    {
+      "key": "honolulu.bench.clear_ha",
+      "value": 648.2,
+      "unit": "ha"
+    },
+    {
+      "key": "honolulu.bench.clear_built_up_ha",
+      "value": 506.6,
+      "unit": "ha"
+    },
+    {
+      "key": "honolulu.bench.clear_open_ha",
+      "value": 83.2,
+      "unit": "ha"
+    },
+    {
+      "key": "honolulu.bench.clear_tree_ha",
+      "value": 54.4,
+      "unit": "ha"
+    },
+    {
+      "key": "honolulu.bench.not_modelled_residents",
+      "value": 122.3,
+      "unit": "residents"
+    },
+    {
+      "key": "honolulu.bench.needed_density_without_trees",
+      "value": 744.1,
+      "unit": "residents/ha"
+    },
+    {
+      "key": "honolulu.bench.four_zones_clear_residents",
+      "value": 153980.0,
+      "unit": "residents"
+    },
+    {
+      "key": "honolulu.bench.four_zones_clear_built_up_open_ha",
+      "value": 2188.3,
+      "unit": "ha"
+    }
+  ],
+  "writer": "tools/citybench.py",
+  "id": "20261206T003241Z-own-bdfdb1"
+}

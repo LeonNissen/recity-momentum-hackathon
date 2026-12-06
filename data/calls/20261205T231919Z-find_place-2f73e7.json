@@ -1,0 +1,52 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T231919Z",
+  "tool": "find_place",
+  "arguments": {
+    "name": "Lisboa",
+    "country": "Portugal"
+  },
+  "status": "finished",
+  "call_id": "4c0bcdf045f85148",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "4c0bcdf045f85148",
+    "data_version": "2026-12-02b",
+    "summary": "Lisbon, Portugal: 87 km2",
+    "payload": {
+      "candidates": [
+        {
+          "ref": "d9516e3cd18ba3e2",
+          "display_name": "Lisbon, Portugal",
+          "country": "Portugal",
+          "admin_level": 7,
+          "source": "locationiq",
+          "area_km2": 86.84769285242191,
+          "bbox": [
+            -9.2298356,
+            38.6913994,
+            -9.0863328,
+            38.7967584
+          ]
+        }
+      ]
+    },
+    "files": [],
+    "pending": [],
+    "sources": [],
+    "caveats": []
+  },
+  "numbers": [
+    {
+      "key": "lisbon.boundary.area_km2",
+      "value": 86.84769285242191,
+      "unit": "km2",
+      "pointer": "/payload/candidates/0/area_km2"
+    }
+  ],
+  "files": [],
+  "writer": "momentum-resilient-city-ad",
+  "note": "#i9. Copied from the tool answer by the agent; the preview outline (payload.candidates[0].preview) is left out.",
+  "id": "20261205T231919Z-find_place-2f73e7"
+}

@@ -1,0 +1,99 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T105642Z",
+  "tool": "own",
+  "step": "tools/hazards/river_flood.py: sum of the population band over 20 m cells inside the boundary where the toolkit's river depth for the return period is over 0 and water occurrence is under 75%; wet area and buildings (depth at the centre) by the same mask; plan.*: the same masks over the residents and the standing buildings of the plan raster named in tools/hazards/cities.json",
+  "sources": [
+    {
+      "path": "data/rehousing/seattle-plan-compact_sponge.tif",
+      "sha256": "d3461518a1c6ff99e71cd8ccb37fd061092981692f673f227e4ee3b1e790622d"
+    },
+    {
+      "path": "data/toolkit/20261206T024843Z-export_grid-bece5c/grid_20m_4cc9ee4f.tif",
+      "sha256": "4cc9ee4f773b45224543d5bdcf9bfc7626630aa1cdd34d49b36edb19d181289b"
+    },
+    {
+      "path": "data/toolkit/20261206T024852Z-export_grid-97377c/grid_20m_13a290d2.tif",
+      "sha256": "13a290d2f8d5822da755b4f8f0ee529a61a71ef09496f942a1a7733327945055"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "seattle.sim.river.rp10.residents_in_water",
+      "value": 5494,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.river.rp10.wet_km2",
+      "value": 17.18,
+      "unit": "km2"
+    },
+    {
+      "key": "seattle.sim.river.rp10.buildings_in_water",
+      "value": 5193,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.sim.river.rp100.residents_in_water",
+      "value": 9303,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.river.rp100.wet_km2",
+      "value": 23.35,
+      "unit": "km2"
+    },
+    {
+      "key": "seattle.sim.river.rp100.buildings_in_water",
+      "value": 7635,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.sim.river.rp500.residents_in_water",
+      "value": 11872,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.river.rp500.wet_km2",
+      "value": 25.62,
+      "unit": "km2"
+    },
+    {
+      "key": "seattle.sim.river.rp500.buildings_in_water",
+      "value": 8883,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.sim.river.rp10.plan.residents_in_water",
+      "value": 1,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.river.rp10.plan.buildings_in_water",
+      "value": 2397,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.sim.river.rp100.plan.residents_in_water",
+      "value": 1,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.river.rp100.plan.buildings_in_water",
+      "value": 3267,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.sim.river.rp500.plan.residents_in_water",
+      "value": 1,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.river.rp500.plan.buildings_in_water",
+      "value": 3464,
+      "unit": "buildings"
+    }
+  ],
+  "writer": "tools/hazards",
+  "id": "20261206T105642Z-own-1b6bc6"
+}

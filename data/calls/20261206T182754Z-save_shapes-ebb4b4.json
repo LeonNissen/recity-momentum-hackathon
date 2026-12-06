@@ -1,0 +1,78 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261206T182754Z",
+  "tool": "save_shapes",
+  "arguments": {
+    "features": [
+      {
+        "type": "Feature",
+        "id": "zones-00111-1",
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  -122.332575,
+                  47.520879
+                ],
+                [
+                  -122.331677,
+                  47.520879
+                ],
+                [
+                  -122.331677,
+                  47.51998
+                ],
+                [
+                  -122.332575,
+                  47.51998
+                ],
+                [
+                  -122.332575,
+                  47.520879
+                ]
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "residents": 0.0,
+          "built_m2": 1.4,
+          "cells": 1,
+          "wholly_in_zones": [
+            "liquefaction",
+            "landslide",
+            "wildfire"
+          ],
+          "kind": "merged cells, each wholly in or wholly out of every zone"
+        }
+      }
+    ],
+    "append_to": "7d39b434db39035b"
+  },
+  "status": "finished",
+  "call_id": "3ccdd137f580c939",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "3ccdd137f580c939",
+    "data_version": "2026-12-02b",
+    "summary": "Saved 2452 features (133.3 km2 of polygon), centred 47.62 N, 122.34 W",
+    "payload": {
+      "ref": "ced02d8dcd43cce9",
+      "feature_count": 2452,
+      "area_km2": 133.3191768305937
+    },
+    "files": [],
+    "pending": [],
+    "sources": [],
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "Claude: PangeAI shapes save",
+  "note": "#i184 revised plan upload, call 61 of 75",
+  "id": "20261206T182754Z-save_shapes-ebb4b4"
+}

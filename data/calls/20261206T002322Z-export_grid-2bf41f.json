@@ -1,0 +1,59 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261206T002322Z",
+  "tool": "export_grid",
+  "arguments": {
+    "area": {
+      "shapes_ref": "a0257a542b1a7c12"
+    },
+    "layers": [
+      "flood_river",
+      "flood_coast",
+      "quake_pga",
+      "liquefaction",
+      "landslide",
+      "wildfire",
+      "hot_days",
+      "population",
+      "built_surface"
+    ],
+    "cell_m": 100
+  },
+  "status": "finished",
+  "call_id": "fd1af09613c83b73",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "fd1af09613c83b73",
+    "data_version": "2026-12-02b",
+    "summary": "31 bands, 188 x 167 cells of 100 m over 172 km2",
+    "payload": {
+      "cell_m": 100,
+      "width": 188,
+      "height": 167
+    },
+    "files": [
+      {
+        "name": "grid_100m_cbb617ed.tif",
+        "media_type": "image/tiff",
+        "ref": "cbb617ed4a5bb1a5",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/cbb617ed4a5bb1a5/grid_100m_cbb617ed.tif?Expires=1796516890&KeyName=pangeai-prod-cdn-signing-key&Signature=y9Kzwk5g_6bK96MvPmTNuEJHDpY",
+        "url_expires_at": "2026-12-06T00:28:10.493Z"
+      }
+    ],
+    "pending": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [
+    {
+      "path": "data/toolkit/20261206T002322Z-export_grid-2bf41f/grid_100m_cbb617ed.tif",
+      "sha256": "cbb617ed4a5bb1a591726c9029af33d56b1fe44e99ccbb3122c894366382d5b9",
+      "bytes": 258586,
+      "source_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/cbb617ed4a5bb1a5/grid_100m_cbb617ed.tif?Expires=1796516890&KeyName=pangeai-prod-cdn-signing-key&Signature=y9Kzwk5g_6bK96MvPmTNuEJHDpY"
+    }
+  ],
+  "writer": "momentum-resilient-city-bf",
+  "note": "stored copy is retyped: payload.bands, sources and caveats left out; the band names are in the GeoTIFF's band descriptions",
+  "id": "20261206T002322Z-export_grid-2bf41f"
+}

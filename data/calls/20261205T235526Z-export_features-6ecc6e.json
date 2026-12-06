@@ -1,0 +1,56 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T235526Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "f9418c9d27a7b753"
+    },
+    "kind": "waterways"
+  },
+  "status": "finished",
+  "call_id": "d46150eccbf46897",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "d46150eccbf46897",
+    "data_version": "2026-12-02b",
+    "summary": "445 waterways in 981 km2",
+    "payload": {
+      "count": 445,
+      "kind": "waterways",
+      "release": null
+    },
+    "files": [
+      {
+        "name": "waterways_968acd3e.geojson",
+        "media_type": "application/geo+json",
+        "ref": "968acd3ec7118c36",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/968acd3ec7118c36/waterways_968acd3e.geojson?Expires=1796515226&KeyName=pangeai-prod-cdn-signing-key&Signature=bPgIednMQYXAC5BdxordpxlUk68",
+        "url_expires_at": "2026-12-06T00:00:26.439Z"
+      }
+    ],
+    "pending": [],
+    "sources": [
+      {
+        "dataset_id": "geopackage/overture_waterways_global/overture_waterways_global.fgb",
+        "layer": "waterways",
+        "licence": "ODbL 1.0, (c) OpenStreetMap contributors, Overture Maps Foundation"
+      }
+    ],
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [
+    {
+      "path": "data/toolkit/20261205T235526Z-export_features-6ecc6e/waterways_968acd3e.geojson",
+      "sha256": "968acd3ec7118c365d421e665e800429d1319aa2af249fc28b320b01a1c0ba4d",
+      "bytes": 204312,
+      "source_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/968acd3ec7118c36/waterways_968acd3e.geojson?Expires=1796515226&KeyName=pangeai-prod-cdn-signing-key&Signature=bPgIednMQYXAC5BdxordpxlUk68"
+    }
+  ],
+  "writer": "momentum-resilient-city-24",
+  "note": "tool_use_id toolu_019pdPepJ1rE6ApdTzzeD6RE",
+  "id": "20261205T235526Z-export_features-6ecc6e"
+}

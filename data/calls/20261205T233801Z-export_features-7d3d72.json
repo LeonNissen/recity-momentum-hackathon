@@ -1,0 +1,49 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233801Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "point": [
+        -122.4194,
+        37.7749
+      ],
+      "buffer_km": 2
+    },
+    "kind": "buildings"
+  },
+  "status": "finished",
+  "call_id": "8d0a9c434459bdd3",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "8d0a9c434459bdd3",
+    "data_version": "2026-12-02b",
+    "summary": "14552 buildings in 13 km2, Overture 2026-11-18.0",
+    "payload": {
+      "count": 14552,
+      "kind": "buildings",
+      "release": "2026-11-18.0"
+    },
+    "files": [
+      {
+        "name": "buildings_bda8cb20.geojson",
+        "media_type": "application/geo+json",
+        "ref": "bda8cb200fee387c",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/bda8cb200fee387c/buildings_bda8cb20.geojson?Expires=1796514125&KeyName=pangeai-prod-cdn-signing-key&Signature=khfGKDO9_t-Qg0brt_h6Ccflcm4",
+        "url_expires_at": "2026-12-05T23:42:05.125Z"
+      }
+    ],
+    "pending": [],
+    "sources": "OMITTED_IN_LOG_COPY",
+    "caveats": [
+      "Overture, through export_features; heights are sparse outside the US"
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, San Francisco",
+  "id": "20261205T233801Z-export_features-7d3d72"
+}

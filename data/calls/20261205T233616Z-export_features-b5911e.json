@@ -1,0 +1,43 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233616Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "d9516e3cd18ba3e2"
+    },
+    "kind": "railways"
+  },
+  "status": "finished",
+  "call_id": "415a16d1222eb469",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "415a16d1222eb469",
+    "data_version": "2026-12-02b",
+    "summary": "598 railways in 87 km2",
+    "payload": {
+      "kind": "railways",
+      "count": 598,
+      "release": null
+    },
+    "files": [
+      {
+        "name": "railways_2d58c23e.geojson",
+        "media_type": "application/geo+json",
+        "ref": "2d58c23e9cf4cbdb",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/2d58c23e9cf4cbdb/railways_2d58c23e.geojson?Expires=1796514056&KeyName=pangeai-prod-cdn-signing-key&Signature=JnLCavFDfS6w7L2m56tcXrnhfCs",
+        "url_expires_at": "2026-12-05T23:40:56.312Z"
+      }
+    ],
+    "pending": [],
+    "sources": "OMITTED_IN_LOG_COPY",
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, Lisbon",
+  "id": "20261205T233616Z-export_features-b5911e"
+}

@@ -1,0 +1,77 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261206T025045Z",
+  "tool": "find_scenes",
+  "arguments": {
+    "point": [
+      -122.3321,
+      47.6062
+    ],
+    "start": "2025-01-01",
+    "end": "2026-12-05"
+  },
+  "status": "finished",
+  "call_id": "ff825e141d2139b1",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "ff825e141d2139b1",
+    "data_version": "2026-12-02b",
+    "summary": "Sentinel-2 scene of 2025-06-08 over [-122.3321, 47.6062]",
+    "payload": {
+      "scene": {
+        "href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/10/T/ET/2025/6/S2B_10TET_20250608_0_L2A/TCI.tif",
+        "date": "2025-06-08",
+        "footprint": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -123.0002539897306,
+                47.85369284462768
+              ],
+              [
+                -123.00024929613083,
+                46.866608774893855
+              ],
+              [
+                -121.67173268406734,
+                46.85944023572871
+              ],
+              [
+                -121.55273917483605,
+                47.121165927373525
+              ],
+              [
+                -121.53273623803058,
+                47.84431622235519
+              ],
+              [
+                -123.0002539897306,
+                47.85369284462768
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "files": [],
+    "pending": [],
+    "sources": [
+      {
+        "layer": "scene",
+        "dataset_id": "earth-search sentinel-2-l2a",
+        "licence": "Copernicus Sentinel-2 via Earth Search, free and open"
+      }
+    ],
+    "caveats": [
+      "find_scenes returns one whole scene; clip it yourself"
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "momentum-resilient-city-5d",
+  "note": "tool_use_id toolu_01SU1gHNmhfJ8naVouucE4ck",
+  "id": "20261206T025045Z-find_scenes-f7e515"
+}

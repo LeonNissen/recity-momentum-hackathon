@@ -1,0 +1,62 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261206T021211Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "point": [
+        -122.3321,
+        47.6062
+      ],
+      "buffer_km": 1
+    },
+    "kind": "buildings"
+  },
+  "status": "finished",
+  "call_id": "8b6fedfbc4a2b492",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "8b6fedfbc4a2b492",
+    "data_version": "2026-12-02b",
+    "summary": "1147 buildings in 3 km2, Overture 2026-11-18.0",
+    "payload": {
+      "kind": "buildings",
+      "count": 1147,
+      "release": "2026-11-18.0"
+    },
+    "files": [
+      {
+        "name": "buildings_842a85fb.geojson",
+        "media_type": "application/geo+json",
+        "ref": "842a85fb5b011801",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/842a85fb5b011801/buildings_842a85fb.geojson?Expires=1796523431&KeyName=pangeai-prod-cdn-signing-key&Signature=ZbypxsjK0CrS0vIf1XNj5hT_Jp8",
+        "url_expires_at": "2026-12-06T02:17:11.580Z"
+      }
+    ],
+    "pending": [],
+    "sources": [
+      {
+        "layer": "buildings",
+        "dataset_id": "overture 2026-11-18.0 buildings",
+        "licence": "ODbL 1.0, (c) OpenStreetMap contributors, Overture Maps Foundation"
+      }
+    ],
+    "caveats": [
+      "Overture, through export_features; heights are sparse outside the US"
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [
+    {
+      "path": "data/toolkit/20261206T021211Z-export_features-a039de/buildings_842a85fb.geojson",
+      "sha256": "842a85fb5b0118018cb0ec658c28538f0e547e20318ff09297b2569f12258130",
+      "bytes": 638702,
+      "source_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/842a85fb5b011801/buildings_842a85fb.geojson?Expires=1796523431&KeyName=pangeai-prod-cdn-signing-key&Signature=ZbypxsjK0CrS0vIf1XNj5hT_Jp8"
+    }
+  ],
+  "writer": "momentum-resilient-city-bd",
+  "note": "tool_use_id toolu_014HNGw2gcJAkMJYeX7tBwYp",
+  "id": "20261206T021211Z-export_features-a039de"
+}

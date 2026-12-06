@@ -1,0 +1,63 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T105929Z",
+  "tool": "own",
+  "step": "tools/hazards/cloudburst.py --sponge-mode infiltration; finite local storage from sponge.py; rain balance includes held storage and infiltration",
+  "sources": [
+    {
+      "path": "agentic/runs/seattle-20261205-230256/state.json",
+      "sha256": "9b799c0ba68aa6653f292947a85a7659401a6bf85da8cbc81af988d6d69c13cb"
+    },
+    {
+      "path": "data/rehousing/seattle-plan-compact_sponge.tif",
+      "sha256": "d3461518a1c6ff99e71cd8ccb37fd061092981692f673f227e4ee3b1e790622d"
+    },
+    {
+      "path": "data/styles/seattle-compact_sponge.geojson",
+      "sha256": "0287c9ea82e50ef9c5dbb66a6598958c146211b3bcfe113b2b82891c5e61adde"
+    },
+    {
+      "path": "data/styles/seattle.json",
+      "sha256": "5d5d34c2435cb9340101e6b3ac2bef25d56fb7e410f6ac1b14840a4a83ec6aaa"
+    },
+    {
+      "path": "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+      "sha256": "3040dc4dc5e13a989b45c3f509decaa4c77c3c34d442c805960bea1badc1374d"
+    },
+    {
+      "path": "data/toolkit/20261206T024843Z-export_grid-bece5c/grid_20m_4cc9ee4f.tif",
+      "sha256": "4cc9ee4f773b45224543d5bdcf9bfc7626630aa1cdd34d49b36edb19d181289b"
+    },
+    {
+      "path": "data/toolkit/20261206T024852Z-export_grid-97377c/grid_20m_13a290d2.tif",
+      "sha256": "13a290d2f8d5822da755b4f8f0ee529a61a71ef09496f942a1a7733327945055"
+    },
+    {
+      "path": "tools/hazards/cloudburst.py",
+      "sha256": "cbbd4fe8b105a54636e1f6c8c26446f63867d4358d16fcfa0d637372746d7ba4"
+    },
+    {
+      "path": "tools/hazards/sponge.py",
+      "sha256": "d8c27f937d9df88e76e6e1be9e3d564a1b879a2515930c9c35ea854658e29f38"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "seattle.sim.sponge_infiltration.residents_over_30cm_plan",
+      "value": 441,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.sponge_infiltration.storage_used",
+      "value": 76133.07,
+      "unit": "m3"
+    },
+    {
+      "key": "seattle.sim.sponge_infiltration.balance_error",
+      "value": 2e-06,
+      "unit": "share"
+    }
+  ],
+  "writer": "tools/hazards",
+  "id": "20261206T105929Z-own-aabec5"
+}

@@ -1,0 +1,264 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233434Z",
+  "tool": "read_sites",
+  "arguments": {
+    "sites_ref": "d9516e3cd18ba3e2",
+    "layers": [
+      "hot_days",
+      "cooling_degree_days",
+      "population",
+      "built_surface",
+      "land_cover",
+      "tree_height",
+      "greenness",
+      "water_occurrence",
+      "elevation",
+      "slope"
+    ]
+  },
+  "status": "finished",
+  "call_id": "fe486f21ab648110",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "fe486f21ab648110",
+    "data_version": "2026-12-02b",
+    "summary": "read 1 sites at 10 layers",
+    "payload": {
+      "sites": [
+        {
+          "id": "Lisbon, Portugal",
+          "properties": {
+            "admin_level": 7,
+            "country": "Portugal",
+            "display_name": "Lisbon, Portugal",
+            "source": "locationiq"
+          },
+          "outside_boundary": null,
+          "area_m2": 86847692.85242191,
+          "residents": null,
+          "built_m2": null,
+          "values": {
+            "hot_days": {
+              "value": null,
+              "min": 0.574453592300415,
+              "mean": 1.0424291326558883,
+              "max": 1.3747950792312622,
+              "p90": 1.3747950792312622,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "cooling_degree_days": {
+              "value": null,
+              "min": 950.6798095703125,
+              "mean": 1044.538548899985,
+              "max": 1111.198974609375,
+              "p90": 1111.198974609375,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "population": {
+              "value": null,
+              "min": 0,
+              "mean": 584017.4926269215,
+              "max": 1134.34326171875,
+              "p90": 217.30560302734375,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "built_surface": {
+              "value": null,
+              "min": 0,
+              "mean": 18922255.88756256,
+              "max": 9773,
+              "p90": 4358,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "land_cover": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": {
+                "tree cover": 0.2278547985006367,
+                "shrubland": 0.0008815036677009164,
+                "grassland": 0.12812382301773767,
+                "cropland": 0.007929049267356564,
+                "built-up": 0.6142376741933748,
+                "bare": 0.009372814175798555,
+                "water": 0.011328622415122764,
+                "wetland": 0.0002717147622720017
+              },
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "tree_height": {
+              "value": null,
+              "min": 0,
+              "mean": 10.767113000245283,
+              "max": 27,
+              "p90": 20,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "greenness": {
+              "value": null,
+              "min": -0.08540000021457672,
+              "mean": 0.34799220792040764,
+              "max": 0.8001000285148621,
+              "p90": 0.5697000026702881,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "water_occurrence": {
+              "value": null,
+              "min": 0,
+              "mean": 0.9055545053845995,
+              "max": 100,
+              "p90": 0,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "elevation": {
+              "value": null,
+              "min": -6,
+              "mean": 75.91807052916968,
+              "max": 217,
+              "p90": 119,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "slope": {
+              "value": null,
+              "min": 0,
+              "mean": 6.509426641868855,
+              "max": 38.76153564453125,
+              "p90": 12.699771881103516,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            }
+          },
+          "exposure": {
+            "flood_coast": {
+              "modelled": true,
+              "reason": "not modelled for 39.54% of this footprint: nearest storm-tide station 25.2 km away (limit 25 km) (and 1 other reason)",
+              "unmodelled_share": 0.39540864824147637,
+              "residents_in_zone": 249.45462515167455,
+              "built_m2_in_zone": 493656.24407554645,
+              "zone_share": 0.02875154689097333,
+              "approx": false
+            },
+            "flood_river": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 7144.480060410924,
+              "built_m2_in_zone": 1083844.6700543447,
+              "zone_share": 0.044549563283533905,
+              "approx": false
+            },
+            "hot_days": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 0,
+              "built_m2_in_zone": 0,
+              "zone_share": 0,
+              "approx": false
+            },
+            "landslide": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 173895.3982942786,
+              "built_m2_in_zone": 4449221.881891856,
+              "zone_share": 0.2729289595925175,
+              "approx": false
+            },
+            "liquefaction": {
+              "modelled": true,
+              "reason": "not modelled for 3.21% of this footprint: no data for this hazard inside the boundary",
+              "unmodelled_share": 0.03207489642556094,
+              "residents_in_zone": 8850.89241804116,
+              "built_m2_in_zone": 313991.4650024807,
+              "zone_share": 0.012695266961995803,
+              "approx": false
+            },
+            "quake_pga": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 584017.4926269215,
+              "built_m2_in_zone": 18922255.88756256,
+              "zone_share": 1,
+              "approx": false
+            },
+            "wildfire": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 238236.95252627158,
+              "built_m2_in_zone": 7586904.145679468,
+              "zone_share": 0.4811073049123877,
+              "approx": false
+            }
+          }
+        }
+      ],
+      "next_offset": null,
+      "units": {
+        "hot_days": "days per year",
+        "cooling_degree_days": "degree days per year (base 18 C)",
+        "population": "people per hectare (GHSL 100 m Mollweide cell, resampled to lat-lon)",
+        "built_surface": "m2 per hectare (GHSL 100 m Mollweide cell, resampled to lat-lon)",
+        "land_cover": "share of the site (0-1) by class",
+        "tree_height": "m",
+        "greenness": "NDVI",
+        "water_occurrence": "% of months with water, 1984-2021",
+        "elevation": "m",
+        "slope": "degrees"
+      },
+      "total_units": {
+        "population": "people",
+        "built_surface": "m2"
+      }
+    },
+    "files": [],
+    "pending": [],
+    "sources": "OMITTED_IN_LOG_COPY",
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, Lisbon",
+  "id": "20261205T233434Z-read_sites-274463"
+}

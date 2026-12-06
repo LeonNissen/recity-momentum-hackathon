@@ -1,0 +1,79 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261206T065207Z",
+  "tool": "save_shapes",
+  "arguments": {
+    "append_to": "b9e1a162b721af37",
+    "features": [
+      {
+        "type": "Feature",
+        "id": "zones-10011-1",
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  -122.35144,
+                  47.559506
+                ],
+                [
+                  -122.350542,
+                  47.559506
+                ],
+                [
+                  -122.350542,
+                  47.558608
+                ],
+                [
+                  -122.35144,
+                  47.558608
+                ],
+                [
+                  -122.35144,
+                  47.559506
+                ]
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "residents": 0,
+          "built_m2": 206.5,
+          "cells": 1,
+          "wholly_in_zones": [
+            "flood_river",
+            "landslide",
+            "wildfire"
+          ],
+          "kind": "merged cells, each wholly in or wholly out of every zone"
+        }
+      }
+    ]
+  },
+  "status": "finished",
+  "call_id": "f1f75a396ac49f98",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "f1f75a396ac49f98",
+    "data_version": "2026-12-02b",
+    "summary": "Saved 3166 features (142.0 km2 of polygon), centred 47.62 N, 122.34 W",
+    "payload": {
+      "ref": "85848bffbf2eb164",
+      "feature_count": 3166,
+      "area_km2": 142.03696586406494
+    },
+    "files": [],
+    "pending": [],
+    "sources": [],
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "momentum-resilient-city-f3",
+  "note": "tool_use_id toolu_01EtvZ2jEemBdE8NJXzoUvPK",
+  "provenance": "recovered from session transcript, 0f99b52c-2b8b-4b4f-b872-5986a9b1ad07/agent-ace7ae3f1f372773a, 2026-12-06T06:52:07.428Z",
+  "id": "20261206T065207Z-save_shapes-f8c7e9"
+}

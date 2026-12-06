@@ -1,0 +1,408 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233000Z",
+  "tool": "read_sites",
+  "arguments": {
+    "sites_ref": "be31484f8dc940a2",
+    "layers": [
+      "hot_days",
+      "cooling_degree_days",
+      "population",
+      "built_surface",
+      "land_cover",
+      "tree_height",
+      "greenness",
+      "water_occurrence",
+      "elevation",
+      "slope"
+    ]
+  },
+  "status": "finished",
+  "call_id": "4a6a69411b94807c",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "4a6a69411b94807c",
+    "data_version": "2026-12-02b",
+    "summary": "read 1 sites at 10 layers",
+    "payload": {
+      "sites": [
+        {
+          "id": "Rotterdam, South Holland, Netherlands",
+          "properties": {
+            "admin_level": 10,
+            "country": "Netherlands",
+            "display_name": "Rotterdam, South Holland, Netherlands",
+            "source": "locationiq"
+          },
+          "outside_boundary": null,
+          "area_m2": 128843439.09773631,
+          "residents": null,
+          "built_m2": null,
+          "values": {
+            "hot_days": {
+              "value": null,
+              "min": 0.14993169903755188,
+              "mean": 0.29100475760417494,
+              "max": 0.4997950792312622,
+              "p90": 0.4997950792312622,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "cooling_degree_days": {
+              "value": null,
+              "min": 328.60650634765625,
+              "mean": 329.36017504972443,
+              "max": 330.4756164550781,
+              "p90": 330.4756164550781,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "population": {
+              "value": null,
+              "min": 0,
+              "mean": 407166.50341479183,
+              "max": 318.71826171875,
+              "p90": 83.008544921875,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "built_surface": {
+              "value": null,
+              "min": 0,
+              "mean": 26659536.14960541,
+              "max": 10000,
+              "p90": 4464,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "land_cover": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": {
+                "tree cover": 0.2469780252708187,
+                "grassland": 0.15770505871833657,
+                "cropland": 0.008663801266177806,
+                "built-up": 0.45958802476741595,
+                "bare": 0.003717988977876647,
+                "water": 0.12039907853322818,
+                "wetland": 0.002948022466146164
+              },
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "tree_height": {
+              "value": null,
+              "min": 0,
+              "mean": 14.296073540641203,
+              "max": 32,
+              "p90": 22,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "greenness": {
+              "value": null,
+              "min": -0.11159999668598175,
+              "mean": 0.4307841876735976,
+              "max": 0.807200014591217,
+              "p90": 0.6485999822616577,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "water_occurrence": {
+              "value": null,
+              "min": 0,
+              "mean": 9.965773144812054,
+              "max": 100,
+              "p90": 56,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "elevation": {
+              "value": null,
+              "min": -17,
+              "mean": 0.7238049335296809,
+              "max": 33,
+              "p90": 6,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "slope": {
+              "value": null,
+              "min": 0,
+              "mean": 2.9894975285311327,
+              "max": 35.08146667480469,
+              "p90": 6.51994514465332,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            }
+          },
+          "exposure": {
+            "flood_coast": {
+              "modelled": true,
+              "reason": "not modelled for 42.21% of this footprint: nearest storm-tide station 25.1 km away (limit 25 km)",
+              "unmodelled_share": 0.42205958850419867,
+              "residents_in_zone": 153036.70231570984,
+              "built_m2_in_zone": 11050901.167544838,
+              "zone_share": 0.5012568288981952,
+              "approx": false
+            },
+            "flood_river": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 198484.32766282026,
+              "built_m2_in_zone": 14012406.950000864,
+              "zone_share": 0.5801827112313951,
+              "approx": false
+            },
+            "hot_days": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 0,
+              "built_m2_in_zone": 0,
+              "zone_share": 0,
+              "approx": false
+            },
+            "landslide": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 0,
+              "built_m2_in_zone": 0,
+              "zone_share": 0,
+              "approx": false
+            },
+            "liquefaction": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 0,
+              "built_m2_in_zone": 0,
+              "zone_share": 0,
+              "approx": false
+            },
+            "quake_pga": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 0,
+              "built_m2_in_zone": 0,
+              "zone_share": 0,
+              "approx": false
+            },
+            "wildfire": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 128348.8514562034,
+              "built_m2_in_zone": 9371565.711753916,
+              "zone_share": 0.4263682367239507,
+              "approx": false
+            }
+          }
+        }
+      ],
+      "next_offset": null,
+      "units": {
+        "hot_days": "days per year",
+        "cooling_degree_days": "degree days per year (base 18 C)",
+        "population": "people per hectare (GHSL 100 m Mollweide cell, resampled to lat-lon)",
+        "built_surface": "m2 per hectare (GHSL 100 m Mollweide cell, resampled to lat-lon)",
+        "land_cover": "share of the site (0-1) by class",
+        "tree_height": "m",
+        "greenness": "NDVI",
+        "water_occurrence": "% of months with water, 1984-2021",
+        "elevation": "m",
+        "slope": "degrees"
+      },
+      "total_units": {
+        "population": "people",
+        "built_surface": "m2"
+      }
+    },
+    "files": [],
+    "pending": [],
+    "sources": [
+      {
+        "layer": "flood_river",
+        "dataset_id": "tiff/jrc_glofas_floodhazard_global_90m/jrc_glofas_floodhazard_global_90m.vrt",
+        "licence": "JRC global river flood hazard v2.1; reported CC BY 4.0, terms not read"
+      },
+      {
+        "layer": "flood_river",
+        "dataset_id": "tiff/jrc_surfacewater_global_30m/jrc_surfacewater_global_30m.vrt",
+        "licence": "JRC global river flood hazard v2.1; reported CC BY 4.0, terms not read"
+      },
+      {
+        "layer": "flood_coast",
+        "dataset_id": "tiff/dem_glo30_global_30m/dem_glo30_global_30m.vrt",
+        "licence": "Derived from Copernicus GLO-30 DEM, COAST-RP (CC BY 4.0) and IPCC AR6 sea level (CC BY 4.0)"
+      },
+      {
+        "layer": "flood_coast",
+        "dataset_id": "tiff/jrc_surfacewater_global_30m/jrc_surfacewater_global_30m.vrt",
+        "licence": "Derived from Copernicus GLO-30 DEM, COAST-RP (CC BY 4.0) and IPCC AR6 sea level (CC BY 4.0)"
+      },
+      {
+        "layer": "flood_coast",
+        "dataset_id": "tiff/esa_worldcover_2021_v200_global_10m/esa_worldcover_2021_v200_global_10m.vrt",
+        "licence": "Derived from Copernicus GLO-30 DEM, COAST-RP (CC BY 4.0) and IPCC AR6 sea level (CC BY 4.0)"
+      },
+      {
+        "layer": "sea_level_2100",
+        "dataset_id": "geopackage/ipcc_ar6_global_sea_level.fgb",
+        "licence": "IPCC AR6 sea-level projections (Garner et al.), CC BY 4.0 with the required acknowledgement"
+      },
+      {
+        "layer": "storm_tide_rp1000",
+        "dataset_id": "geopackage/coast_rp_storm_tide.fgb",
+        "licence": "COAST-RP (4TU.ResearchData), CC BY 4.0"
+      },
+      {
+        "layer": "quake_pga",
+        "dataset_id": "tiff/gem_seismic_hazard_2023_global_5km/gem_gshm_2023_pga_475y_rock.tif",
+        "licence": "GEM Global Seismic Hazard Map 2023, CC BY-NC-SA 4.0 (non-commercial)"
+      },
+      {
+        "layer": "liquefaction",
+        "dataset_id": "tiff/liquefaction_susceptibility_global_1km/liquefaction_susceptibility_global_1km.tif",
+        "licence": "Zorn and Koks global liquefaction susceptibility (Zenodo 2583746), ODbL 1.0 (share-alike)"
+      },
+      {
+        "layer": "landslide",
+        "dataset_id": "tiff/nasa_landslide_susceptibility_global_1km/nasa_landslide_susceptibility_global_1km.tif",
+        "licence": "NASA global landslide susceptibility (Stanley and Kirschbaum); licence not stated by the publisher"
+      },
+      {
+        "layer": "wildfire",
+        "dataset_id": "tiff/global_wui_2020_10m/global_wui_2020_10m.vrt",
+        "licence": "Global WUI 2020 (Schug et al., Zenodo 7941460), CC BY 4.0; NASA MODIS MCD64A1, CC0"
+      },
+      {
+        "layer": "wildfire",
+        "dataset_id": "tiff/burned_area_2017_global_500m/burned_area_2017_global_500m.vrt",
+        "licence": "Global WUI 2020 (Schug et al., Zenodo 7941460), CC BY 4.0; NASA MODIS MCD64A1, CC0"
+      },
+      {
+        "layer": "wildfire",
+        "dataset_id": "tiff/burned_area_2018_global_500m/burned_area_2018_global_500m.vrt",
+        "licence": "Global WUI 2020 (Schug et al., Zenodo 7941460), CC BY 4.0; NASA MODIS MCD64A1, CC0"
+      },
+      {
+        "layer": "wildfire",
+        "dataset_id": "tiff/burned_area_2019_global_500m/burned_area_2019_global_500m.vrt",
+        "licence": "Global WUI 2020 (Schug et al., Zenodo 7941460), CC BY 4.0; NASA MODIS MCD64A1, CC0"
+      },
+      {
+        "layer": "wildfire",
+        "dataset_id": "tiff/burned_area_2020_global_500m/burned_area_2020_global_500m.vrt",
+        "licence": "Global WUI 2020 (Schug et al., Zenodo 7941460), CC BY 4.0; NASA MODIS MCD64A1, CC0"
+      },
+      {
+        "layer": "wildfire",
+        "dataset_id": "tiff/burned_area_2021_global_500m/burned_area_2021_global_500m.vrt",
+        "licence": "Global WUI 2020 (Schug et al., Zenodo 7941460), CC BY 4.0; NASA MODIS MCD64A1, CC0"
+      },
+      {
+        "layer": "wildfire",
+        "dataset_id": "tiff/burned_area_2022_global_500m/burned_area_2022_global_500m.vrt",
+        "licence": "Global WUI 2020 (Schug et al., Zenodo 7941460), CC BY 4.0; NASA MODIS MCD64A1, CC0"
+      },
+      {
+        "layer": "wildfire",
+        "dataset_id": "tiff/burned_area_2023_global_500m/burned_area_2023_global_500m.vrt",
+        "licence": "Global WUI 2020 (Schug et al., Zenodo 7941460), CC BY 4.0; NASA MODIS MCD64A1, CC0"
+      },
+      {
+        "layer": "wildfire",
+        "dataset_id": "tiff/burned_area_2024_global_500m/burned_area_2024_global_500m.vrt",
+        "licence": "Global WUI 2020 (Schug et al., Zenodo 7941460), CC BY 4.0; NASA MODIS MCD64A1, CC0"
+      },
+      {
+        "layer": "hot_days",
+        "dataset_id": "tiff/nexgddp_hd35_ssp585_2041_2060/nexgddp_hd35_ssp585_2041_2060.vrt",
+        "licence": "NASA NEX-GDDP-CMIP6, processed by PangeAI; CC0 since Sept 2022 (earlier copies CC BY-SA 4.0)"
+      },
+      {
+        "layer": "population",
+        "dataset_id": "tiff/ghsl_pop_2025_global_100m/ghsl_pop_2025_global_100m.vrt",
+        "licence": "JRC GHSL R2023A; licence ambiguous, publisher terms not read"
+      },
+      {
+        "layer": "built_surface",
+        "dataset_id": "tiff/ghsl_built_2025_global_100m/ghsl_built_2025_global_100m.vrt",
+        "licence": "JRC GHSL R2023A; licence ambiguous, publisher terms not read"
+      },
+      {
+        "layer": "land_cover",
+        "dataset_id": "tiff/esa_worldcover_2021_v200_global_10m/esa_worldcover_2021_v200_global_10m.vrt",
+        "licence": "ESA WorldCover 2021 v200, CC BY 4.0"
+      },
+      {
+        "layer": "tree_height",
+        "dataset_id": "tiff/eth_canopyheight_2020_global_10m/eth_canopyheight_2020_global_10m.vrt",
+        "licence": "ETH Zurich global canopy height; reported CC BY 4.0, terms not read"
+      },
+      {
+        "layer": "greenness",
+        "dataset_id": "tiff/ndvi_2024_global/ndvi_2024_global.vrt",
+        "licence": "NASA MODIS MOD13Q1 (CC0), 2024 annual median by PangeAI"
+      },
+      {
+        "layer": "water_occurrence",
+        "dataset_id": "tiff/jrc_surfacewater_global_30m/jrc_surfacewater_global_30m.vrt",
+        "licence": "JRC Global Surface Water v1.4, credit EC JRC/Google"
+      },
+      {
+        "layer": "elevation",
+        "dataset_id": "tiff/dem_glo30_global_30m/dem_glo30_global_30m.vrt",
+        "licence": "Copernicus DEM GLO-30 (free use with attribution; excludes Armenia and Azerbaijan)"
+      },
+      {
+        "layer": "slope",
+        "dataset_id": "tiff/dem_glo30_global_30m/dem_glo30_global_30m.vrt",
+        "licence": "Derived from Copernicus DEM GLO-30"
+      },
+      {
+        "layer": "cooling_degree_days",
+        "dataset_id": "tiff/nexgddp_cdd18_ssp585_2041_2060/nexgddp_cdd18_ssp585_2041_2060.vrt",
+        "licence": "NASA NEX-GDDP-CMIP6, processed by PangeAI; CC0 since Sept 2022 (earlier copies CC BY-SA 4.0)"
+      }
+    ],
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, Rotterdam",
+  "id": "20261205T233000Z-read_sites-cbd768"
+}

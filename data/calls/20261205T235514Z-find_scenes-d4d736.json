@@ -1,0 +1,73 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T235514Z",
+  "tool": "find_scenes",
+  "arguments": {
+    "point": [
+      -122.4194,
+      37.7749
+    ],
+    "start": "2025-01-01",
+    "end": "2026-12-05"
+  },
+  "status": "finished",
+  "call_id": "a45292624bd51966",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "a45292624bd51966",
+    "data_version": "2026-12-02b",
+    "summary": "Sentinel-2 scene of 2025-03-24 over [-122.4194, 37.7749]",
+    "payload": {
+      "scene": {
+        "date": "2025-03-24",
+        "footprint": {
+          "coordinates": [
+            [
+              [
+                -123.00021625365562,
+                37.947580558603775
+              ],
+              [
+                -123.00021342293303,
+                36.95789010929187
+              ],
+              [
+                -121.76700583572914,
+                36.951488600423914
+              ],
+              [
+                -121.75065723902861,
+                37.94094734012891
+              ],
+              [
+                -123.00021625365562,
+                37.947580558603775
+              ]
+            ]
+          ],
+          "type": "Polygon"
+        },
+        "href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/10/S/EG/2025/3/S2B_10SEG_20250324_0_L2A/TCI.tif"
+      }
+    },
+    "files": [],
+    "pending": [],
+    "sources": [
+      {
+        "dataset_id": "earth-search sentinel-2-l2a",
+        "layer": "scene",
+        "licence": "Copernicus Sentinel-2 via Earth Search, free and open"
+      }
+    ],
+    "caveats": [
+      "find_scenes returns one whole scene; clip it yourself"
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "momentum-resilient-city-24",
+  "note": "tool_use_id toolu_01HmUT8WV2z9PopPdgztTpwo",
+  "id": "20261205T235514Z-find_scenes-d4d736"
+}

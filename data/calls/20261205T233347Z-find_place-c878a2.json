@@ -1,0 +1,49 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233347Z",
+  "tool": "find_place",
+  "arguments": {
+    "name": "Tampa",
+    "country": "US"
+  },
+  "status": "finished",
+  "call_id": "e0b88e1432ab0c2c",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "e0b88e1432ab0c2c",
+    "data_version": "2026-12-02b",
+    "summary": "Tampa, Hillsborough County, Florida, USA: 460 km2",
+    "payload": {
+      "candidates": [
+        {
+          "ref": "99a28441068ca495",
+          "display_name": "Tampa, Hillsborough County, Florida, USA",
+          "country": "USA",
+          "admin_level": 8,
+          "source": "locationiq",
+          "area_km2": 459.6146588579096,
+          "bbox": [
+            -82.64882,
+            27.8126539,
+            -82.2538678,
+            28.1713602
+          ],
+          "preview": "omitted in this copy"
+        }
+      ]
+    },
+    "files": [],
+    "pending": [],
+    "sources": "omitted in this copy",
+    "caveats": [
+      "If this is not the place you meant, call find_place again with country or admin_level (2 country, 4 state or region, and 5 to 10 for districts and cities, which vary by country)."
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "scout of 8 US cities; logged copy omits the sources list and the preview polygon",
+  "id": "20261205T233347Z-find_place-c878a2"
+}

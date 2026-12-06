@@ -1,0 +1,45 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233543Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "f279439ff5347ad0"
+    },
+    "kind": "power_plants"
+  },
+  "status": "finished",
+  "call_id": "8fbe4bd00e1c321b",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "8fbe4bd00e1c321b",
+    "data_version": "2026-12-02b",
+    "summary": "7 power_plants in 601 km2",
+    "payload": {
+      "kind": "power_plants",
+      "count": 7,
+      "release": null
+    },
+    "files": [
+      {
+        "name": "power_plants_3d1fab23.geojson",
+        "media_type": "application/geo+json",
+        "ref": "3d1fab2390da70b2",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/3d1fab2390da70b2/power_plants_3d1fab23.geojson?Expires=1796513999&KeyName=pangeai-prod-cdn-signing-key&Signature=vRqlSDmX5UlruT7DUj5QLq8CazQ",
+        "url_expires_at": "2026-12-05T23:39:59.124Z"
+      }
+    ],
+    "pending": [],
+    "sources": "OMITTED_IN_LOG_COPY",
+    "caveats": [
+      "the source lists 13 plants for all of Nigeria; 0 here does not mean no plants"
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, San Francisco",
+  "id": "20261205T233543Z-export_features-6a1a9f"
+}

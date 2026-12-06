@@ -1,0 +1,56 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261206T024811Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "c5eb1ec14f218590"
+    },
+    "kind": "protected_areas"
+  },
+  "status": "finished",
+  "call_id": "e5c185c075cb8d35",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "e5c185c075cb8d35",
+    "data_version": "2026-12-02b",
+    "summary": "20 protected_areas in 373 km2",
+    "payload": {
+      "count": 20,
+      "kind": "protected_areas",
+      "release": null
+    },
+    "files": [
+      {
+        "name": "protected_areas_45187022.geojson",
+        "media_type": "application/geo+json",
+        "ref": "451870225d71c5ce",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/451870225d71c5ce/protected_areas_45187022.geojson?Expires=1796525591&KeyName=pangeai-prod-cdn-signing-key&Signature=AcinUFwAv1vLJhx6hRx7zVa3vP8",
+        "url_expires_at": "2026-12-06T02:53:11.280Z"
+      }
+    ],
+    "pending": [],
+    "sources": [
+      {
+        "dataset_id": "geopackage/overture_protected_global/overture_protected_global.fgb",
+        "layer": "protected_areas",
+        "licence": "ODbL 1.0, (c) OpenStreetMap contributors, Overture Maps Foundation"
+      }
+    ],
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [
+    {
+      "path": "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+      "sha256": "451870225d71c5cecbfd0e2f52e8825977ed2397d2d069c583a4947ed704d5f2",
+      "bytes": 47866,
+      "source_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/451870225d71c5ce/protected_areas_45187022.geojson?Expires=1796525591&KeyName=pangeai-prod-cdn-signing-key&Signature=AcinUFwAv1vLJhx6hRx7zVa3vP8"
+    }
+  ],
+  "writer": "momentum-resilient-city-5d",
+  "note": "tool_use_id toolu_01EazU1zgGZCYWNwcQTqNm5Z",
+  "id": "20261206T024811Z-export_features-4b790d"
+}

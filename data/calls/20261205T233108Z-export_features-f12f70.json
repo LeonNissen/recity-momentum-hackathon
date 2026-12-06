@@ -1,0 +1,49 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233108Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "01cd067a22105cd7"
+    },
+    "kind": "railways"
+  },
+  "status": "finished",
+  "call_id": "f2805b22e707ca5f",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "f2805b22e707ca5f",
+    "data_version": "2026-12-02b",
+    "summary": "113 railways in 143 km2",
+    "payload": {
+      "kind": "railways",
+      "count": 113,
+      "release": null
+    },
+    "files": [
+      {
+        "name": "railways_b6bd2ea2.geojson",
+        "media_type": "application/geo+json",
+        "ref": "b6bd2ea26ed77f22",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/b6bd2ea26ed77f22/railways_b6bd2ea2.geojson?Expires=1796513750&KeyName=pangeai-prod-cdn-signing-key&Signature=zFT3E1MacC9vQTQfxlvQLRCrMso",
+        "url_expires_at": "2026-12-05T23:35:50.054Z"
+      }
+    ],
+    "pending": [],
+    "sources": [
+      {
+        "layer": "railways",
+        "dataset_id": "geopackage/overture_railways_global/overture_railways_global.fgb",
+        "licence": "ODbL 1.0, (c) OpenStreetMap contributors, Overture Maps Foundation"
+      }
+    ],
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, Miami",
+  "id": "20261205T233108Z-export_features-f12f70"
+}

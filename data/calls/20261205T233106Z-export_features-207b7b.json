@@ -1,0 +1,62 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233106Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "point": [
+        133.5311,
+        33.5597
+      ],
+      "buffer_km": 2
+    },
+    "kind": "buildings"
+  },
+  "status": "finished",
+  "call_id": "13f8e4242836fb3d",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "13f8e4242836fb3d",
+    "data_version": "2026-12-02b",
+    "summary": "28935 buildings in 13 km2, Overture 2026-11-18.0",
+    "payload": {
+      "kind": "buildings",
+      "count": 28935,
+      "release": "2026-11-18.0"
+    },
+    "files": [
+      {
+        "name": "buildings_8f434d45.geojson",
+        "media_type": "application/geo+json",
+        "ref": "8f434d450de98d97",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/8f434d450de98d97/buildings_8f434d45.geojson?Expires=1796513766&KeyName=pangeai-prod-cdn-signing-key&Signature=GFkOCZUdqVmHj5npZqr4IX_Qgq0",
+        "url_expires_at": "2026-12-05T23:36:06.985Z"
+      }
+    ],
+    "pending": [],
+    "sources": [
+      {
+        "layer": "buildings",
+        "dataset_id": "overture 2026-11-18.0 buildings",
+        "licence": "ODbL 1.0, (c) OpenStreetMap contributors, Overture Maps Foundation"
+      }
+    ],
+    "caveats": [
+      "Overture, through export_features; heights are sparse outside the US"
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [
+    {
+      "path": "data/toolkit/20261205T233106Z-export_features-207b7b/buildings_8f434d45.geojson",
+      "sha256": "8f434d450de98d97f934c8497280e7271a6a418257ed68b0f9c88ea280c08b80",
+      "bytes": 11321551,
+      "source_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/8f434d450de98d97/buildings_8f434d45.geojson?Expires=1796513766&KeyName=pangeai-prod-cdn-signing-key&Signature=GFkOCZUdqVmHj5npZqr4IX_Qgq0"
+    }
+  ],
+  "writer": "momentum-resilient-city-a6",
+  "note": "tool_use_id toolu_01AvzCHt6Xe251ofarMrSXeB",
+  "id": "20261205T233106Z-export_features-207b7b"
+}

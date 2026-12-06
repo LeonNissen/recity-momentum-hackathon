@@ -1,0 +1,41 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T005404Z",
+  "tool": "own",
+  "step": "response agent, Kochi centre box with the Kushimoto gauge as stand-in: LightGBM surge forecast backtested on 2019 to October 2026 (17,049 forecasts), then 10 largest test-year storms replayed with surge amplified to the 2.5 m worst-case level",
+  "sources": [
+    {
+      "path": "response_agent/results/kochi/backtest.json",
+      "sha256": "1c3f157d0f3ca8565d2ab270fef6a78cb24e19363bf2c0968dcc57ab27ef3ad4"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "mae_6h",
+      "value": 0.0237,
+      "unit": "m"
+    },
+    {
+      "key": "mae_24h",
+      "value": 0.0406,
+      "unit": "m"
+    },
+    {
+      "key": "residents_ordered_in_time_10_storms",
+      "value": 197856,
+      "unit": null
+    },
+    {
+      "key": "residents_ordered_late_10_storms",
+      "value": 44537,
+      "unit": null
+    },
+    {
+      "key": "residents_late_without_forecast",
+      "value": 242393,
+      "unit": null
+    }
+  ],
+  "writer": "",
+  "id": "20261206T005404Z-own-bd14d9"
+}

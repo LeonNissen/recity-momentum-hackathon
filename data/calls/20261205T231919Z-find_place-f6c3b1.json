@@ -1,0 +1,52 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T231919Z",
+  "tool": "find_place",
+  "arguments": {
+    "name": "Hamburg",
+    "country": "Germany"
+  },
+  "status": "finished",
+  "call_id": "fdc17c91dd28257b",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "fdc17c91dd28257b",
+    "data_version": "2026-12-02b",
+    "summary": "Hamburg, Germany: 981 km2",
+    "payload": {
+      "candidates": [
+        {
+          "ref": "f9418c9d27a7b753",
+          "display_name": "Hamburg, Germany",
+          "country": "Germany",
+          "admin_level": 4,
+          "source": "locationiq",
+          "area_km2": 980.9030985312015,
+          "bbox": [
+            8.1044993,
+            53.3951118,
+            10.3252805,
+            54.02765
+          ]
+        }
+      ]
+    },
+    "files": [],
+    "pending": [],
+    "sources": [],
+    "caveats": []
+  },
+  "numbers": [
+    {
+      "key": "hamburg.boundary.area_km2",
+      "value": 980.9030985312015,
+      "unit": "km2",
+      "pointer": "/payload/candidates/0/area_km2"
+    }
+  ],
+  "files": [],
+  "writer": "momentum-resilient-city-ad",
+  "note": "#i9. Copied from the tool answer by the agent; the preview outline (payload.candidates[0].preview) is left out.",
+  "id": "20261205T231919Z-find_place-f6c3b1"
+}

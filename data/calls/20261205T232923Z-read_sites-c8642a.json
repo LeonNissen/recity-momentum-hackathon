@@ -1,0 +1,283 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T232923Z",
+  "tool": "read_sites",
+  "arguments": {
+    "sites_ref": "01cd067a22105cd7",
+    "layers": [
+      "flood_river",
+      "flood_river_rp100",
+      "flood_river_rp10",
+      "flood_coast",
+      "sea_level_2100",
+      "storm_tide_rp1000",
+      "quake_pga",
+      "liquefaction",
+      "landslide",
+      "wildfire"
+    ]
+  },
+  "status": "finished",
+  "call_id": "a4d6ed114492a273",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "a4d6ed114492a273",
+    "data_version": "2026-12-02b",
+    "summary": "read 1 sites at 10 layers",
+    "payload": {
+      "next_offset": null,
+      "sites": [
+        {
+          "area_m2": 143202692.46159574,
+          "built_m2": null,
+          "exposure": {
+            "flood_coast": {
+              "approx": false,
+              "built_m2_in_zone": 2934475.5068831993,
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 42272.9209204713,
+              "zone_share": 0.4103775298180046
+            },
+            "flood_river": {
+              "approx": false,
+              "built_m2_in_zone": 217178.62805000704,
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 2798.6340761277925,
+              "zone_share": 0.010296495484245898
+            },
+            "hot_days": {
+              "approx": false,
+              "built_m2_in_zone": 29940168.980991393,
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 458584.9773034032,
+              "zone_share": 1
+            },
+            "landslide": {
+              "approx": false,
+              "built_m2_in_zone": 0,
+              "modelled": true,
+              "reason": "not modelled for 12.13% of this footprint: no data for this hazard inside the boundary",
+              "residents_in_zone": 0,
+              "unmodelled_share": 0.12125654568294908,
+              "zone_share": 0
+            },
+            "liquefaction": {
+              "approx": false,
+              "built_m2_in_zone": 0,
+              "modelled": true,
+              "reason": "not modelled for 35.98% of this footprint: no data for this hazard inside the boundary",
+              "residents_in_zone": 0,
+              "unmodelled_share": 0.35980997636602974,
+              "zone_share": 0
+            },
+            "quake_pga": {
+              "approx": false,
+              "built_m2_in_zone": 0,
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 0,
+              "zone_share": 0
+            },
+            "wildfire": {
+              "approx": false,
+              "built_m2_in_zone": 90019.32010279318,
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 114.07199613257681,
+              "zone_share": 0.01469577055886136
+            }
+          },
+          "id": "Miami, Miami-Dade County, Florida, USA",
+          "outside_boundary": null,
+          "properties": {
+            "admin_level": 8,
+            "country": "USA",
+            "display_name": "Miami, Miami-Dade County, Florida, USA",
+            "source": "locationiq"
+          },
+          "residents": null,
+          "values": {
+            "flood_coast": {
+              "km": null,
+              "max": null,
+              "mean": null,
+              "min": null,
+              "p90": null,
+              "reason": null,
+              "shares": null,
+              "station_km": null,
+              "suspect": [],
+              "value": null
+            },
+            "flood_river": {
+              "km": null,
+              "max": 1.3229999542236328,
+              "mean": 0.014214308825164907,
+              "min": 0,
+              "p90": 0,
+              "reason": null,
+              "shares": null,
+              "station_km": null,
+              "suspect": [],
+              "value": null
+            },
+            "flood_river_rp10": {
+              "km": null,
+              "max": 1,
+              "mean": 0.015177646833172971,
+              "min": 0,
+              "p90": 0,
+              "reason": null,
+              "shares": null,
+              "station_km": null,
+              "suspect": [],
+              "value": null
+            },
+            "flood_river_rp100": {
+              "km": null,
+              "max": 1.11899995803833,
+              "mean": 0.014858020244780654,
+              "min": 0,
+              "p90": 0,
+              "reason": null,
+              "shares": null,
+              "station_km": null,
+              "suspect": [],
+              "value": null
+            },
+            "landslide": {
+              "km": null,
+              "max": null,
+              "mean": null,
+              "min": null,
+              "p90": null,
+              "reason": null,
+              "shares": {
+                "very low": 1
+              },
+              "station_km": null,
+              "suspect": [],
+              "value": null
+            },
+            "liquefaction": {
+              "km": null,
+              "max": null,
+              "mean": null,
+              "min": null,
+              "p90": null,
+              "reason": null,
+              "shares": {
+                "high": 0.0993015680482055,
+                "moderate": 0.1073296227097986,
+                "very high": 0.7519382953956314,
+                "very low": 0.041430513846364536
+              },
+              "station_km": null,
+              "suspect": [],
+              "value": null
+            },
+            "quake_pga": {
+              "km": null,
+              "max": 0,
+              "mean": 0,
+              "min": 0,
+              "p90": 0,
+              "reason": null,
+              "shares": null,
+              "station_km": null,
+              "suspect": [],
+              "value": null
+            },
+            "sea_level_2100": {
+              "km": null,
+              "max": null,
+              "mean": null,
+              "min": null,
+              "p90": null,
+              "reason": null,
+              "shares": null,
+              "station_km": 9.979128601765376,
+              "suspect": [],
+              "value": 1.226
+            },
+            "storm_tide_rp1000": {
+              "km": null,
+              "max": null,
+              "mean": null,
+              "min": null,
+              "p90": null,
+              "reason": null,
+              "shares": null,
+              "station_km": 9.71450267992117,
+              "suspect": [],
+              "value": 1.225
+            },
+            "wildfire": {
+              "km": null,
+              "max": null,
+              "mean": null,
+              "min": null,
+              "p90": null,
+              "reason": null,
+              "shares": {
+                "WUI intermix, forest/shrubland/wetland": 0.010270819999824656,
+                "WUI intermix, grassland": 0.004424950559036706,
+                "non-WUI dense built-up": 0.6058030352179974,
+                "non-WUI other land cover": 0.03159023930803943,
+                "non-WUI wildland, forest/shrubland/wetland": 0.0017283984634788151,
+                "non-WUI wildland, grassland": 5.385589415187613e-05,
+                "water": 0.34612870055747114
+              },
+              "station_km": null,
+              "suspect": [],
+              "value": null
+            }
+          }
+        }
+      ],
+      "total_units": {},
+      "units": {
+        "flood_coast": "m",
+        "flood_river": "m",
+        "flood_river_rp10": "m",
+        "flood_river_rp100": "m",
+        "landslide": "share of the site (0-1) by class",
+        "liquefaction": "share of the site (0-1) by class",
+        "quake_pga": "g",
+        "sea_level_2100": "m",
+        "storm_tide_rp1000": "m",
+        "wildfire": "share of the site (0-1) by class"
+      }
+    },
+    "files": [],
+    "pending": [],
+    "sources": [
+      {
+        "dataset_id": "tiff/jrc_glofas_floodhazard_global_90m/jrc_glofas_floodhazard_global_90m.vrt",
+        "layer": "flood_river",
+        "licence": "JRC global river flood hazard v2.1; reported CC BY 4.0, terms not read"
+      },
+      {
+        "dataset_id": "tiff/dem_glo30_global_30m/dem_glo30_global_30m.vrt",
+        "layer": "flood_coast",
+        "licence": "Derived from Copernicus GLO-30 DEM, COAST-RP (CC BY 4.0) and IPCC AR6 sea level (CC BY 4.0)"
+      },
+      {
+        "dataset_id": "tiff/gem_seismic_hazard_2023_global_5km/gem_gshm_2023_pga_475y_rock.tif",
+        "layer": "quake_pga",
+        "licence": "GEM Global Seismic Hazard Map 2023, CC BY-NC-SA 4.0 (non-commercial)"
+      }
+    ],
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, Miami",
+  "id": "20261205T232923Z-read_sites-c8642a"
+}

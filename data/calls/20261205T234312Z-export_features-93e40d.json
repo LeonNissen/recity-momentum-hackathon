@@ -1,0 +1,45 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T234312Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "f279439ff5347ad0"
+    },
+    "kind": "roads"
+  },
+  "status": "finished",
+  "call_id": "12d9d5511166a301",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "12d9d5511166a301",
+    "data_version": "2026-12-02b",
+    "summary": "53920 roads in 601 km2",
+    "payload": {
+      "kind": "roads",
+      "count": 53920,
+      "release": null
+    },
+    "files": [
+      {
+        "name": "roads_39c47012.geojson",
+        "media_type": "application/geo+json",
+        "ref": "39c470126b302f56",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/39c470126b302f56/roads_39c47012.geojson?Expires=1796514442&KeyName=pangeai-prod-cdn-signing-key&Signature=4_TixjwG_pcwof0qivwnHQJqsXk",
+        "url_expires_at": "2026-12-05T23:47:22.490Z"
+      }
+    ],
+    "pending": [],
+    "sources": "OMITTED_IN_LOG_COPY",
+    "caveats": [
+      "Overture, through export_features"
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, San Francisco",
+  "id": "20261205T234312Z-export_features-93e40d"
+}

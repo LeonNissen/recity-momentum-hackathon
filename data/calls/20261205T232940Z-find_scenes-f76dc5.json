@@ -1,0 +1,77 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T232940Z",
+  "tool": "find_scenes",
+  "arguments": {
+    "point": [
+      18.444,
+      -33.936
+    ],
+    "start": "2021-01-01",
+    "end": "2021-12-31"
+  },
+  "status": "finished",
+  "call_id": "a4a2dc082d9c3270",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "a4a2dc082d9c3270",
+    "data_version": "2026-12-02b",
+    "summary": "Sentinel-2 scene of 2021-06-19 over [18.444, -33.936]",
+    "payload": {
+      "scene": {
+        "href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/34/H/BH/2021/6/S2A_34HBH_20210619_1_L2A/TCI.tif",
+        "date": "2021-06-19",
+        "footprint": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                17.79492083014067,
+                -33.39761847457953
+              ],
+              [
+                17.771683046239517,
+                -33.4730365109282
+              ],
+              [
+                17.7370233097312,
+                -34.385773548196084
+              ],
+              [
+                18.930290545958336,
+                -34.4117979893818
+              ],
+              [
+                18.954090396203007,
+                -33.4221659018988
+              ],
+              [
+                17.79492083014067,
+                -33.39761847457953
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "files": [],
+    "pending": [],
+    "sources": [
+      {
+        "layer": "scene",
+        "dataset_id": "earth-search sentinel-2-l2a",
+        "licence": "Copernicus Sentinel-2 via Earth Search, free and open"
+      }
+    ],
+    "caveats": [
+      "find_scenes returns one whole scene; clip it yourself"
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "momentum-resilient-city-39",
+  "note": "#i19 bonus model",
+  "id": "20261205T232940Z-find_scenes-f76dc5"
+}

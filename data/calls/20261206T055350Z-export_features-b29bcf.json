@@ -1,0 +1,40 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261206T055350Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "131fb03a48c7e0ef"
+    },
+    "kind": "buildings"
+  },
+  "status": "unfinished",
+  "call_id": null,
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": null,
+    "data_version": "2026-12-02b",
+    "summary": "8 buildings cells still being read; at least 4 buildings found so far in 4 cells read (limit 150,000). Overture reads go on between calls, one cell about every 5 s with 8 reads queued across all users; a crowded cell splits into 4, so this list can grow. 8 parts still to build (listed in pending): call again with the same arguments in about 40 s; asking sooner does not speed it up.",
+    "payload": null,
+    "files": [],
+    "pending": [
+      "250_185/2",
+      "250_186/0",
+      "250_185/3",
+      "250_186/1",
+      "249_185/33",
+      "249_185/31",
+      "249_186/1113",
+      "249_186/11111"
+    ],
+    "sources": [],
+    "caveats": [],
+    "retry_after_s": 40
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "67ad7393-7aad-4055-b179-8bf7402f816e",
+  "note": "",
+  "id": "20261206T055350Z-export_features-b29bcf"
+}

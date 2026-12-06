@@ -1,0 +1,381 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T234806Z",
+  "tool": "read_sites",
+  "arguments": {
+    "sites_ref": "be31484f8dc940a2",
+    "layers": [
+      "biomass",
+      "solar_pvout",
+      "solar_ghi",
+      "wind_speed_100m",
+      "wind_power_100m",
+      "night_lights",
+      "travel_time",
+      "soil_carbon",
+      "street_heat"
+    ]
+  },
+  "status": "finished",
+  "call_id": "f2091b5601a61d83",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "f2091b5601a61d83",
+    "data_version": "2026-12-02b",
+    "summary": "read 1 sites at 9 layers",
+    "payload": {
+      "sites": [
+        {
+          "id": "Rotterdam, South Holland, Netherlands",
+          "properties": {
+            "admin_level": 10,
+            "country": "Netherlands",
+            "display_name": "Rotterdam, South Holland, Netherlands",
+            "source": "locationiq"
+          },
+          "outside_boundary": null,
+          "area_m2": 128843439.09773631,
+          "residents": null,
+          "built_m2": null,
+          "values": {
+            "biomass": {
+              "value": null,
+              "min": 0,
+              "mean": 155414.4841901123,
+              "max": 99.89500427246094,
+              "p90": 34.47220230102539,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "solar_pvout": {
+              "value": null,
+              "min": 2.874000072479248,
+              "mean": 2.900181244706521,
+              "max": 2.9639999866485596,
+              "p90": 2.924999952316284,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "solar_ghi": {
+              "value": null,
+              "min": 2.9049999713897705,
+              "mean": 2.9200789279677477,
+              "max": 2.9619998931884766,
+              "p90": 2.937000036239624,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "wind_speed_100m": {
+              "value": null,
+              "min": 6.917780876159668,
+              "mean": 7.177754149433736,
+              "max": 7.573376655578613,
+              "p90": 7.3760666847229,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "wind_power_100m": {
+              "value": null,
+              "min": 319.8692626953125,
+              "mean": 356.5029481990663,
+              "max": 424.5771484375,
+              "p90": 389.6512451171875,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "night_lights": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": "not available yet: unit not yet confirmed (the file carries none)"
+            },
+            "travel_time": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": "not available yet: pending: a PangeAI dataset or an Earth Engine read"
+            },
+            "soil_carbon": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": "not available yet: pending: raw values in 6 depth bands with no unit; a confirmed unit or an Earth Engine read"
+            },
+            "street_heat": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": "not available yet: pending: a PangeAI dataset or an Earth Engine read; becomes heat's zone when it lands"
+            }
+          },
+          "exposure": {
+            "flood_coast": {
+              "modelled": true,
+              "reason": "not modelled for 42.21% of this footprint: nearest storm-tide station 25.1 km away (limit 25 km)",
+              "unmodelled_share": 0.42205958850419867,
+              "residents_in_zone": 153036.70231570984,
+              "built_m2_in_zone": 11050901.167544838,
+              "zone_share": 0.5012568288981952,
+              "approx": false
+            },
+            "flood_river": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 198484.32766282026,
+              "built_m2_in_zone": 14012406.950000864,
+              "zone_share": 0.5801827112313951,
+              "approx": false
+            },
+            "hot_days": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 0,
+              "built_m2_in_zone": 0,
+              "zone_share": 0,
+              "approx": false
+            },
+            "landslide": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 0,
+              "built_m2_in_zone": 0,
+              "zone_share": 0,
+              "approx": false
+            },
+            "liquefaction": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 0,
+              "built_m2_in_zone": 0,
+              "zone_share": 0,
+              "approx": false
+            },
+            "quake_pga": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 0,
+              "built_m2_in_zone": 0,
+              "zone_share": 0,
+              "approx": false
+            },
+            "wildfire": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 128348.8514562034,
+              "built_m2_in_zone": 9371565.711753916,
+              "zone_share": 0.4263682367239507,
+              "approx": false
+            }
+          }
+        }
+      ],
+      "next_offset": null,
+      "units": {
+        "biomass": "Mg C per hectare (above-ground living biomass carbon)",
+        "solar_pvout": "kWh per kWp per day",
+        "solar_ghi": "kWh per m2 per day",
+        "wind_speed_100m": "m/s",
+        "wind_power_100m": "W/m2"
+      },
+      "total_units": {
+        "biomass": "Mg C"
+      }
+    },
+    "files": [],
+    "pending": [],
+    "sources": [
+      {
+        "layer": "flood_river",
+        "dataset_id": "tiff/jrc_glofas_floodhazard_global_90m/jrc_glofas_floodhazard_global_90m.vrt",
+        "licence": "JRC global river flood hazard v2.1; reported CC BY 4.0, terms not read"
+      },
+      {
+        "layer": "flood_river",
+        "dataset_id": "tiff/jrc_surfacewater_global_30m/jrc_surfacewater_global_30m.vrt",
+        "licence": "JRC global river flood hazard v2.1; reported CC BY 4.0, terms not read"
+      },
+      {
+        "layer": "flood_coast",
+        "dataset_id": "tiff/dem_glo30_global_30m/dem_glo30_global_30m.vrt",
+        "licence": "Derived from Copernicus GLO-30 DEM, COAST-RP (CC BY 4.0) and IPCC AR6 sea level (CC BY 4.0)"
+      },
+      {
+        "layer": "flood_coast",
+        "dataset_id": "tiff/jrc_surfacewater_global_30m/jrc_surfacewater_global_30m.vrt",
+        "licence": "Derived from Copernicus GLO-30 DEM, COAST-RP (CC BY 4.0) and IPCC AR6 sea level (CC BY 4.0)"
+      },
+      {
+        "layer": "flood_coast",
+        "dataset_id": "tiff/esa_worldcover_2021_v200_global_10m/esa_worldcover_2021_v200_global_10m.vrt",
+        "licence": "Derived from Copernicus GLO-30 DEM, COAST-RP (CC BY 4.0) and IPCC AR6 sea level (CC BY 4.0)"
+      },
+      {
+        "layer": "sea_level_2100",
+        "dataset_id": "geopackage/ipcc_ar6_global_sea_level.fgb",
+        "licence": "IPCC AR6 sea-level projections (Garner et al.), CC BY 4.0 with the required acknowledgement"
+      },
+      {
+        "layer": "storm_tide_rp1000",
+        "dataset_id": "geopackage/coast_rp_storm_tide.fgb",
+        "licence": "COAST-RP (4TU.ResearchData), CC BY 4.0"
+      },
+      {
+        "layer": "quake_pga",
+        "dataset_id": "tiff/gem_seismic_hazard_2023_global_5km/gem_gshm_2023_pga_475y_rock.tif",
+        "licence": "GEM Global Seismic Hazard Map 2023, CC BY-NC-SA 4.0 (non-commercial)"
+      },
+      {
+        "layer": "liquefaction",
+        "dataset_id": "tiff/liquefaction_susceptibility_global_1km/liquefaction_susceptibility_global_1km.tif",
+        "licence": "Zorn and Koks global liquefaction susceptibility (Zenodo 2583746), ODbL 1.0 (share-alike)"
+      },
+      {
+        "layer": "landslide",
+        "dataset_id": "tiff/nasa_landslide_susceptibility_global_1km/nasa_landslide_susceptibility_global_1km.tif",
+        "licence": "NASA global landslide susceptibility (Stanley and Kirschbaum); licence not stated by the publisher"
+      },
+      {
+        "layer": "wildfire",
+        "dataset_id": "tiff/global_wui_2020_10m/global_wui_2020_10m.vrt",
+        "licence": "Global WUI 2020 (Schug et al., Zenodo 7941460), CC BY 4.0; NASA MODIS MCD64A1, CC0"
+      },
+      {
+        "layer": "wildfire",
+        "dataset_id": "tiff/burned_area_2017_global_500m/burned_area_2017_global_500m.vrt",
+        "licence": "Global WUI 2020 (Schug et al., Zenodo 7941460), CC BY 4.0; NASA MODIS MCD64A1, CC0"
+      },
+      {
+        "layer": "wildfire",
+        "dataset_id": "tiff/burned_area_2018_global_500m/burned_area_2018_global_500m.vrt",
+        "licence": "Global WUI 2020 (Schug et al., Zenodo 7941460), CC BY 4.0; NASA MODIS MCD64A1, CC0"
+      },
+      {
+        "layer": "wildfire",
+        "dataset_id": "tiff/burned_area_2019_global_500m/burned_area_2019_global_500m.vrt",
+        "licence": "Global WUI 2020 (Schug et al., Zenodo 7941460), CC BY 4.0; NASA MODIS MCD64A1, CC0"
+      },
+      {
+        "layer": "wildfire",
+        "dataset_id": "tiff/burned_area_2020_global_500m/burned_area_2020_global_500m.vrt",
+        "licence": "Global WUI 2020 (Schug et al., Zenodo 7941460), CC BY 4.0; NASA MODIS MCD64A1, CC0"
+      },
+      {
+        "layer": "wildfire",
+        "dataset_id": "tiff/burned_area_2021_global_500m/burned_area_2021_global_500m.vrt",
+        "licence": "Global WUI 2020 (Schug et al., Zenodo 7941460), CC BY 4.0; NASA MODIS MCD64A1, CC0"
+      },
+      {
+        "layer": "wildfire",
+        "dataset_id": "tiff/burned_area_2022_global_500m/burned_area_2022_global_500m.vrt",
+        "licence": "Global WUI 2020 (Schug et al., Zenodo 7941460), CC BY 4.0; NASA MODIS MCD64A1, CC0"
+      },
+      {
+        "layer": "wildfire",
+        "dataset_id": "tiff/burned_area_2023_global_500m/burned_area_2023_global_500m.vrt",
+        "licence": "Global WUI 2020 (Schug et al., Zenodo 7941460), CC BY 4.0; NASA MODIS MCD64A1, CC0"
+      },
+      {
+        "layer": "wildfire",
+        "dataset_id": "tiff/burned_area_2024_global_500m/burned_area_2024_global_500m.vrt",
+        "licence": "Global WUI 2020 (Schug et al., Zenodo 7941460), CC BY 4.0; NASA MODIS MCD64A1, CC0"
+      },
+      {
+        "layer": "hot_days",
+        "dataset_id": "tiff/nexgddp_hd35_ssp585_2041_2060/nexgddp_hd35_ssp585_2041_2060.vrt",
+        "licence": "NASA NEX-GDDP-CMIP6, processed by PangeAI; CC0 since Sept 2022 (earlier copies CC BY-SA 4.0)"
+      },
+      {
+        "layer": "population",
+        "dataset_id": "tiff/ghsl_pop_2025_global_100m/ghsl_pop_2025_global_100m.vrt",
+        "licence": "JRC GHSL R2023A; licence ambiguous, publisher terms not read"
+      },
+      {
+        "layer": "built_surface",
+        "dataset_id": "tiff/ghsl_built_2025_global_100m/ghsl_built_2025_global_100m.vrt",
+        "licence": "JRC GHSL R2023A; licence ambiguous, publisher terms not read"
+      },
+      {
+        "layer": "water_occurrence",
+        "dataset_id": "tiff/jrc_surfacewater_global_30m/jrc_surfacewater_global_30m.vrt",
+        "licence": "JRC Global Surface Water v1.4, credit EC JRC/Google"
+      },
+      {
+        "layer": "biomass",
+        "dataset_id": "tiff/biomass_carbon_2010_global_300m/biomass_carbon_2010_global_300m.vrt",
+        "licence": "NASA ORNL DAAC (Spawn and Gibbs 2020), openly shared, no named licence"
+      },
+      {
+        "layer": "solar_pvout",
+        "dataset_id": "tiff/gsa_pvout_global_1km/gsa_pvout_global_1km.tif",
+        "licence": "Global Solar Atlas 2.0 (Solargis, World Bank/ESMAP), CC BY 4.0 with a WIPO/UNCITRAL dispute clause"
+      },
+      {
+        "layer": "solar_ghi",
+        "dataset_id": "tiff/gsa_ghi_global_250m/gsa_ghi_global_250m.tif",
+        "licence": "Global Solar Atlas 2.0 (Solargis, World Bank/ESMAP), CC BY 4.0 with a WIPO/UNCITRAL dispute clause"
+      },
+      {
+        "layer": "wind_speed_100m",
+        "dataset_id": "tiff/gwa_windspeed_100m_global_1km/gwa_windspeed_100m_global_1km.tif",
+        "licence": "Global Wind Atlas 3 (DTU, World Bank/ESMAP), CC BY 4.0"
+      },
+      {
+        "layer": "wind_power_100m",
+        "dataset_id": "tiff/gwa_powerdensity_100m_global_1km/gwa_powerdensity_100m_global_1km.tif",
+        "licence": "Global Wind Atlas 3 (DTU, World Bank/ESMAP), CC BY 4.0"
+      }
+    ],
+    "caveats": [
+      "night_lights is not available yet, so its values are null; the other layers are read.",
+      "travel_time is not available yet, so its values are null; the other layers are read.",
+      "soil_carbon is not available yet, so its values are null; the other layers are read.",
+      "street_heat is not available yet, so its values are null; the other layers are read."
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, Rotterdam",
+  "id": "20261205T234806Z-read_sites-a17e82"
+}

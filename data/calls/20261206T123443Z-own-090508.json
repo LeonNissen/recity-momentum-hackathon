@@ -1,0 +1,72 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T123443Z",
+  "tool": "own",
+  "step": "tools/presentation_inputs.py: current analytical presentation context and byte-identical owner review copies; original assets unchanged",
+  "sources": [
+    {
+      "path": "results/exposure.csv",
+      "sha256": "20a96533718b3c0fa7993a2125995c9b693aaa519d4e5d6c878c8e92ea83f772"
+    },
+    {
+      "path": "data/phasing/seattle.csv",
+      "sha256": "9540f75b4470ad807eb6ccc81748d3988208a2d6baf81169f35f932104882833"
+    },
+    {
+      "path": "data/landcarbon/seattle.json",
+      "sha256": "f86f4c172c87ce56998885b9f5a21199db209e9b5011d2f2626b71f3c4bb4578"
+    },
+    {
+      "path": "data/styles/seattle-compact_sponge.geojson",
+      "sha256": "0287c9ea82e50ef9c5dbb66a6598958c146211b3bcfe113b2b82891c5e61adde"
+    },
+    {
+      "path": "tools/presentation_inputs.py",
+      "sha256": "87e595086c13bb9bb1624155831bdf5fcab8c9cd333f1256edb45038daad2170"
+    },
+    {
+      "path": "twin/shots/seattle-pitch-2080.json",
+      "sha256": "ee46e3f2976633b24f9abec623fec2bb57e4ea39e5abaf0d92e3d01e66598819"
+    },
+    {
+      "path": "twin/shots/seattle-film-2080.json",
+      "sha256": "f6686d61f89cd890f4a36bce4b671c8be7b0efcdaa247bec41d1e5a416e7097d"
+    },
+    {
+      "path": "data/presentation/seattle-pitch-2080.json",
+      "sha256": "ee46e3f2976633b24f9abec623fec2bb57e4ea39e5abaf0d92e3d01e66598819"
+    },
+    {
+      "path": "data/presentation/seattle-film-2080.json",
+      "sha256": "f6686d61f89cd890f4a36bce4b671c8be7b0efcdaa247bec41d1e5a416e7097d"
+    },
+    {
+      "path": "data/presentation/seattle-caption-inputs.json",
+      "sha256": "33d3c333993265fbdb05e6c418de39a8ae8d4c667b31deb6400db5330f483b80"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "seattle.caption_inputs.landslide_residents",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.caption_inputs.landslide_reduction",
+      "value": 100,
+      "unit": "%"
+    },
+    {
+      "key": "seattle.caption_inputs.year10_moved",
+      "value": 60052.9,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.caption_inputs.freed_ha",
+      "value": 1680.75971364927,
+      "unit": "ha"
+    }
+  ],
+  "writer": "Codex: adopt revised plan",
+  "id": "20261206T123443Z-own-090508"
+}

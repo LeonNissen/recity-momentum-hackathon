@@ -1,0 +1,43 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233616Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "d9516e3cd18ba3e2"
+    },
+    "kind": "waterways"
+  },
+  "status": "finished",
+  "call_id": "8eb97540cc5d3ba2",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "8eb97540cc5d3ba2",
+    "data_version": "2026-12-02b",
+    "summary": "1 waterways in 87 km2",
+    "payload": {
+      "kind": "waterways",
+      "count": 1,
+      "release": null
+    },
+    "files": [
+      {
+        "name": "waterways_6192c9f6.geojson",
+        "media_type": "application/geo+json",
+        "ref": "6192c9f6d6dde0a5",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/6192c9f6d6dde0a5/waterways_6192c9f6.geojson?Expires=1796514064&KeyName=pangeai-prod-cdn-signing-key&Signature=PP1rabveQKnNBx2Y0DviNrhH1q8",
+        "url_expires_at": "2026-12-05T23:41:04.019Z"
+      }
+    ],
+    "pending": [],
+    "sources": "OMITTED_IN_LOG_COPY",
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, Lisbon",
+  "id": "20261205T233616Z-export_features-e4fef2"
+}

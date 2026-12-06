@@ -1,0 +1,52 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T231919Z",
+  "tool": "find_place",
+  "arguments": {
+    "name": "San Francisco",
+    "country": "United States"
+  },
+  "status": "finished",
+  "call_id": "7a907e479833befc",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "7a907e479833befc",
+    "data_version": "2026-12-02b",
+    "summary": "San Francisco, California, USA: 601 km2",
+    "payload": {
+      "candidates": [
+        {
+          "ref": "f279439ff5347ad0",
+          "display_name": "San Francisco, California, USA",
+          "country": "USA",
+          "admin_level": 6,
+          "source": "locationiq",
+          "area_km2": 601.3851571563755,
+          "bbox": [
+            -123.173825,
+            37.6403143,
+            -122.2814578,
+            37.9296678
+          ]
+        }
+      ]
+    },
+    "files": [],
+    "pending": [],
+    "sources": [],
+    "caveats": []
+  },
+  "numbers": [
+    {
+      "key": "san_francisco.boundary.area_km2",
+      "value": 601.3851571563755,
+      "unit": "km2",
+      "pointer": "/payload/candidates/0/area_km2"
+    }
+  ],
+  "files": [],
+  "writer": "momentum-resilient-city-ad",
+  "note": "#i9. Copied from the tool answer by the agent; the preview outline (payload.candidates[0].preview) is left out.",
+  "id": "20261205T231919Z-find_place-db7181"
+}

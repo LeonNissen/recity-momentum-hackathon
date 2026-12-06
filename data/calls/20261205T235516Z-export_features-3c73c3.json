@@ -1,0 +1,58 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T235516Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "f9418c9d27a7b753"
+    },
+    "kind": "power_lines"
+  },
+  "status": "finished",
+  "call_id": "7307137b20208e44",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "7307137b20208e44",
+    "data_version": "2026-12-02b",
+    "summary": "615 power_lines in 981 km2",
+    "payload": {
+      "count": 615,
+      "kind": "power_lines",
+      "release": null
+    },
+    "files": [
+      {
+        "name": "power_lines_e8307149.geojson",
+        "media_type": "application/geo+json",
+        "ref": "e830714997ba8081",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/e830714997ba8081/power_lines_e8307149.geojson?Expires=1796515216&KeyName=pangeai-prod-cdn-signing-key&Signature=Pi7SJ08njkgmcoWJoxYCP-R7YsI",
+        "url_expires_at": "2026-12-06T00:00:16.083Z"
+      }
+    ],
+    "pending": [],
+    "sources": [
+      {
+        "dataset_id": "geopackage/power_lines_global_osm/power_lines_global_osm.fgb",
+        "layer": "power_lines",
+        "licence": "ODbL 1.0, (c) OpenStreetMap contributors, Overture Maps Foundation"
+      }
+    ],
+    "caveats": [
+      "OpenStreetMap lines with voltages"
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [
+    {
+      "path": "data/toolkit/20261205T235516Z-export_features-3c73c3/power_lines_e8307149.geojson",
+      "sha256": "e830714997ba8081664ac7573927d33b32777651bbd5f8a1e235104f5fd97a63",
+      "bytes": 204398,
+      "source_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/e830714997ba8081/power_lines_e8307149.geojson?Expires=1796515216&KeyName=pangeai-prod-cdn-signing-key&Signature=Pi7SJ08njkgmcoWJoxYCP-R7YsI"
+    }
+  ],
+  "writer": "momentum-resilient-city-24",
+  "note": "tool_use_id toolu_01VKddc4RWXa5z5MRAHbgppp",
+  "id": "20261205T235516Z-export_features-3c73c3"
+}

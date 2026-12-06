@@ -1,0 +1,41 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T005404Z",
+  "tool": "own",
+  "step": "response agent, San Francisco: LightGBM surge forecast backtested on 2019 to October 2026 (13,466 forecasts), then 10 largest test-year storms replayed with surge amplified to the 2.8 m worst-case level",
+  "sources": [
+    {
+      "path": "response_agent/results/san_francisco/backtest.json",
+      "sha256": "64b563e36c23644bf82269d6805a66d63c707e373ef211f1007a498106a28fa7"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "mae_6h",
+      "value": 0.0244,
+      "unit": "m"
+    },
+    {
+      "key": "mae_24h",
+      "value": 0.0348,
+      "unit": "m"
+    },
+    {
+      "key": "residents_ordered_in_time_10_storms",
+      "value": 28593,
+      "unit": null
+    },
+    {
+      "key": "residents_ordered_late_10_storms",
+      "value": 5095,
+      "unit": null
+    },
+    {
+      "key": "residents_late_without_forecast",
+      "value": 33688,
+      "unit": null
+    }
+  ],
+  "writer": "",
+  "id": "20261206T005404Z-own-88ed6e"
+}

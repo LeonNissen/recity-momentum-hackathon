@@ -1,0 +1,276 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233434Z",
+  "tool": "read_sites",
+  "arguments": {
+    "sites_ref": "d9516e3cd18ba3e2",
+    "layers": [
+      "flood_river",
+      "flood_river_rp100",
+      "flood_river_rp10",
+      "flood_coast",
+      "sea_level_2100",
+      "storm_tide_rp1000",
+      "quake_pga",
+      "liquefaction",
+      "landslide",
+      "wildfire"
+    ]
+  },
+  "status": "finished",
+  "call_id": "401c948e12c5f146",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "401c948e12c5f146",
+    "data_version": "2026-12-02b",
+    "summary": "read 1 sites at 10 layers",
+    "payload": {
+      "sites": [
+        {
+          "id": "Lisbon, Portugal",
+          "properties": {
+            "admin_level": 7,
+            "country": "Portugal",
+            "display_name": "Lisbon, Portugal",
+            "source": "locationiq"
+          },
+          "outside_boundary": null,
+          "area_m2": 86847692.85242191,
+          "residents": null,
+          "built_m2": null,
+          "values": {
+            "flood_river": {
+              "value": null,
+              "min": 0,
+              "mean": 0.18582058493084963,
+              "max": 9.821999549865723,
+              "p90": 0,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [
+                10.621999740600586,
+                10.522000312805176,
+                10.414999961853027,
+                10.413999557495117,
+                10.32800006866455
+              ],
+              "reason": null
+            },
+            "flood_river_rp100": {
+              "value": null,
+              "min": 0,
+              "mean": 0.11704314664675304,
+              "max": 8.821999549865723,
+              "p90": 0,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "flood_river_rp10": {
+              "value": null,
+              "min": 0,
+              "mean": 0.03891335202598942,
+              "max": 5.874000072479248,
+              "p90": 0,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "flood_coast": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "sea_level_2100": {
+              "value": 1.082,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": null,
+              "station_km": 23.42393139123084,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "storm_tide_rp1000": {
+              "value": 2.415,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": null,
+              "station_km": 2.6630646311756063,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "quake_pga": {
+              "value": null,
+              "min": 0.15492840111255646,
+              "mean": 0.15629417300922271,
+              "max": 0.15985460579395294,
+              "p90": 0.15648619830608368,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "liquefaction": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": {
+                "very low": 0.8303494995237972,
+                "moderate": 0.1565345404550053,
+                "high": 0.013115960021197512
+              },
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "landslide": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": {
+                "very low": 0.03658374733217354,
+                "low": 0.690487293075309,
+                "moderate": 0.230655343723658,
+                "high": 0.04227361586885951
+              },
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "wildfire": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": {
+                "water": 0.014094194450920961,
+                "WUI intermix, forest/shrubland/wetland": 0.13402442742615278,
+                "WUI interface, forest/shrubland/wetland": 0.2818471223344154,
+                "WUI intermix, grassland": 0.046932223756658356,
+                "WUI interface, grassland": 0.018303531395161145,
+                "non-WUI wildland, forest/shrubland/wetland": 0.002812202952095701,
+                "non-WUI dense built-up": 0.4550442096956436,
+                "non-WUI other land cover": 0.04694208798895206
+              },
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            }
+          },
+          "exposure": {
+            "flood_river": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 7144.480060410924,
+              "built_m2_in_zone": 1083844.6700543447,
+              "zone_share": 0.044549563283533905,
+              "approx": false
+            },
+            "flood_coast": {
+              "modelled": true,
+              "reason": "not modelled for 39.54% of this footprint: nearest storm-tide station 25.2 km away (limit 25 km) (and 1 other reason)",
+              "unmodelled_share": 0.39540864824147637,
+              "residents_in_zone": 249.45462515167455,
+              "built_m2_in_zone": 493656.24407554645,
+              "zone_share": 0.02875154689097333,
+              "approx": false
+            },
+            "quake_pga": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 584017.4926269215,
+              "built_m2_in_zone": 18922255.88756256,
+              "zone_share": 1,
+              "approx": false
+            },
+            "liquefaction": {
+              "modelled": true,
+              "reason": "not modelled for 3.21% of this footprint: no data for this hazard inside the boundary",
+              "unmodelled_share": 0.03207489642556094,
+              "residents_in_zone": 8850.89241804116,
+              "built_m2_in_zone": 313991.4650024807,
+              "zone_share": 0.012695266961995803,
+              "approx": false
+            },
+            "landslide": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 173895.3982942786,
+              "built_m2_in_zone": 4449221.881891856,
+              "zone_share": 0.2729289595925175,
+              "approx": false
+            },
+            "wildfire": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 238236.95252627158,
+              "built_m2_in_zone": 7586904.145679468,
+              "zone_share": 0.4811073049123877,
+              "approx": false
+            },
+            "hot_days": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 0,
+              "built_m2_in_zone": 0,
+              "zone_share": 0,
+              "approx": false
+            }
+          }
+        }
+      ],
+      "next_offset": null,
+      "units": {
+        "flood_river": "m",
+        "flood_river_rp100": "m",
+        "flood_river_rp10": "m",
+        "flood_coast": "m",
+        "sea_level_2100": "m",
+        "storm_tide_rp1000": "m",
+        "quake_pga": "g",
+        "liquefaction": "share of the site (0-1) by class",
+        "landslide": "share of the site (0-1) by class",
+        "wildfire": "share of the site (0-1) by class"
+      },
+      "total_units": {}
+    },
+    "files": [],
+    "pending": [],
+    "sources": "OMITTED_IN_LOG_COPY",
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, Lisbon",
+  "id": "20261205T233434Z-read_sites-5308c0"
+}

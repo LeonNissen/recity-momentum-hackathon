@@ -1,0 +1,24 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261206T060400Z",
+  "tool": "find_place",
+  "arguments": {
+    "name": "Dhaka",
+    "country": "Bangladesh",
+    "admin_level": 6
+  },
+  "status": "unfinished",
+  "call_id": null,
+  "data_version": null,
+  "response": {
+    "code": "place_not_found",
+    "message": "No boundary polygon at OSM admin level 6 was found for 'Dhaka, Bangladesh'. The matches were: Dhaka, Dhaka Metropolitan, Dhaka District, Dhaka Division, 1215, Bangladesh (no admin level); Dhaka Division, Bangladesh (admin level 4); Dhaka District, Dhaka Division, Bangladesh (admin level 5).",
+    "hint": "call again with admin_level (2 country, 4 state or region, and 5 to 10 for districts and cities, which vary by country), or with the name of a containing area from the message; or draw the boundary and save it with save_shapes",
+    "extras": {}
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "leon-city-screen",
+  "note": "tool_use_id toolu_01Vv3cddFYGFEPm1gpw3KSmD",
+  "id": "20261206T060400Z-find_place-f83d2f"
+}

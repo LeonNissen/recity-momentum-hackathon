@@ -1,0 +1,75 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T012220Z",
+  "tool": "own",
+  "step": "tools/exposure.py: footprints of export_features binned to the 100 m grid by the mean corner of their largest part, each counted times the zone's in_zone share of its cell",
+  "sources": [
+    {
+      "path": "data/toolkit/20261205T233546Z-export_grid-1da81b/grid_100m_fc69f452.tif",
+      "sha256": "fc69f4522a0a4d3a29f56c3a9e8051a2f241b47fb05154c90a07092ae243094b"
+    },
+    {
+      "path": "data/toolkit/20261205T232850Z-export_grid-a742ad/grid_100m_01146664.tif",
+      "sha256": "01146664d1ba3d3204ef62ee68cc8dcce1018fddae2a792cd951e6dcaf5c7c79"
+    },
+    {
+      "path": "data/toolkit/20261206T000313Z-export_grid-1d3b96/grid_100m_df0626eb.tif",
+      "sha256": "df0626ebd6444426235ba693b307158e3859e83e4540aaf3306f6a38e5cdd7c5"
+    },
+    {
+      "path": "data/toolkit/20261205T235547Z-export_features-41b968/protected_areas_97ae52e1.geojson",
+      "sha256": "97ae52e16c40d00a61b0bc6f40b1dad6e2cd75d1e59a2c16487eec3d0a4817ee"
+    },
+    {
+      "path": "data/toolkit/20261205T235708Z-export_features-203e15/buildings_1fcc3c62.geojson",
+      "sha256": "1fcc3c621862f8cdf3b4f0e48c6cd9c696a9ce1ac13fd0c7d79e465cd0c811c0"
+    },
+    {
+      "path": "data/toolkit/20261205T235654Z-export_features-5d723e/buildings_f69c4923.geojson",
+      "sha256": "f69c49239e68751df547ed2ded7951e2f18bcccc25c93af3fa7fb85902b05315"
+    },
+    {
+      "path": "data/toolkit/20261205T235655Z-export_features-68f6d9/buildings_bb7d25b8.geojson",
+      "sha256": "bb7d25b8ce6bf3d6c8b7f483180d41b3382c738b9f68da66b7c474fb4cdfacde"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "san_francisco.exposure.flood_river.buildings_today",
+      "value": 31.6,
+      "unit": "buildings"
+    },
+    {
+      "key": "san_francisco.exposure.flood_coast.buildings_today",
+      "value": 704.7,
+      "unit": "buildings"
+    },
+    {
+      "key": "san_francisco.exposure.liquefaction.buildings_today",
+      "value": 18875.4,
+      "unit": "buildings"
+    },
+    {
+      "key": "san_francisco.exposure.landslide.buildings_today",
+      "value": 73783.1,
+      "unit": "buildings"
+    },
+    {
+      "key": "san_francisco.exposure.wildfire.buildings_today",
+      "value": 18775.7,
+      "unit": "buildings"
+    },
+    {
+      "key": "san_francisco.exposure.hot_days.buildings_today",
+      "value": 0.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "san_francisco.exposure.quake_pga.buildings_today",
+      "value": 162984.0,
+      "unit": "buildings"
+    }
+  ],
+  "writer": "tools/exposure.py",
+  "id": "20261206T012220Z-own-7e4fc6"
+}

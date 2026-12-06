@@ -1,0 +1,51 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261206T002633Z",
+  "tool": "export_grid",
+  "arguments": {
+    "area": {
+      "shapes_ref": "0dc673e2f2b543ca"
+    },
+    "layers": [
+      "population"
+    ],
+    "cell_m": 100
+  },
+  "status": "finished",
+  "call_id": "c62af920c6e3db12",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "c62af920c6e3db12",
+    "data_version": "2026-12-02b",
+    "summary": "1 bands, 295 x 157 cells of 100 m over 207 km2",
+    "payload": {
+      "cell_m": 100,
+      "width": 295,
+      "height": 157
+    },
+    "files": [
+      {
+        "name": "grid_100m_95622440.tif",
+        "media_type": "image/tiff",
+        "ref": "956224404d19358b",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/956224404d19358b/grid_100m_95622440.tif?Expires=1796517075&KeyName=pangeai-prod-cdn-signing-key&Signature=-3Zp_tM4IbUnXbjpvRbeqs6EU7c",
+        "url_expires_at": "2026-12-06T00:31:15.124Z"
+      }
+    ],
+    "pending": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [
+    {
+      "path": "data/toolkit/20261206T002633Z-export_grid-085e32/grid_100m_95622440.tif",
+      "sha256": "956224404d19358b76466318aa8ebbd45be0e0c0444e77540712fd44798cb252",
+      "bytes": 64580,
+      "source_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/956224404d19358b/grid_100m_95622440.tif?Expires=1796517075&KeyName=pangeai-prod-cdn-signing-key&Signature=-3Zp_tM4IbUnXbjpvRbeqs6EU7c"
+    }
+  ],
+  "writer": "momentum-resilient-city-bf",
+  "note": "stored copy is retyped: payload.bands, sources and caveats left out; the band names are in the GeoTIFF's band descriptions",
+  "id": "20261206T002633Z-export_grid-085e32"
+}

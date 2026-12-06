@@ -1,0 +1,40 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261206T000301Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "5044dbcc325ff7c6"
+    },
+    "kind": "buildings"
+  },
+  "status": "unfinished",
+  "call_id": null,
+  "data_version": null,
+  "response": {
+    "code": "too_many_features",
+    "message": "the area holds at least 150,456, over 150,000 buildings",
+    "hint": "export each area in children: pass it as area; together they hold each feature once",
+    "extras": {
+      "children": [
+        {
+          "shapes_ref": "65a91278b698511d"
+        },
+        {
+          "shapes_ref": "766dd43d5c41e5b5"
+        },
+        {
+          "shapes_ref": "0dc673e2f2b543ca"
+        },
+        {
+          "shapes_ref": "0a2586a10653b60c"
+        }
+      ]
+    }
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "momentum-resilient-city-da",
+  "note": "tool_use_id toolu_011V5pTc67LBhJ578cwjJSfe",
+  "id": "20261206T000301Z-export_features-c80f99"
+}

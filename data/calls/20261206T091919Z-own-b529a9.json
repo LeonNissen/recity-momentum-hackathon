@@ -1,0 +1,146 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T091919Z",
+  "tool": "own",
+  "step": "tools/escape.py: residents arriving in the new-home cells of a style, summed over the cells that have a car-road node of the bridge-free core within 150 m and a refuge cell within 400 m on the road graph",
+  "sources": [
+    {
+      "path": "data/styles/seattle-compact.geojson",
+      "sha256": "528f58d094ccd05de3591c709858b7403ebfc22d00936e5fc52fe35df5b0caa6"
+    },
+    {
+      "path": "data/styles/seattle-compact_sponge.geojson",
+      "sha256": "0287c9ea82e50ef9c5dbb66a6598958c146211b3bcfe113b2b82891c5e61adde"
+    },
+    {
+      "path": "data/styles/seattle-garden.geojson",
+      "sha256": "0a19a31e5a206d0306105a35ae93ef6e4838f61a98ffe5cf2b2f60b2a18eb672"
+    },
+    {
+      "path": "data/styles/seattle-sponge.geojson",
+      "sha256": "97924b8d9c229c974bd63025d0bca7ea8ec2c1f305306b30d279c2208ef216a6"
+    },
+    {
+      "path": "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+      "sha256": "53b88e3520e482cfa50c0eb98a316011a7aa2fd35a17687139f6c66b1847bcf1"
+    },
+    {
+      "path": "data/toolkit/20261206T024800Z-export_features-69f304/roads_506b97b3.geojson",
+      "sha256": "506b97b3d10fff8f76cdc0f16af4e88a6a9e67ca1e1ff210704f773e6d9980d6"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "seattle.escape.today.share_with_two_ways_out",
+      "value": 0.9953,
+      "unit": "share"
+    },
+    {
+      "key": "seattle.escape.today.two_ways_and_refuge.share",
+      "value": 0.8873,
+      "unit": "share"
+    },
+    {
+      "key": "seattle.escape.garden.arriving_residents",
+      "value": 100785,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.escape.garden.share_with_two_ways_out",
+      "value": 0.9963,
+      "unit": "share"
+    },
+    {
+      "key": "seattle.escape.garden.share_with_refuge_in_reach",
+      "value": 1.0,
+      "unit": "share"
+    },
+    {
+      "key": "seattle.escape.garden.two_ways_and_refuge.share",
+      "value": 0.9963,
+      "unit": "share"
+    },
+    {
+      "key": "seattle.escape.garden.cells_barred",
+      "value": 26,
+      "unit": "cells"
+    },
+    {
+      "key": "seattle.escape.sponge.arriving_residents",
+      "value": 220842,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.escape.sponge.share_with_two_ways_out",
+      "value": 0.9973,
+      "unit": "share"
+    },
+    {
+      "key": "seattle.escape.sponge.share_with_refuge_in_reach",
+      "value": 1.0,
+      "unit": "share"
+    },
+    {
+      "key": "seattle.escape.sponge.two_ways_and_refuge.share",
+      "value": 0.9973,
+      "unit": "share"
+    },
+    {
+      "key": "seattle.escape.sponge.cells_barred",
+      "value": 20,
+      "unit": "cells"
+    },
+    {
+      "key": "seattle.escape.compact.arriving_residents",
+      "value": 220858,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.escape.compact.share_with_two_ways_out",
+      "value": 0.9978,
+      "unit": "share"
+    },
+    {
+      "key": "seattle.escape.compact.share_with_refuge_in_reach",
+      "value": 1.0,
+      "unit": "share"
+    },
+    {
+      "key": "seattle.escape.compact.two_ways_and_refuge.share",
+      "value": 0.9978,
+      "unit": "share"
+    },
+    {
+      "key": "seattle.escape.compact.cells_barred",
+      "value": 9,
+      "unit": "cells"
+    },
+    {
+      "key": "seattle.escape.compact_sponge.arriving_residents",
+      "value": 240211,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.escape.compact_sponge.share_with_two_ways_out",
+      "value": 0.997,
+      "unit": "share"
+    },
+    {
+      "key": "seattle.escape.compact_sponge.share_with_refuge_in_reach",
+      "value": 1.0,
+      "unit": "share"
+    },
+    {
+      "key": "seattle.escape.compact_sponge.two_ways_and_refuge.share",
+      "value": 0.997,
+      "unit": "share"
+    },
+    {
+      "key": "seattle.escape.compact_sponge.cells_barred",
+      "value": 13,
+      "unit": "cells"
+    }
+  ],
+  "writer": "tools/hazards",
+  "id": "20261206T091919Z-own-b529a9"
+}

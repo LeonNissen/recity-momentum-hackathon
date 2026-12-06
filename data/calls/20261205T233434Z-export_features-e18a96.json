@@ -1,0 +1,43 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233434Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "f9418c9d27a7b753"
+    },
+    "kind": "protected_areas"
+  },
+  "status": "finished",
+  "call_id": "e0301259070f0cb0",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "e0301259070f0cb0",
+    "data_version": "2026-12-02b",
+    "summary": "64 protected_areas in 981 km2",
+    "payload": {
+      "kind": "protected_areas",
+      "count": 64,
+      "release": null
+    },
+    "files": [
+      {
+        "name": "protected_areas_5211c2c8.geojson",
+        "media_type": "application/geo+json",
+        "ref": "5211c2c8fbb8c4ae",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/5211c2c8fbb8c4ae/protected_areas_5211c2c8.geojson?Expires=1796513763&KeyName=pangeai-prod-cdn-signing-key&Signature=xescUlPEH_N6h4yv02TibTp8mR4",
+        "url_expires_at": "2026-12-05T23:36:03.503Z"
+      }
+    ],
+    "pending": [],
+    "sources": "OMITTED_IN_LOG_COPY",
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, Hamburg",
+  "id": "20261205T233434Z-export_features-e18a96"
+}

@@ -1,0 +1,83 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T021305Z",
+  "tool": "own",
+  "step": "tools/citybench.py on the 100 m grids: population band times each zone's in_zone share; union low = largest share per cell, high = sum capped at 1; clear = all five hazards modelled and absent",
+  "sources": [
+    {
+      "path": "data/toolkit/20261205T233546Z-export_grid-1da81b/grid_100m_fc69f452.tif",
+      "sha256": "fc69f4522a0a4d3a29f56c3a9e8051a2f241b47fb05154c90a07092ae243094b"
+    },
+    {
+      "path": "data/toolkit/20261205T232850Z-export_grid-a742ad/grid_100m_01146664.tif",
+      "sha256": "01146664d1ba3d3204ef62ee68cc8dcce1018fddae2a792cd951e6dcaf5c7c79"
+    },
+    {
+      "path": "data/toolkit/20261206T000313Z-export_grid-1d3b96/grid_100m_df0626eb.tif",
+      "sha256": "df0626ebd6444426235ba693b307158e3859e83e4540aaf3306f6a38e5cdd7c5"
+    },
+    {
+      "path": "data/toolkit/20261205T235547Z-export_features-41b968/protected_areas_97ae52e1.geojson",
+      "sha256": "97ae52e16c40d00a61b0bc6f40b1dad6e2cd75d1e59a2c16487eec3d0a4817ee"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "san_francisco.bench.union_residents_low",
+      "value": 433374.4,
+      "unit": "residents"
+    },
+    {
+      "key": "san_francisco.bench.union_residents_high",
+      "value": 433777.0,
+      "unit": "residents"
+    },
+    {
+      "key": "san_francisco.bench.clear_residents",
+      "value": 366622.0,
+      "unit": "residents"
+    },
+    {
+      "key": "san_francisco.bench.clear_ha",
+      "value": 3777.3,
+      "unit": "ha"
+    },
+    {
+      "key": "san_francisco.bench.clear_built_up_ha",
+      "value": 3354.0,
+      "unit": "ha"
+    },
+    {
+      "key": "san_francisco.bench.clear_open_ha",
+      "value": 93.4,
+      "unit": "ha"
+    },
+    {
+      "key": "san_francisco.bench.clear_tree_ha",
+      "value": 290.9,
+      "unit": "ha"
+    },
+    {
+      "key": "san_francisco.bench.not_modelled_residents",
+      "value": 5162.2,
+      "unit": "residents"
+    },
+    {
+      "key": "san_francisco.bench.needed_density_without_trees",
+      "value": 241.4,
+      "unit": "residents/ha"
+    },
+    {
+      "key": "san_francisco.bench.four_zones_clear_residents",
+      "value": 412186.2,
+      "unit": "residents"
+    },
+    {
+      "key": "san_francisco.bench.four_zones_clear_built_up_open_ha",
+      "value": 4014.2,
+      "unit": "ha"
+    }
+  ],
+  "writer": "tools/citybench.py",
+  "id": "20261206T021305Z-own-034e5e"
+}

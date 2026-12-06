@@ -1,0 +1,43 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233132Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "f4a0a11045ddc46b"
+    },
+    "kind": "protected_areas"
+  },
+  "status": "finished",
+  "call_id": "a12e0abcbee6c678",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "a12e0abcbee6c678",
+    "data_version": "2026-12-02b",
+    "summary": "3 protected_areas in 909 km2",
+    "payload": {
+      "kind": "protected_areas",
+      "count": 3,
+      "release": null
+    },
+    "files": [
+      {
+        "name": "protected_areas_5537b5e6.geojson",
+        "media_type": "application/geo+json",
+        "ref": "5537b5e64e8c0731",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/5537b5e64e8c0731/protected_areas_5537b5e6.geojson?Expires=1796513757&KeyName=pangeai-prod-cdn-signing-key&Signature=UM--v5CPLL0fryuX1FMnuCs8sfo",
+        "url_expires_at": "2026-12-05T23:35:57.540Z"
+      }
+    ],
+    "pending": [],
+    "sources": [],
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, New Orleans",
+  "id": "20261205T233132Z-export_features-747406"
+}

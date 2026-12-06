@@ -1,0 +1,56 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T235515Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "f9418c9d27a7b753"
+    },
+    "kind": "substations"
+  },
+  "status": "finished",
+  "call_id": "f86f20652f251edc",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "f86f20652f251edc",
+    "data_version": "2026-12-02b",
+    "summary": "391 substations in 981 km2",
+    "payload": {
+      "count": 391,
+      "kind": "substations",
+      "release": null
+    },
+    "files": [
+      {
+        "name": "substations_87b77899.geojson",
+        "media_type": "application/geo+json",
+        "ref": "87b778995161237b",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/87b778995161237b/substations_87b77899.geojson?Expires=1796515215&KeyName=pangeai-prod-cdn-signing-key&Signature=KBYpDEV96daM8kmQuAS884FhkRk",
+        "url_expires_at": "2026-12-06T00:00:15.540Z"
+      }
+    ],
+    "pending": [],
+    "sources": [
+      {
+        "dataset_id": "geopackage/overture_substations_global/overture_substations_global.fgb",
+        "layer": "substations",
+        "licence": "ODbL 1.0, (c) OpenStreetMap contributors, Overture Maps Foundation"
+      }
+    ],
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [
+    {
+      "path": "data/toolkit/20261205T235515Z-export_features-cfdb9c/substations_87b77899.geojson",
+      "sha256": "87b778995161237bcede665266d48ab40356bca53a2a3bd5ffc97b30709672ff",
+      "bytes": 57607,
+      "source_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/87b778995161237b/substations_87b77899.geojson?Expires=1796515215&KeyName=pangeai-prod-cdn-signing-key&Signature=KBYpDEV96daM8kmQuAS884FhkRk"
+    }
+  ],
+  "writer": "momentum-resilient-city-24",
+  "note": "tool_use_id toolu_01PYfDjgjznGhTtLCQri8Mty",
+  "id": "20261205T235515Z-export_features-cfdb9c"
+}

@@ -1,0 +1,67 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T012221Z",
+  "tool": "own",
+  "step": "tools/exposure.py: footprints of export_features binned to the 100 m grid by the mean corner of their largest part, each counted times the zone's in_zone share of its cell",
+  "sources": [
+    {
+      "path": "data/toolkit/20261205T233603Z-export_grid-a52177/grid_100m_c8aea27b.tif",
+      "sha256": "c8aea27b0c48fb0c66d307ab82ae2fb640f312310cac792fc3016a9d3bd18a7f"
+    },
+    {
+      "path": "data/toolkit/20261205T233142Z-export_grid-0221ba/grid_100m_473a14f0.tif",
+      "sha256": "473a14f001844e1f1d8116767b7cb0e7361aaefd81b96ef487eb2cc06cd30b7a"
+    },
+    {
+      "path": "data/toolkit/20261206T000238Z-export_grid-ae3597/grid_100m_0e57f76f.tif",
+      "sha256": "0e57f76feb1d7060c5a756b3b82929f51401e62e8e6b4c0e753c4896c6304b2b"
+    },
+    {
+      "path": "data/toolkit/20261205T235539Z-export_features-a9258c/protected_areas_83f98959.geojson",
+      "sha256": "83f989594d2d460b37bfb7d18f88cca65e47f612b6a129eff36f0decf6c7f002"
+    },
+    {
+      "path": "data/toolkit/20261205T235607Z-export_features-4182ec/buildings_3b187158.geojson",
+      "sha256": "3b187158e50f212cb8d3eb711e3580b584f9efa5199ee393adf6b27da60c73d8"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "lisbon.exposure.flood_river.buildings_today",
+      "value": 1329.2,
+      "unit": "buildings"
+    },
+    {
+      "key": "lisbon.exposure.flood_coast.buildings_today",
+      "value": 441.1,
+      "unit": "buildings"
+    },
+    {
+      "key": "lisbon.exposure.liquefaction.buildings_today",
+      "value": 971.7,
+      "unit": "buildings"
+    },
+    {
+      "key": "lisbon.exposure.landslide.buildings_today",
+      "value": 18910.7,
+      "unit": "buildings"
+    },
+    {
+      "key": "lisbon.exposure.wildfire.buildings_today",
+      "value": 25362.1,
+      "unit": "buildings"
+    },
+    {
+      "key": "lisbon.exposure.hot_days.buildings_today",
+      "value": 0.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "lisbon.exposure.quake_pga.buildings_today",
+      "value": 59135.0,
+      "unit": "buildings"
+    }
+  ],
+  "writer": "tools/exposure.py",
+  "id": "20261206T012221Z-own-41a681"
+}

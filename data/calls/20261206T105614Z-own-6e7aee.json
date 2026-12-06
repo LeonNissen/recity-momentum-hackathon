@@ -1,0 +1,724 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T105614Z",
+  "tool": "own",
+  "step": "tools/stress.py: the styles' plans of tools/designer.py counted on ground one tier beyond each counted zone (one cell around the flood and wildfire zones, the next liquefaction and landslide class down), and the same plans solved again with the two margins barred for new homes",
+  "sources": [
+    {
+      "path": "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+      "sha256": "53b88e3520e482cfa50c0eb98a316011a7aa2fd35a17687139f6c66b1847bcf1"
+    },
+    {
+      "path": "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+      "sha256": "3040dc4dc5e13a989b45c3f509decaa4c77c3c34d442c805960bea1badc1374d"
+    },
+    {
+      "path": "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+      "sha256": "072491dc4340cd1618e49ed9daef813c0a7cc67931beef5b3b3bfebb07605245"
+    },
+    {
+      "path": "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+      "sha256": "2428dfe45d2b036b7a4f7bc0ee4a1ba8b339cbaf8cca44620268ed138d07e058"
+    },
+    {
+      "path": "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+      "sha256": "451870225d71c5cecbfd0e2f52e8825977ed2397d2d069c583a4947ed704d5f2"
+    },
+    {
+      "path": "data/toolkit/20261206T024800Z-export_features-ea847c/substations_fc315b3e.geojson",
+      "sha256": "fc315b3e1341a4b4da150a0b72416f58a6738f93cecc19fcc792be3b20ee62f4"
+    },
+    {
+      "path": "data/toolkit/20261206T024759Z-export_features-6f56dd/railways_e69b56d7.geojson",
+      "sha256": "e69b56d771da8073217f573885bd796d6cbe42d1d877f90355120a6869cffe70"
+    },
+    {
+      "path": "tools/styles.json",
+      "sha256": "81b4fe2c1f9e2780c4117eaa5d6290ed437fefcb0926aac40dafb9926960b2d5"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "seattle.stress.garden.plan.any_zone",
+      "value": 119674.4,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.garden.plan.moved",
+      "value": 100833.4,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.garden.plan.flood_margin.residents_today",
+      "value": 46031.8,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.garden.plan.flood_margin.residents_plan",
+      "value": 19710.7,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.garden.plan.flood_margin.arriving",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.garden.plan.flood_whole_cell.residents_today",
+      "value": 17580.6,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.garden.plan.flood_whole_cell.residents_plan",
+      "value": 644.6,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.garden.plan.flood_whole_cell.arriving",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.garden.plan.wildfire_margin.residents_today",
+      "value": 48826.7,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.garden.plan.wildfire_margin.residents_plan",
+      "value": 23327.8,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.garden.plan.wildfire_margin.arriving",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.garden.plan.liquefaction_lower.residents_today",
+      "value": 560728.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.garden.plan.liquefaction_lower.residents_plan",
+      "value": 550162.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.garden.plan.liquefaction_lower.arriving",
+      "value": 79257.5,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.garden.plan.landslide_lower.residents_today",
+      "value": 653858.9,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.garden.plan.landslide_lower.residents_plan",
+      "value": 646376.5,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.garden.plan.landslide_lower.arriving",
+      "value": 88310.5,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.garden.strict.any_zone",
+      "value": 119674.4,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.garden.strict.moved",
+      "value": 100833.4,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.garden.strict.flood_margin.residents_today",
+      "value": 46031.8,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.garden.strict.flood_margin.residents_plan",
+      "value": 19710.7,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.garden.strict.flood_margin.arriving",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.garden.strict.flood_whole_cell.residents_today",
+      "value": 17580.6,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.garden.strict.flood_whole_cell.residents_plan",
+      "value": 644.6,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.garden.strict.flood_whole_cell.arriving",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.garden.strict.wildfire_margin.residents_today",
+      "value": 48826.7,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.garden.strict.wildfire_margin.residents_plan",
+      "value": 23327.8,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.garden.strict.wildfire_margin.arriving",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.garden.strict.liquefaction_lower.residents_today",
+      "value": 560728.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.garden.strict.liquefaction_lower.residents_plan",
+      "value": 550162.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.garden.strict.liquefaction_lower.arriving",
+      "value": 79257.5,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.garden.strict.landslide_lower.residents_today",
+      "value": 653858.9,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.garden.strict.landslide_lower.residents_plan",
+      "value": 646376.5,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.garden.strict.landslide_lower.arriving",
+      "value": 88310.5,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.sponge.plan.any_zone",
+      "value": 6799.1,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.sponge.plan.moved",
+      "value": 220858.4,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.sponge.plan.flood_margin.residents_today",
+      "value": 46031.8,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.sponge.plan.flood_margin.residents_plan",
+      "value": 12155.3,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.sponge.plan.flood_margin.arriving",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.sponge.plan.flood_whole_cell.residents_today",
+      "value": 17580.6,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.sponge.plan.flood_whole_cell.residents_plan",
+      "value": 70.9,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.sponge.plan.flood_whole_cell.arriving",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.sponge.plan.wildfire_margin.residents_today",
+      "value": 48826.7,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.sponge.plan.wildfire_margin.residents_plan",
+      "value": 9858.6,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.sponge.plan.wildfire_margin.arriving",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.sponge.plan.liquefaction_lower.residents_today",
+      "value": 560728.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.sponge.plan.liquefaction_lower.residents_plan",
+      "value": 558970.3,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.sponge.plan.liquefaction_lower.arriving",
+      "value": 189755.5,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.sponge.plan.landslide_lower.residents_today",
+      "value": 653858.9,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.sponge.plan.landslide_lower.residents_plan",
+      "value": 644579.3,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.sponge.plan.landslide_lower.arriving",
+      "value": 206324.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.sponge.strict.any_zone",
+      "value": 6799.1,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.sponge.strict.moved",
+      "value": 220858.4,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.sponge.strict.flood_margin.residents_today",
+      "value": 46031.8,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.sponge.strict.flood_margin.residents_plan",
+      "value": 12155.3,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.sponge.strict.flood_margin.arriving",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.sponge.strict.flood_whole_cell.residents_today",
+      "value": 17580.6,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.sponge.strict.flood_whole_cell.residents_plan",
+      "value": 70.9,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.sponge.strict.flood_whole_cell.arriving",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.sponge.strict.wildfire_margin.residents_today",
+      "value": 48826.7,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.sponge.strict.wildfire_margin.residents_plan",
+      "value": 9858.6,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.sponge.strict.wildfire_margin.arriving",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.sponge.strict.liquefaction_lower.residents_today",
+      "value": 560728.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.sponge.strict.liquefaction_lower.residents_plan",
+      "value": 558970.3,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.sponge.strict.liquefaction_lower.arriving",
+      "value": 189755.5,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.sponge.strict.landslide_lower.residents_today",
+      "value": 653858.9,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.sponge.strict.landslide_lower.residents_plan",
+      "value": 644579.3,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.sponge.strict.landslide_lower.arriving",
+      "value": 206324.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact.plan.any_zone",
+      "value": 6726.8,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact.plan.moved",
+      "value": 220858.4,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact.plan.flood_margin.residents_today",
+      "value": 46031.8,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact.plan.flood_margin.residents_plan",
+      "value": 12211.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact.plan.flood_margin.arriving",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact.plan.flood_whole_cell.residents_today",
+      "value": 17580.6,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact.plan.flood_whole_cell.residents_plan",
+      "value": 115.7,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact.plan.flood_whole_cell.arriving",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact.plan.wildfire_margin.residents_today",
+      "value": 48826.7,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact.plan.wildfire_margin.residents_plan",
+      "value": 9822.8,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact.plan.wildfire_margin.arriving",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact.plan.liquefaction_lower.residents_today",
+      "value": 560728.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact.plan.liquefaction_lower.residents_plan",
+      "value": 557484.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact.plan.liquefaction_lower.arriving",
+      "value": 188977.4,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact.plan.landslide_lower.residents_today",
+      "value": 653858.9,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact.plan.landslide_lower.residents_plan",
+      "value": 643141.5,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact.plan.landslide_lower.arriving",
+      "value": 204668.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact.strict.any_zone",
+      "value": 6726.8,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact.strict.moved",
+      "value": 220858.4,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact.strict.flood_margin.residents_today",
+      "value": 46031.8,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact.strict.flood_margin.residents_plan",
+      "value": 12211.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact.strict.flood_margin.arriving",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact.strict.flood_whole_cell.residents_today",
+      "value": 17580.6,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact.strict.flood_whole_cell.residents_plan",
+      "value": 115.7,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact.strict.flood_whole_cell.arriving",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact.strict.wildfire_margin.residents_today",
+      "value": 48826.7,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact.strict.wildfire_margin.residents_plan",
+      "value": 9822.8,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact.strict.wildfire_margin.arriving",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact.strict.liquefaction_lower.residents_today",
+      "value": 560728.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact.strict.liquefaction_lower.residents_plan",
+      "value": 557484.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact.strict.liquefaction_lower.arriving",
+      "value": 188977.4,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact.strict.landslide_lower.residents_today",
+      "value": 653858.9,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact.strict.landslide_lower.residents_plan",
+      "value": 643141.5,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact.strict.landslide_lower.arriving",
+      "value": 204668.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact_sponge.plan.any_zone",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact_sponge.plan.moved",
+      "value": 240211.6,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact_sponge.plan.flood_margin.residents_today",
+      "value": 46031.8,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact_sponge.plan.flood_margin.residents_plan",
+      "value": 10949.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact_sponge.plan.flood_margin.arriving",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact_sponge.plan.flood_whole_cell.residents_today",
+      "value": 17580.6,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact_sponge.plan.flood_whole_cell.residents_plan",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact_sponge.plan.flood_whole_cell.arriving",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact_sponge.plan.wildfire_margin.residents_today",
+      "value": 48826.7,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact_sponge.plan.wildfire_margin.residents_plan",
+      "value": 8274.8,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact_sponge.plan.wildfire_margin.arriving",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact_sponge.plan.liquefaction_lower.residents_today",
+      "value": 560728.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact_sponge.plan.liquefaction_lower.residents_plan",
+      "value": 560334.3,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact_sponge.plan.liquefaction_lower.arriving",
+      "value": 207401.8,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact_sponge.plan.landslide_lower.residents_today",
+      "value": 653858.9,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact_sponge.plan.landslide_lower.residents_plan",
+      "value": 640803.1,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact_sponge.plan.landslide_lower.arriving",
+      "value": 221181.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact_sponge.strict.any_zone",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact_sponge.strict.moved",
+      "value": 240211.6,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact_sponge.strict.flood_margin.residents_today",
+      "value": 46031.8,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact_sponge.strict.flood_margin.residents_plan",
+      "value": 10949.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact_sponge.strict.flood_margin.arriving",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact_sponge.strict.flood_whole_cell.residents_today",
+      "value": 17580.6,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact_sponge.strict.flood_whole_cell.residents_plan",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact_sponge.strict.flood_whole_cell.arriving",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact_sponge.strict.wildfire_margin.residents_today",
+      "value": 48826.7,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact_sponge.strict.wildfire_margin.residents_plan",
+      "value": 8274.8,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact_sponge.strict.wildfire_margin.arriving",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact_sponge.strict.liquefaction_lower.residents_today",
+      "value": 560728.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact_sponge.strict.liquefaction_lower.residents_plan",
+      "value": 560334.3,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact_sponge.strict.liquefaction_lower.arriving",
+      "value": 207401.8,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact_sponge.strict.landslide_lower.residents_today",
+      "value": 653858.9,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact_sponge.strict.landslide_lower.residents_plan",
+      "value": 640803.1,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.stress.compact_sponge.strict.landslide_lower.arriving",
+      "value": 221181.0,
+      "unit": "residents"
+    }
+  ],
+  "writer": "tools/stress.py",
+  "id": "20261206T105614Z-own-6e7aee"
+}

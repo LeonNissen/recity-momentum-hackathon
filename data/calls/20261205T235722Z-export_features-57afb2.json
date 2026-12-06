@@ -1,0 +1,58 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T235722Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "65a91278b698511d"
+    },
+    "kind": "roads"
+  },
+  "status": "finished",
+  "call_id": "16791845193443eb",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "16791845193443eb",
+    "data_version": "2026-12-02b",
+    "summary": "67209 roads in 162 km2, Overture 2026-11-18.0",
+    "payload": {
+      "kind": "roads",
+      "count": 67209,
+      "release": "2026-11-18.0"
+    },
+    "files": [
+      {
+        "name": "roads_d2f15fc4.geojson",
+        "media_type": "application/geo+json",
+        "ref": "d2f15fc40c84fde1",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/d2f15fc40c84fde1/roads_d2f15fc4.geojson?Expires=1796515342&KeyName=pangeai-prod-cdn-signing-key&Signature=nZOtU59QjBnVqDZWVzvFKBbwSdk",
+        "url_expires_at": "2026-12-06T00:02:22.505Z"
+      }
+    ],
+    "pending": [],
+    "sources": [
+      {
+        "layer": "roads",
+        "dataset_id": "overture 2026-11-18.0 transportation",
+        "licence": "ODbL 1.0, (c) OpenStreetMap contributors, Overture Maps Foundation"
+      }
+    ],
+    "caveats": [
+      "Overture, through export_features"
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [
+    {
+      "path": "data/toolkit/20261205T235722Z-export_features-57afb2/roads_d2f15fc4.geojson",
+      "sha256": "d2f15fc40c84fde1f749689c042877a0dce4cfe20c36abb83cafd202102a558f",
+      "bytes": 22298971,
+      "source_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/d2f15fc40c84fde1/roads_d2f15fc4.geojson?Expires=1796515342&KeyName=pangeai-prod-cdn-signing-key&Signature=nZOtU59QjBnVqDZWVzvFKBbwSdk"
+    }
+  ],
+  "writer": "momentum-resilient-city-24",
+  "note": "tool_use_id toolu_01Ftv8ubZjMoA3P8TskRdUiv",
+  "id": "20261205T235722Z-export_features-57afb2"
+}

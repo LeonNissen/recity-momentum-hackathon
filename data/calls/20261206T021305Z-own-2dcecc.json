@@ -1,0 +1,75 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T021305Z",
+  "tool": "own",
+  "step": "tools/citybench.py on the 100 m grids: population band times each zone's in_zone share; union low = largest share per cell, high = sum capped at 1; clear = all five hazards modelled and absent",
+  "sources": [
+    {
+      "path": "data/toolkit/20261206T020901Z-export_grid-0603a6/grid_100m_7145e42a.tif",
+      "sha256": "7145e42adc83d7a786513c61d3ab772273ccc5c3874eabe10b3bd4ad167895db"
+    },
+    {
+      "path": "data/toolkit/20261206T020905Z-export_grid-9073e7/grid_100m_7f482232.tif",
+      "sha256": "7f482232aacea32edea2e27c27f770ad0deb1890ba6f6db10bb739e422ab62c2"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "nagoya.bench.union_residents_low",
+      "value": 1836373.7,
+      "unit": "residents"
+    },
+    {
+      "key": "nagoya.bench.union_residents_high",
+      "value": 1837555.3,
+      "unit": "residents"
+    },
+    {
+      "key": "nagoya.bench.clear_residents",
+      "value": 494993.5,
+      "unit": "residents"
+    },
+    {
+      "key": "nagoya.bench.clear_ha",
+      "value": 6778.3,
+      "unit": "ha"
+    },
+    {
+      "key": "nagoya.bench.clear_built_up_ha",
+      "value": 5641.2,
+      "unit": "ha"
+    },
+    {
+      "key": "nagoya.bench.clear_open_ha",
+      "value": 195.3,
+      "unit": "ha"
+    },
+    {
+      "key": "nagoya.bench.clear_tree_ha",
+      "value": 872.8,
+      "unit": "ha"
+    },
+    {
+      "key": "nagoya.bench.not_modelled_residents",
+      "value": 1249.4,
+      "unit": "residents"
+    },
+    {
+      "key": "nagoya.bench.needed_density_without_trees",
+      "value": 405.7,
+      "unit": "residents/ha"
+    },
+    {
+      "key": "nagoya.bench.four_zones_clear_residents",
+      "value": 521485.5,
+      "unit": "residents"
+    },
+    {
+      "key": "nagoya.bench.four_zones_clear_built_up_open_ha",
+      "value": 6442.3,
+      "unit": "ha"
+    }
+  ],
+  "writer": "tools/citybench.py",
+  "id": "20261206T021305Z-own-2dcecc"
+}

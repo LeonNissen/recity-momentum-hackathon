@@ -1,0 +1,131 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233809Z",
+  "tool": "check_city",
+  "arguments": {
+    "boundary_ref": "bd330bf590f4828c"
+  },
+  "status": "finished",
+  "call_id": "69f4d7371a7d800f",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "69f4d7371a7d800f",
+    "data_version": "2026-12-02b",
+    "payload": {
+      "population_2025": 2257011.512508905,
+      "hazard_check": {
+        "count": 3,
+        "minimum": 2
+      },
+      "hazards": [
+        {
+          "layer": "flood_river",
+          "modelled": true,
+          "residents_in_zone": 160400.25015723048
+        },
+        {
+          "layer": "flood_coast",
+          "modelled": false,
+          "residents_in_zone": null
+        },
+        {
+          "layer": "quake_pga",
+          "modelled": true,
+          "residents_in_zone": 0
+        },
+        {
+          "layer": "liquefaction",
+          "modelled": true,
+          "residents_in_zone": 0
+        },
+        {
+          "layer": "landslide",
+          "modelled": true,
+          "residents_in_zone": 25689.48892688281
+        },
+        {
+          "layer": "wildfire",
+          "modelled": true,
+          "residents_in_zone": 408753.44841285
+        },
+        {
+          "layer": "hot_days",
+          "modelled": true,
+          "residents_in_zone": 0
+        }
+      ],
+      "land_today": {
+        "green_ha": 2678.1922284664774,
+        "biomass_carbon_t": 90773.2111668599
+      }
+    },
+    "pending": []
+  },
+  "numbers": [
+    {
+      "key": "paris.residents_2025",
+      "value": 2257011.512508905,
+      "unit": "residents",
+      "pointer": "/payload/population_2025"
+    },
+    {
+      "key": "paris.hazards_passing",
+      "value": 3,
+      "unit": "hazards",
+      "pointer": "/payload/hazard_check/count"
+    },
+    {
+      "key": "paris.green_ha",
+      "value": 2678.1922284664774,
+      "unit": "ha",
+      "pointer": "/payload/land_today/green_ha"
+    },
+    {
+      "key": "paris.biomass_carbon_t",
+      "value": 90773.2111668599,
+      "unit": "t C",
+      "pointer": "/payload/land_today/biomass_carbon_t"
+    },
+    {
+      "key": "paris.flood_river.residents",
+      "value": 160400.25015723048,
+      "unit": "residents",
+      "pointer": "/payload/hazards/0/residents_in_zone"
+    },
+    {
+      "key": "paris.quake_pga.residents",
+      "value": 0,
+      "unit": "residents",
+      "pointer": "/payload/hazards/2/residents_in_zone"
+    },
+    {
+      "key": "paris.liquefaction.residents",
+      "value": 0,
+      "unit": "residents",
+      "pointer": "/payload/hazards/3/residents_in_zone"
+    },
+    {
+      "key": "paris.landslide.residents",
+      "value": 25689.48892688281,
+      "unit": "residents",
+      "pointer": "/payload/hazards/4/residents_in_zone"
+    },
+    {
+      "key": "paris.wildfire.residents",
+      "value": 408753.44841285,
+      "unit": "residents",
+      "pointer": "/payload/hazards/5/residents_in_zone"
+    },
+    {
+      "key": "paris.hot_days.residents",
+      "value": 0,
+      "unit": "residents",
+      "pointer": "/payload/hazards/6/residents_in_zone"
+    }
+  ],
+  "files": [],
+  "writer": "momentum-resilient-city-6d",
+  "note": "#i21. Copied from the tool answer by the agent, value by value. Abridged: residents per hazard, population, hazard count, green and biomass only; built_m2, zone_share, coastal block, sources and caveats omitted. find_place call_id 58730c7c8d2fbc0c. inland",
+  "id": "20261205T233809Z-check_city-831cbb"
+}

@@ -1,0 +1,114 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T041622Z",
+  "tool": "own",
+  "step": "tools/scorecard.py rules v2, design today (new homes outside flood_river, flood_coast): rehousing.py plan, energy.py sizing on the plan's population and built surface, roof shading and access as in docs/research/scorecard.md",
+  "sources": [
+    {
+      "path": "data/toolkit/20261205T233555Z-export_grid-d9524d/grid_100m_887c6bed.tif",
+      "sha256": "887c6bed1a0445df73610dbf8c0c84d9039a02283fcd68d7c76bd844b0ad10c7"
+    },
+    {
+      "path": "data/toolkit/20261205T232920Z-export_grid-533b13/grid_100m_8c102908.tif",
+      "sha256": "8c102908ea6e2ff7f820dc51cee172483c363102b5b1fcbe5f8b6f55b04088fd"
+    },
+    {
+      "path": "data/toolkit/20261206T000232Z-export_grid-49f460/grid_100m_07702885.tif",
+      "sha256": "077028852f71c2daea7443461b546225b9b9e63a7dbad5427bb150c24dea4432"
+    },
+    {
+      "path": "data/toolkit/20261205T235536Z-export_features-2fd164/protected_areas_ad37fe62.geojson",
+      "sha256": "ad37fe6278e0c7caf3b77c1c5068a56e18a6c87b78ed5a840ee22a0f961ea7a8"
+    },
+    {
+      "path": "data/toolkit/20261205T235527Z-export_features-d08a88/substations_1ab55758.geojson",
+      "sha256": "1ab55758ad241f4fb6922534565900b884882fa5e68fa09d722d5aa85960ccc8"
+    },
+    {
+      "path": "data/toolkit/20261205T235529Z-export_features-c9b39a/railways_6ea22897.geojson",
+      "sha256": "6ea228971c48d91726bb8294817b0668c6cc21bf8e5fbda3f1ed7229c8989468"
+    },
+    {
+      "path": "tools/scorecard_constants.json",
+      "sha256": "504786cca345a45803549ca24f85658b9e07c6ef644fb19b8c98137ffc191590"
+    },
+    {
+      "path": "tools/energy_constants.json",
+      "sha256": "d87b950988eb39d69be1028ecfdedb17073ea3e015a1a3d49a0ae6242f308976"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "kochi.scorecard.v2.today.moved",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.scorecard.v2.today.cooling_gwh",
+      "value": 229.1,
+      "unit": "GWh/a"
+    },
+    {
+      "key": "kochi.scorecard.v2.today.rooftop_mwp",
+      "value": 1739.4,
+      "unit": "MWp"
+    },
+    {
+      "key": "kochi.scorecard.v2.today.rooftop_mwp_outside_flood",
+      "value": 622.6,
+      "unit": "MWp"
+    },
+    {
+      "key": "kochi.scorecard.v2.today.battery_mwh",
+      "value": 991.2,
+      "unit": "MWh"
+    },
+    {
+      "key": "kochi.scorecard.v2.today.shade_saved_gwh",
+      "value": 12.2,
+      "unit": "GWh/a"
+    },
+    {
+      "key": "kochi.scorecard.v2.today.built_land_freed_ha",
+      "value": 0.0,
+      "unit": "ha"
+    },
+    {
+      "key": "kochi.scorecard.v2.today.within_300m_green",
+      "value": 0.6163,
+      "unit": "share"
+    },
+    {
+      "key": "kochi.scorecard.v2.today.within_500m_rail",
+      "value": 0.3784,
+      "unit": "share"
+    },
+    {
+      "key": "kochi.scorecard.v2.today.flood_river.residents",
+      "value": 190121.7,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.scorecard.v2.today.flood_coast.residents",
+      "value": 35446.0,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.scorecard.v2.today.liquefaction.residents",
+      "value": 190797.7,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.scorecard.v2.today.landslide.residents",
+      "value": 127373.6,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.scorecard.v2.today.wildfire.residents",
+      "value": 228002.8,
+      "unit": "residents"
+    }
+  ],
+  "writer": "tools/scorecard.py",
+  "id": "20261206T041622Z-own-64fdde"
+}

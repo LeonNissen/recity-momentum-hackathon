@@ -1,0 +1,56 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261206T002558Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "a0257a542b1a7c12"
+    },
+    "kind": "protected_areas"
+  },
+  "status": "finished",
+  "call_id": "695ac3a4022ef0f2",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "695ac3a4022ef0f2",
+    "data_version": "2026-12-02b",
+    "summary": "1 protected_areas in 172 km2",
+    "payload": {
+      "count": 1,
+      "kind": "protected_areas",
+      "release": null
+    },
+    "files": [
+      {
+        "name": "protected_areas_a1f78d50.geojson",
+        "media_type": "application/geo+json",
+        "ref": "a1f78d50f8e49829",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/a1f78d50f8e49829/protected_areas_a1f78d50.geojson?Expires=1796517023&KeyName=pangeai-prod-cdn-signing-key&Signature=oCIZqjaavBOjXbLiVnzHM93FJZ0",
+        "url_expires_at": "2026-12-06T00:30:23.809Z"
+      }
+    ],
+    "pending": [],
+    "sources": [
+      {
+        "dataset_id": "geopackage/overture_protected_global/overture_protected_global.fgb",
+        "layer": "protected_areas",
+        "licence": "ODbL 1.0, (c) OpenStreetMap contributors, Overture Maps Foundation"
+      }
+    ],
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [
+    {
+      "path": "data/toolkit/20261206T002558Z-export_features-cddc85/protected_areas_a1f78d50.geojson",
+      "sha256": "a1f78d50f8e49829a9ad266493ac7c4bf05bacf99b86f1d62b533af05a37f2ff",
+      "bytes": 806,
+      "source_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/a1f78d50f8e49829/protected_areas_a1f78d50.geojson?Expires=1796517023&KeyName=pangeai-prod-cdn-signing-key&Signature=oCIZqjaavBOjXbLiVnzHM93FJZ0"
+    }
+  ],
+  "writer": "momentum-resilient-city-bf",
+  "note": "",
+  "id": "20261206T002558Z-export_features-cddc85"
+}

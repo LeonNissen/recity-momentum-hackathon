@@ -1,0 +1,200 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T033902Z",
+  "tool": "own",
+  "step": "tools/building_flags.py: each footprint of export_features drawn on the 10 m zone grids of export_grid (every cell it touches); touch = at least one cell in the zone, majority = half or more; liquefaction and landslide by the 100 m cell under the centre (in_zone share of 0.5 or more); residents per building = the 100 m cell's residents split over its footprints by floor area",
+  "sources": [
+    {
+      "path": "data/toolkit/20261206T032509Z-export_grid-007ed6/grid_10m_f29e481a.tif",
+      "sha256": "f29e481a95788b5db0f924e2822cc7ca72a5ea34cc77bd6b1b55c8f8ec0b6c04"
+    },
+    {
+      "path": "data/toolkit/20261206T032516Z-export_grid-1768f2/grid_10m_b32b81dc.tif",
+      "sha256": "b32b81dcfce557123ab316df5e76106e68746255dcf0e15d9336de846cc34440"
+    },
+    {
+      "path": "data/toolkit/20261206T032521Z-export_grid-ebb7fd/grid_10m_4f9ca1f4.tif",
+      "sha256": "4f9ca1f4d27db0d244f1bd31f5e0b3fde6bb0076ab2fb79bb334ea52ab1d5377"
+    },
+    {
+      "path": "data/toolkit/20261206T032525Z-export_grid-0bd9db/grid_10m_7a0cb9ec.tif",
+      "sha256": "7a0cb9ecf4be86cd375e0e30828b721429f6d9421f122465231a1b444314018b"
+    },
+    {
+      "path": "data/toolkit/20261206T032530Z-export_grid-a164b5/grid_10m_d8decc74.tif",
+      "sha256": "d8decc74a539a2f8f366f3cf77bfc5361fd27c7dcf1abbb67eab5f6653249118"
+    },
+    {
+      "path": "data/toolkit/20261206T032535Z-export_grid-5221f2/grid_10m_5f0f5af3.tif",
+      "sha256": "5f0f5af380361512e6a7af2ca67a87b38510aed7d0ab9858ee4daca49df877e3"
+    },
+    {
+      "path": "data/toolkit/20261206T032540Z-export_grid-728623/grid_10m_9dce0328.tif",
+      "sha256": "9dce0328245c61c3e93eecfa0873ae6f2b61cae73c3709786cba3b2954dca9d6"
+    },
+    {
+      "path": "data/toolkit/20261206T032545Z-export_grid-f9a2de/grid_10m_87b00106.tif",
+      "sha256": "87b001066b8aba261830319297e8e5903ac2cbf33749de669e3049786fd135f8"
+    },
+    {
+      "path": "data/toolkit/20261206T024832Z-export_features-a93409/buildings_fcd05e8e.geojson",
+      "sha256": "fcd05e8e2cd475fe89d9740eed4f98960672602374a7d2cb7ad50ef74e9b44be"
+    },
+    {
+      "path": "data/toolkit/20261206T024833Z-export_features-7e30f9/buildings_45212d2b.geojson",
+      "sha256": "45212d2b8c8257ba4801ff15ec44948b2fbbece2dbca2e21e21148f0cd258177"
+    },
+    {
+      "path": "data/toolkit/20261206T024833Z-export_features-4e7b80/buildings_fbaa13a0.geojson",
+      "sha256": "fbaa13a0731e9a871bec12350259a28b4a88d4bd7079ab2a72b3b84cb21459c5"
+    },
+    {
+      "path": "data/toolkit/20261206T024834Z-export_features-48cd2b/buildings_25d49a9b.geojson",
+      "sha256": "25d49a9bebfee33952c544860fefc15fee43230eba8f1953a43ea4141e99afdc"
+    },
+    {
+      "path": "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+      "sha256": "53b88e3520e482cfa50c0eb98a316011a7aa2fd35a17687139f6c66b1847bcf1"
+    },
+    {
+      "path": "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+      "sha256": "3040dc4dc5e13a989b45c3f509decaa4c77c3c34d442c805960bea1badc1374d"
+    },
+    {
+      "path": "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+      "sha256": "072491dc4340cd1618e49ed9daef813c0a7cc67931beef5b3b3bfebb07605245"
+    },
+    {
+      "path": "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+      "sha256": "2428dfe45d2b036b7a4f7bc0ee4a1ba8b339cbaf8cca44620268ed138d07e058"
+    },
+    {
+      "path": "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+      "sha256": "451870225d71c5cecbfd0e2f52e8825977ed2397d2d069c583a4947ed704d5f2"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "seattle.exposure.per_building.flood_river.buildings_touch",
+      "value": 9101,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.per_building.flood_river.buildings_majority",
+      "value": 8587,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.per_building.flood_river.residents_touch",
+      "value": 12343.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.exposure.per_building.flood_river.residents_majority",
+      "value": 10438.6,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.exposure.per_building.flood_coast.buildings_touch",
+      "value": 2231,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.per_building.flood_coast.buildings_majority",
+      "value": 1730,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.per_building.flood_coast.residents_touch",
+      "value": 1782.6,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.exposure.per_building.flood_coast.residents_majority",
+      "value": 923.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.exposure.per_building.liquefaction.buildings_touch",
+      "value": 30518,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.per_building.liquefaction.buildings_majority",
+      "value": 30518,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.per_building.liquefaction.residents_touch",
+      "value": 76766.3,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.exposure.per_building.liquefaction.residents_majority",
+      "value": 76766.3,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.exposure.per_building.landslide.buildings_touch",
+      "value": 70879,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.per_building.landslide.buildings_majority",
+      "value": 70879,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.per_building.landslide.residents_touch",
+      "value": 144925.4,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.exposure.per_building.landslide.residents_majority",
+      "value": 144925.4,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.exposure.per_building.wildfire.buildings_touch",
+      "value": 9936,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.per_building.wildfire.buildings_majority",
+      "value": 9239,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.per_building.wildfire.residents_touch",
+      "value": 16427.3,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.exposure.per_building.wildfire.residents_majority",
+      "value": 14714.8,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.exposure.per_building.any_zone.buildings_touch",
+      "value": 98649,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.per_building.any_zone.buildings_majority",
+      "value": 98137,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.per_building.any_zone.residents_touch",
+      "value": 208312.3,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.exposure.per_building.any_zone.residents_majority",
+      "value": 206766.0,
+      "unit": "residents"
+    }
+  ],
+  "writer": "tools/building_flags.py",
+  "id": "20261206T033902Z-own-94a9e3"
+}

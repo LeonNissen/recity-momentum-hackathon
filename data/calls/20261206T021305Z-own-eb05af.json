@@ -1,0 +1,75 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T021305Z",
+  "tool": "own",
+  "step": "tools/citybench.py on the 100 m grids: population band times each zone's in_zone share; union low = largest share per cell, high = sum capped at 1; clear = all five hazards modelled and absent",
+  "sources": [
+    {
+      "path": "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+      "sha256": "53b88e3520e482cfa50c0eb98a316011a7aa2fd35a17687139f6c66b1847bcf1"
+    },
+    {
+      "path": "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+      "sha256": "3040dc4dc5e13a989b45c3f509decaa4c77c3c34d442c805960bea1badc1374d"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "seattle.bench.union_residents_low",
+      "value": 216101.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.bench.union_residents_high",
+      "value": 216650.6,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.bench.clear_residents",
+      "value": 458470.8,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.bench.clear_ha",
+      "value": 12009.0,
+      "unit": "ha"
+    },
+    {
+      "key": "seattle.bench.clear_built_up_ha",
+      "value": 5663.8,
+      "unit": "ha"
+    },
+    {
+      "key": "seattle.bench.clear_open_ha",
+      "value": 340.8,
+      "unit": "ha"
+    },
+    {
+      "key": "seattle.bench.clear_tree_ha",
+      "value": 4720.1,
+      "unit": "ha"
+    },
+    {
+      "key": "seattle.bench.not_modelled_residents",
+      "value": 11263.7,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.bench.needed_density_without_trees",
+      "value": 118.2,
+      "unit": "residents/ha"
+    },
+    {
+      "key": "seattle.bench.four_zones_clear_residents",
+      "value": 464671.6,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.bench.four_zones_clear_built_up_open_ha",
+      "value": 6266.8,
+      "unit": "ha"
+    }
+  ],
+  "writer": "tools/citybench.py",
+  "id": "20261206T021305Z-own-eb05af"
+}

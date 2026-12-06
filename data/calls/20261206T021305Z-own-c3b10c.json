@@ -1,0 +1,75 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T021305Z",
+  "tool": "own",
+  "step": "tools/citybench.py on the 100 m grids: population band times each zone's in_zone share; union low = largest share per cell, high = sum capped at 1; clear = all five hazards modelled and absent",
+  "sources": [
+    {
+      "path": "data/toolkit/20261206T020935Z-export_grid-af38db/grid_100m_35a9f279.tif",
+      "sha256": "35a9f27939e0f6345c92576af089338c796dbf602b1fa6a08f880d0d3a54affe"
+    },
+    {
+      "path": "data/toolkit/20261206T020941Z-export_grid-0cb0ef/grid_100m_8283d343.tif",
+      "sha256": "8283d343bc8da77d488184a5bff25de7a5d2c90f2a5d52895a8eb032724e95de"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "malaga.bench.union_residents_low",
+      "value": 486621.3,
+      "unit": "residents"
+    },
+    {
+      "key": "malaga.bench.union_residents_high",
+      "value": 487145.9,
+      "unit": "residents"
+    },
+    {
+      "key": "malaga.bench.clear_residents",
+      "value": 97663.8,
+      "unit": "residents"
+    },
+    {
+      "key": "malaga.bench.clear_ha",
+      "value": 914.0,
+      "unit": "ha"
+    },
+    {
+      "key": "malaga.bench.clear_built_up_ha",
+      "value": 717.4,
+      "unit": "ha"
+    },
+    {
+      "key": "malaga.bench.clear_open_ha",
+      "value": 140.3,
+      "unit": "ha"
+    },
+    {
+      "key": "malaga.bench.clear_tree_ha",
+      "value": 55.6,
+      "unit": "ha"
+    },
+    {
+      "key": "malaga.bench.not_modelled_residents",
+      "value": 471.7,
+      "unit": "residents"
+    },
+    {
+      "key": "malaga.bench.needed_density_without_trees",
+      "value": 709.2,
+      "unit": "residents/ha"
+    },
+    {
+      "key": "malaga.bench.four_zones_clear_residents",
+      "value": 298704.6,
+      "unit": "residents"
+    },
+    {
+      "key": "malaga.bench.four_zones_clear_built_up_open_ha",
+      "value": 4617.5,
+      "unit": "ha"
+    }
+  ],
+  "writer": "tools/citybench.py",
+  "id": "20261206T021305Z-own-c3b10c"
+}

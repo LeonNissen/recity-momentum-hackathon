@@ -1,0 +1,37 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T235606Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "f9418c9d27a7b753"
+    },
+    "kind": "roads"
+  },
+  "status": "unfinished",
+  "call_id": null,
+  "data_version": null,
+  "response": {
+    "code": "too_many_features",
+    "message": "the area holds at least 157,712, over 150,000 roads",
+    "hint": "export each area in children: pass it as area; together they hold each feature once",
+    "extras": {
+      "children": [
+        {
+          "shapes_ref": "fe750dd3d2339a1b"
+        },
+        {
+          "shapes_ref": "8ae98ddcfde8a291"
+        },
+        {
+          "shapes_ref": "5044dbcc325ff7c6"
+        }
+      ]
+    }
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "momentum-resilient-city-24",
+  "note": "tool_use_id toolu_01W46XRjrAdHgamwdwAmLJVt",
+  "id": "20261205T235606Z-export_features-1df88a"
+}

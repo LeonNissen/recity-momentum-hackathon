@@ -1,0 +1,73 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T002903Z",
+  "tool": "own",
+  "step": "tools/citybench.py on the 100 m grids: population band times each zone's in_zone share; union low = largest share per cell, high = sum capped at 1; clear = all five hazards modelled and absent",
+  "sources": [
+    {
+      "path": "data/toolkit/20261205T233603Z-export_grid-a52177/grid_100m_c8aea27b.tif",
+      "sha256": "c8aea27b0c48fb0c66d307ab82ae2fb640f312310cac792fc3016a9d3bd18a7f"
+    },
+    {
+      "path": "data/toolkit/20261205T233142Z-export_grid-0221ba/grid_100m_473a14f0.tif",
+      "sha256": "473a14f001844e1f1d8116767b7cb0e7361aaefd81b96ef487eb2cc06cd30b7a"
+    },
+    {
+      "path": "data/toolkit/20261206T000238Z-export_grid-ae3597/grid_100m_0e57f76f.tif",
+      "sha256": "0e57f76feb1d7060c5a756b3b82929f51401e62e8e6b4c0e753c4896c6304b2b"
+    },
+    {
+      "path": "data/toolkit/20261205T235539Z-export_features-a9258c/protected_areas_83f98959.geojson",
+      "sha256": "83f989594d2d460b37bfb7d18f88cca65e47f612b6a129eff36f0decf6c7f002"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "lisbon.bench.union_residents_low",
+      "value": 363593.0,
+      "unit": "residents"
+    },
+    {
+      "key": "lisbon.bench.union_residents_high",
+      "value": 363892.3,
+      "unit": "residents"
+    },
+    {
+      "key": "lisbon.bench.clear_residents",
+      "value": 55924.7,
+      "unit": "residents"
+    },
+    {
+      "key": "lisbon.bench.clear_ha",
+      "value": 491.4,
+      "unit": "ha"
+    },
+    {
+      "key": "lisbon.bench.clear_built_up_ha",
+      "value": 397.4,
+      "unit": "ha"
+    },
+    {
+      "key": "lisbon.bench.clear_open_ha",
+      "value": 33.5,
+      "unit": "ha"
+    },
+    {
+      "key": "lisbon.bench.clear_tree_ha",
+      "value": 46.4,
+      "unit": "ha"
+    },
+    {
+      "key": "lisbon.bench.not_modelled_residents",
+      "value": 148896.9,
+      "unit": "residents"
+    },
+    {
+      "key": "lisbon.bench.needed_density_without_trees",
+      "value": 1355.3,
+      "unit": "residents/ha"
+    }
+  ],
+  "writer": "tools/citybench.py",
+  "id": "20261206T002903Z-own-7e8911"
+}

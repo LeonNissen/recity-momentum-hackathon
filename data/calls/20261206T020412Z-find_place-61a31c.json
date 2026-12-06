@@ -1,0 +1,88 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261206T020412Z",
+  "tool": "find_place",
+  "arguments": {
+    "name": "Ahmedabad Municipal Corporation",
+    "country": "India"
+  },
+  "status": "finished",
+  "call_id": "31b60dff59e3b002",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "31b60dff59e3b002",
+    "data_version": "2026-12-02b",
+    "summary": "Ahmedabad Municipal Corporation, Swami Vivekananda Road, Gita Mandir, Manel Chowk, Khadia, Ahmedabad, Gujarat, 380001, India: 0.012 km2",
+    "payload": {
+      "candidates": [
+        {
+          "ref": "b2fc82ca5a68d441",
+          "display_name": "Ahmedabad Municipal Corporation, Swami Vivekananda Road, Gita Mandir, Manel Chowk, Khadia, Ahmedabad, Gujarat, 380001, India",
+          "country": "India",
+          "admin_level": null,
+          "source": "locationiq",
+          "area_km2": 0.012265054207673064,
+          "bbox": [
+            72.5851258,
+            23.0202522,
+            72.5862031,
+            23.0217002
+          ],
+          "preview": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  72.5851258,
+                  23.0208378
+                ],
+                [
+                  72.5858738,
+                  23.0202522
+                ],
+                [
+                  72.5861625,
+                  23.0206095
+                ],
+                [
+                  72.5861991,
+                  23.0214439
+                ],
+                [
+                  72.5857945,
+                  23.021399
+                ],
+                [
+                  72.5857498,
+                  23.0217002
+                ],
+                [
+                  72.585381,
+                  23.0216763
+                ],
+                [
+                  72.5851258,
+                  23.0208378
+                ]
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    "files": [],
+    "pending": [],
+    "sources": [],
+    "caveats": [
+      "This match is a office (government), not an administrative area; check it is the place you meant.",
+      "If this is not the place you meant, call find_place again with country or admin_level (2 country, 4 state or region, and 5 to 10 for districts and cities, which vary by country)."
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "momentum-resilient-city-bd",
+  "note": "tool_use_id toolu_019eJXmYhjx44WcSkdLXUur5",
+  "id": "20261206T020412Z-find_place-61a31c"
+}

@@ -1,0 +1,337 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261206T021136Z",
+  "tool": "export_grid",
+  "arguments": {
+    "area": {
+      "shapes_ref": "aef1320993cb7c14"
+    },
+    "layers": [
+      "flood_river",
+      "flood_coast",
+      "quake_pga",
+      "liquefaction",
+      "landslide",
+      "wildfire",
+      "hot_days",
+      "population",
+      "built_surface"
+    ],
+    "cell_m": 100
+  },
+  "status": "finished",
+  "call_id": "8b907bac37efae1b",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "8b907bac37efae1b",
+    "data_version": "2026-12-02b",
+    "summary": "31 bands, 532 x 281 cells of 100 m over 659 km2",
+    "payload": {
+      "cell_m": 100,
+      "width": 532,
+      "height": 281,
+      "bands": [
+        {
+          "layer": "flood_river",
+          "unit": "m",
+          "aggregation": "mean"
+        },
+        {
+          "layer": "flood_river:in_zone",
+          "unit": "share",
+          "aggregation": "zone_share"
+        },
+        {
+          "layer": "flood_coast",
+          "unit": "share",
+          "aggregation": "zone_share"
+        },
+        {
+          "layer": "quake_pga",
+          "unit": "g",
+          "aggregation": "mean"
+        },
+        {
+          "layer": "quake_pga:in_zone",
+          "unit": "share",
+          "aggregation": "zone_share"
+        },
+        {
+          "layer": "liquefaction:very low",
+          "unit": "share",
+          "aggregation": "class_share"
+        },
+        {
+          "layer": "liquefaction:low",
+          "unit": "share",
+          "aggregation": "class_share"
+        },
+        {
+          "layer": "liquefaction:moderate",
+          "unit": "share",
+          "aggregation": "class_share"
+        },
+        {
+          "layer": "liquefaction:high",
+          "unit": "share",
+          "aggregation": "class_share"
+        },
+        {
+          "layer": "liquefaction:very high",
+          "unit": "share",
+          "aggregation": "class_share"
+        },
+        {
+          "layer": "liquefaction:in_zone",
+          "unit": "share",
+          "aggregation": "zone_share"
+        },
+        {
+          "layer": "landslide:very low",
+          "unit": "share",
+          "aggregation": "class_share"
+        },
+        {
+          "layer": "landslide:low",
+          "unit": "share",
+          "aggregation": "class_share"
+        },
+        {
+          "layer": "landslide:moderate",
+          "unit": "share",
+          "aggregation": "class_share"
+        },
+        {
+          "layer": "landslide:high",
+          "unit": "share",
+          "aggregation": "class_share"
+        },
+        {
+          "layer": "landslide:very high",
+          "unit": "share",
+          "aggregation": "class_share"
+        },
+        {
+          "layer": "landslide:in_zone",
+          "unit": "share",
+          "aggregation": "zone_share"
+        },
+        {
+          "layer": "wildfire:water",
+          "unit": "share",
+          "aggregation": "class_share"
+        },
+        {
+          "layer": "wildfire:WUI intermix, forest/shrubland/wetland",
+          "unit": "share",
+          "aggregation": "class_share"
+        },
+        {
+          "layer": "wildfire:WUI interface, forest/shrubland/wetland",
+          "unit": "share",
+          "aggregation": "class_share"
+        },
+        {
+          "layer": "wildfire:WUI intermix, grassland",
+          "unit": "share",
+          "aggregation": "class_share"
+        },
+        {
+          "layer": "wildfire:WUI interface, grassland",
+          "unit": "share",
+          "aggregation": "class_share"
+        },
+        {
+          "layer": "wildfire:non-WUI wildland, forest/shrubland/wetland",
+          "unit": "share",
+          "aggregation": "class_share"
+        },
+        {
+          "layer": "wildfire:non-WUI wildland, grassland",
+          "unit": "share",
+          "aggregation": "class_share"
+        },
+        {
+          "layer": "wildfire:non-WUI dense built-up",
+          "unit": "share",
+          "aggregation": "class_share"
+        },
+        {
+          "layer": "wildfire:non-WUI other land cover",
+          "unit": "share",
+          "aggregation": "class_share"
+        },
+        {
+          "layer": "wildfire:in_zone",
+          "unit": "share",
+          "aggregation": "zone_share"
+        },
+        {
+          "layer": "hot_days",
+          "unit": "days per year",
+          "aggregation": "mean"
+        },
+        {
+          "layer": "hot_days:in_zone",
+          "unit": "share",
+          "aggregation": "zone_share"
+        },
+        {
+          "layer": "population",
+          "unit": "people per cell",
+          "aggregation": "sum"
+        },
+        {
+          "layer": "built_surface",
+          "unit": "m2 per cell",
+          "aggregation": "sum"
+        }
+      ]
+    },
+    "files": [
+      {
+        "name": "grid_100m_6e4d85a6.tif",
+        "media_type": "image/tiff",
+        "ref": "6e4d85a64321926f",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/6e4d85a64321926f/grid_100m_6e4d85a6.tif?Expires=1796523396&KeyName=pangeai-prod-cdn-signing-key&Signature=YKJebe2SoJv_2aGLhgr2zduPM7o",
+        "url_expires_at": "2026-12-06T02:16:36.416Z"
+      }
+    ],
+    "pending": [],
+    "sources": [
+      {
+        "layer": "flood_river",
+        "dataset_id": "tiff/jrc_glofas_floodhazard_global_90m/jrc_glofas_floodhazard_global_90m.vrt",
+        "licence": "JRC global river flood hazard v2.1; reported CC BY 4.0, terms not read"
+      },
+      {
+        "layer": "flood_river",
+        "dataset_id": "tiff/jrc_surfacewater_global_30m/jrc_surfacewater_global_30m.vrt",
+        "licence": "JRC global river flood hazard v2.1; reported CC BY 4.0, terms not read"
+      },
+      {
+        "layer": "flood_coast",
+        "dataset_id": "tiff/dem_glo30_global_30m/dem_glo30_global_30m.vrt",
+        "licence": "Derived from Copernicus GLO-30 DEM, COAST-RP (CC BY 4.0) and IPCC AR6 sea level (CC BY 4.0)"
+      },
+      {
+        "layer": "flood_coast",
+        "dataset_id": "tiff/jrc_surfacewater_global_30m/jrc_surfacewater_global_30m.vrt",
+        "licence": "Derived from Copernicus GLO-30 DEM, COAST-RP (CC BY 4.0) and IPCC AR6 sea level (CC BY 4.0)"
+      },
+      {
+        "layer": "flood_coast",
+        "dataset_id": "tiff/esa_worldcover_2021_v200_global_10m/esa_worldcover_2021_v200_global_10m.vrt",
+        "licence": "Derived from Copernicus GLO-30 DEM, COAST-RP (CC BY 4.0) and IPCC AR6 sea level (CC BY 4.0)"
+      },
+      {
+        "layer": "quake_pga",
+        "dataset_id": "tiff/gem_seismic_hazard_2023_global_5km/gem_gshm_2023_pga_475y_rock.tif",
+        "licence": "GEM Global Seismic Hazard Map 2023, CC BY-NC-SA 4.0 (non-commercial)"
+      },
+      {
+        "layer": "liquefaction",
+        "dataset_id": "tiff/liquefaction_susceptibility_global_1km/liquefaction_susceptibility_global_1km.tif",
+        "licence": "Zorn and Koks global liquefaction susceptibility (Zenodo 2583746), ODbL 1.0 (share-alike)"
+      },
+      {
+        "layer": "landslide",
+        "dataset_id": "tiff/nasa_landslide_susceptibility_global_1km/nasa_landslide_susceptibility_global_1km.tif",
+        "licence": "NASA global landslide susceptibility (Stanley and Kirschbaum); licence not stated by the publisher"
+      },
+      {
+        "layer": "wildfire",
+        "dataset_id": "tiff/global_wui_2020_10m/global_wui_2020_10m.vrt",
+        "licence": "Global WUI 2020 (Schug et al., Zenodo 7941460), CC BY 4.0; NASA MODIS MCD64A1, CC0"
+      },
+      {
+        "layer": "wildfire",
+        "dataset_id": "tiff/burned_area_2017_global_500m/burned_area_2017_global_500m.vrt",
+        "licence": "Global WUI 2020 (Schug et al., Zenodo 7941460), CC BY 4.0; NASA MODIS MCD64A1, CC0"
+      },
+      {
+        "layer": "wildfire",
+        "dataset_id": "tiff/burned_area_2018_global_500m/burned_area_2018_global_500m.vrt",
+        "licence": "Global WUI 2020 (Schug et al., Zenodo 7941460), CC BY 4.0; NASA MODIS MCD64A1, CC0"
+      },
+      {
+        "layer": "wildfire",
+        "dataset_id": "tiff/burned_area_2019_global_500m/burned_area_2019_global_500m.vrt",
+        "licence": "Global WUI 2020 (Schug et al., Zenodo 7941460), CC BY 4.0; NASA MODIS MCD64A1, CC0"
+      },
+      {
+        "layer": "wildfire",
+        "dataset_id": "tiff/burned_area_2020_global_500m/burned_area_2020_global_500m.vrt",
+        "licence": "Global WUI 2020 (Schug et al., Zenodo 7941460), CC BY 4.0; NASA MODIS MCD64A1, CC0"
+      },
+      {
+        "layer": "wildfire",
+        "dataset_id": "tiff/burned_area_2021_global_500m/burned_area_2021_global_500m.vrt",
+        "licence": "Global WUI 2020 (Schug et al., Zenodo 7941460), CC BY 4.0; NASA MODIS MCD64A1, CC0"
+      },
+      {
+        "layer": "wildfire",
+        "dataset_id": "tiff/burned_area_2022_global_500m/burned_area_2022_global_500m.vrt",
+        "licence": "Global WUI 2020 (Schug et al., Zenodo 7941460), CC BY 4.0; NASA MODIS MCD64A1, CC0"
+      },
+      {
+        "layer": "wildfire",
+        "dataset_id": "tiff/burned_area_2023_global_500m/burned_area_2023_global_500m.vrt",
+        "licence": "Global WUI 2020 (Schug et al., Zenodo 7941460), CC BY 4.0; NASA MODIS MCD64A1, CC0"
+      },
+      {
+        "layer": "wildfire",
+        "dataset_id": "tiff/burned_area_2024_global_500m/burned_area_2024_global_500m.vrt",
+        "licence": "Global WUI 2020 (Schug et al., Zenodo 7941460), CC BY 4.0; NASA MODIS MCD64A1, CC0"
+      },
+      {
+        "layer": "hot_days",
+        "dataset_id": "tiff/nexgddp_hd35_ssp585_2041_2060/nexgddp_hd35_ssp585_2041_2060.vrt",
+        "licence": "NASA NEX-GDDP-CMIP6, processed by PangeAI; CC0 since Sept 2022 (earlier copies CC BY-SA 4.0)"
+      },
+      {
+        "layer": "population",
+        "dataset_id": "tiff/ghsl_pop_2025_global_100m/ghsl_pop_2025_global_100m.vrt",
+        "licence": "JRC GHSL R2023A; licence ambiguous, publisher terms not read"
+      },
+      {
+        "layer": "built_surface",
+        "dataset_id": "tiff/ghsl_built_2025_global_100m/ghsl_built_2025_global_100m.vrt",
+        "licence": "JRC GHSL R2023A; licence ambiguous, publisher terms not read"
+      },
+      {
+        "layer": "sea_level_2100",
+        "dataset_id": "geopackage/ipcc_ar6_global_sea_level.fgb",
+        "licence": "IPCC AR6 sea-level projections (Garner et al.), CC BY 4.0 with the required acknowledgement"
+      },
+      {
+        "layer": "storm_tide_rp1000",
+        "dataset_id": "geopackage/coast_rp_storm_tide.fgb",
+        "licence": "COAST-RP (4TU.ResearchData), CC BY 4.0"
+      }
+    ],
+    "caveats": [
+      "GHSL values are per 1 ha source cell; counts weight by pixel area",
+      "defences not modelled; GLO-30 is a surface model on EGM2008, not mean sea level",
+      "cells are 5 km across, so a city covers only a few of them",
+      "cells are 1 km across, so a city covers only a few of them",
+      "band 3 is the models' p90; band 1 the median, band 2 the p10; cells are 27.8 km across, so a city covers only a few of them",
+      "counts are value x pixel area / 1 ha; a raw pixel sum overcounts by 1/cos(latitude)",
+      "Cells on the area's edge count only the part inside the area"
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [
+    {
+      "path": "data/toolkit/20261206T021136Z-export_grid-e1ad03/grid_100m_6e4d85a6.tif",
+      "sha256": "6e4d85a64321926f62b5d980b484e8c260682bc8bc25c3573f0a0b1321ea3067",
+      "bytes": 422246,
+      "source_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/6e4d85a64321926f/grid_100m_6e4d85a6.tif?Expires=1796523396&KeyName=pangeai-prod-cdn-signing-key&Signature=YKJebe2SoJv_2aGLhgr2zduPM7o"
+    }
+  ],
+  "writer": "momentum-resilient-city-bd",
+  "note": "tool_use_id toolu_01US22gg7Dtj9EMyUU8PF6uX",
+  "id": "20261206T021136Z-export_grid-e1ad03"
+}

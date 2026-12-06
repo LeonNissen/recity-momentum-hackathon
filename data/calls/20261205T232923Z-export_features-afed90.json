@@ -1,0 +1,49 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T232923Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "01cd067a22105cd7"
+    },
+    "kind": "substations"
+  },
+  "status": "finished",
+  "call_id": "c0ecb0b30c02e7c4",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "c0ecb0b30c02e7c4",
+    "data_version": "2026-12-02b",
+    "summary": "23 substations in 143 km2",
+    "payload": {
+      "kind": "substations",
+      "count": 23,
+      "release": null
+    },
+    "files": [
+      {
+        "name": "substations_7305e28a.geojson",
+        "media_type": "application/geo+json",
+        "ref": "7305e28ad80d2d9e",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/7305e28ad80d2d9e/substations_7305e28a.geojson?Expires=1796513635&KeyName=pangeai-prod-cdn-signing-key&Signature=Maj1DBy27sFNrxA1HTqbcOJK6LU",
+        "url_expires_at": "2026-12-05T23:33:55.573Z"
+      }
+    ],
+    "pending": [],
+    "sources": [
+      {
+        "layer": "substations",
+        "dataset_id": "geopackage/overture_substations_global/overture_substations_global.fgb",
+        "licence": "ODbL 1.0, (c) OpenStreetMap contributors, Overture Maps Foundation"
+      }
+    ],
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, Miami",
+  "id": "20261205T232923Z-export_features-afed90"
+}

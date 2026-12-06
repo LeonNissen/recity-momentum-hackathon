@@ -1,0 +1,52 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T232926Z",
+  "tool": "find_place",
+  "arguments": {
+    "name": "Miami",
+    "country": "US"
+  },
+  "status": "finished",
+  "call_id": "4857b3d0aa1245d3",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "4857b3d0aa1245d3",
+    "data_version": "2026-12-02b",
+    "summary": "Miami, Miami-Dade County, Florida, USA: 143 km2",
+    "payload": {
+      "candidates": [
+        {
+          "ref": "01cd067a22105cd7",
+          "display_name": "Miami, Miami-Dade County, Florida, USA",
+          "country": "USA",
+          "admin_level": 8,
+          "source": "locationiq",
+          "area_km2": 143.20269246159575,
+          "bbox": [
+            -80.31976,
+            25.7090517,
+            -80.139157,
+            25.8557827
+          ]
+        }
+      ]
+    },
+    "files": [],
+    "pending": [],
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [
+    {
+      "key": "miami.boundary.area_km2",
+      "value": 143.20269246159575,
+      "unit": "km2",
+      "pointer": "/payload/candidates/0/area_km2"
+    }
+  ],
+  "files": [],
+  "writer": "momentum-resilient-city-c6",
+  "note": "Playground. Copied from the tool answer by the agent; the sources list and long outlines are left out.",
+  "id": "20261205T232926Z-find_place-46fe85"
+}

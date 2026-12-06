@@ -1,0 +1,73 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233802Z",
+  "tool": "find_scenes",
+  "arguments": {
+    "point": [
+      -9.1393,
+      38.7223
+    ],
+    "start": "2025-01-01",
+    "end": "2026-12-05"
+  },
+  "status": "finished",
+  "call_id": "7362181562204e2a",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "7362181562204e2a",
+    "data_version": "2026-12-02b",
+    "summary": "Sentinel-2 scene of 2026-09-13 over [-9.1393, 38.7223]",
+    "payload": {
+      "scene": {
+        "href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/29/S/MC/2026/9/S2B_29SMC_20260913_0_L2A/TCI.tif",
+        "date": "2026-09-13",
+        "footprint": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -10.152739684620173,
+                38.84330116198253
+              ],
+              [
+                -10.13717481333802,
+                37.854860905923154
+              ],
+              [
+                -9.300485899931147,
+                37.86014876879875
+              ],
+              [
+                -8.962718751141125,
+                38.8489835225087
+              ],
+              [
+                -10.152739684620173,
+                38.84330116198253
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "files": [],
+    "pending": [],
+    "sources": [
+      {
+        "layer": "scene",
+        "dataset_id": "earth-search sentinel-2-l2a",
+        "licence": "Copernicus Sentinel-2 via Earth Search, free and open"
+      }
+    ],
+    "caveats": [
+      "find_scenes returns one whole scene; clip it yourself"
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, Lisbon",
+  "id": "20261205T233802Z-find_scenes-e8d0cf"
+}

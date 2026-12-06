@@ -1,0 +1,55 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233539Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "point": [
+        4.4792,
+        51.9225
+      ],
+      "buffer_km": 2
+    },
+    "kind": "buildings"
+  },
+  "status": "finished",
+  "call_id": "c9d20037086d41ba",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "c9d20037086d41ba",
+    "data_version": "2026-12-02b",
+    "summary": "22060 buildings in 13 km2, Overture 2026-11-18.0",
+    "payload": {
+      "kind": "buildings",
+      "count": 22060,
+      "release": "2026-11-18.0"
+    },
+    "files": [
+      {
+        "name": "buildings_3c490e3d.geojson",
+        "media_type": "application/geo+json",
+        "ref": "3c490e3d4c86dde4",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/3c490e3d4c86dde4/buildings_3c490e3d.geojson?Expires=1796514031&KeyName=pangeai-prod-cdn-signing-key&Signature=gN7icIL24zSdj3XeOe3JOfhAKDY",
+        "url_expires_at": "2026-12-05T23:40:31.689Z"
+      }
+    ],
+    "pending": [],
+    "sources": [
+      {
+        "layer": "buildings",
+        "dataset_id": "overture 2026-11-18.0 buildings",
+        "licence": "ODbL 1.0, (c) OpenStreetMap contributors, Overture Maps Foundation"
+      }
+    ],
+    "caveats": [
+      "Overture, through export_features; heights are sparse outside the US"
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, Rotterdam",
+  "id": "20261205T233539Z-export_features-02eeb5"
+}

@@ -1,0 +1,49 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233347Z",
+  "tool": "find_place",
+  "arguments": {
+    "name": "Honolulu",
+    "country": "US"
+  },
+  "status": "finished",
+  "call_id": "e30ec1b088ae698c",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "e30ec1b088ae698c",
+    "data_version": "2026-12-02b",
+    "summary": "Honolulu, Honolulu County, Hawaii, USA: 227 km2",
+    "payload": {
+      "candidates": [
+        {
+          "ref": "d531a190d071786b",
+          "display_name": "Honolulu, Honolulu County, Hawaii, USA",
+          "country": "USA",
+          "admin_level": null,
+          "source": "locationiq",
+          "area_km2": 227.32829864548336,
+          "bbox": [
+            -157.9503569,
+            21.2548159,
+            -157.6486277,
+            21.4021936
+          ],
+          "preview": "omitted in this copy"
+        }
+      ]
+    },
+    "files": [],
+    "pending": [],
+    "sources": "omitted in this copy",
+    "caveats": [
+      "If this is not the place you meant, call find_place again with country or admin_level (2 country, 4 state or region, and 5 to 10 for districts and cities, which vary by country)."
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "scout of 8 US cities; logged copy omits the sources list and the preview polygon",
+  "id": "20261205T233347Z-find_place-8f6e77"
+}

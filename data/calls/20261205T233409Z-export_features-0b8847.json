@@ -1,0 +1,45 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233409Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "f4a0a11045ddc46b"
+    },
+    "kind": "roads"
+  },
+  "status": "finished",
+  "call_id": "af3e59ff2df846b0",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "af3e59ff2df846b0",
+    "data_version": "2026-12-02b",
+    "summary": "45349 roads in 909 km2, Overture 2026-11-18.0",
+    "payload": {
+      "kind": "roads",
+      "count": 45349,
+      "release": "2026-11-18.0"
+    },
+    "files": [
+      {
+        "name": "roads_173ae2de.geojson",
+        "media_type": "application/geo+json",
+        "ref": "173ae2dec36481c5",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/173ae2dec36481c5/roads_173ae2de.geojson?Expires=1796513932&KeyName=pangeai-prod-cdn-signing-key&Signature=pOL3IrQ4OUpIAzWOp-RDmA-GqT0",
+        "url_expires_at": "2026-12-05T23:38:52.603Z"
+      }
+    ],
+    "pending": [],
+    "sources": [],
+    "caveats": [
+      "Overture, through export_features"
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, New Orleans",
+  "id": "20261205T233409Z-export_features-0b8847"
+}

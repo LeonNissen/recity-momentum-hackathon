@@ -1,0 +1,720 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T105608Z",
+  "tool": "own",
+  "step": "tools/stress.py: the styles' plans of tools/designer.py counted on ground one tier beyond each counted zone (one cell around the flood and wildfire zones, the next liquefaction and landslide class down), and the same plans solved again with the two margins barred for new homes",
+  "sources": [
+    {
+      "path": "data/toolkit/20261205T233555Z-export_grid-d9524d/grid_100m_887c6bed.tif",
+      "sha256": "887c6bed1a0445df73610dbf8c0c84d9039a02283fcd68d7c76bd844b0ad10c7"
+    },
+    {
+      "path": "data/toolkit/20261205T232920Z-export_grid-533b13/grid_100m_8c102908.tif",
+      "sha256": "8c102908ea6e2ff7f820dc51cee172483c363102b5b1fcbe5f8b6f55b04088fd"
+    },
+    {
+      "path": "data/toolkit/20261206T000232Z-export_grid-49f460/grid_100m_07702885.tif",
+      "sha256": "077028852f71c2daea7443461b546225b9b9e63a7dbad5427bb150c24dea4432"
+    },
+    {
+      "path": "data/toolkit/20261205T235536Z-export_features-2fd164/protected_areas_ad37fe62.geojson",
+      "sha256": "ad37fe6278e0c7caf3b77c1c5068a56e18a6c87b78ed5a840ee22a0f961ea7a8"
+    },
+    {
+      "path": "data/toolkit/20261205T235527Z-export_features-d08a88/substations_1ab55758.geojson",
+      "sha256": "1ab55758ad241f4fb6922534565900b884882fa5e68fa09d722d5aa85960ccc8"
+    },
+    {
+      "path": "data/toolkit/20261205T235529Z-export_features-c9b39a/railways_6ea22897.geojson",
+      "sha256": "6ea228971c48d91726bb8294817b0668c6cc21bf8e5fbda3f1ed7229c8989468"
+    },
+    {
+      "path": "tools/styles.json",
+      "sha256": "81b4fe2c1f9e2780c4117eaa5d6290ed437fefcb0926aac40dafb9926960b2d5"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "kochi.stress.garden.plan.any_zone",
+      "value": 290153.5,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.garden.plan.moved",
+      "value": 47291.3,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.garden.plan.flood_margin.residents_today",
+      "value": 241347.2,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.garden.plan.flood_margin.residents_plan",
+      "value": 212152.7,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.garden.plan.flood_margin.arriving",
+      "value": 15760.5,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.garden.plan.flood_whole_cell.residents_today",
+      "value": 216352.8,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.garden.plan.flood_whole_cell.residents_plan",
+      "value": 173123.1,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.garden.plan.flood_whole_cell.arriving",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.garden.plan.wildfire_margin.residents_today",
+      "value": 242419.0,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.garden.plan.wildfire_margin.residents_plan",
+      "value": 241246.3,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.garden.plan.wildfire_margin.arriving",
+      "value": 41481.4,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.garden.plan.liquefaction_lower.residents_today",
+      "value": 241705.5,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.garden.plan.liquefaction_lower.residents_plan",
+      "value": 227547.5,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.garden.plan.liquefaction_lower.arriving",
+      "value": 31116.2,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.garden.plan.landslide_lower.residents_today",
+      "value": 210619.7,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.garden.plan.landslide_lower.residents_plan",
+      "value": 221663.6,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.garden.plan.landslide_lower.arriving",
+      "value": 46250.9,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.garden.strict.any_zone",
+      "value": 291267.5,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.garden.strict.moved",
+      "value": 1299.8,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.garden.strict.flood_margin.residents_today",
+      "value": 241347.2,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.garden.strict.flood_margin.residents_plan",
+      "value": 240047.5,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.garden.strict.flood_margin.arriving",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.garden.strict.flood_whole_cell.residents_today",
+      "value": 216352.8,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.garden.strict.flood_whole_cell.residents_plan",
+      "value": 215115.6,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.garden.strict.flood_whole_cell.arriving",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.garden.strict.wildfire_margin.residents_today",
+      "value": 242419.0,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.garden.strict.wildfire_margin.residents_plan",
+      "value": 241741.7,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.garden.strict.wildfire_margin.arriving",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.garden.strict.liquefaction_lower.residents_today",
+      "value": 241705.5,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.garden.strict.liquefaction_lower.residents_plan",
+      "value": 241685.6,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.garden.strict.liquefaction_lower.arriving",
+      "value": 1277.6,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.garden.strict.landslide_lower.residents_today",
+      "value": 210619.7,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.garden.strict.landslide_lower.residents_plan",
+      "value": 210649.6,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.garden.strict.landslide_lower.arriving",
+      "value": 1299.8,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.sponge.plan.any_zone",
+      "value": 288515.9,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.sponge.plan.moved",
+      "value": 106106.8,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.sponge.plan.flood_margin.residents_today",
+      "value": 241347.2,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.sponge.plan.flood_margin.residents_plan",
+      "value": 185947.2,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.sponge.plan.flood_margin.arriving",
+      "value": 43736.7,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.sponge.plan.flood_whole_cell.residents_today",
+      "value": 216352.8,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.sponge.plan.flood_whole_cell.residents_plan",
+      "value": 121638.7,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.sponge.plan.flood_whole_cell.arriving",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.sponge.plan.wildfire_margin.residents_today",
+      "value": 242419.0,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.sponge.plan.wildfire_margin.residents_plan",
+      "value": 240818.8,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.sponge.plan.wildfire_margin.arriving",
+      "value": 91680.3,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.sponge.plan.liquefaction_lower.residents_today",
+      "value": 241705.5,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.sponge.plan.liquefaction_lower.residents_plan",
+      "value": 218439.2,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.sponge.plan.liquefaction_lower.arriving",
+      "value": 72608.2,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.sponge.plan.landslide_lower.residents_today",
+      "value": 210619.7,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.sponge.plan.landslide_lower.residents_plan",
+      "value": 237294.7,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.sponge.plan.landslide_lower.arriving",
+      "value": 103274.9,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.sponge.strict.any_zone",
+      "value": 291171.2,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.sponge.strict.moved",
+      "value": 3247.8,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.sponge.strict.flood_margin.residents_today",
+      "value": 241347.2,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.sponge.strict.flood_margin.residents_plan",
+      "value": 238099.5,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.sponge.strict.flood_margin.arriving",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.sponge.strict.flood_whole_cell.residents_today",
+      "value": 216352.8,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.sponge.strict.flood_whole_cell.residents_plan",
+      "value": 213224.3,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.sponge.strict.flood_whole_cell.arriving",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.sponge.strict.wildfire_margin.residents_today",
+      "value": 242419.0,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.sponge.strict.wildfire_margin.residents_plan",
+      "value": 240690.4,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.sponge.strict.wildfire_margin.arriving",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.sponge.strict.liquefaction_lower.residents_today",
+      "value": 241705.5,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.sponge.strict.liquefaction_lower.residents_plan",
+      "value": 241677.2,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.sponge.strict.liquefaction_lower.arriving",
+      "value": 3203.4,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.sponge.strict.landslide_lower.residents_today",
+      "value": 210619.7,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.sponge.strict.landslide_lower.residents_plan",
+      "value": 210898.9,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.sponge.strict.landslide_lower.arriving",
+      "value": 3247.8,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact.plan.any_zone",
+      "value": 285342.9,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact.plan.moved",
+      "value": 156290.0,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact.plan.flood_margin.residents_today",
+      "value": 241347.2,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact.plan.flood_margin.residents_plan",
+      "value": 181411.5,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact.plan.flood_margin.arriving",
+      "value": 74492.9,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact.plan.flood_whole_cell.residents_today",
+      "value": 216352.8,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact.plan.flood_whole_cell.residents_plan",
+      "value": 88556.6,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact.plan.flood_whole_cell.arriving",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact.plan.wildfire_margin.residents_today",
+      "value": 242419.0,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact.plan.wildfire_margin.residents_plan",
+      "value": 240121.0,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact.plan.wildfire_margin.arriving",
+      "value": 125551.8,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact.plan.liquefaction_lower.residents_today",
+      "value": 241705.5,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact.plan.liquefaction_lower.residents_plan",
+      "value": 235074.0,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact.plan.liquefaction_lower.arriving",
+      "value": 128283.1,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact.plan.landslide_lower.residents_today",
+      "value": 210619.7,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact.plan.landslide_lower.residents_plan",
+      "value": 245103.1,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact.plan.landslide_lower.arriving",
+      "value": 150009.0,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact.strict.any_zone",
+      "value": 291068.5,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact.strict.moved",
+      "value": 6779.1,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact.strict.flood_margin.residents_today",
+      "value": 241347.2,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact.strict.flood_margin.residents_plan",
+      "value": 234574.7,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact.strict.flood_margin.arriving",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact.strict.flood_whole_cell.residents_today",
+      "value": 216352.8,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact.strict.flood_whole_cell.residents_plan",
+      "value": 209787.4,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact.strict.flood_whole_cell.arriving",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact.strict.wildfire_margin.residents_today",
+      "value": 242419.0,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact.strict.wildfire_margin.residents_plan",
+      "value": 238715.5,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact.strict.wildfire_margin.arriving",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact.strict.liquefaction_lower.residents_today",
+      "value": 241705.5,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact.strict.liquefaction_lower.residents_plan",
+      "value": 241724.8,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact.strict.liquefaction_lower.arriving",
+      "value": 6773.5,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact.strict.landslide_lower.residents_today",
+      "value": 210619.7,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact.strict.landslide_lower.residents_plan",
+      "value": 212552.0,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact.strict.landslide_lower.arriving",
+      "value": 6779.1,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact_sponge.plan.any_zone",
+      "value": 285992.6,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact_sponge.plan.moved",
+      "value": 140573.4,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact_sponge.plan.flood_margin.residents_today",
+      "value": 241347.2,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact_sponge.plan.flood_margin.residents_plan",
+      "value": 182667.3,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact_sponge.plan.flood_margin.arriving",
+      "value": 67883.9,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact_sponge.plan.flood_whole_cell.residents_today",
+      "value": 216352.8,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact_sponge.plan.flood_whole_cell.residents_plan",
+      "value": 95531.4,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact_sponge.plan.flood_whole_cell.arriving",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact_sponge.plan.wildfire_margin.residents_today",
+      "value": 242419.0,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact_sponge.plan.wildfire_margin.residents_plan",
+      "value": 241305.3,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact_sponge.plan.wildfire_margin.arriving",
+      "value": 113001.2,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact_sponge.plan.liquefaction_lower.residents_today",
+      "value": 241705.5,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact_sponge.plan.liquefaction_lower.residents_plan",
+      "value": 232290.2,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact_sponge.plan.liquefaction_lower.arriving",
+      "value": 115789.7,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact_sponge.plan.landslide_lower.residents_today",
+      "value": 210619.7,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact_sponge.plan.landslide_lower.residents_plan",
+      "value": 244202.0,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact_sponge.plan.landslide_lower.arriving",
+      "value": 135002.5,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact_sponge.strict.any_zone",
+      "value": 291081.1,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact_sponge.strict.moved",
+      "value": 6077.6,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact_sponge.strict.flood_margin.residents_today",
+      "value": 241347.2,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact_sponge.strict.flood_margin.residents_plan",
+      "value": 235276.2,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact_sponge.strict.flood_margin.arriving",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact_sponge.strict.flood_whole_cell.residents_today",
+      "value": 216352.8,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact_sponge.strict.flood_whole_cell.residents_plan",
+      "value": 210465.3,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact_sponge.strict.flood_whole_cell.arriving",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact_sponge.strict.wildfire_margin.residents_today",
+      "value": 242419.0,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact_sponge.strict.wildfire_margin.residents_plan",
+      "value": 239138.6,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact_sponge.strict.wildfire_margin.arriving",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact_sponge.strict.liquefaction_lower.residents_today",
+      "value": 241705.5,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact_sponge.strict.liquefaction_lower.residents_plan",
+      "value": 241708.2,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact_sponge.strict.liquefaction_lower.arriving",
+      "value": 6055.5,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact_sponge.strict.landslide_lower.residents_today",
+      "value": 210619.7,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact_sponge.strict.landslide_lower.residents_plan",
+      "value": 212151.7,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.stress.compact_sponge.strict.landslide_lower.arriving",
+      "value": 6077.6,
+      "unit": "residents"
+    }
+  ],
+  "writer": "tools/stress.py",
+  "id": "20261206T105608Z-own-e73ada"
+}

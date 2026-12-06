@@ -1,0 +1,137 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233809Z",
+  "tool": "check_city",
+  "arguments": {
+    "boundary_ref": "7781969f1bfc4d67"
+  },
+  "status": "finished",
+  "call_id": "cfd6485b740a304d",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "cfd6485b740a304d",
+    "data_version": "2026-12-02b",
+    "payload": {
+      "population_2025": 261998.22058326149,
+      "hazard_check": {
+        "count": 3,
+        "minimum": 2
+      },
+      "hazards": [
+        {
+          "layer": "flood_river",
+          "modelled": true,
+          "residents_in_zone": 10657.817511467656
+        },
+        {
+          "layer": "flood_coast",
+          "modelled": true,
+          "residents_in_zone": 30164.51005502556
+        },
+        {
+          "layer": "quake_pga",
+          "modelled": true,
+          "residents_in_zone": 282.87779346626763
+        },
+        {
+          "layer": "liquefaction",
+          "modelled": true,
+          "residents_in_zone": 282.87779346626763
+        },
+        {
+          "layer": "landslide",
+          "modelled": true,
+          "residents_in_zone": 0
+        },
+        {
+          "layer": "wildfire",
+          "modelled": true,
+          "residents_in_zone": 12109.051748579228
+        },
+        {
+          "layer": "hot_days",
+          "modelled": true,
+          "residents_in_zone": 0
+        }
+      ],
+      "land_today": {
+        "green_ha": 12323.083872172709,
+        "biomass_carbon_t": 52630.020251314185
+      }
+    },
+    "pending": []
+  },
+  "numbers": [
+    {
+      "key": "venice.residents_2025",
+      "value": 261998.22058326149,
+      "unit": "residents",
+      "pointer": "/payload/population_2025"
+    },
+    {
+      "key": "venice.hazards_passing",
+      "value": 3,
+      "unit": "hazards",
+      "pointer": "/payload/hazard_check/count"
+    },
+    {
+      "key": "venice.green_ha",
+      "value": 12323.083872172709,
+      "unit": "ha",
+      "pointer": "/payload/land_today/green_ha"
+    },
+    {
+      "key": "venice.biomass_carbon_t",
+      "value": 52630.020251314185,
+      "unit": "t C",
+      "pointer": "/payload/land_today/biomass_carbon_t"
+    },
+    {
+      "key": "venice.flood_river.residents",
+      "value": 10657.817511467656,
+      "unit": "residents",
+      "pointer": "/payload/hazards/0/residents_in_zone"
+    },
+    {
+      "key": "venice.flood_coast.residents",
+      "value": 30164.51005502556,
+      "unit": "residents",
+      "pointer": "/payload/hazards/1/residents_in_zone"
+    },
+    {
+      "key": "venice.quake_pga.residents",
+      "value": 282.87779346626763,
+      "unit": "residents",
+      "pointer": "/payload/hazards/2/residents_in_zone"
+    },
+    {
+      "key": "venice.liquefaction.residents",
+      "value": 282.87779346626763,
+      "unit": "residents",
+      "pointer": "/payload/hazards/3/residents_in_zone"
+    },
+    {
+      "key": "venice.landslide.residents",
+      "value": 0,
+      "unit": "residents",
+      "pointer": "/payload/hazards/4/residents_in_zone"
+    },
+    {
+      "key": "venice.wildfire.residents",
+      "value": 12109.051748579228,
+      "unit": "residents",
+      "pointer": "/payload/hazards/5/residents_in_zone"
+    },
+    {
+      "key": "venice.hot_days.residents",
+      "value": 0,
+      "unit": "residents",
+      "pointer": "/payload/hazards/6/residents_in_zone"
+    }
+  ],
+  "files": [],
+  "writer": "momentum-resilient-city-6d",
+  "note": "#i21. Copied from the tool answer by the agent, value by value. Abridged: residents per hazard, population, hazard count, green and biomass only; built_m2, zone_share, coastal block, sources and caveats omitted. find_place call_id f05f8b08adc578b2.",
+  "id": "20261205T233809Z-check_city-29d512"
+}

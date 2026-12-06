@@ -1,0 +1,211 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261206T035430Z",
+  "tool": "list_layers",
+  "arguments": {
+    "group": "land"
+  },
+  "status": "finished",
+  "call_id": "e247144ad1074cb9",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "e247144ad1074cb9",
+    "data_version": "2026-12-02b",
+    "summary": "8 layers: 7 available, 1 pending (each says how it will land)",
+    "payload": {
+      "layers": [
+        {
+          "aggregation": "class_shares",
+          "available": true,
+          "comparison": "n/a",
+          "grain_m": 10,
+          "group": "land",
+          "in_zone_rule": null,
+          "kind": "raster",
+          "licence": "ESA WorldCover 2021 v200, CC BY 4.0",
+          "name": "land_cover",
+          "note": null,
+          "route": null,
+          "rule_source": null,
+          "scenario": null,
+          "title": "Land cover, 2021",
+          "unit": "class",
+          "valid_range": null,
+          "worst_case": null,
+          "years": 2021
+        },
+        {
+          "aggregation": "mean",
+          "available": true,
+          "comparison": "n/a",
+          "grain_m": 10,
+          "group": "land",
+          "in_zone_rule": null,
+          "kind": "raster",
+          "licence": "ETH Zurich global canopy height; reported CC BY 4.0, terms not read",
+          "name": "tree_height",
+          "note": null,
+          "route": null,
+          "rule_source": null,
+          "scenario": null,
+          "title": "Tree canopy height, 2020",
+          "unit": "m",
+          "valid_range": [
+            0,
+            100
+          ],
+          "worst_case": null,
+          "years": 2020
+        },
+        {
+          "aggregation": "mean",
+          "available": true,
+          "comparison": "n/a",
+          "grain_m": 250,
+          "group": "land",
+          "in_zone_rule": null,
+          "kind": "raster",
+          "licence": "NASA MODIS MOD13Q1 (CC0), 2024 annual median by PangeAI",
+          "name": "greenness",
+          "note": null,
+          "route": null,
+          "rule_source": null,
+          "scenario": null,
+          "title": "Greenness (NDVI), 2024",
+          "unit": "NDVI",
+          "valid_range": [
+            -1,
+            1
+          ],
+          "worst_case": null,
+          "years": 2024
+        },
+        {
+          "aggregation": "mean",
+          "available": true,
+          "comparison": "n/a",
+          "grain_m": 30,
+          "group": "land",
+          "in_zone_rule": null,
+          "kind": "raster",
+          "licence": "JRC Global Surface Water v1.4, credit EC JRC/Google",
+          "name": "water_occurrence",
+          "note": "255 means water was never seen, so it reads as 0%; band 1 = occurrence, inferred from value ranges",
+          "route": null,
+          "rule_source": null,
+          "scenario": null,
+          "title": "Surface water occurrence",
+          "unit": "% of months with water, 1984-2021",
+          "valid_range": [
+            0,
+            100
+          ],
+          "worst_case": null,
+          "years": "1984-2021"
+        },
+        {
+          "aggregation": "mean",
+          "available": true,
+          "comparison": "n/a",
+          "grain_m": 30,
+          "group": "land",
+          "in_zone_rule": null,
+          "kind": "raster",
+          "licence": "Copernicus DEM GLO-30 (free use with attribution; excludes Armenia and Azerbaijan)",
+          "name": "elevation",
+          "note": "a surface model (includes buildings and trees), heights on EGM2008",
+          "route": null,
+          "rule_source": null,
+          "scenario": null,
+          "title": "Ground elevation",
+          "unit": "m",
+          "valid_range": [
+            -450,
+            9000
+          ],
+          "worst_case": null,
+          "years": "2010-2015"
+        },
+        {
+          "aggregation": "mean",
+          "available": true,
+          "comparison": "n/a",
+          "grain_m": 30,
+          "group": "land",
+          "in_zone_rule": null,
+          "kind": "computed",
+          "licence": "Derived from Copernicus DEM GLO-30",
+          "name": "slope",
+          "note": null,
+          "route": null,
+          "rule_source": null,
+          "scenario": null,
+          "title": "Ground slope",
+          "unit": "degrees",
+          "valid_range": [
+            0,
+            90
+          ],
+          "worst_case": null,
+          "years": "2010-2015"
+        },
+        {
+          "aggregation": "sum",
+          "available": true,
+          "comparison": "n/a",
+          "grain_m": 300,
+          "group": "land",
+          "in_zone_rule": null,
+          "kind": "raster",
+          "licence": "NASA ORNL DAAC (Spawn and Gibbs 2020), openly shared, no named licence",
+          "name": "biomass",
+          "note": null,
+          "route": null,
+          "rule_source": null,
+          "scenario": null,
+          "title": "Above-ground biomass carbon, 2010",
+          "unit": "Mg C per hectare (above-ground living biomass carbon)",
+          "valid_range": [
+            0,
+            1000
+          ],
+          "worst_case": null,
+          "years": 2010
+        },
+        {
+          "aggregation": "sum",
+          "available": false,
+          "comparison": "n/a",
+          "grain_m": 250,
+          "group": "land",
+          "in_zone_rule": null,
+          "kind": "raster",
+          "licence": "OpenLandMap, CC BY-SA 4.0",
+          "name": "soil_carbon",
+          "note": null,
+          "route": "pending: raw values in 6 depth bands with no unit; a confirmed unit or an Earth Engine read",
+          "rule_source": null,
+          "scenario": null,
+          "title": "Soil organic carbon",
+          "unit": null,
+          "valid_range": null,
+          "worst_case": null,
+          "years": "1950-2018"
+        }
+      ]
+    },
+    "files": [],
+    "pending": [],
+    "sources": [],
+    "caveats": [
+      "Toolkit numbers are the judging yardstick: judges re-run the locks and hazard checks with these tools. Numbers from your own data count when your log shows the source and the step."
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "momentum-resilient-city-b3",
+  "note": "tool_use_id toolu_019cwwQaFNG9Ygfyj3Kh3RNZ",
+  "id": "20261206T035430Z-list_layers-3be3a3"
+}

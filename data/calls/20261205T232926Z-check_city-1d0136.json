@@ -1,0 +1,174 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T232926Z",
+  "tool": "check_city",
+  "arguments": {
+    "boundary_ref": "be31484f8dc940a2"
+  },
+  "status": "finished",
+  "call_id": "e1d4879133584f73",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "e1d4879133584f73",
+    "data_version": "2026-12-02b",
+    "summary": "407,167 residents (meets the 100,000 lock); 3 of 6 hazards reach the threshold",
+    "payload": {
+      "population_2025": 407166.50341479183,
+      "population_check": {
+        "minimum": 100000,
+        "passes": true
+      },
+      "hazards": [
+        {
+          "layer": "flood_river",
+          "modelled": true,
+          "reason": null,
+          "unmodelled_resident_share": 0,
+          "residents_in_zone": 198484.32766282026,
+          "built_m2_in_zone": 14012406.950000864,
+          "zone_share": 0.5801827112313951,
+          "meets_threshold": true,
+          "city_wide": false,
+          "comparison": "yes"
+        },
+        {
+          "layer": "flood_coast",
+          "modelled": true,
+          "reason": "not modelled for 48.85% of residents: nearest storm-tide station 25.1 km away (limit 25 km)",
+          "unmodelled_resident_share": 0.4884977436575605,
+          "residents_in_zone": 153036.70231570984,
+          "built_m2_in_zone": 11050901.167544838,
+          "zone_share": 0.5012568288981952,
+          "meets_threshold": true,
+          "city_wide": false,
+          "comparison": "yes"
+        },
+        {
+          "layer": "quake_pga",
+          "modelled": true,
+          "reason": null,
+          "unmodelled_resident_share": 0,
+          "residents_in_zone": 0,
+          "built_m2_in_zone": 0,
+          "zone_share": 0,
+          "meets_threshold": false,
+          "city_wide": false,
+          "comparison": "via liquefaction"
+        },
+        {
+          "layer": "liquefaction",
+          "modelled": true,
+          "reason": null,
+          "unmodelled_resident_share": 0,
+          "residents_in_zone": 0,
+          "built_m2_in_zone": 0,
+          "zone_share": 0,
+          "meets_threshold": false,
+          "city_wide": false,
+          "comparison": "yes"
+        },
+        {
+          "layer": "landslide",
+          "modelled": true,
+          "reason": null,
+          "unmodelled_resident_share": 0,
+          "residents_in_zone": 0,
+          "built_m2_in_zone": 0,
+          "zone_share": 0,
+          "meets_threshold": false,
+          "city_wide": false,
+          "comparison": "yes"
+        },
+        {
+          "layer": "wildfire",
+          "modelled": true,
+          "reason": null,
+          "unmodelled_resident_share": 0,
+          "residents_in_zone": 128348.8514562034,
+          "built_m2_in_zone": 9371565.711753916,
+          "zone_share": 0.4263682367239507,
+          "meets_threshold": true,
+          "city_wide": false,
+          "comparison": "yes"
+        },
+        {
+          "layer": "hot_days",
+          "modelled": true,
+          "reason": null,
+          "unmodelled_resident_share": 0,
+          "residents_in_zone": 0,
+          "built_m2_in_zone": 0,
+          "zone_share": 0,
+          "meets_threshold": false,
+          "city_wide": false,
+          "comparison": "no, city-wide"
+        }
+      ],
+      "hazard_check": {
+        "minimum": 2,
+        "count": 3,
+        "unknown": 0,
+        "passes": true
+      },
+      "land_today": {
+        "green_ha": 5363.686758971017,
+        "biomass_carbon_t": 155414.4841901123,
+        "soil_carbon_t": null
+      },
+      "coastal": {
+        "modelled": true,
+        "reason": "not modelled for 48.85% of residents: nearest storm-tide station 25.1 km away (limit 25 km)",
+        "storm_tide_m": 4.236,
+        "sea_level_m": 1.117,
+        "level_m": 5.353,
+        "level_min_m": 4.916,
+        "storm_tide_station_km": 14.778561120794386,
+        "sea_level_point_km": 7.744506676978803,
+        "unmodelled_resident_share": 0.4884977436575605,
+        "sea_cell_residents": 10519.180824723633
+      },
+      "official_cover": null
+    },
+    "files": [],
+    "pending": [],
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [
+    {
+      "key": "rotterdam.residents",
+      "value": 407166.50341479183,
+      "unit": "residents",
+      "pointer": "/payload/population_2025"
+    },
+    {
+      "key": "rotterdam.flood_river.residents",
+      "value": 198484.32766282026,
+      "unit": "residents",
+      "pointer": "/payload/hazards/0/residents_in_zone"
+    },
+    {
+      "key": "rotterdam.flood_coast.residents",
+      "value": 153036.70231570984,
+      "unit": "residents",
+      "pointer": "/payload/hazards/1/residents_in_zone"
+    },
+    {
+      "key": "rotterdam.flood_coast.unmodelled_share",
+      "value": 0.4884977436575605,
+      "unit": "share",
+      "pointer": "/payload/hazards/1/unmodelled_resident_share"
+    },
+    {
+      "key": "rotterdam.wildfire.residents",
+      "value": 128348.8514562034,
+      "unit": "residents",
+      "pointer": "/payload/hazards/5/residents_in_zone"
+    }
+  ],
+  "files": [],
+  "writer": "momentum-resilient-city-c6",
+  "note": "Playground. Copied from the tool answer by the agent; the sources list and long outlines are left out.",
+  "id": "20261205T232926Z-check_city-1d0136"
+}

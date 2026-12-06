@@ -1,0 +1,51 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233429Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "01cd067a22105cd7"
+    },
+    "kind": "roads"
+  },
+  "status": "finished",
+  "call_id": "a7d2e87e15f04824",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "a7d2e87e15f04824",
+    "data_version": "2026-12-02b",
+    "summary": "44899 roads in 143 km2, Overture 2026-11-18.0",
+    "payload": {
+      "kind": "roads",
+      "count": 44899,
+      "release": "2026-11-18.0"
+    },
+    "files": [
+      {
+        "name": "roads_4b5c53a8.geojson",
+        "media_type": "application/geo+json",
+        "ref": "4b5c53a81f6b3fb3",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/4b5c53a81f6b3fb3/roads_4b5c53a8.geojson?Expires=1796513950&KeyName=pangeai-prod-cdn-signing-key&Signature=PLqR34rMfT91sNiDyAHSI8dkcNw",
+        "url_expires_at": "2026-12-05T23:39:10.039Z"
+      }
+    ],
+    "pending": [],
+    "sources": [
+      {
+        "layer": "roads",
+        "dataset_id": "overture 2026-11-18.0 transportation",
+        "licence": "ODbL 1.0, (c) OpenStreetMap contributors, Overture Maps Foundation"
+      }
+    ],
+    "caveats": [
+      "Overture, through export_features"
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, Miami",
+  "id": "20261205T233429Z-export_features-d08bc2"
+}

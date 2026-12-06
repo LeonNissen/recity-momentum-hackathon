@@ -1,0 +1,131 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233809Z",
+  "tool": "check_city",
+  "arguments": {
+    "boundary_ref": "40d86cdff2142813"
+  },
+  "status": "finished",
+  "call_id": "f4430b50dda0837f",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "f4430b50dda0837f",
+    "data_version": "2026-12-02b",
+    "payload": {
+      "population_2025": 187772.74700048496,
+      "hazard_check": {
+        "count": 2,
+        "minimum": 2
+      },
+      "hazards": [
+        {
+          "layer": "flood_river",
+          "modelled": true,
+          "residents_in_zone": 62359.6473918771
+        },
+        {
+          "layer": "flood_coast",
+          "modelled": false,
+          "residents_in_zone": null
+        },
+        {
+          "layer": "quake_pga",
+          "modelled": true,
+          "residents_in_zone": 0
+        },
+        {
+          "layer": "liquefaction",
+          "modelled": true,
+          "residents_in_zone": 0
+        },
+        {
+          "layer": "landslide",
+          "modelled": true,
+          "residents_in_zone": 3038.1207885543913
+        },
+        {
+          "layer": "wildfire",
+          "modelled": true,
+          "residents_in_zone": 145553.98207102518
+        },
+        {
+          "layer": "hot_days",
+          "modelled": true,
+          "residents_in_zone": 0
+        }
+      ],
+      "land_today": {
+        "green_ha": 2841.6915428761176,
+        "biomass_carbon_t": 109878.1234846142
+      }
+    },
+    "pending": []
+  },
+  "numbers": [
+    {
+      "key": "nijmegen.residents_2025",
+      "value": 187772.74700048496,
+      "unit": "residents",
+      "pointer": "/payload/population_2025"
+    },
+    {
+      "key": "nijmegen.hazards_passing",
+      "value": 2,
+      "unit": "hazards",
+      "pointer": "/payload/hazard_check/count"
+    },
+    {
+      "key": "nijmegen.green_ha",
+      "value": 2841.6915428761176,
+      "unit": "ha",
+      "pointer": "/payload/land_today/green_ha"
+    },
+    {
+      "key": "nijmegen.biomass_carbon_t",
+      "value": 109878.1234846142,
+      "unit": "t C",
+      "pointer": "/payload/land_today/biomass_carbon_t"
+    },
+    {
+      "key": "nijmegen.flood_river.residents",
+      "value": 62359.6473918771,
+      "unit": "residents",
+      "pointer": "/payload/hazards/0/residents_in_zone"
+    },
+    {
+      "key": "nijmegen.quake_pga.residents",
+      "value": 0,
+      "unit": "residents",
+      "pointer": "/payload/hazards/2/residents_in_zone"
+    },
+    {
+      "key": "nijmegen.liquefaction.residents",
+      "value": 0,
+      "unit": "residents",
+      "pointer": "/payload/hazards/3/residents_in_zone"
+    },
+    {
+      "key": "nijmegen.landslide.residents",
+      "value": 3038.1207885543913,
+      "unit": "residents",
+      "pointer": "/payload/hazards/4/residents_in_zone"
+    },
+    {
+      "key": "nijmegen.wildfire.residents",
+      "value": 145553.98207102518,
+      "unit": "residents",
+      "pointer": "/payload/hazards/5/residents_in_zone"
+    },
+    {
+      "key": "nijmegen.hot_days.residents",
+      "value": 0,
+      "unit": "residents",
+      "pointer": "/payload/hazards/6/residents_in_zone"
+    }
+  ],
+  "files": [],
+  "writer": "momentum-resilient-city-6d",
+  "note": "#i21. Copied from the tool answer by the agent, value by value. Abridged: residents per hazard, population, hazard count, green and biomass only; built_m2, zone_share, coastal block, sources and caveats omitted. find_place call_id a3b14d17f7784cab. coast not modelled (80.8 km to station); 1 hazard unknown",
+  "id": "20261205T233809Z-check_city-a5154e"
+}

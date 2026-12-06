@@ -1,0 +1,51 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233931Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "01cd067a22105cd7"
+    },
+    "kind": "buildings"
+  },
+  "status": "finished",
+  "call_id": "17155dd71b25c5d9",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "17155dd71b25c5d9",
+    "data_version": "2026-12-02b",
+    "summary": "72976 buildings in 143 km2, Overture 2026-11-18.0",
+    "payload": {
+      "kind": "buildings",
+      "count": 72976,
+      "release": "2026-11-18.0"
+    },
+    "files": [
+      {
+        "name": "buildings_f153772f.geojson",
+        "media_type": "application/geo+json",
+        "ref": "f153772fb71b02c9",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/f153772fb71b02c9/buildings_f153772f.geojson?Expires=1796514262&KeyName=pangeai-prod-cdn-signing-key&Signature=TzQI-cMpmBV2rx7v6wPvFhQ1eK4",
+        "url_expires_at": "2026-12-05T23:44:22.092Z"
+      }
+    ],
+    "pending": [],
+    "sources": [
+      {
+        "layer": "buildings",
+        "dataset_id": "overture 2026-11-18.0 buildings",
+        "licence": "ODbL 1.0, (c) OpenStreetMap contributors, Overture Maps Foundation"
+      }
+    ],
+    "caveats": [
+      "Overture, through export_features; heights are sparse outside the US"
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, Miami",
+  "id": "20261205T233931Z-export_features-663da4"
+}

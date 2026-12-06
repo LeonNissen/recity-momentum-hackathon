@@ -1,0 +1,45 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T234649Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "373614c6f34c6fc9"
+    },
+    "kind": "buildings"
+  },
+  "status": "finished",
+  "call_id": "8f6e091e364e419c",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "8f6e091e364e419c",
+    "data_version": "2026-12-02b",
+    "summary": "120451 buildings in 576 km2",
+    "payload": {
+      "kind": "buildings",
+      "count": 120451,
+      "release": null
+    },
+    "files": [
+      {
+        "name": "buildings_6ef2988f.geojson",
+        "media_type": "application/geo+json",
+        "ref": "6ef2988f66d02f27",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/6ef2988f66d02f27/buildings_6ef2988f.geojson?Expires=1796514661&KeyName=pangeai-prod-cdn-signing-key&Signature=ZVkYIqKHgiJIwL1Gr2UIa4RWA3w",
+        "url_expires_at": "2026-12-05T23:51:01.496Z"
+      }
+    ],
+    "pending": [],
+    "sources": "OMITTED_IN_LOG_COPY",
+    "caveats": [
+      "Overture, through export_features; heights are sparse outside the US"
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, Kochi",
+  "id": "20261205T234649Z-export_features-4caae7"
+}

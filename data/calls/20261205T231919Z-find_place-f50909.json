@@ -1,0 +1,52 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T231919Z",
+  "tool": "find_place",
+  "arguments": {
+    "name": "Kochi",
+    "country": "Japan"
+  },
+  "status": "finished",
+  "call_id": "66b7929437ad137a",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "66b7929437ad137a",
+    "data_version": "2026-12-02b",
+    "summary": "Kōchi, Kochi Prefecture, 780-8571, Japan: 576 km2",
+    "payload": {
+      "candidates": [
+        {
+          "ref": "373614c6f34c6fc9",
+          "display_name": "Kōchi, Kochi Prefecture, 780-8571, Japan",
+          "country": "Japan",
+          "admin_level": 7,
+          "source": "locationiq",
+          "area_km2": 576.2199830207604,
+          "bbox": [
+            133.394351,
+            33.2394231,
+            133.7137678,
+            33.682032
+          ]
+        }
+      ]
+    },
+    "files": [],
+    "pending": [],
+    "sources": [],
+    "caveats": []
+  },
+  "numbers": [
+    {
+      "key": "kochi.boundary.area_km2",
+      "value": 576.2199830207604,
+      "unit": "km2",
+      "pointer": "/payload/candidates/0/area_km2"
+    }
+  ],
+  "files": [],
+  "writer": "momentum-resilient-city-ad",
+  "note": "#i9. Copied from the tool answer by the agent; the preview outline (payload.candidates[0].preview) is left out.",
+  "id": "20261205T231919Z-find_place-f50909"
+}

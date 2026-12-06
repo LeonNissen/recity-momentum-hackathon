@@ -1,0 +1,49 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233409Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "point": [
+        -90.0715,
+        29.9511
+      ],
+      "buffer_km": 2
+    },
+    "kind": "buildings"
+  },
+  "status": "finished",
+  "call_id": "38ccd0d8a7118343",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "38ccd0d8a7118343",
+    "data_version": "2026-12-02b",
+    "summary": "8887 buildings in 13 km2, Overture 2026-11-18.0",
+    "payload": {
+      "kind": "buildings",
+      "count": 8887,
+      "release": "2026-11-18.0"
+    },
+    "files": [
+      {
+        "name": "buildings_e92309e5.geojson",
+        "media_type": "application/geo+json",
+        "ref": "e92309e50a04c663",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/e92309e50a04c663/buildings_e92309e5.geojson?Expires=1796513937&KeyName=pangeai-prod-cdn-signing-key&Signature=iSsL_9CBKBeAH9JZu3AZ1n_nbzc",
+        "url_expires_at": "2026-12-05T23:38:57.078Z"
+      }
+    ],
+    "pending": [],
+    "sources": [],
+    "caveats": [
+      "Overture, through export_features; heights are sparse outside the US"
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, New Orleans",
+  "id": "20261205T233409Z-export_features-0ea9ba"
+}

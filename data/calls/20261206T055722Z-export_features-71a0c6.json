@@ -1,0 +1,34 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261206T055722Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "603c57d92739c426"
+    },
+    "kind": "roads"
+  },
+  "status": "unfinished",
+  "call_id": null,
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": null,
+    "data_version": "2026-12-02b",
+    "summary": "2 roads cells still being read; at least 4,198 roads found so far in 2 cells read (limit 150,000). Overture reads go on between calls, one cell about every 5 s with 2 reads queued across all users; a crowded cell splits into 4, so this list can grow. 2 parts still to build (listed in pending): call again with the same arguments in about 10 s; asking sooner does not speed it up.",
+    "payload": null,
+    "files": [],
+    "pending": [
+      "251_227/",
+      "251_226/"
+    ],
+    "sources": [],
+    "caveats": [],
+    "retry_after_s": 10
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "df4c6972-67cf-486f-87e3-95116e1fa89c",
+  "note": "",
+  "id": "20261206T055722Z-export_features-71a0c6"
+}

@@ -1,0 +1,79 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T191200Z",
+  "tool": "own",
+  "step": "tools/arguments.py: README grader-guide arguments (#i215); each number's formula over receipted inputs is in data/arguments/seattle-compact_sponge.json. Arithmetic only: installed rooftop solar at the mean atlas yield, an even move rate over the phasing window, shelter places per today's river-flood resident, phasing reductions",
+  "sources": [
+    {
+      "path": "results/numbers.json",
+      "sha256": "1534d82f3eaee4ad48aa28fdfd86905fb39f638428f086192d71d2a24e54aac5"
+    },
+    {
+      "path": "data/energy/seattle.json",
+      "sha256": "87132ea10852a5dc6fd7d0c881fd247c796e4aec51988e64ac91562306fec84e"
+    },
+    {
+      "path": "data/phasing/seattle.json",
+      "sha256": "8e31484c94362272455bf3cd36cc00dd2d1633d263ae449234696fad09562f1a"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "seattle.arguments.compact_sponge.solar_plan_gwh",
+      "value": 2776.0,
+      "unit": "GWh per year"
+    },
+    {
+      "key": "seattle.arguments.compact_sponge.solar_plan_share_of_electricity_today",
+      "value": 0.299,
+      "unit": "share"
+    },
+    {
+      "key": "seattle.arguments.compact_sponge.solar_plan_over_cooling",
+      "value": 5.67,
+      "unit": "times"
+    },
+    {
+      "key": "seattle.arguments.compact_sponge.solar_plan_mwp_over_peak_cooling",
+      "value": 4.92,
+      "unit": "times"
+    },
+    {
+      "key": "seattle.arguments.compact_sponge.move_years",
+      "value": 50,
+      "unit": "years"
+    },
+    {
+      "key": "seattle.arguments.compact_sponge.moves_per_year",
+      "value": 4804,
+      "unit": "residents per year"
+    },
+    {
+      "key": "seattle.arguments.compact_sponge.moves_per_year_share_of_city",
+      "value": 0.0068,
+      "unit": "share per year"
+    },
+    {
+      "key": "seattle.arguments.compact_sponge.movers_share_of_city",
+      "value": 0.338,
+      "unit": "share"
+    },
+    {
+      "key": "seattle.arguments.compact_sponge.shelter_places_over_river_flood_today",
+      "value": 3.3,
+      "unit": "times"
+    },
+    {
+      "key": "seattle.arguments.compact_sponge.river_flood_cut_by_2036",
+      "value": 0.784,
+      "unit": "share"
+    },
+    {
+      "key": "seattle.arguments.compact_sponge.landslide_cut_by_2036",
+      "value": 0.272,
+      "unit": "share"
+    }
+  ],
+  "writer": "tools/arguments.py",
+  "id": "20261206T191200Z-own-96512b"
+}

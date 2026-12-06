@@ -1,0 +1,58 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T235648Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "3c3a7730de5d3f2b"
+    },
+    "kind": "buildings"
+  },
+  "status": "finished",
+  "call_id": "53900cf4a288346b",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "53900cf4a288346b",
+    "data_version": "2026-12-02b",
+    "summary": "0 buildings in 36 km2, Overture 2026-11-18.0",
+    "payload": {
+      "kind": "buildings",
+      "count": 0,
+      "release": "2026-11-18.0"
+    },
+    "files": [
+      {
+        "name": "buildings_ad37fe62.geojson",
+        "media_type": "application/geo+json",
+        "ref": "ad37fe6278e0c7ca",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/ad37fe6278e0c7ca/buildings_ad37fe62.geojson?Expires=1796515308&KeyName=pangeai-prod-cdn-signing-key&Signature=Il1SpgDDnu1gsgOCx4uXsiAi4Xw",
+        "url_expires_at": "2026-12-06T00:01:48.039Z"
+      }
+    ],
+    "pending": [],
+    "sources": [
+      {
+        "layer": "buildings",
+        "dataset_id": "overture 2026-11-18.0 buildings",
+        "licence": "ODbL 1.0, (c) OpenStreetMap contributors, Overture Maps Foundation"
+      }
+    ],
+    "caveats": [
+      "Overture, through export_features; heights are sparse outside the US"
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [
+    {
+      "path": "data/toolkit/20261205T235648Z-export_features-df6ddc/buildings_ad37fe62.geojson",
+      "sha256": "ad37fe6278e0c7caf3b77c1c5068a56e18a6c87b78ed5a840ee22a0f961ea7a8",
+      "bytes": 42,
+      "source_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/ad37fe6278e0c7ca/buildings_ad37fe62.geojson?Expires=1796515308&KeyName=pangeai-prod-cdn-signing-key&Signature=Il1SpgDDnu1gsgOCx4uXsiAi4Xw"
+    }
+  ],
+  "writer": "momentum-resilient-city-24",
+  "note": "tool_use_id toolu_01JQcvH1xovGDYTRZsnnCxN6",
+  "id": "20261205T235648Z-export_features-df6ddc"
+}

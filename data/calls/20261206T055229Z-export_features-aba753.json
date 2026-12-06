@@ -1,0 +1,56 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261206T055229Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "131fb03a48c7e0ef"
+    },
+    "kind": "protected_areas"
+  },
+  "status": "finished",
+  "call_id": "a38744000f2bf2a0",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "a38744000f2bf2a0",
+    "data_version": "2026-12-02b",
+    "summary": "10 protected_areas in 129 km2",
+    "payload": {
+      "kind": "protected_areas",
+      "count": 10,
+      "release": null
+    },
+    "files": [
+      {
+        "name": "protected_areas_914d1395.geojson",
+        "media_type": "application/geo+json",
+        "ref": "914d1395efb33ba6",
+        "download_url": "https://cdn.pangeai.com/private/organizations/AnGg3aFMENeuxDwOtUqkTRRAdaGZiWT9/outputs/hackathon/914d1395efb33ba6/protected_areas_914d1395.geojson?Expires=1796536649&KeyName=pangeai-prod-cdn-signing-key&Signature=sjRlXSLETt43uv6k3RiXJmpw03w",
+        "url_expires_at": "2026-12-06T05:57:29.370Z"
+      }
+    ],
+    "pending": [],
+    "sources": [
+      {
+        "layer": "protected_areas",
+        "dataset_id": "geopackage/overture_protected_global/overture_protected_global.fgb",
+        "licence": "ODbL 1.0, (c) OpenStreetMap contributors, Overture Maps Foundation"
+      }
+    ],
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [
+    {
+      "path": "data/toolkit/20261206T055229Z-export_features-aba753/protected_areas_914d1395.geojson",
+      "sha256": "914d1395efb33ba6948c93e3682074e419f3bd78d231bb6299f5568525abd1d7",
+      "bytes": 19422,
+      "source_url": "https://cdn.pangeai.com/private/organizations/AnGg3aFMENeuxDwOtUqkTRRAdaGZiWT9/outputs/hackathon/914d1395efb33ba6/protected_areas_914d1395.geojson?Expires=1796536649&KeyName=pangeai-prod-cdn-signing-key&Signature=sjRlXSLETt43uv6k3RiXJmpw03w"
+    }
+  ],
+  "writer": "67ad7393-7aad-4055-b179-8bf7402f816e",
+  "note": "",
+  "id": "20261206T055229Z-export_features-aba753"
+}

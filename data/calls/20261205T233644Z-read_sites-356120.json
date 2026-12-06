@@ -1,0 +1,268 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233644Z",
+  "tool": "read_sites",
+  "arguments": {
+    "sites_ref": "a0257a542b1a7c12",
+    "layers": [
+      "flood_river",
+      "flood_river_rp100",
+      "flood_river_rp10",
+      "flood_coast",
+      "sea_level_2100",
+      "storm_tide_rp1000",
+      "quake_pga",
+      "liquefaction",
+      "landslide",
+      "wildfire"
+    ]
+  },
+  "status": "finished",
+  "call_id": "7df291bad288bbfe",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "7df291bad288bbfe",
+    "data_version": "2026-12-02b",
+    "summary": "read 1 sites at 10 layers",
+    "payload": {
+      "sites": [
+        {
+          "id": "Norfolk, Virginia, USA",
+          "properties": {
+            "admin_level": 6,
+            "country": "USA",
+            "display_name": "Norfolk, Virginia, USA",
+            "source": "locationiq"
+          },
+          "outside_boundary": null,
+          "area_m2": 171941401.1296548,
+          "residents": null,
+          "built_m2": null,
+          "values": {
+            "flood_river": {
+              "value": null,
+              "min": 0,
+              "mean": 0.14976721401206722,
+              "max": 3.984999895095825,
+              "p90": 0.7450000047683716,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "flood_river_rp100": {
+              "value": null,
+              "min": 0,
+              "mean": 0.12480579129804113,
+              "max": 3.571000099182129,
+              "p90": 0.44699999690055847,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "flood_river_rp10": {
+              "value": null,
+              "min": 0,
+              "mean": 0.08343730431287,
+              "max": 2.5959999561309814,
+              "p90": 0,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "flood_coast": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "sea_level_2100": {
+              "value": 1.401,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": null,
+              "station_km": 16.874990830667837,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "storm_tide_rp1000": {
+              "value": 3.102,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": null,
+              "station_km": 16.948200401023776,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "quake_pga": {
+              "value": null,
+              "min": 0.015170635655522346,
+              "mean": 0.015895807496413457,
+              "max": 0.016937997192144394,
+              "p90": 0.016114970669150352,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "liquefaction": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": {
+                "very low": 0.01469657749441884,
+                "moderate": 0.00907467204686461,
+                "high": 0.5710529225240076,
+                "very high": 0.40517582793470885
+              },
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "landslide": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": {
+                "very low": 0.9969198667874675,
+                "low": 0.0030801332125325403
+              },
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "wildfire": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": {
+                "water": 0.20166708835196873,
+                "WUI intermix, forest/shrubland/wetland": 0.1005410725352881,
+                "WUI intermix, grassland": 0.03488815280946865,
+                "non-WUI wildland, forest/shrubland/wetland": 5.153071764648535e-05,
+                "non-WUI wildland, grassland": 0.00018105387281197556,
+                "non-WUI dense built-up": 0.5655538043364724,
+                "non-WUI other land cover": 0.09711729737634368
+              },
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            }
+          },
+          "exposure": {
+            "flood_river": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 18196.8212583928,
+              "built_m2_in_zone": 2453203.9420932573,
+              "zone_share": 0.10848748058893574,
+              "approx": false
+            },
+            "flood_coast": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 67231.76263797206,
+              "built_m2_in_zone": 9381568.190580916,
+              "zone_share": 0.48419655022736185,
+              "approx": false
+            },
+            "quake_pga": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 0,
+              "built_m2_in_zone": 0,
+              "zone_share": 0,
+              "approx": false
+            },
+            "liquefaction": {
+              "modelled": true,
+              "reason": "not modelled for 10.56% of this footprint: no data for this hazard inside the boundary",
+              "unmodelled_share": 0.1056073312891268,
+              "residents_in_zone": 0,
+              "built_m2_in_zone": 0,
+              "zone_share": 0,
+              "approx": false
+            },
+            "landslide": {
+              "modelled": true,
+              "reason": "not modelled for 2.95% of this footprint: no data for this hazard inside the boundary",
+              "unmodelled_share": 0.029507603102056357,
+              "residents_in_zone": 0,
+              "built_m2_in_zone": 0,
+              "zone_share": 0,
+              "approx": false
+            },
+            "wildfire": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 13686.079824910923,
+              "built_m2_in_zone": 1984452.4015026412,
+              "zone_share": 0.13542922534475674,
+              "approx": false
+            },
+            "hot_days": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 251383.0251560649,
+              "built_m2_in_zone": 29149300.99473781,
+              "zone_share": 1,
+              "approx": false
+            }
+          }
+        }
+      ],
+      "next_offset": null,
+      "units": {
+        "flood_river": "m",
+        "flood_river_rp100": "m",
+        "flood_river_rp10": "m",
+        "flood_coast": "m",
+        "sea_level_2100": "m",
+        "storm_tide_rp1000": "m",
+        "quake_pga": "g",
+        "liquefaction": "share of the site (0-1) by class",
+        "landslide": "share of the site (0-1) by class",
+        "wildfire": "share of the site (0-1) by class"
+      },
+      "total_units": {}
+    },
+    "files": [],
+    "pending": [],
+    "sources": "omitted in this copy",
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, Norfolk VA",
+  "id": "20261205T233644Z-read_sites-356120"
+}

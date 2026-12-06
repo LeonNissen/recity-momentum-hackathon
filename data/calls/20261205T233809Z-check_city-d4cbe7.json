@@ -1,0 +1,137 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233809Z",
+  "tool": "check_city",
+  "arguments": {
+    "boundary_ref": "c4e7b09448f9a136"
+  },
+  "status": "finished",
+  "call_id": "62d1f789751c226f",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "62d1f789751c226f",
+    "data_version": "2026-12-02b",
+    "payload": {
+      "population_2025": 11144011.387713313,
+      "hazard_check": {
+        "count": 5,
+        "minimum": 2
+      },
+      "hazards": [
+        {
+          "layer": "flood_river",
+          "modelled": true,
+          "residents_in_zone": 742091.4002624766
+        },
+        {
+          "layer": "flood_coast",
+          "modelled": true,
+          "residents_in_zone": 191879.84615646838
+        },
+        {
+          "layer": "quake_pga",
+          "modelled": true,
+          "residents_in_zone": 11144011.387713313
+        },
+        {
+          "layer": "liquefaction",
+          "modelled": true,
+          "residents_in_zone": 11100520.713857025
+        },
+        {
+          "layer": "landslide",
+          "modelled": true,
+          "residents_in_zone": 0
+        },
+        {
+          "layer": "wildfire",
+          "modelled": true,
+          "residents_in_zone": 22246.063532703964
+        },
+        {
+          "layer": "hot_days",
+          "modelled": true,
+          "residents_in_zone": 11124034.411538936
+        }
+      ],
+      "land_today": {
+        "green_ha": 12806.046981728428,
+        "biomass_carbon_t": 270184.0640273136
+      }
+    },
+    "pending": []
+  },
+  "numbers": [
+    {
+      "key": "jakarta.residents_2025",
+      "value": 11144011.387713313,
+      "unit": "residents",
+      "pointer": "/payload/population_2025"
+    },
+    {
+      "key": "jakarta.hazards_passing",
+      "value": 5,
+      "unit": "hazards",
+      "pointer": "/payload/hazard_check/count"
+    },
+    {
+      "key": "jakarta.green_ha",
+      "value": 12806.046981728428,
+      "unit": "ha",
+      "pointer": "/payload/land_today/green_ha"
+    },
+    {
+      "key": "jakarta.biomass_carbon_t",
+      "value": 270184.0640273136,
+      "unit": "t C",
+      "pointer": "/payload/land_today/biomass_carbon_t"
+    },
+    {
+      "key": "jakarta.flood_river.residents",
+      "value": 742091.4002624766,
+      "unit": "residents",
+      "pointer": "/payload/hazards/0/residents_in_zone"
+    },
+    {
+      "key": "jakarta.flood_coast.residents",
+      "value": 191879.84615646838,
+      "unit": "residents",
+      "pointer": "/payload/hazards/1/residents_in_zone"
+    },
+    {
+      "key": "jakarta.quake_pga.residents",
+      "value": 11144011.387713313,
+      "unit": "residents",
+      "pointer": "/payload/hazards/2/residents_in_zone"
+    },
+    {
+      "key": "jakarta.liquefaction.residents",
+      "value": 11100520.713857025,
+      "unit": "residents",
+      "pointer": "/payload/hazards/3/residents_in_zone"
+    },
+    {
+      "key": "jakarta.landslide.residents",
+      "value": 0,
+      "unit": "residents",
+      "pointer": "/payload/hazards/4/residents_in_zone"
+    },
+    {
+      "key": "jakarta.wildfire.residents",
+      "value": 22246.063532703964,
+      "unit": "residents",
+      "pointer": "/payload/hazards/5/residents_in_zone"
+    },
+    {
+      "key": "jakarta.hot_days.residents",
+      "value": 11124034.411538936,
+      "unit": "residents",
+      "pointer": "/payload/hazards/6/residents_in_zone"
+    }
+  ],
+  "files": [],
+  "writer": "momentum-resilient-city-6d",
+  "note": "#i21. Copied from the tool answer by the agent, value by value. Abridged: residents per hazard, population, hazard count, green and biomass only; built_m2, zone_share, coastal block, sources and caveats omitted. find_place call_id 5b63fa849f58eed8. boundary is the province incl. sea, 6590 km2",
+  "id": "20261205T233809Z-check_city-d4cbe7"
+}

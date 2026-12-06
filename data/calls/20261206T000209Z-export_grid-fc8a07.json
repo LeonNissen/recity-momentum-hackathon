@@ -1,0 +1,33 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261206T000209Z",
+  "tool": "export_grid",
+  "arguments": {
+    "area": {
+      "shapes_ref": "373614c6f34c6fc9"
+    },
+    "layers": [
+      "flood_river_rp100",
+      "flood_river_rp10",
+      "sea_level_2100",
+      "storm_tide_rp1000",
+      "land_cover",
+      "water_occurrence"
+    ],
+    "cell_m": 100
+  },
+  "status": "unfinished",
+  "call_id": null,
+  "data_version": null,
+  "response": {
+    "code": "bad_request",
+    "message": "sea_level_2100 is a point layer, which this function cannot read",
+    "hint": "point layers are read at your sites with read_sites",
+    "extras": {}
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "momentum-resilient-city-da",
+  "note": "tool_use_id toolu_013tw62khUp7yhDrPn6RGLWC",
+  "id": "20261206T000209Z-export_grid-fc8a07"
+}

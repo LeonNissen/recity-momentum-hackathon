@@ -1,0 +1,49 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233802Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "point": [
+        9.9937,
+        53.5511
+      ],
+      "buffer_km": 2
+    },
+    "kind": "buildings"
+  },
+  "status": "finished",
+  "call_id": "8622e36f85041748",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "8622e36f85041748",
+    "data_version": "2026-12-02b",
+    "summary": "5713 buildings in 13 km2, Overture 2026-11-18.0",
+    "payload": {
+      "count": 5713,
+      "kind": "buildings",
+      "release": "2026-11-18.0"
+    },
+    "files": [
+      {
+        "name": "buildings_726f3400.geojson",
+        "media_type": "application/geo+json",
+        "ref": "726f340070b40c39",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/726f340070b40c39/buildings_726f3400.geojson?Expires=1796514154&KeyName=pangeai-prod-cdn-signing-key&Signature=2IRGxCD1o-5TVIEbwgqkWNJFYGc",
+        "url_expires_at": "2026-12-05T23:42:34.557Z"
+      }
+    ],
+    "pending": [],
+    "sources": "OMITTED_IN_LOG_COPY",
+    "caveats": [
+      "Overture, through export_features; heights are sparse outside the US"
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, Hamburg",
+  "id": "20261205T233802Z-export_features-b06842"
+}

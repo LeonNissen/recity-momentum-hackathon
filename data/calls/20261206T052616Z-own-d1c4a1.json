@@ -1,0 +1,231 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T052616Z",
+  "tool": "own",
+  "step": "tools/energy.py on the 100 m grids (docs/research/energy-sizing.md): cooling = residents x floor m2 per person x cooling degree days x kWh per m2 per degree day / seasonal COP; rooftop = built surface x usable share x kWp per m2 x PVOUT x 365; fields and wind only on open ground clear of the zones flood_river, flood_coast, liquefaction, landslide, wildfire, not protected, not steep, no trees, biomass <= 0 Mg C per ha; battery = smallest that serves cooling through a 72 h grid cut on design hot days with the rooftop solar outside both flood zones. Constants: roof_usable_share=0.32; pv_kwp_per_m2=0.2; ground_pv_mwp_per_km2=86.0; wind_mw_per_km2=3.0; wind_min_speed_ms=6.0; turbine_cut_in_ms=4.0; turbine_rated_ms=9.8; turbine_cut_out_ms=25.0; pv_max_slope_deg=1.72; wind_max_slope_deg=11.31; battery_round_trip=0.85; ac_seasonal_cop=4.2; electricity_kwh_per_capita=13061; floor_m2_per_person=62.4; cooling_kwh_th_per_m2_cdd=0.0605; nonresidential_floor_m2_per_person=27.4; cdd_base_c=18.0; design_day_tmax_c=35.0; diurnal_range_k=8.0; wind_setback_m=500.0; field_min_ha=1.0",
+  "sources": [
+    {
+      "path": "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+      "sha256": "53b88e3520e482cfa50c0eb98a316011a7aa2fd35a17687139f6c66b1847bcf1"
+    },
+    {
+      "path": "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+      "sha256": "3040dc4dc5e13a989b45c3f509decaa4c77c3c34d442c805960bea1badc1374d"
+    },
+    {
+      "path": "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+      "sha256": "072491dc4340cd1618e49ed9daef813c0a7cc67931beef5b3b3bfebb07605245"
+    },
+    {
+      "path": "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+      "sha256": "2428dfe45d2b036b7a4f7bc0ee4a1ba8b339cbaf8cca44620268ed138d07e058"
+    },
+    {
+      "path": "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+      "sha256": "451870225d71c5cecbfd0e2f52e8825977ed2397d2d069c583a4947ed704d5f2"
+    },
+    {
+      "path": "data/toolkit/20261206T024800Z-export_features-ea847c/substations_fc315b3e.geojson",
+      "sha256": "fc315b3e1341a4b4da150a0b72416f58a6738f93cecc19fcc792be3b20ee62f4"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "seattle.energy.residents",
+      "value": 709946,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.energy.cdd_2041_2060",
+      "value": 767.4,
+      "unit": "degree days per year"
+    },
+    {
+      "key": "seattle.energy.cooling_gwh",
+      "value": 489.7,
+      "unit": "GWh per year"
+    },
+    {
+      "key": "seattle.energy.peak_cooling_mw",
+      "value": 451.1,
+      "unit": "MW"
+    },
+    {
+      "key": "seattle.energy.design_day_cooling_mwh",
+      "value": 8296,
+      "unit": "MWh"
+    },
+    {
+      "key": "seattle.energy.electricity_today_gwh",
+      "value": 9273,
+      "unit": "GWh per year"
+    },
+    {
+      "key": "seattle.energy.built_surface_m2",
+      "value": 54088638,
+      "unit": "m2"
+    },
+    {
+      "key": "seattle.energy.rooftop_mwp",
+      "value": 3461.7,
+      "unit": "MWp"
+    },
+    {
+      "key": "seattle.energy.rooftop_gwh",
+      "value": 4331.8,
+      "unit": "GWh per year"
+    },
+    {
+      "key": "seattle.energy.rooftop_pvout",
+      "value": 3.428,
+      "unit": "kWh per kWp per day"
+    },
+    {
+      "key": "seattle.energy.rooftop_mwp_outside_flood_zones",
+      "value": 2997.4,
+      "unit": "MWp"
+    },
+    {
+      "key": "seattle.energy.rooftop_gwh_outside_flood_zones",
+      "value": 3746.7,
+      "unit": "GWh per year"
+    },
+    {
+      "key": "seattle.energy.fields",
+      "value": 0,
+      "unit": "fields"
+    },
+    {
+      "key": "seattle.energy.field_ha",
+      "value": 0.0,
+      "unit": "ha"
+    },
+    {
+      "key": "seattle.energy.field_mwp",
+      "value": 0.0,
+      "unit": "MWp"
+    },
+    {
+      "key": "seattle.energy.field_gwh",
+      "value": 0.0,
+      "unit": "GWh per year"
+    },
+    {
+      "key": "seattle.energy.field_biomass_mgc",
+      "value": 0.0,
+      "unit": "Mg C"
+    },
+    {
+      "key": "seattle.energy.field_tree_cover_ha",
+      "value": 0.0,
+      "unit": "ha"
+    },
+    {
+      "key": "seattle.energy.wind_median_ms",
+      "value": 5.29,
+      "unit": "m/s"
+    },
+    {
+      "key": "seattle.energy.wind_max_ms",
+      "value": 6.56,
+      "unit": "m/s"
+    },
+    {
+      "key": "seattle.energy.wind_city_ha_windy_enough",
+      "value": 4659.1,
+      "unit": "ha"
+    },
+    {
+      "key": "seattle.energy.wind_open_ground_windy_enough_ha",
+      "value": 59.0,
+      "unit": "ha"
+    },
+    {
+      "key": "seattle.energy.wind_eligible_ha",
+      "value": 0.0,
+      "unit": "ha"
+    },
+    {
+      "key": "seattle.energy.wind_eligible_windy_ha",
+      "value": 0.0,
+      "unit": "ha"
+    },
+    {
+      "key": "seattle.energy.wind_sited_ha",
+      "value": 0.0,
+      "unit": "ha"
+    },
+    {
+      "key": "seattle.energy.wind_mw",
+      "value": 0.0,
+      "unit": "MW"
+    },
+    {
+      "key": "seattle.energy.wind_gwh",
+      "value": 0.0,
+      "unit": "GWh per year"
+    },
+    {
+      "key": "seattle.energy.substations",
+      "value": 30,
+      "unit": "substations"
+    },
+    {
+      "key": "seattle.energy.substations_on_a_flood_zone_cell",
+      "value": 4,
+      "unit": "substations"
+    },
+    {
+      "key": "seattle.energy.battery_mwh",
+      "value": 3267,
+      "unit": "MWh"
+    },
+    {
+      "key": "seattle.energy.battery_mw",
+      "value": 359.5,
+      "unit": "MW"
+    },
+    {
+      "key": "seattle.energy.cut_served_without_battery",
+      "value": 0.637,
+      "unit": "share"
+    },
+    {
+      "key": "seattle.energy.biomass_today_mgc",
+      "value": 823118,
+      "unit": "Mg C"
+    },
+    {
+      "key": "seattle.energy.biomass_after_mgc",
+      "value": 823118,
+      "unit": "Mg C"
+    },
+    {
+      "key": "seattle.energy.tree_cover_today_ha",
+      "value": 9735.2,
+      "unit": "ha"
+    },
+    {
+      "key": "seattle.energy.tree_cover_after_ha",
+      "value": 9735.2,
+      "unit": "ha"
+    },
+    {
+      "key": "seattle.energy.clean_gwh",
+      "value": 4331.8,
+      "unit": "GWh per year"
+    },
+    {
+      "key": "seattle.energy.clean_over_cooling",
+      "value": 8.85,
+      "unit": "ratio"
+    },
+    {
+      "key": "seattle.energy.clean_share_of_electricity",
+      "value": 0.467,
+      "unit": "share"
+    }
+  ],
+  "writer": "tools/energy.py",
+  "id": "20261206T052616Z-own-d1c4a1"
+}

@@ -1,0 +1,23 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261206T015659Z",
+  "tool": "find_place",
+  "arguments": {
+    "name": "Seyhan",
+    "country": "Türkiye"
+  },
+  "status": "unfinished",
+  "call_id": null,
+  "data_version": null,
+  "response": {
+    "code": "place_not_found",
+    "message": "The best match for 'Seyhan, Türkiye' is 'Seyhan River, Adana, Mediterranean Region, Turkey', which has no boundary polygon. A different place with the same name, 'Seyhan, Adana, Mediterranean Region, Turkey', does have one, and it was not used.",
+    "hint": "call again with admin_level (2 country, 4 state or region, and 5 to 10 for districts and cities, which vary by country), or with the name of a containing area from the message; or draw the boundary and save it with save_shapes",
+    "extras": {}
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "momentum-resilient-city-bd",
+  "note": "tool_use_id toolu_01M5exz1euAv9tGgyEgA4tyq",
+  "id": "20261206T015659Z-find_place-9d966b"
+}

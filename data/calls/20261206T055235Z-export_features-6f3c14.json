@@ -1,0 +1,56 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261206T055235Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "131fb03a48c7e0ef"
+    },
+    "kind": "railways"
+  },
+  "status": "finished",
+  "call_id": "28b0237f88f5d047",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "28b0237f88f5d047",
+    "data_version": "2026-12-02b",
+    "summary": "543 railways in 129 km2",
+    "payload": {
+      "kind": "railways",
+      "count": 543,
+      "release": null
+    },
+    "files": [
+      {
+        "name": "railways_7b8437ea.geojson",
+        "media_type": "application/geo+json",
+        "ref": "7b8437ea4c9fe2c4",
+        "download_url": "https://cdn.pangeai.com/private/organizations/AnGg3aFMENeuxDwOtUqkTRRAdaGZiWT9/outputs/hackathon/7b8437ea4c9fe2c4/railways_7b8437ea.geojson?Expires=1796536655&KeyName=pangeai-prod-cdn-signing-key&Signature=9lpG8EmPuMFqdaH1O5lDrvyncUQ",
+        "url_expires_at": "2026-12-06T05:57:35.552Z"
+      }
+    ],
+    "pending": [],
+    "sources": [
+      {
+        "layer": "railways",
+        "dataset_id": "geopackage/overture_railways_global/overture_railways_global.fgb",
+        "licence": "ODbL 1.0, (c) OpenStreetMap contributors, Overture Maps Foundation"
+      }
+    ],
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [
+    {
+      "path": "data/toolkit/20261206T055235Z-export_features-6f3c14/railways_7b8437ea.geojson",
+      "sha256": "7b8437ea4c9fe2c4e61e3c87c9ff5811e733d2107fe9f1effad87e40e1526f24",
+      "bytes": 269841,
+      "source_url": "https://cdn.pangeai.com/private/organizations/AnGg3aFMENeuxDwOtUqkTRRAdaGZiWT9/outputs/hackathon/7b8437ea4c9fe2c4/railways_7b8437ea.geojson?Expires=1796536655&KeyName=pangeai-prod-cdn-signing-key&Signature=9lpG8EmPuMFqdaH1O5lDrvyncUQ"
+    }
+  ],
+  "writer": "67ad7393-7aad-4055-b179-8bf7402f816e",
+  "note": "",
+  "id": "20261206T055235Z-export_features-6f3c14"
+}

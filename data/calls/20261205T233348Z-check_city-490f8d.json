@@ -1,0 +1,152 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233348Z",
+  "tool": "check_city",
+  "arguments": {
+    "boundary_ref": "99a28441068ca495"
+  },
+  "status": "finished",
+  "call_id": "e85ddf8c5c4397e3",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "e85ddf8c5c4397e3",
+    "data_version": "2026-12-02b",
+    "summary": "412,514 residents (meets the 100,000 lock); 4 of 6 hazards reach the threshold",
+    "payload": {
+      "population_2025": 412514.2198940176,
+      "population_check": {
+        "minimum": 100000,
+        "passes": true
+      },
+      "hazards": [
+        {
+          "layer": "flood_river",
+          "modelled": true,
+          "reason": null,
+          "unmodelled_resident_share": 0,
+          "residents_in_zone": 13181.108173454848,
+          "built_m2_in_zone": 2133665.2502047406,
+          "zone_share": 0.07683402259011089,
+          "meets_threshold": true,
+          "city_wide": false,
+          "comparison": "yes"
+        },
+        {
+          "layer": "flood_coast",
+          "modelled": true,
+          "reason": "not modelled for 70% of residents: nearest storm-tide station 26.3 km away (limit 25 km) (and 1 other reason)",
+          "unmodelled_resident_share": 0.7000138316315939,
+          "residents_in_zone": 23163.948988930242,
+          "built_m2_in_zone": 5850513.078865064,
+          "zone_share": 0.43416916526635957,
+          "meets_threshold": true,
+          "city_wide": false,
+          "comparison": "yes"
+        },
+        {
+          "layer": "quake_pga",
+          "modelled": true,
+          "reason": null,
+          "unmodelled_resident_share": 0,
+          "residents_in_zone": 0,
+          "built_m2_in_zone": 0,
+          "zone_share": 0,
+          "meets_threshold": false,
+          "city_wide": false,
+          "comparison": "via liquefaction"
+        },
+        {
+          "layer": "liquefaction",
+          "modelled": true,
+          "reason": "not modelled for 2.82% of residents: no data for this hazard inside the boundary",
+          "unmodelled_resident_share": 0.028210631786447893,
+          "residents_in_zone": 0,
+          "built_m2_in_zone": 0,
+          "zone_share": 0,
+          "meets_threshold": false,
+          "city_wide": false,
+          "comparison": "yes"
+        },
+        {
+          "layer": "landslide",
+          "modelled": true,
+          "reason": null,
+          "unmodelled_resident_share": 0,
+          "residents_in_zone": 0,
+          "built_m2_in_zone": 0,
+          "zone_share": 0,
+          "meets_threshold": false,
+          "city_wide": false,
+          "comparison": "yes"
+        },
+        {
+          "layer": "wildfire",
+          "modelled": true,
+          "reason": null,
+          "unmodelled_resident_share": 0,
+          "residents_in_zone": 94514.02190405459,
+          "built_m2_in_zone": 14261200.128075063,
+          "zone_share": 0.2389106111720671,
+          "meets_threshold": true,
+          "city_wide": false,
+          "comparison": "yes"
+        },
+        {
+          "layer": "hot_days",
+          "modelled": true,
+          "reason": null,
+          "unmodelled_resident_share": 0,
+          "residents_in_zone": 412514.2198940176,
+          "built_m2_in_zone": 61709975.104749516,
+          "zone_share": 1,
+          "meets_threshold": true,
+          "city_wide": true,
+          "comparison": "no, city-wide"
+        }
+      ],
+      "hazard_check": {
+        "minimum": 2,
+        "count": 4,
+        "unknown": 0,
+        "passes": true
+      },
+      "land_today": {
+        "green_ha": 18532.50753267007,
+        "biomass_carbon_t": 574764.3304486957,
+        "soil_carbon_t": null
+      },
+      "coastal": {
+        "level_m": 4.886,
+        "level_min_m": 4.042,
+        "modelled": true,
+        "reason": "not modelled for 70% of residents: nearest storm-tide station 26.3 km away (limit 25 km) (and 1 other reason)",
+        "sea_cell_residents": 2405.213433071494,
+        "sea_level_m": 1.256,
+        "sea_level_point_km": 11.545689035745784,
+        "storm_tide_m": 3.63,
+        "storm_tide_station_km": 6.241714877820223,
+        "unmodelled_resident_share": 0.7000138316315939
+      },
+      "official_cover": null
+    },
+    "files": [],
+    "pending": [],
+    "sources": "omitted in this copy",
+    "caveats": [
+      "defences not modelled; GLO-30 is a surface model on EGM2008, not mean sea level",
+      "cells are 5 km across, so a city covers only a few of them",
+      "cells are 1 km across, so a city covers only a few of them",
+      "cells are 1 km across, so a city covers only a few of them",
+      "band 3 is the models' p90; band 1 the median, band 2 the p10; cells are 27.8 km across, so a city covers only a few of them",
+      "GHSL values are per 1 ha source cell; counts weight by pixel area",
+      "zone_share is a share of the boundary's area, not of residents; for flood_coast the sea counts as in the zone."
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "scout of 8 US cities; logged copy omits the sources list and the preview polygon",
+  "id": "20261205T233348Z-check_city-490f8d"
+}

@@ -1,0 +1,43 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233132Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "f4a0a11045ddc46b"
+    },
+    "kind": "substations"
+  },
+  "status": "finished",
+  "call_id": "4e4118eed8de8d9e",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "4e4118eed8de8d9e",
+    "data_version": "2026-12-02b",
+    "summary": "31 substations in 909 km2",
+    "payload": {
+      "kind": "substations",
+      "count": 31,
+      "release": null
+    },
+    "files": [
+      {
+        "name": "substations_38c756f8.geojson",
+        "media_type": "application/geo+json",
+        "ref": "38c756f8d2259c14",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/38c756f8d2259c14/substations_38c756f8.geojson?Expires=1796513745&KeyName=pangeai-prod-cdn-signing-key&Signature=pwf1H2oGeHwk_NaPebW60c6gMw8",
+        "url_expires_at": "2026-12-05T23:35:45.298Z"
+      }
+    ],
+    "pending": [],
+    "sources": [],
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, New Orleans",
+  "id": "20261205T233132Z-export_features-3d06fd"
+}

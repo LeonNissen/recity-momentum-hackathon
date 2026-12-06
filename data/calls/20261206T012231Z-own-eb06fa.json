@@ -1,0 +1,176 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T012231Z",
+  "tool": "own",
+  "step": "tools/exposure.py: footprints of export_features binned to the 100 m grid by the mean corner of their largest part, each counted times the zone's in_zone share of its cell; after: tools/exposure.py on kochi-plan.tif: residents per cell after the design times the zone's share; a cell that loses residents loses the same share of its buildings and built m2; new residents bring the city's average built m2 per resident and one building per 2.3 residents",
+  "sources": [
+    {
+      "path": "data/toolkit/20261205T233555Z-export_grid-d9524d/grid_100m_887c6bed.tif",
+      "sha256": "887c6bed1a0445df73610dbf8c0c84d9039a02283fcd68d7c76bd844b0ad10c7"
+    },
+    {
+      "path": "data/toolkit/20261205T232920Z-export_grid-533b13/grid_100m_8c102908.tif",
+      "sha256": "8c102908ea6e2ff7f820dc51cee172483c363102b5b1fcbe5f8b6f55b04088fd"
+    },
+    {
+      "path": "data/toolkit/20261206T000232Z-export_grid-49f460/grid_100m_07702885.tif",
+      "sha256": "077028852f71c2daea7443461b546225b9b9e63a7dbad5427bb150c24dea4432"
+    },
+    {
+      "path": "data/toolkit/20261205T235536Z-export_features-2fd164/protected_areas_ad37fe62.geojson",
+      "sha256": "ad37fe6278e0c7caf3b77c1c5068a56e18a6c87b78ed5a840ee22a0f961ea7a8"
+    },
+    {
+      "path": "data/toolkit/20261206T000137Z-export_features-aa9ae7/buildings_6ef2988f.geojson",
+      "sha256": "6ef2988f66d02f27c663e68520cf672d7d97c263e4294ffc1679d7e4e6c263d1"
+    },
+    {
+      "path": "data/rehousing/kochi-plan.tif",
+      "sha256": "f7a8fe0d527f4986aec1bd21b169abfbf1e15a3ab8add261affb9ce00cb8cf6c"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "kochi.exposure.flood_river.buildings_today",
+      "value": 78628.4,
+      "unit": "buildings"
+    },
+    {
+      "key": "kochi.exposure.rehousing-cap150.flood_river.residents_after",
+      "value": 103411.7,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.exposure.rehousing-cap150.flood_river.buildings_after",
+      "value": 40218.4,
+      "unit": "buildings"
+    },
+    {
+      "key": "kochi.exposure.rehousing-cap150.flood_river.built_m2_after",
+      "value": 8977911.8,
+      "unit": "m2"
+    },
+    {
+      "key": "kochi.exposure.flood_coast.buildings_today",
+      "value": 11285.2,
+      "unit": "buildings"
+    },
+    {
+      "key": "kochi.exposure.rehousing-cap150.flood_coast.residents_after",
+      "value": 4865.0,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.exposure.rehousing-cap150.flood_coast.buildings_after",
+      "value": 1678.9,
+      "unit": "buildings"
+    },
+    {
+      "key": "kochi.exposure.rehousing-cap150.flood_coast.built_m2_after",
+      "value": 461984.3,
+      "unit": "m2"
+    },
+    {
+      "key": "kochi.exposure.liquefaction.buildings_today",
+      "value": 76981.2,
+      "unit": "buildings"
+    },
+    {
+      "key": "kochi.exposure.rehousing-cap150.liquefaction.residents_after",
+      "value": 131938.8,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.exposure.rehousing-cap150.liquefaction.buildings_after",
+      "value": 50861.1,
+      "unit": "buildings"
+    },
+    {
+      "key": "kochi.exposure.rehousing-cap150.liquefaction.built_m2_after",
+      "value": 11228031.9,
+      "unit": "m2"
+    },
+    {
+      "key": "kochi.exposure.landslide.buildings_today",
+      "value": 56133.2,
+      "unit": "buildings"
+    },
+    {
+      "key": "kochi.exposure.rehousing-cap150.landslide.residents_after",
+      "value": 123930.0,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.exposure.rehousing-cap150.landslide.buildings_after",
+      "value": 52574.6,
+      "unit": "buildings"
+    },
+    {
+      "key": "kochi.exposure.rehousing-cap150.landslide.built_m2_after",
+      "value": 12347933.3,
+      "unit": "m2"
+    },
+    {
+      "key": "kochi.exposure.wildfire.buildings_today",
+      "value": 98291.6,
+      "unit": "buildings"
+    },
+    {
+      "key": "kochi.exposure.rehousing-cap150.wildfire.residents_after",
+      "value": 228002.8,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.exposure.rehousing-cap150.wildfire.buildings_after",
+      "value": 95155.5,
+      "unit": "buildings"
+    },
+    {
+      "key": "kochi.exposure.rehousing-cap150.wildfire.built_m2_after",
+      "value": 20549956.6,
+      "unit": "m2"
+    },
+    {
+      "key": "kochi.exposure.hot_days.buildings_today",
+      "value": 0.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "kochi.exposure.rehousing-cap150.hot_days.residents_after",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.exposure.rehousing-cap150.hot_days.buildings_after",
+      "value": 0.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "kochi.exposure.rehousing-cap150.hot_days.built_m2_after",
+      "value": 0.0,
+      "unit": "m2"
+    },
+    {
+      "key": "kochi.exposure.quake_pga.buildings_today",
+      "value": 120451.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "kochi.exposure.rehousing-cap150.quake_pga.residents_after",
+      "value": 293206.9,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.exposure.rehousing-cap150.quake_pga.buildings_after",
+      "value": 119796.1,
+      "unit": "buildings"
+    },
+    {
+      "key": "kochi.exposure.rehousing-cap150.quake_pga.built_m2_after",
+      "value": 26906815.2,
+      "unit": "m2"
+    }
+  ],
+  "writer": "tools/exposure.py",
+  "id": "20261206T012231Z-own-eb06fa"
+}

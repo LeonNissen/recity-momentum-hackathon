@@ -1,0 +1,45 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233616Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "d9516e3cd18ba3e2"
+    },
+    "kind": "power_lines"
+  },
+  "status": "finished",
+  "call_id": "fb2aa29d2fdef47b",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "fb2aa29d2fdef47b",
+    "data_version": "2026-12-02b",
+    "summary": "192 power_lines in 87 km2",
+    "payload": {
+      "kind": "power_lines",
+      "count": 192,
+      "release": null
+    },
+    "files": [
+      {
+        "name": "power_lines_b36d2f7c.geojson",
+        "media_type": "application/geo+json",
+        "ref": "b36d2f7c33c4d235",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/b36d2f7c33c4d235/power_lines_b36d2f7c.geojson?Expires=1796514053&KeyName=pangeai-prod-cdn-signing-key&Signature=rM5KIRhH7_hkVg28Lzd19MNXYw8",
+        "url_expires_at": "2026-12-05T23:40:53.035Z"
+      }
+    ],
+    "pending": [],
+    "sources": "OMITTED_IN_LOG_COPY",
+    "caveats": [
+      "OpenStreetMap lines with voltages"
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, Lisbon",
+  "id": "20261205T233616Z-export_features-7cc521"
+}

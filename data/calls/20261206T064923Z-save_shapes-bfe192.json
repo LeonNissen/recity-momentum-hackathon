@@ -1,0 +1,200 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261206T064923Z",
+  "tool": "save_shapes",
+  "arguments": {
+    "append_to": "341d6e3904cb18ad",
+    "features": [
+      {
+        "type": "Feature",
+        "id": "zones-00101-1",
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  -122.298439,
+                  47.657422
+                ],
+                [
+                  -122.294846,
+                  47.657422
+                ],
+                [
+                  -122.294846,
+                  47.654728
+                ],
+                [
+                  -122.298439,
+                  47.654728
+                ],
+                [
+                  -122.298439,
+                  47.657422
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  -122.297541,
+                  47.658321
+                ],
+                [
+                  -122.290355,
+                  47.658321
+                ],
+                [
+                  -122.290355,
+                  47.657422
+                ],
+                [
+                  -122.297541,
+                  47.657422
+                ],
+                [
+                  -122.297541,
+                  47.658321
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  -122.293948,
+                  47.659219
+                ],
+                [
+                  -122.291253,
+                  47.659219
+                ],
+                [
+                  -122.291253,
+                  47.658321
+                ],
+                [
+                  -122.293948,
+                  47.658321
+                ],
+                [
+                  -122.293948,
+                  47.659219
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  -122.275982,
+                  47.507404
+                ],
+                [
+                  -122.275083,
+                  47.507404
+                ],
+                [
+                  -122.275083,
+                  47.506505
+                ],
+                [
+                  -122.275982,
+                  47.506505
+                ],
+                [
+                  -122.275982,
+                  47.507404
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  -122.25532,
+                  47.68527
+                ],
+                [
+                  -122.253524,
+                  47.68527
+                ],
+                [
+                  -122.253524,
+                  47.684372
+                ],
+                [
+                  -122.25532,
+                  47.684372
+                ],
+                [
+                  -122.25532,
+                  47.68527
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  -122.253524,
+                  47.684372
+                ],
+                [
+                  -122.251727,
+                  47.684372
+                ],
+                [
+                  -122.251727,
+                  47.683474
+                ],
+                [
+                  -122.253524,
+                  47.683474
+                ],
+                [
+                  -122.253524,
+                  47.684372
+                ]
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "residents": 0,
+          "built_m2": 17611.5,
+          "cells": 28,
+          "wholly_in_zones": [
+            "liquefaction",
+            "wildfire"
+          ],
+          "kind": "merged cells, each wholly in or wholly out of every zone"
+        }
+      }
+    ]
+  },
+  "status": "finished",
+  "call_id": "f1d621a37b0cf435",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "f1d621a37b0cf435",
+    "data_version": "2026-12-02b",
+    "summary": "Saved 3157 features (138.0 km2 of polygon), centred 47.62 N, 122.34 W",
+    "payload": {
+      "ref": "56abcaa7358d5c35",
+      "feature_count": 3157,
+      "area_km2": 138.0285712141547
+    },
+    "files": [],
+    "pending": [],
+    "sources": [],
+    "caveats": [
+      "Feature zones-00101-1 crossed itself; it was repaired and only its polygon parts kept."
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "momentum-resilient-city-f3",
+  "note": "tool_use_id toolu_014LKDrKr5a8LX5htqVxa5Rh",
+  "provenance": "recovered from session transcript, 0f99b52c-2b8b-4b4f-b872-5986a9b1ad07/agent-a3b8923f5541a6a56, 2026-12-06T06:49:23.754Z",
+  "id": "20261206T064923Z-save_shapes-bfe192"
+}

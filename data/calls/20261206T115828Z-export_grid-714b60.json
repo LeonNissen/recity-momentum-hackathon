@@ -1,0 +1,169 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261206T115828Z",
+  "tool": "export_grid",
+  "arguments": {
+    "area": {
+      "bbox": [
+        -122.86,
+        47.181,
+        -121.824,
+        48.034
+      ]
+    },
+    "layers": [
+      "elevation",
+      "slope",
+      "tree_height",
+      "land_cover",
+      "water_occurrence"
+    ],
+    "cell_m": 200
+  },
+  "status": "finished",
+  "call_id": "778c518d4ad5f155",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "778c518d4ad5f155",
+    "data_version": "2026-12-02b",
+    "summary": "15 bands, 578 x 476 cells of 200 m over 7,388 km2",
+    "payload": {
+      "cell_m": 200,
+      "width": 578,
+      "height": 476,
+      "bands": [
+        {
+          "layer": "elevation",
+          "unit": "m",
+          "aggregation": "mean"
+        },
+        {
+          "layer": "slope",
+          "unit": "degrees",
+          "aggregation": "mean"
+        },
+        {
+          "layer": "tree_height",
+          "unit": "m",
+          "aggregation": "mean"
+        },
+        {
+          "layer": "land_cover:tree cover",
+          "unit": "share",
+          "aggregation": "class_share"
+        },
+        {
+          "layer": "land_cover:shrubland",
+          "unit": "share",
+          "aggregation": "class_share"
+        },
+        {
+          "layer": "land_cover:grassland",
+          "unit": "share",
+          "aggregation": "class_share"
+        },
+        {
+          "layer": "land_cover:cropland",
+          "unit": "share",
+          "aggregation": "class_share"
+        },
+        {
+          "layer": "land_cover:built-up",
+          "unit": "share",
+          "aggregation": "class_share"
+        },
+        {
+          "layer": "land_cover:bare",
+          "unit": "share",
+          "aggregation": "class_share"
+        },
+        {
+          "layer": "land_cover:snow and ice",
+          "unit": "share",
+          "aggregation": "class_share"
+        },
+        {
+          "layer": "land_cover:water",
+          "unit": "share",
+          "aggregation": "class_share"
+        },
+        {
+          "layer": "land_cover:wetland",
+          "unit": "share",
+          "aggregation": "class_share"
+        },
+        {
+          "layer": "land_cover:mangroves",
+          "unit": "share",
+          "aggregation": "class_share"
+        },
+        {
+          "layer": "land_cover:moss and lichen",
+          "unit": "share",
+          "aggregation": "class_share"
+        },
+        {
+          "layer": "water_occurrence",
+          "unit": "% of months with water, 1984-2021",
+          "aggregation": "mean"
+        }
+      ]
+    },
+    "files": [
+      {
+        "name": "grid_200m_3ae4eedd.tif",
+        "media_type": "image/tiff",
+        "ref": "3ae4eeddfe1100d4",
+        "download_url": "https://cdn.pangeai.com/private/organizations/AnGg3aFMENeuxDwOtUqkTRRAdaGZiWT9/outputs/hackathon/3ae4eeddfe1100d4/grid_200m_3ae4eedd.tif?Expires=1796558608&KeyName=pangeai-prod-cdn-signing-key&Signature=ReJ7xe0kwdg9RUTi1m50e26B6qU",
+        "url_expires_at": "2026-12-06T12:03:28.194Z"
+      }
+    ],
+    "pending": [],
+    "sources": [
+      {
+        "layer": "elevation",
+        "dataset_id": "tiff/dem_glo30_global_30m/dem_glo30_global_30m.vrt",
+        "licence": "Copernicus DEM GLO-30 (free use with attribution; excludes Armenia and Azerbaijan)"
+      },
+      {
+        "layer": "slope",
+        "dataset_id": "tiff/dem_glo30_global_30m/dem_glo30_global_30m.vrt",
+        "licence": "Derived from Copernicus DEM GLO-30"
+      },
+      {
+        "layer": "tree_height",
+        "dataset_id": "tiff/eth_canopyheight_2020_global_10m/eth_canopyheight_2020_global_10m.vrt",
+        "licence": "ETH Zurich global canopy height; reported CC BY 4.0, terms not read"
+      },
+      {
+        "layer": "land_cover",
+        "dataset_id": "tiff/esa_worldcover_2021_v200_global_10m/esa_worldcover_2021_v200_global_10m.vrt",
+        "licence": "ESA WorldCover 2021 v200, CC BY 4.0"
+      },
+      {
+        "layer": "water_occurrence",
+        "dataset_id": "tiff/jrc_surfacewater_global_30m/jrc_surfacewater_global_30m.vrt",
+        "licence": "JRC Global Surface Water v1.4, credit EC JRC/Google"
+      }
+    ],
+    "caveats": [
+      "a surface model (includes buildings and trees), heights on EGM2008",
+      "255 means water was never seen, so it reads as 0%; band 1 = occurrence, inferred from value ranges",
+      "Cells on the area's edge count only the part inside the area"
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [
+    {
+      "path": "data/toolkit/20261206T115828Z-export_grid-714b60/grid_200m_3ae4eedd.tif",
+      "sha256": "3ae4eeddfe1100d4e608bab5c294f1c5ba364265a225596bb2088d68ff4f8a35",
+      "bytes": 3991901,
+      "source_url": "https://cdn.pangeai.com/private/organizations/AnGg3aFMENeuxDwOtUqkTRRAdaGZiWT9/outputs/hackathon/3ae4eeddfe1100d4/grid_200m_3ae4eedd.tif?Expires=1796558608&KeyName=pangeai-prod-cdn-signing-key&Signature=ReJ7xe0kwdg9RUTi1m50e26B6qU"
+    }
+  ],
+  "writer": "25dadb1a-f744-4796-b3f4-84f47176ceb6",
+  "note": "",
+  "id": "20261206T115828Z-export_grid-714b60"
+}

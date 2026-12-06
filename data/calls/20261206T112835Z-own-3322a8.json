@@ -1,0 +1,378 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T112835Z",
+  "tool": "own",
+  "step": "Own Voellmy runout on toolkit elevation, assumed release and friction; local exposure not scored zone exposure",
+  "sources": [
+    {
+      "path": "data/rehousing/seattle-plan-compact_sponge.tif",
+      "sha256": "d3461518a1c6ff99e71cd8ccb37fd061092981692f673f227e4ee3b1e790622d"
+    },
+    {
+      "path": "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+      "sha256": "53b88e3520e482cfa50c0eb98a316011a7aa2fd35a17687139f6c66b1847bcf1"
+    },
+    {
+      "path": "data/toolkit/20261206T024832Z-export_features-a93409/buildings_fcd05e8e.geojson",
+      "sha256": "fcd05e8e2cd475fe89d9740eed4f98960672602374a7d2cb7ad50ef74e9b44be"
+    },
+    {
+      "path": "data/toolkit/20261206T024833Z-export_features-4e7b80/buildings_fbaa13a0.geojson",
+      "sha256": "fbaa13a0731e9a871bec12350259a28b4a88d4bd7079ab2a72b3b84cb21459c5"
+    },
+    {
+      "path": "data/toolkit/20261206T024833Z-export_features-7e30f9/buildings_45212d2b.geojson",
+      "sha256": "45212d2b8c8257ba4801ff15ec44948b2fbbece2dbca2e21e21148f0cd258177"
+    },
+    {
+      "path": "data/toolkit/20261206T024834Z-export_features-48cd2b/buildings_25d49a9b.geojson",
+      "sha256": "25d49a9bebfee33952c544860fefc15fee43230eba8f1953a43ea4141e99afdc"
+    },
+    {
+      "path": "data/toolkit/20261206T024843Z-export_grid-bece5c/grid_20m_4cc9ee4f.tif",
+      "sha256": "4cc9ee4f773b45224543d5bdcf9bfc7626630aa1cdd34d49b36edb19d181289b"
+    },
+    {
+      "path": "data/toolkit/20261206T024852Z-export_grid-97377c/grid_20m_13a290d2.tif",
+      "sha256": "13a290d2f8d5822da755b4f8f0ee529a61a71ef09496f942a1a7733327945055"
+    },
+    {
+      "path": "tools/hazards/landslide_runout.py",
+      "sha256": "2439e85e9c11446a19f879f517b3e2824e8349649e4a70b796adf2ea34620e5f"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "seattle.sim.runout.volume_m3",
+      "value": 9709.567039918033,
+      "unit": "m3"
+    },
+    {
+      "key": "seattle.sim.runout.residents_today",
+      "value": 41.9390921741724,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.runout.residents_plan",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.runout.r162c87.low.release_volume_m3",
+      "value": 3236.522346639344,
+      "unit": "m3"
+    },
+    {
+      "key": "seattle.sim.runout.r162c87.low.reach_from_center_m",
+      "value": 83.91612017192602,
+      "unit": "m"
+    },
+    {
+      "key": "seattle.sim.runout.r162c87.low.residents_reached_today",
+      "value": 38.3492916226387,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.runout.r162c87.low.residents_reached_plan",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.runout.r162c87.low.buildings_reached_today",
+      "value": 4,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.sim.runout.r162c87.low.buildings_reached_plan",
+      "value": 2.0,
+      "unit": "building equivalents"
+    },
+    {
+      "key": "seattle.sim.runout.r162c87.low.max_pressure_at_today_buildings_kpa",
+      "value": 20.298198699951172,
+      "unit": "kPa"
+    },
+    {
+      "key": "seattle.sim.runout.r162c87.central.release_volume_m3",
+      "value": 6473.044693278688,
+      "unit": "m3"
+    },
+    {
+      "key": "seattle.sim.runout.r162c87.central.reach_from_center_m",
+      "value": 136.34424283697618,
+      "unit": "m"
+    },
+    {
+      "key": "seattle.sim.runout.r162c87.central.residents_reached_today",
+      "value": 41.9390921741724,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.runout.r162c87.central.residents_reached_plan",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.runout.r162c87.central.buildings_reached_today",
+      "value": 5,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.sim.runout.r162c87.central.buildings_reached_plan",
+      "value": 3.0,
+      "unit": "building equivalents"
+    },
+    {
+      "key": "seattle.sim.runout.r162c87.central.max_pressure_at_today_buildings_kpa",
+      "value": 108.34285736083984,
+      "unit": "kPa"
+    },
+    {
+      "key": "seattle.sim.runout.r162c87.high.release_volume_m3",
+      "value": 9709.567039918033,
+      "unit": "m3"
+    },
+    {
+      "key": "seattle.sim.runout.r162c87.high.reach_from_center_m",
+      "value": 153.6054152431962,
+      "unit": "m"
+    },
+    {
+      "key": "seattle.sim.runout.r162c87.high.residents_reached_today",
+      "value": 41.9390921741724,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.runout.r162c87.high.residents_reached_plan",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.runout.r162c87.high.buildings_reached_today",
+      "value": 7,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.sim.runout.r162c87.high.buildings_reached_plan",
+      "value": 5.0,
+      "unit": "building equivalents"
+    },
+    {
+      "key": "seattle.sim.runout.r162c87.high.max_pressure_at_today_buildings_kpa",
+      "value": 285.574462890625,
+      "unit": "kPa"
+    },
+    {
+      "key": "seattle.sim.runout.r255c84.low.release_volume_m3",
+      "value": 4368.803959993732,
+      "unit": "m3"
+    },
+    {
+      "key": "seattle.sim.runout.r255c84.low.reach_from_center_m",
+      "value": 96.09737127518152,
+      "unit": "m"
+    },
+    {
+      "key": "seattle.sim.runout.r255c84.low.residents_reached_today",
+      "value": 25.02239352464676,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.runout.r255c84.low.residents_reached_plan",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.runout.r255c84.low.buildings_reached_today",
+      "value": 9,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.sim.runout.r255c84.low.buildings_reached_plan",
+      "value": 0.0,
+      "unit": "building equivalents"
+    },
+    {
+      "key": "seattle.sim.runout.r255c84.low.max_pressure_at_today_buildings_kpa",
+      "value": 21.28602409362793,
+      "unit": "kPa"
+    },
+    {
+      "key": "seattle.sim.runout.r255c84.central.release_volume_m3",
+      "value": 8737.607919987464,
+      "unit": "m3"
+    },
+    {
+      "key": "seattle.sim.runout.r255c84.central.reach_from_center_m",
+      "value": 137.00429590291475,
+      "unit": "m"
+    },
+    {
+      "key": "seattle.sim.runout.r255c84.central.residents_reached_today",
+      "value": 35.11707267165184,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.runout.r255c84.central.residents_reached_plan",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.runout.r255c84.central.buildings_reached_today",
+      "value": 16,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.sim.runout.r255c84.central.buildings_reached_plan",
+      "value": 0.0,
+      "unit": "building equivalents"
+    },
+    {
+      "key": "seattle.sim.runout.r255c84.central.max_pressure_at_today_buildings_kpa",
+      "value": 127.68452453613281,
+      "unit": "kPa"
+    },
+    {
+      "key": "seattle.sim.runout.r255c84.high.release_volume_m3",
+      "value": 13106.411879981191,
+      "unit": "m3"
+    },
+    {
+      "key": "seattle.sim.runout.r255c84.high.reach_from_center_m",
+      "value": 340.31055722915943,
+      "unit": "m"
+    },
+    {
+      "key": "seattle.sim.runout.r255c84.high.residents_reached_today",
+      "value": 79.89754310436547,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.runout.r255c84.high.residents_reached_plan",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.runout.r255c84.high.buildings_reached_today",
+      "value": 63,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.sim.runout.r255c84.high.buildings_reached_plan",
+      "value": 0.0,
+      "unit": "building equivalents"
+    },
+    {
+      "key": "seattle.sim.runout.r255c84.high.max_pressure_at_today_buildings_kpa",
+      "value": 412.7386169433594,
+      "unit": "kPa"
+    },
+    {
+      "key": "seattle.sim.runout.r117c150.low.release_volume_m3",
+      "value": 2791.8008655690796,
+      "unit": "m3"
+    },
+    {
+      "key": "seattle.sim.runout.r117c150.low.reach_from_center_m",
+      "value": 130.8184656382502,
+      "unit": "m"
+    },
+    {
+      "key": "seattle.sim.runout.r117c150.low.residents_reached_today",
+      "value": 35.624119222164154,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.runout.r117c150.low.residents_reached_plan",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.runout.r117c150.low.buildings_reached_today",
+      "value": 13,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.sim.runout.r117c150.low.buildings_reached_plan",
+      "value": 4.0,
+      "unit": "building equivalents"
+    },
+    {
+      "key": "seattle.sim.runout.r117c150.low.max_pressure_at_today_buildings_kpa",
+      "value": 24.86334228515625,
+      "unit": "kPa"
+    },
+    {
+      "key": "seattle.sim.runout.r117c150.central.release_volume_m3",
+      "value": 5583.601731138159,
+      "unit": "m3"
+    },
+    {
+      "key": "seattle.sim.runout.r117c150.central.reach_from_center_m",
+      "value": 144.81710718281622,
+      "unit": "m"
+    },
+    {
+      "key": "seattle.sim.runout.r117c150.central.residents_reached_today",
+      "value": 49.06279852986336,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.runout.r117c150.central.residents_reached_plan",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.runout.r117c150.central.buildings_reached_today",
+      "value": 15,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.sim.runout.r117c150.central.buildings_reached_plan",
+      "value": 4.0,
+      "unit": "building equivalents"
+    },
+    {
+      "key": "seattle.sim.runout.r117c150.central.max_pressure_at_today_buildings_kpa",
+      "value": 90.38745880126953,
+      "unit": "kPa"
+    },
+    {
+      "key": "seattle.sim.runout.r117c150.high.release_volume_m3",
+      "value": 8375.40259670724,
+      "unit": "m3"
+    },
+    {
+      "key": "seattle.sim.runout.r117c150.high.reach_from_center_m",
+      "value": 343.8366448119776,
+      "unit": "m"
+    },
+    {
+      "key": "seattle.sim.runout.r117c150.high.residents_reached_today",
+      "value": 56.809514194726944,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.runout.r117c150.high.residents_reached_plan",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.runout.r117c150.high.buildings_reached_today",
+      "value": 19,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.sim.runout.r117c150.high.buildings_reached_plan",
+      "value": 6.0,
+      "unit": "building equivalents"
+    },
+    {
+      "key": "seattle.sim.runout.r117c150.high.max_pressure_at_today_buildings_kpa",
+      "value": 208.5558624267578,
+      "unit": "kPa"
+    }
+  ],
+  "writer": "tools/hazards",
+  "id": "20261206T112835Z-own-3322a8"
+}

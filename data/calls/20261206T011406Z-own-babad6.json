@@ -1,0 +1,130 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T011406Z",
+  "tool": "own",
+  "step": "response agent replay for the twin, san_francisco: the storm of 2019-02-14 at the San Francisco gauge with its surge times 3.65 (peak at the 2.8 m worst-case level), 85 hours; orders by response_agent/rules.py on the LightGBM upper forecast, outcomes counted by response_agent/run.py; residents are the toolkit's population on our bathtub flood model (response_agent/impact.py)",
+  "sources": [
+    {
+      "path": "response_agent/results/san_francisco/timeline.json",
+      "sha256": "35e1195fddd52b8fcdfada2e90993caebc431f7d10feb34d3487441437bdce52"
+    },
+    {
+      "path": "response_agent/results/san_francisco/twin/replay.json",
+      "sha256": "f513d0511123671e9cac1ad468737fd1e602be98744b6908c415c578a33687f1"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "san_francisco.replay.hours",
+      "value": 85,
+      "unit": "h"
+    },
+    {
+      "key": "san_francisco.replay.worst_case_level_m",
+      "value": 2.8,
+      "unit": "m"
+    },
+    {
+      "key": "san_francisco.replay.observed_surge_peak_m",
+      "value": 0.677,
+      "unit": "m"
+    },
+    {
+      "key": "san_francisco.replay.surge_factor",
+      "value": 3.65,
+      "unit": null
+    },
+    {
+      "key": "san_francisco.replay.shelters",
+      "value": 418,
+      "unit": null
+    },
+    {
+      "key": "san_francisco.replay.residents_under_water_peak",
+      "value": 2698,
+      "unit": "residents"
+    },
+    {
+      "key": "san_francisco.replay.zone.in_time",
+      "value": 3,
+      "unit": null
+    },
+    {
+      "key": "san_francisco.replay.zone.late",
+      "value": 1,
+      "unit": null
+    },
+    {
+      "key": "san_francisco.replay.zone.false_alarm",
+      "value": 0,
+      "unit": null
+    },
+    {
+      "key": "san_francisco.replay.zone.missed",
+      "value": 0,
+      "unit": null
+    },
+    {
+      "key": "san_francisco.replay.substation.in_time",
+      "value": 22,
+      "unit": null
+    },
+    {
+      "key": "san_francisco.replay.substation.late",
+      "value": 1,
+      "unit": null
+    },
+    {
+      "key": "san_francisco.replay.substation.false_alarm",
+      "value": 5,
+      "unit": null
+    },
+    {
+      "key": "san_francisco.replay.substation.missed",
+      "value": 0,
+      "unit": null
+    },
+    {
+      "key": "san_francisco.replay.roads.in_time",
+      "value": 9,
+      "unit": null
+    },
+    {
+      "key": "san_francisco.replay.roads.late",
+      "value": 0,
+      "unit": null
+    },
+    {
+      "key": "san_francisco.replay.roads.false_alarm",
+      "value": 1,
+      "unit": null
+    },
+    {
+      "key": "san_francisco.replay.roads.missed",
+      "value": 0,
+      "unit": null
+    },
+    {
+      "key": "san_francisco.replay.residents.in_time",
+      "value": 3606,
+      "unit": "residents"
+    },
+    {
+      "key": "san_francisco.replay.residents.late",
+      "value": 100,
+      "unit": "residents"
+    },
+    {
+      "key": "san_francisco.replay.residents.false_alarm",
+      "value": 0,
+      "unit": "residents"
+    },
+    {
+      "key": "san_francisco.replay.residents.missed",
+      "value": 0,
+      "unit": "residents"
+    }
+  ],
+  "writer": "momentum-resilient-city-b2",
+  "id": "20261206T011406Z-own-babad6"
+}

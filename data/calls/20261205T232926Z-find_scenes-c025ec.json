@@ -1,0 +1,39 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T232926Z",
+  "tool": "find_scenes",
+  "arguments": {
+    "point": [
+      133.5311,
+      33.5597
+    ],
+    "start": "2025-01-01",
+    "end": "2026-12-05"
+  },
+  "status": "finished",
+  "call_id": "e8e496f5853b1a0e",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "e8e496f5853b1a0e",
+    "data_version": "2026-12-02b",
+    "summary": "Sentinel-2 scene of 2025-03-23 over [133.5311, 33.5597]",
+    "payload": {
+      "scene": {
+        "href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/53/S/LT/2025/3/S2C_53SLT_20250323_0_L2A/TCI.tif",
+        "date": "2025-03-23"
+      }
+    },
+    "files": [],
+    "pending": [],
+    "caveats": [
+      "find_scenes returns one whole scene; clip it yourself"
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "momentum-resilient-city-c6",
+  "note": "Playground. Copied from the tool answer by the agent; the sources list and long outlines are left out.",
+  "id": "20261205T232926Z-find_scenes-c025ec"
+}

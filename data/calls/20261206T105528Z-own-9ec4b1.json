@@ -1,0 +1,173 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T105528Z",
+  "tool": "own",
+  "step": "tools/designer.py style garden (tools/styles.json): rehousing.py rules v2 with the style's cap, green reserve and the 300 m edge rule, then scorecard.py on the plan; floors from residents, floor m2 per person, residential share and site coverage",
+  "sources": [
+    {
+      "path": "data/toolkit/20261205T233555Z-export_grid-d9524d/grid_100m_887c6bed.tif",
+      "sha256": "887c6bed1a0445df73610dbf8c0c84d9039a02283fcd68d7c76bd844b0ad10c7"
+    },
+    {
+      "path": "data/toolkit/20261205T232920Z-export_grid-533b13/grid_100m_8c102908.tif",
+      "sha256": "8c102908ea6e2ff7f820dc51cee172483c363102b5b1fcbe5f8b6f55b04088fd"
+    },
+    {
+      "path": "data/toolkit/20261206T000232Z-export_grid-49f460/grid_100m_07702885.tif",
+      "sha256": "077028852f71c2daea7443461b546225b9b9e63a7dbad5427bb150c24dea4432"
+    },
+    {
+      "path": "data/toolkit/20261205T235536Z-export_features-2fd164/protected_areas_ad37fe62.geojson",
+      "sha256": "ad37fe6278e0c7caf3b77c1c5068a56e18a6c87b78ed5a840ee22a0f961ea7a8"
+    },
+    {
+      "path": "data/toolkit/20261205T235527Z-export_features-d08a88/substations_1ab55758.geojson",
+      "sha256": "1ab55758ad241f4fb6922534565900b884882fa5e68fa09d722d5aa85960ccc8"
+    },
+    {
+      "path": "data/toolkit/20261205T235529Z-export_features-c9b39a/railways_6ea22897.geojson",
+      "sha256": "6ea228971c48d91726bb8294817b0668c6cc21bf8e5fbda3f1ed7229c8989468"
+    },
+    {
+      "path": "tools/styles.json",
+      "sha256": "81b4fe2c1f9e2780c4117eaa5d6290ed437fefcb0926aac40dafb9926960b2d5"
+    },
+    {
+      "path": "tools/scorecard_constants.json",
+      "sha256": "504786cca345a45803549ca24f85658b9e07c6ef644fb19b8c98137ffc191590"
+    },
+    {
+      "path": "tools/energy_constants.json",
+      "sha256": "d87b950988eb39d69be1028ecfdedb17073ea3e015a1a3d49a0ae6242f308976"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "kochi.styles.garden.moved",
+      "value": 47291.3,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.styles.garden.mean_move_km",
+      "value": 2.5,
+      "unit": "km"
+    },
+    {
+      "key": "kochi.styles.garden.floors_median",
+      "value": 4.0,
+      "unit": "floors"
+    },
+    {
+      "key": "kochi.styles.garden.receiving_ha",
+      "value": 680.4,
+      "unit": "ha"
+    },
+    {
+      "key": "kochi.styles.garden.freed_built_ha",
+      "value": 566.7,
+      "unit": "ha"
+    },
+    {
+      "key": "kochi.styles.garden.rooftop_mwp_outside_flood",
+      "value": 626.7,
+      "unit": "MWp"
+    },
+    {
+      "key": "kochi.styles.garden.battery_mwh",
+      "value": 990.1,
+      "unit": "MWh"
+    },
+    {
+      "key": "kochi.styles.garden.within_300m_green",
+      "value": 0.8265,
+      "unit": "share"
+    },
+    {
+      "key": "kochi.styles.garden.within_500m_rail",
+      "value": 0.3784,
+      "unit": "share"
+    },
+    {
+      "key": "kochi.styles.garden.measure.wetland_and_pond_chain.freed_built_ha",
+      "value": 333.2,
+      "unit": "ha"
+    },
+    {
+      "key": "kochi.styles.garden.measure.groundwater_canals_and_ponds.freed_built_ha",
+      "value": 100.8,
+      "unit": "ha"
+    },
+    {
+      "key": "kochi.styles.garden.measure.tidal_marsh.freed_built_ha",
+      "value": 59.6,
+      "unit": "ha"
+    },
+    {
+      "key": "kochi.styles.garden.measure.salt_marsh.freed_built_ha",
+      "value": 36.8,
+      "unit": "ha"
+    },
+    {
+      "key": "kochi.styles.garden.measure.root_forest_with_terraces.freed_built_ha",
+      "value": 33.4,
+      "unit": "ha"
+    },
+    {
+      "key": "kochi.styles.garden.measure.firebreak_orchard_and_meadow.freed_built_ha",
+      "value": 2.8,
+      "unit": "ha"
+    },
+    {
+      "key": "kochi.styles.garden.flood_river.residents",
+      "value": 150347.1,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.styles.garden.flood_coast.residents",
+      "value": 16722.5,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.styles.garden.liquefaction.residents",
+      "value": 164065.4,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.styles.garden.landslide.residents",
+      "value": 122835.8,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.styles.garden.wildfire.residents",
+      "value": 228002.8,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.styles.garden.flood_river.built_m2",
+      "value": 12558512.1,
+      "unit": "m2"
+    },
+    {
+      "key": "kochi.styles.garden.flood_coast.built_m2",
+      "value": 1502121.0,
+      "unit": "m2"
+    },
+    {
+      "key": "kochi.styles.garden.liquefaction.built_m2",
+      "value": 12526962.6,
+      "unit": "m2"
+    },
+    {
+      "key": "kochi.styles.garden.landslide.built_m2",
+      "value": 9628059.4,
+      "unit": "m2"
+    },
+    {
+      "key": "kochi.styles.garden.wildfire.built_m2",
+      "value": 16774912.1,
+      "unit": "m2"
+    }
+  ],
+  "writer": "tools/designer.py",
+  "id": "20261206T105528Z-own-9ec4b1"
+}

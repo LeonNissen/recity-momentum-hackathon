@@ -1,0 +1,58 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T235635Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "8ae98ddcfde8a291"
+    },
+    "kind": "roads"
+  },
+  "status": "finished",
+  "call_id": "cff95bbbc3025466",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "cff95bbbc3025466",
+    "data_version": "2026-12-02b",
+    "summary": "214 roads in 11 km2, Overture 2026-11-18.0",
+    "payload": {
+      "kind": "roads",
+      "count": 214,
+      "release": "2026-11-18.0"
+    },
+    "files": [
+      {
+        "name": "roads_2156256c.geojson",
+        "media_type": "application/geo+json",
+        "ref": "2156256cb7d9cdc5",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/2156256cb7d9cdc5/roads_2156256c.geojson?Expires=1796515295&KeyName=pangeai-prod-cdn-signing-key&Signature=T6xw-HMHxwF1kpWGcuchzveyOzk",
+        "url_expires_at": "2026-12-06T00:01:35.099Z"
+      }
+    ],
+    "pending": [],
+    "sources": [
+      {
+        "layer": "roads",
+        "dataset_id": "overture 2026-11-18.0 transportation",
+        "licence": "ODbL 1.0, (c) OpenStreetMap contributors, Overture Maps Foundation"
+      }
+    ],
+    "caveats": [
+      "Overture, through export_features"
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [
+    {
+      "path": "data/toolkit/20261205T235635Z-export_features-c04c9c/roads_2156256c.geojson",
+      "sha256": "2156256cb7d9cdc5bfdea94bcb96d70506bc13b9e5b0f1ce2c58e68dabfc3ec5",
+      "bytes": 95585,
+      "source_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/2156256cb7d9cdc5/roads_2156256c.geojson?Expires=1796515295&KeyName=pangeai-prod-cdn-signing-key&Signature=T6xw-HMHxwF1kpWGcuchzveyOzk"
+    }
+  ],
+  "writer": "momentum-resilient-city-24",
+  "note": "tool_use_id toolu_01FZC7qWFwBpNfrDzHQK8JJG",
+  "id": "20261205T235635Z-export_features-c04c9c"
+}

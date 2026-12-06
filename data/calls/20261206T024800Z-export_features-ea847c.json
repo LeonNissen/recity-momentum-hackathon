@@ -1,0 +1,56 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261206T024800Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "c5eb1ec14f218590"
+    },
+    "kind": "substations"
+  },
+  "status": "finished",
+  "call_id": "dc92b3a3510442c8",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "dc92b3a3510442c8",
+    "data_version": "2026-12-02b",
+    "summary": "30 substations in 373 km2",
+    "payload": {
+      "count": 30,
+      "kind": "substations",
+      "release": null
+    },
+    "files": [
+      {
+        "name": "substations_fc315b3e.geojson",
+        "media_type": "application/geo+json",
+        "ref": "fc315b3e1341a4b4",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/fc315b3e1341a4b4/substations_fc315b3e.geojson?Expires=1796525580&KeyName=pangeai-prod-cdn-signing-key&Signature=Q6Vx_A9J8RP2ESUWIrn5TYfDqZM",
+        "url_expires_at": "2026-12-06T02:53:00.946Z"
+      }
+    ],
+    "pending": [],
+    "sources": [
+      {
+        "dataset_id": "geopackage/overture_substations_global/overture_substations_global.fgb",
+        "layer": "substations",
+        "licence": "ODbL 1.0, (c) OpenStreetMap contributors, Overture Maps Foundation"
+      }
+    ],
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [
+    {
+      "path": "data/toolkit/20261206T024800Z-export_features-ea847c/substations_fc315b3e.geojson",
+      "sha256": "fc315b3e1341a4b4da150a0b72416f58a6738f93cecc19fcc792be3b20ee62f4",
+      "bytes": 5035,
+      "source_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/fc315b3e1341a4b4/substations_fc315b3e.geojson?Expires=1796525580&KeyName=pangeai-prod-cdn-signing-key&Signature=Q6Vx_A9J8RP2ESUWIrn5TYfDqZM"
+    }
+  ],
+  "writer": "momentum-resilient-city-5d",
+  "note": "tool_use_id toolu_01Hxdf3i2ykVLVNsxfiMryRr",
+  "id": "20261206T024800Z-export_features-ea847c"
+}

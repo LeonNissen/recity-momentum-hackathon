@@ -1,0 +1,92 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T002903Z",
+  "tool": "own",
+  "step": "tools/citybench.py on the 100 m grids: population band times each zone's in_zone share; union low = largest share per cell, high = sum capped at 1; clear = all five hazards modelled and absent",
+  "sources": [
+    {
+      "path": "data/toolkit/20261205T233612Z-export_grid-a106cd/grid_100m_be8214f3.tif",
+      "sha256": "be8214f331a02d6f55c7426cca2118dbf7a7ff89ba7f4fbb040a0fba2fa9513e"
+    },
+    {
+      "path": "data/toolkit/20261205T233228Z-export_grid-9bc3ae/grid_100m_ba0bacbf.tif",
+      "sha256": "ba0bacbf5a868f30b4136bb8bd67f1e92362f93a614d7959dbecdb583af884f7"
+    },
+    {
+      "path": "data/toolkit/20261206T000350Z-export_grid-a5c6c7/grid_100m_d4bed5ea.tif",
+      "sha256": "d4bed5ead6adc9eecdf835cf78d6d1eed44e553f779cf21cb6f5e74380885faf"
+    },
+    {
+      "path": "data/toolkit/20261206T002612Z-export_grid-e964a4/grid_100m_9202b8ac.tif",
+      "sha256": "9202b8ac4ee689dde66474eb4e87401bb6569fc66ef4f5b59a481b8c1b18d667"
+    },
+    {
+      "path": "data/toolkit/20261206T002612Z-export_grid-7828ac/grid_100m_a52dd61f.tif",
+      "sha256": "a52dd61f4da672effe326cbb4ddc52906f35c34e4e9be248b3f531da15db4362"
+    },
+    {
+      "path": "data/toolkit/20261206T002633Z-export_grid-085e32/grid_100m_95622440.tif",
+      "sha256": "956224404d19358b76466318aa8ebbd45be0e0c0444e77540712fd44798cb252"
+    },
+    {
+      "path": "data/toolkit/20261206T002634Z-export_grid-cf0516/grid_100m_07f171bb.tif",
+      "sha256": "07f171bb1520a955ff57e4a77fc8708c62a94a38f25e9a77be1210158ca51eb3"
+    },
+    {
+      "path": "data/toolkit/20261206T002634Z-export_grid-2c4857/grid_100m_7b183fa1.tif",
+      "sha256": "7b183fa1b3153ab28901af81c72a1d09d36b3f8eec8dd31317d075f9b82bf10b"
+    },
+    {
+      "path": "data/toolkit/20261206T002635Z-export_grid-f4aaac/grid_100m_ab93c370.tif",
+      "sha256": "ab93c37065c3cbec7cd87366bb8687d89c548633a486b148cf4c8b452d1de811"
+    },
+    {
+      "path": "data/toolkit/20261205T235527Z-export_features-da400c/protected_areas_5211c2c8.geojson",
+      "sha256": "5211c2c8fbb8c4aeddcff64c7436b8aa3b648d69d3a97a2c43de94cba9ce0a1c"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "hamburg.bench.union_residents_low",
+      "value": 1259221.9,
+      "unit": "residents"
+    },
+    {
+      "key": "hamburg.bench.union_residents_high",
+      "value": 1260839.8,
+      "unit": "residents"
+    },
+    {
+      "key": "hamburg.bench.clear_residents",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "hamburg.bench.clear_ha",
+      "value": 0.0,
+      "unit": "ha"
+    },
+    {
+      "key": "hamburg.bench.clear_built_up_ha",
+      "value": 0.0,
+      "unit": "ha"
+    },
+    {
+      "key": "hamburg.bench.clear_open_ha",
+      "value": 0.0,
+      "unit": "ha"
+    },
+    {
+      "key": "hamburg.bench.clear_tree_ha",
+      "value": 0.0,
+      "unit": "ha"
+    },
+    {
+      "key": "hamburg.bench.not_modelled_residents",
+      "value": 490719.6,
+      "unit": "residents"
+    }
+  ],
+  "writer": "tools/citybench.py",
+  "id": "20261206T002903Z-own-8e45a3"
+}

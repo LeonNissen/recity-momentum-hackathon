@@ -1,0 +1,77 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261206T024856Z",
+  "tool": "find_scenes",
+  "arguments": {
+    "point": [
+      -122.33,
+      47.61
+    ],
+    "start": "2021-05-01",
+    "end": "2021-09-30"
+  },
+  "status": "finished",
+  "call_id": "fc56e15380f45b8d",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "fc56e15380f45b8d",
+    "data_version": "2026-12-02b",
+    "summary": "Sentinel-2 scene of 2021-09-24 over [-122.33, 47.61]",
+    "payload": {
+      "scene": {
+        "href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/10/T/ET/2021/9/S2B_10TET_20210924_1_L2A/TCI.tif",
+        "date": "2021-09-24",
+        "footprint": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -122.79194580634469,
+                47.85350433720499
+              ],
+              [
+                -121.53273623803058,
+                47.84431622235519
+              ],
+              [
+                -121.55986304930487,
+                46.85664904260366
+              ],
+              [
+                -123.00024929196474,
+                46.865708871889666
+              ],
+              [
+                -123.00025126134061,
+                47.286323972641384
+              ],
+              [
+                -122.79194580634469,
+                47.85350433720499
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "files": [],
+    "pending": [],
+    "sources": [
+      {
+        "layer": "scene",
+        "dataset_id": "earth-search sentinel-2-l2a",
+        "licence": "Copernicus Sentinel-2 via Earth Search, free and open"
+      }
+    ],
+    "caveats": [
+      "find_scenes returns one whole scene; clip it yourself"
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "claude-6c-i31",
+  "note": "tool_use_id toolu_015BJhXWuWpZSHrPTcY8nQpP",
+  "id": "20261206T024856Z-find_scenes-88de50"
+}

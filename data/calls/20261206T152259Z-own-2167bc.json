@@ -1,0 +1,182 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T152259Z",
+  "tool": "own",
+  "step": "tools/designer.py style garden (tools/styles.json): rehousing.py rules v2 with the style's cap, green reserve and the 300 m edge rule, then scorecard.py on the plan; floors from residents, floor m2 per person, residential share and site coverage",
+  "sources": [
+    {
+      "path": "data/toolkit/20261206T055639Z-export_grid-11dae6/grid_100m_897ecbd3.tif",
+      "sha256": "897ecbd33e8da382b3f769f09e8dada5d26039507f78f4075df73eb3b7abc57b"
+    },
+    {
+      "path": "data/toolkit/20261206T055707Z-export_grid-28604e/grid_100m_078a327c.tif",
+      "sha256": "078a327c35f20de8fcb10e84b4e042eb680fa3e641067ec5e065a36df39b6baf"
+    },
+    {
+      "path": "data/toolkit/20261206T055659Z-export_grid-7d8442/grid_100m_949f8f3c.tif",
+      "sha256": "949f8f3c72b49e7549b96b1fae62d52ab3c6db8ec2e243250168f4242556c023"
+    },
+    {
+      "path": "data/toolkit/20261206T055711Z-export_features-d69345/protected_areas_7cef3eba.geojson",
+      "sha256": "7cef3eba71516cbff635400cd4dff6ee419cb7f7bcdedfbf5de051729eb550b4"
+    },
+    {
+      "path": "data/toolkit/20261206T055719Z-export_features-b8c934/substations_8b2ab62f.geojson",
+      "sha256": "8b2ab62f9ed18b8e22237db6007baa341da15c6ba3ed09ef039e8e7d2f6a86e0"
+    },
+    {
+      "path": "data/toolkit/20261206T055716Z-export_features-8be3a1/railways_c39109db.geojson",
+      "sha256": "c39109db0d754911a6a38b918a488d6a93b27813d99e38d927d167f503084072"
+    },
+    {
+      "path": "data/autocity/rules/oakland.json",
+      "sha256": "1f0ba871d2f40289942dd6e5cf94a601ff971d829931ee6715654156463f8a08"
+    },
+    {
+      "path": "tools/styles.json",
+      "sha256": "81b4fe2c1f9e2780c4117eaa5d6290ed437fefcb0926aac40dafb9926960b2d5"
+    },
+    {
+      "path": "tools/scorecard_constants.json",
+      "sha256": "504786cca345a45803549ca24f85658b9e07c6ef644fb19b8c98137ffc191590"
+    },
+    {
+      "path": "tools/energy_constants.json",
+      "sha256": "d87b950988eb39d69be1028ecfdedb17073ea3e015a1a3d49a0ae6242f308976"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "oakland.styles.garden.moved",
+      "value": 98402.6,
+      "unit": "residents"
+    },
+    {
+      "key": "oakland.styles.garden.mean_move_km",
+      "value": 2.5,
+      "unit": "km"
+    },
+    {
+      "key": "oakland.styles.garden.floors_median",
+      "value": 4.0,
+      "unit": "floors"
+    },
+    {
+      "key": "oakland.styles.garden.receiving_ha",
+      "value": 1814.3,
+      "unit": "ha"
+    },
+    {
+      "key": "oakland.styles.garden.freed_built_ha",
+      "value": 1033.8,
+      "unit": "ha"
+    },
+    {
+      "key": "oakland.styles.garden.rooftop_mwp_outside_flood",
+      "value": 1511.1,
+      "unit": "MWp"
+    },
+    {
+      "key": "oakland.styles.garden.battery_mwh",
+      "value": 1960.7,
+      "unit": "MWh"
+    },
+    {
+      "key": "oakland.styles.garden.within_300m_green",
+      "value": 0.4131,
+      "unit": "share"
+    },
+    {
+      "key": "oakland.styles.garden.within_500m_rail",
+      "value": 0.3358,
+      "unit": "share"
+    },
+    {
+      "key": "oakland.styles.garden.measure.root_forest_with_terraces.freed_built_ha",
+      "value": 700.1,
+      "unit": "ha"
+    },
+    {
+      "key": "oakland.styles.garden.measure.groundwater_canals_and_ponds.freed_built_ha",
+      "value": 246.8,
+      "unit": "ha"
+    },
+    {
+      "key": "oakland.styles.garden.measure.salt_marsh.freed_built_ha",
+      "value": 55.2,
+      "unit": "ha"
+    },
+    {
+      "key": "oakland.styles.garden.measure.firebreak_orchard_and_meadow.freed_built_ha",
+      "value": 14.2,
+      "unit": "ha"
+    },
+    {
+      "key": "oakland.styles.garden.measure.tidal_marsh.freed_built_ha",
+      "value": 10.2,
+      "unit": "ha"
+    },
+    {
+      "key": "oakland.styles.garden.measure.forest.freed_built_ha",
+      "value": 7.2,
+      "unit": "ha"
+    },
+    {
+      "key": "oakland.styles.garden.measure.wetland_and_pond_chain.freed_built_ha",
+      "value": 0.1,
+      "unit": "ha"
+    },
+    {
+      "key": "oakland.styles.garden.flood_river.residents",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "oakland.styles.garden.flood_coast.residents",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "oakland.styles.garden.liquefaction.residents",
+      "value": 628.2,
+      "unit": "residents"
+    },
+    {
+      "key": "oakland.styles.garden.landslide.residents",
+      "value": 6298.6,
+      "unit": "residents"
+    },
+    {
+      "key": "oakland.styles.garden.wildfire.residents",
+      "value": 65347.4,
+      "unit": "residents"
+    },
+    {
+      "key": "oakland.styles.garden.flood_river.built_m2",
+      "value": 35081.7,
+      "unit": "m2"
+    },
+    {
+      "key": "oakland.styles.garden.flood_coast.built_m2",
+      "value": 876854.9,
+      "unit": "m2"
+    },
+    {
+      "key": "oakland.styles.garden.liquefaction.built_m2",
+      "value": 3963604.4,
+      "unit": "m2"
+    },
+    {
+      "key": "oakland.styles.garden.landslide.built_m2",
+      "value": 788946.0,
+      "unit": "m2"
+    },
+    {
+      "key": "oakland.styles.garden.wildfire.built_m2",
+      "value": 4145779.4,
+      "unit": "m2"
+    }
+  ],
+  "writer": "tools/designer.py",
+  "id": "20261206T152259Z-own-2167bc"
+}

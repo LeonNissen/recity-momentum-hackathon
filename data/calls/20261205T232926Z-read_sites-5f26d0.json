@@ -1,0 +1,260 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T232926Z",
+  "tool": "read_sites",
+  "arguments": {
+    "sites_ref": "921c7352296f0b1e",
+    "boundary_ref": "373614c6f34c6fc9",
+    "layers": [
+      "population",
+      "flood_river",
+      "flood_coast",
+      "liquefaction",
+      "landslide",
+      "elevation",
+      "solar_pvout",
+      "distance_to:substations",
+      "distance_to:railways",
+      "distance_to:waterways"
+    ]
+  },
+  "status": "finished",
+  "call_id": "c74f7e7edf95db72",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "c74f7e7edf95db72",
+    "data_version": "2026-12-02b",
+    "summary": "read 4 sites at 10 layers",
+    "payload": {
+      "sites": [
+        {
+          "id": "homes_in_flood",
+          "outside_boundary": false,
+          "area_m2": 41198.33553683758,
+          "residents": 5000,
+          "built_m2": 20000,
+          "values": {
+            "population": {
+              "mean": 505.68068173345745,
+              "max": 172.81866455078125
+            },
+            "flood_river": {
+              "min": 3.6059999465942383,
+              "mean": 5.258064533092714,
+              "max": 7.406000137329102
+            },
+            "liquefaction": {
+              "shares": {
+                "very high": 1
+              }
+            },
+            "landslide": {
+              "shares": {
+                "very low": 1
+              }
+            },
+            "elevation": {
+              "min": -2,
+              "mean": 4.9256244950307195,
+              "max": 11
+            },
+            "solar_pvout": {
+              "mean": 3.9567271645080386
+            },
+            "distance_to:substations": {
+              "km": 1.3382279052165058
+            },
+            "distance_to:railways": {
+              "km": 0.03716188898781278
+            },
+            "distance_to:waterways": {
+              "km": 0.06504780579298082
+            }
+          },
+          "exposure": {
+            "flood_river": {
+              "residents_in_zone": 505.68068173345745,
+              "built_m2_in_zone": 15538.872014228917,
+              "zone_share": 1
+            },
+            "flood_coast": {
+              "residents_in_zone": 0,
+              "built_m2_in_zone": 0,
+              "zone_share": 0
+            },
+            "liquefaction": {
+              "residents_in_zone": 505.68068173345745,
+              "built_m2_in_zone": 15538.872014228917,
+              "zone_share": 1
+            },
+            "landslide": {
+              "residents_in_zone": 0,
+              "built_m2_in_zone": 0,
+              "zone_share": 0
+            }
+          }
+        },
+        {
+          "id": "homes_on_safe_ground",
+          "outside_boundary": false,
+          "area_m2": 41196.650351285934,
+          "residents": 5000,
+          "built_m2": 20000,
+          "values": {
+            "population": {
+              "mean": 246.59418380770046,
+              "max": 123.32764434814453
+            },
+            "flood_river": {
+              "min": 0,
+              "mean": 0,
+              "max": 0
+            },
+            "liquefaction": {
+              "shares": {
+                "moderate": 1
+              }
+            },
+            "landslide": {
+              "shares": {
+                "low": 1
+              }
+            },
+            "elevation": {
+              "min": 10,
+              "mean": 16.94833390459666,
+              "max": 37
+            },
+            "solar_pvout": {
+              "mean": 3.9230000972747803
+            },
+            "distance_to:substations": {
+              "km": 1.9009295906988755
+            },
+            "distance_to:railways": {
+              "km": 0.23252141302365312
+            },
+            "distance_to:waterways": {
+              "km": 0.052517034711055954
+            }
+          },
+          "exposure": {
+            "flood_river": {
+              "residents_in_zone": 0,
+              "built_m2_in_zone": 0,
+              "zone_share": 0
+            },
+            "flood_coast": {
+              "residents_in_zone": 0,
+              "built_m2_in_zone": 0,
+              "zone_share": 0
+            },
+            "liquefaction": {
+              "residents_in_zone": 0,
+              "built_m2_in_zone": 0,
+              "zone_share": 0
+            },
+            "landslide": {
+              "residents_in_zone": 0,
+              "built_m2_in_zone": 0,
+              "zone_share": 0
+            }
+          }
+        },
+        {
+          "id": "shelter_point",
+          "outside_boundary": false,
+          "values": {
+            "flood_river": {
+              "value": 0
+            },
+            "elevation": {
+              "value": 15
+            },
+            "distance_to:substations": {
+              "km": 2.0201087922682506
+            }
+          },
+          "exposure": {
+            "flood_river": {
+              "zone_share": 0
+            },
+            "liquefaction": {
+              "zone_share": 0
+            },
+            "landslide": {
+              "zone_share": 0
+            }
+          }
+        },
+        {
+          "id": "evac_route",
+          "outside_boundary": false,
+          "values": {
+            "flood_river": {
+              "min": 0,
+              "mean": 1.384748895591051,
+              "max": 6.50600004196167
+            }
+          },
+          "exposure": {
+            "flood_river": {
+              "zone_share": 0.5418502202643172
+            },
+            "liquefaction": {
+              "zone_share": 0.9669603524229075
+            },
+            "landslide": {
+              "zone_share": 0.03303964757709251
+            }
+          }
+        }
+      ],
+      "next_offset": null,
+      "total_units": {
+        "population": "people"
+      }
+    },
+    "files": [],
+    "pending": [],
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [
+    {
+      "key": "playground.toy.flood_block.placed_residents",
+      "value": 5000,
+      "unit": "residents",
+      "pointer": "/payload/sites/0/residents"
+    },
+    {
+      "key": "playground.toy.flood_block.counted_residents_in_zone",
+      "value": 505.68068173345745,
+      "unit": "residents",
+      "pointer": "/payload/sites/0/exposure/flood_river/residents_in_zone"
+    },
+    {
+      "key": "playground.toy.flood_block.zone_share",
+      "value": 1,
+      "unit": "share",
+      "pointer": "/payload/sites/0/exposure/flood_river/zone_share"
+    },
+    {
+      "key": "playground.toy.safe_block.zone_share",
+      "value": 0,
+      "unit": "share",
+      "pointer": "/payload/sites/1/exposure/flood_river/zone_share"
+    },
+    {
+      "key": "playground.toy.route.flood_share",
+      "value": 0.5418502202643172,
+      "unit": "share",
+      "pointer": "/payload/sites/3/exposure/flood_river/zone_share"
+    }
+  ],
+  "files": [],
+  "writer": "momentum-resilient-city-c6",
+  "note": "Playground. Copied from the tool answer by the agent; the sources list and long outlines are left out. Fields that came back null are left out, as are quake_pga, wildfire and hot_days exposure.",
+  "id": "20261205T232926Z-read_sites-5f26d0"
+}

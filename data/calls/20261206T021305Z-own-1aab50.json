@@ -1,0 +1,70 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T021305Z",
+  "tool": "own",
+  "step": "tools/citybench.py on the 100 m grids: population band times each zone's in_zone share; union low = largest share per cell, high = sum capped at 1; clear = all five hazards modelled and absent",
+  "sources": [
+    {
+      "path": "data/toolkit/20261206T021000Z-export_grid-a35479/grid_100m_11fb3896.tif",
+      "sha256": "11fb3896201b6d050b046bbb0641825448ff6d11f37e4d66ae4a4a8a672c546e"
+    },
+    {
+      "path": "data/toolkit/20261206T021006Z-export_grid-d9773a/grid_100m_ce02773a.tif",
+      "sha256": "ce02773a7817b7c1069e93a1fe69ed7e2459ab7858d05c094f9c60605a01b012"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "wakayama.bench.union_residents_low",
+      "value": 293298.1,
+      "unit": "residents"
+    },
+    {
+      "key": "wakayama.bench.union_residents_high",
+      "value": 293812.1,
+      "unit": "residents"
+    },
+    {
+      "key": "wakayama.bench.clear_residents",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "wakayama.bench.clear_ha",
+      "value": 0.8,
+      "unit": "ha"
+    },
+    {
+      "key": "wakayama.bench.clear_built_up_ha",
+      "value": 0.0,
+      "unit": "ha"
+    },
+    {
+      "key": "wakayama.bench.clear_open_ha",
+      "value": 0.0,
+      "unit": "ha"
+    },
+    {
+      "key": "wakayama.bench.clear_tree_ha",
+      "value": 0.0,
+      "unit": "ha"
+    },
+    {
+      "key": "wakayama.bench.not_modelled_residents",
+      "value": 1771.0,
+      "unit": "residents"
+    },
+    {
+      "key": "wakayama.bench.four_zones_clear_residents",
+      "value": 13954.9,
+      "unit": "residents"
+    },
+    {
+      "key": "wakayama.bench.four_zones_clear_built_up_open_ha",
+      "value": 720.8,
+      "unit": "ha"
+    }
+  ],
+  "writer": "tools/citybench.py",
+  "id": "20261206T021305Z-own-1aab50"
+}

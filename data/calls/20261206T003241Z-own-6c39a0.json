@@ -1,0 +1,79 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T003241Z",
+  "tool": "own",
+  "step": "tools/citybench.py on the 100 m grids: population band times each zone's in_zone share; union low = largest share per cell, high = sum capped at 1; clear = all five hazards modelled and absent",
+  "sources": [
+    {
+      "path": "data/toolkit/20261206T002255Z-export_grid-798279/grid_100m_124f26f3.tif",
+      "sha256": "124f26f337af1294b9982b8289dc833f62be6e92558c19001653a01a622a942b"
+    },
+    {
+      "path": "data/toolkit/20261206T002256Z-export_grid-bc59d4/grid_100m_23e19dfc.tif",
+      "sha256": "23e19dfc6474977f31cc7dec7f5ab9e0b9d30b2fdcc1534d00e47141ebdf4212"
+    },
+    {
+      "path": "data/toolkit/20261206T002558Z-export_features-90b599/protected_areas_ca1836c1.geojson",
+      "sha256": "ca1836c1f473c80122eb2409fd0d7940b8d80be075f137d45994ab697be874a8"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "charleston.bench.union_residents_low",
+      "value": 140528.4,
+      "unit": "residents"
+    },
+    {
+      "key": "charleston.bench.union_residents_high",
+      "value": 140755.1,
+      "unit": "residents"
+    },
+    {
+      "key": "charleston.bench.clear_residents",
+      "value": 2957.6,
+      "unit": "residents"
+    },
+    {
+      "key": "charleston.bench.clear_ha",
+      "value": 1337.3,
+      "unit": "ha"
+    },
+    {
+      "key": "charleston.bench.clear_built_up_ha",
+      "value": 48.2,
+      "unit": "ha"
+    },
+    {
+      "key": "charleston.bench.clear_open_ha",
+      "value": 22.4,
+      "unit": "ha"
+    },
+    {
+      "key": "charleston.bench.clear_tree_ha",
+      "value": 619.2,
+      "unit": "ha"
+    },
+    {
+      "key": "charleston.bench.not_modelled_residents",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "charleston.bench.needed_density_without_trees",
+      "value": 2057.9,
+      "unit": "residents/ha"
+    },
+    {
+      "key": "charleston.bench.four_zones_clear_residents",
+      "value": 10508.1,
+      "unit": "residents"
+    },
+    {
+      "key": "charleston.bench.four_zones_clear_built_up_open_ha",
+      "value": 477.1,
+      "unit": "ha"
+    }
+  ],
+  "writer": "tools/citybench.py",
+  "id": "20261206T003241Z-own-6c39a0"
+}

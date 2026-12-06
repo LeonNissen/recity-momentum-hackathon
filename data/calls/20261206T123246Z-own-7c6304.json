@@ -1,0 +1,123 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T123246Z",
+  "tool": "own",
+  "step": "tools/landcarbon_commitments.py: our assumed UNCCD Figure 6 Global 0–30 cm class stocks x current WorldCover hectares; seal the existing open built-on hectares, unseal freed built footprint into grass/park and wetland. After is a stock scenario, no date/rate; no extra reserve/canopy soil credit. Replay saved style unchanged; map reserve + freed park x 30% canopy per cell, zero wetland trees; committed planting grows by 2050 (our assumed target, not a growth model), biomass at existing city tree-cover density, separate from current biomass after.",
+  "sources": [
+    {
+      "path": "data/landcarbon/sources/soil-proxy-source.json",
+      "sha256": "bccc95c957effb3be6107b7c69db16f7fdb703d7a6d2093b4628535e4fe14d76"
+    },
+    {
+      "path": "data/landcarbon/seattle.json",
+      "sha256": "f86f4c172c87ce56998885b9f5a21199db209e9b5011d2f2626b71f3c4bb4578"
+    },
+    {
+      "path": "data/styles/seattle-compact_sponge.geojson",
+      "sha256": "0287c9ea82e50ef9c5dbb66a6598958c146211b3bcfe113b2b82891c5e61adde"
+    },
+    {
+      "path": "tools/landcarbon_commitments.py",
+      "sha256": "4be72c55637fec329930c7e0ec0fd32b0afa731d622cd603dc08e4e587e1ee81"
+    },
+    {
+      "path": "tools/designer.py",
+      "sha256": "e82b7ee1318dca93a6f0279fd7fbaa35de4de42ba7173d140cdd18f79394d6ea"
+    },
+    {
+      "path": "tools/rehousing.py",
+      "sha256": "a9846c186bc1f9220ae791a39142651788211f76d3bb130a2162d5c06893f83d"
+    },
+    {
+      "path": "tools/landcarbon.py",
+      "sha256": "5c9b8415f041901f066ca2974b7938b8608304f02df0849f9ff9b7c66e34b953"
+    },
+    {
+      "path": "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+      "sha256": "53b88e3520e482cfa50c0eb98a316011a7aa2fd35a17687139f6c66b1847bcf1"
+    },
+    {
+      "path": "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+      "sha256": "3040dc4dc5e13a989b45c3f509decaa4c77c3c34d442c805960bea1badc1374d"
+    },
+    {
+      "path": "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+      "sha256": "072491dc4340cd1618e49ed9daef813c0a7cc67931beef5b3b3bfebb07605245"
+    },
+    {
+      "path": "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+      "sha256": "2428dfe45d2b036b7a4f7bc0ee4a1ba8b339cbaf8cca44620268ed138d07e058"
+    },
+    {
+      "path": "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+      "sha256": "451870225d71c5cecbfd0e2f52e8825977ed2397d2d069c583a4947ed704d5f2"
+    },
+    {
+      "path": "data/toolkit/20261206T024800Z-export_features-ea847c/substations_fc315b3e.geojson",
+      "sha256": "fc315b3e1341a4b4da150a0b72416f58a6738f93cecc19fcc792be3b20ee62f4"
+    },
+    {
+      "path": "data/toolkit/20261206T024759Z-export_features-6f56dd/railways_e69b56d7.geojson",
+      "sha256": "e69b56d771da8073217f573885bd796d6cbe42d1d877f90355120a6869cffe70"
+    },
+    {
+      "path": "tools/styles.json",
+      "sha256": "81b4fe2c1f9e2780c4117eaa5d6290ed437fefcb0926aac40dafb9926960b2d5"
+    },
+    {
+      "path": "tools/scorecard_constants.json",
+      "sha256": "504786cca345a45803549ca24f85658b9e07c6ef644fb19b8c98137ffc191590"
+    },
+    {
+      "path": "tools/energy_constants.json",
+      "sha256": "d87b950988eb39d69be1028ecfdedb17073ea3e015a1a3d49a0ae6242f308976"
+    },
+    {
+      "path": "data/landcarbon/commitments/seattle-compact_sponge.json",
+      "sha256": "9950dc6e5a98da05db8121d00ef64ea9ac4a52a80d807eb2a2e8bdd4fbdc631f"
+    },
+    {
+      "path": "data/landcarbon/seattle-compact_sponge-planting.geojson",
+      "sha256": "98af8534188626cbea7db900c44f9c7f49ab030372f4af169849eadb6e9b53a4"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "seattle.landcarbon_commitments.compact_sponge.soil.today_t_c",
+      "value": 1897936.3,
+      "unit": "t C"
+    },
+    {
+      "key": "seattle.landcarbon_commitments.compact_sponge.soil.after_t_c",
+      "value": 1910701.6,
+      "unit": "t C"
+    },
+    {
+      "key": "seattle.landcarbon_commitments.compact_sponge.soil.change_t_c",
+      "value": 12765.3,
+      "unit": "t C"
+    },
+    {
+      "key": "seattle.landcarbon_commitments.compact_sponge.planting.canopy_ha",
+      "value": 552.5,
+      "unit": "ha"
+    },
+    {
+      "key": "seattle.landcarbon_commitments.compact_sponge.planting.biomass_t_c",
+      "value": 46198.4,
+      "unit": "t C"
+    },
+    {
+      "key": "seattle.landcarbon_commitments.compact_sponge.planting.cells",
+      "value": 12719,
+      "unit": "cells"
+    },
+    {
+      "key": "seattle.landcarbon_commitments.compact_sponge.planting.target_year",
+      "value": 2050,
+      "unit": "year"
+    }
+  ],
+  "writer": "Codex: soil carbon and canopy",
+  "id": "20261206T123246Z-own-7c6304"
+}

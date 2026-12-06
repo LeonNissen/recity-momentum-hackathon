@@ -1,0 +1,333 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T105551Z",
+  "tool": "own",
+  "step": "tools/rationale.py style compact: designer.py plan, scorecard numbers, and counterfactual plans with one rule switched off each (rail, buildings, edge, flood); tools/protect.py for refuge reach and the wildfire ring",
+  "sources": [
+    {
+      "path": "data/toolkit/20261205T233555Z-export_grid-d9524d/grid_100m_887c6bed.tif",
+      "sha256": "887c6bed1a0445df73610dbf8c0c84d9039a02283fcd68d7c76bd844b0ad10c7"
+    },
+    {
+      "path": "data/toolkit/20261205T232920Z-export_grid-533b13/grid_100m_8c102908.tif",
+      "sha256": "8c102908ea6e2ff7f820dc51cee172483c363102b5b1fcbe5f8b6f55b04088fd"
+    },
+    {
+      "path": "data/toolkit/20261206T000232Z-export_grid-49f460/grid_100m_07702885.tif",
+      "sha256": "077028852f71c2daea7443461b546225b9b9e63a7dbad5427bb150c24dea4432"
+    },
+    {
+      "path": "data/toolkit/20261205T235536Z-export_features-2fd164/protected_areas_ad37fe62.geojson",
+      "sha256": "ad37fe6278e0c7caf3b77c1c5068a56e18a6c87b78ed5a840ee22a0f961ea7a8"
+    },
+    {
+      "path": "data/toolkit/20261205T235527Z-export_features-d08a88/substations_1ab55758.geojson",
+      "sha256": "1ab55758ad241f4fb6922534565900b884882fa5e68fa09d722d5aa85960ccc8"
+    },
+    {
+      "path": "data/toolkit/20261205T235529Z-export_features-c9b39a/railways_6ea22897.geojson",
+      "sha256": "6ea228971c48d91726bb8294817b0668c6cc21bf8e5fbda3f1ed7229c8989468"
+    },
+    {
+      "path": "tools/styles.json",
+      "sha256": "81b4fe2c1f9e2780c4117eaa5d6290ed437fefcb0926aac40dafb9926960b2d5"
+    },
+    {
+      "path": "tools/scorecard_constants.json",
+      "sha256": "504786cca345a45803549ca24f85658b9e07c6ef644fb19b8c98137ffc191590"
+    },
+    {
+      "path": "tools/energy_constants.json",
+      "sha256": "d87b950988eb39d69be1028ecfdedb17073ea3e015a1a3d49a0ae6242f308976"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "kochi.why.compact.flood_river.today",
+      "value": 190122,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.why.compact.flood_river.plan",
+      "value": 72550,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.why.compact.flood_coast.today",
+      "value": 35446,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.why.compact.flood_coast.plan",
+      "value": 1043,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.why.compact.liquefaction.today",
+      "value": 190798,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.why.compact.liquefaction.plan",
+      "value": 139307,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.why.compact.landslide.today",
+      "value": 127374,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.why.compact.landslide.plan",
+      "value": 66213,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.why.compact.moved.plan",
+      "value": 156290,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.why.compact.freed_ha.plan",
+      "value": 1636.7,
+      "unit": "ha"
+    },
+    {
+      "key": "kochi.why.compact.freed_in_flood_ha.plan",
+      "value": 1186.3,
+      "unit": "ha"
+    },
+    {
+      "key": "kochi.why.compact.green_300m.today",
+      "value": 0.6163,
+      "unit": "share"
+    },
+    {
+      "key": "kochi.why.compact.green_300m.plan",
+      "value": 0.9313,
+      "unit": "share"
+    },
+    {
+      "key": "kochi.why.compact.measure_wetland_and_pond_chain_ha.plan",
+      "value": 914.3,
+      "unit": "ha"
+    },
+    {
+      "key": "kochi.why.compact.measure_root_forest_with_terraces_ha.plan",
+      "value": 330.2,
+      "unit": "ha"
+    },
+    {
+      "key": "kochi.why.compact.measure_groundwater_canals_and_ponds_ha.plan",
+      "value": 224.8,
+      "unit": "ha"
+    },
+    {
+      "key": "kochi.why.compact.measure_tidal_marsh_ha.plan",
+      "value": 81.2,
+      "unit": "ha"
+    },
+    {
+      "key": "kochi.why.compact.measure_salt_marsh_ha.plan",
+      "value": 77.4,
+      "unit": "ha"
+    },
+    {
+      "key": "kochi.why.compact.measure_firebreak_orchard_and_meadow_ha.plan",
+      "value": 8.8,
+      "unit": "ha"
+    },
+    {
+      "key": "kochi.why.compact.far_cells.plan",
+      "value": 0,
+      "unit": "cells"
+    },
+    {
+      "key": "kochi.why.compact.far_cells.without",
+      "value": 101,
+      "unit": "cells"
+    },
+    {
+      "key": "kochi.why.compact.mean_move_km.plan",
+      "value": 2.74,
+      "unit": "km"
+    },
+    {
+      "key": "kochi.why.compact.within_3km.plan",
+      "value": 0.5653,
+      "unit": "share"
+    },
+    {
+      "key": "kochi.why.compact.rail_500m.today",
+      "value": 0.3784,
+      "unit": "share"
+    },
+    {
+      "key": "kochi.why.compact.rail_500m.plan",
+      "value": 0.3784,
+      "unit": "share"
+    },
+    {
+      "key": "kochi.why.compact.rail_500m.without",
+      "value": 0.2466,
+      "unit": "share"
+    },
+    {
+      "key": "kochi.why.compact.floors.plan",
+      "value": 6,
+      "unit": "floors"
+    },
+    {
+      "key": "kochi.why.compact.density_cap.plan",
+      "value": 350,
+      "unit": "residents/ha"
+    },
+    {
+      "key": "kochi.why.compact.new_ground_ha.plan",
+      "value": 517.1,
+      "unit": "ha"
+    },
+    {
+      "key": "kochi.why.compact.dry_rooftop_mwp.today",
+      "value": 622.6,
+      "unit": "MWp"
+    },
+    {
+      "key": "kochi.why.compact.dry_rooftop_mwp.plan",
+      "value": 417.1,
+      "unit": "MWp"
+    },
+    {
+      "key": "kochi.why.compact.battery_mwh.today",
+      "value": 991.2,
+      "unit": "MWh"
+    },
+    {
+      "key": "kochi.why.compact.battery_mwh.plan",
+      "value": 2420.7,
+      "unit": "MWh"
+    },
+    {
+      "key": "kochi.why.compact.shade_gwh.today",
+      "value": 12.24,
+      "unit": "GWh/a"
+    },
+    {
+      "key": "kochi.why.compact.shade_gwh.plan",
+      "value": 5.45,
+      "unit": "GWh/a"
+    },
+    {
+      "key": "kochi.why.compact.largest_rise.plan",
+      "value": 0,
+      "unit": "m2"
+    },
+    {
+      "key": "kochi.why.compact.largest_rise.without",
+      "value": 1670244,
+      "unit": "m2"
+    },
+    {
+      "key": "kochi.why.compact.arrived_in_flood.plan",
+      "value": 0,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.why.compact.arrived_in_flood.without",
+      "value": 73101,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.why.compact.stress_flood_margin.plan",
+      "value": 74493,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.why.compact.stress_wildfire_margin.plan",
+      "value": 125552,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.why.compact.stress_flood_margin_all.today",
+      "value": 241347,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.why.compact.stress_flood_margin_all.plan",
+      "value": 181411,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.why.compact.stress_liquefaction_lower.today",
+      "value": 241706,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.why.compact.stress_liquefaction_lower.plan",
+      "value": 235074,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.why.compact.stress_landslide_lower.today",
+      "value": 210620,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.why.compact.stress_landslide_lower.plan",
+      "value": 245103,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.why.compact.stay_ground.today",
+      "value": 275340,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.why.compact.stay_ground.plan",
+      "value": 201090,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.why.compact.stay_in_reach.today",
+      "value": 0.1249,
+      "unit": "share"
+    },
+    {
+      "key": "kochi.why.compact.stay_in_reach.plan",
+      "value": 0.23,
+      "unit": "share"
+    },
+    {
+      "key": "kochi.why.compact.fire_ring_ha.today",
+      "value": 3692.9,
+      "unit": "ha"
+    },
+    {
+      "key": "kochi.why.compact.fire_ring_ha.plan",
+      "value": 898.5,
+      "unit": "ha"
+    },
+    {
+      "key": "kochi.why.compact.fire_beside_ring.today",
+      "value": 26473,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.why.compact.fire_beside_ring.plan",
+      "value": 43277,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.why.compact.wildfire.today",
+      "value": 228003,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.why.compact.wildfire.plan",
+      "value": 228003,
+      "unit": "residents"
+    }
+  ],
+  "writer": "tools/rationale.py",
+  "id": "20261206T105551Z-own-f27514"
+}

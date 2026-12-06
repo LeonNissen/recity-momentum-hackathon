@@ -1,0 +1,35 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T030038Z",
+  "tool": "own",
+  "step": "tools/hazards/coast_flood.py: bathtub flood on the elevation band (below the level and 8-connected to the sea), intersection over union of its land mask with the flood_coast band at 0.5 or more, inside the boundary",
+  "sources": [
+    {
+      "path": "data/toolkit/20261206T024843Z-export_grid-bece5c/grid_20m_4cc9ee4f.tif",
+      "sha256": "4cc9ee4f773b45224543d5bdcf9bfc7626630aa1cdd34d49b36edb19d181289b"
+    },
+    {
+      "path": "data/toolkit/20261206T024852Z-export_grid-97377c/grid_20m_13a290d2.tif",
+      "sha256": "13a290d2f8d5822da755b4f8f0ee529a61a71ef09496f942a1a7733327945055"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "seattle.sim.coast.overlap_at_top_level",
+      "value": 0.714,
+      "unit": "share"
+    },
+    {
+      "key": "seattle.sim.coast.best_overlap",
+      "value": 0.714,
+      "unit": "share"
+    },
+    {
+      "key": "seattle.sim.coast.best_overlap_level_m",
+      "value": 3.517,
+      "unit": "m"
+    }
+  ],
+  "writer": "tools/hazards",
+  "id": "20261206T030038Z-own-23f086"
+}

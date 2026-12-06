@@ -1,0 +1,241 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T235000Z",
+  "tool": "read_sites",
+  "arguments": {
+    "sites_ref": "a0257a542b1a7c12",
+    "layers": [
+      "biomass",
+      "solar_pvout",
+      "solar_ghi",
+      "wind_speed_100m",
+      "wind_power_100m",
+      "night_lights",
+      "travel_time",
+      "soil_carbon",
+      "street_heat"
+    ]
+  },
+  "status": "finished",
+  "call_id": "9aed07216b4d148e",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "9aed07216b4d148e",
+    "data_version": "2026-12-02b",
+    "summary": "read 1 sites at 9 layers",
+    "payload": {
+      "sites": [
+        {
+          "id": "Norfolk, Virginia, USA",
+          "properties": {
+            "admin_level": 6,
+            "country": "USA",
+            "display_name": "Norfolk, Virginia, USA",
+            "source": "locationiq"
+          },
+          "outside_boundary": null,
+          "area_m2": 171941401.1296548,
+          "residents": null,
+          "built_m2": null,
+          "values": {
+            "biomass": {
+              "value": null,
+              "min": 0,
+              "mean": 291954.3134676116,
+              "max": 129.77719116210938,
+              "p90": 52.63529968261719,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "solar_pvout": {
+              "value": null,
+              "min": 4.156000137329102,
+              "mean": 4.189496426167486,
+              "max": 4.224999904632568,
+              "p90": 4.206999778747559,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "solar_ghi": {
+              "value": null,
+              "min": 4.373000144958496,
+              "mean": 4.404503407344005,
+              "max": 4.441999912261963,
+              "p90": 4.425000190734863,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "wind_speed_100m": {
+              "value": null,
+              "min": 6.206350326538086,
+              "mean": 6.791012668173693,
+              "max": 7.701957702636719,
+              "p90": 7.3223395347595215,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "wind_power_100m": {
+              "value": null,
+              "min": 227.2008819580078,
+              "mean": 304.08710325039124,
+              "max": 433.8137512207031,
+              "p90": 379.2789001464844,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "night_lights": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": "not available yet: unit not yet confirmed (the file carries none)"
+            },
+            "travel_time": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": "not available yet: pending: a PangeAI dataset or an Earth Engine read"
+            },
+            "soil_carbon": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": "not available yet: pending: raw values in 6 depth bands with no unit; a confirmed unit or an Earth Engine read"
+            },
+            "street_heat": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": "not available yet: pending: a PangeAI dataset or an Earth Engine read; becomes heat's zone when it lands"
+            }
+          },
+          "exposure": {
+            "flood_coast": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 67231.76263797206,
+              "built_m2_in_zone": 9381568.190580916,
+              "zone_share": 0.48419655022736185,
+              "approx": false
+            },
+            "flood_river": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 18196.8212583928,
+              "built_m2_in_zone": 2453203.9420932573,
+              "zone_share": 0.10848748058893574,
+              "approx": false
+            },
+            "hot_days": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 251383.0251560649,
+              "built_m2_in_zone": 29149300.99473781,
+              "zone_share": 1,
+              "approx": false
+            },
+            "landslide": {
+              "modelled": true,
+              "reason": "not modelled for 2.95% of this footprint: no data for this hazard inside the boundary",
+              "unmodelled_share": 0.029507603102056357,
+              "residents_in_zone": 0,
+              "built_m2_in_zone": 0,
+              "zone_share": 0,
+              "approx": false
+            },
+            "liquefaction": {
+              "modelled": true,
+              "reason": "not modelled for 10.56% of this footprint: no data for this hazard inside the boundary",
+              "unmodelled_share": 0.1056073312891268,
+              "residents_in_zone": 0,
+              "built_m2_in_zone": 0,
+              "zone_share": 0,
+              "approx": false
+            },
+            "quake_pga": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 0,
+              "built_m2_in_zone": 0,
+              "zone_share": 0,
+              "approx": false
+            },
+            "wildfire": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 13686.079824910923,
+              "built_m2_in_zone": 1984452.4015026412,
+              "zone_share": 0.13542922534475674,
+              "approx": false
+            }
+          }
+        }
+      ],
+      "next_offset": null,
+      "units": {
+        "biomass": "Mg C per hectare (above-ground living biomass carbon)",
+        "solar_pvout": "kWh per kWp per day",
+        "solar_ghi": "kWh per m2 per day",
+        "wind_speed_100m": "m/s",
+        "wind_power_100m": "W/m2"
+      },
+      "total_units": {
+        "biomass": "Mg C"
+      }
+    },
+    "files": [],
+    "pending": [],
+    "sources": "omitted in this copy",
+    "caveats": [
+      "night_lights is not available yet, so its values are null; the other layers are read.",
+      "travel_time is not available yet, so its values are null; the other layers are read.",
+      "soil_carbon is not available yet, so its values are null; the other layers are read.",
+      "street_heat is not available yet, so its values are null; the other layers are read."
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, Norfolk VA (building_height_100m dropped after it stayed pending)",
+  "id": "20261205T235000Z-read_sites-a911d8"
+}

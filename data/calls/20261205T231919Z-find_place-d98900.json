@@ -1,0 +1,52 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T231919Z",
+  "tool": "find_place",
+  "arguments": {
+    "name": "Wellington",
+    "country": "New Zealand"
+  },
+  "status": "finished",
+  "call_id": "a445f76ce1454b0e",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "a445f76ce1454b0e",
+    "data_version": "2026-12-02b",
+    "summary": "Wellington, New Zealand: 15,941 km2",
+    "payload": {
+      "candidates": [
+        {
+          "ref": "94599579ba9baa34",
+          "display_name": "Wellington, New Zealand",
+          "country": "New Zealand",
+          "admin_level": 4,
+          "source": "locationiq",
+          "area_km2": 15941.222577718103,
+          "bbox": [
+            174.3880382,
+            -41.8150888,
+            176.5645611,
+            -40.628802
+          ]
+        }
+      ]
+    },
+    "files": [],
+    "pending": [],
+    "sources": [],
+    "caveats": []
+  },
+  "numbers": [
+    {
+      "key": "wellington_region.boundary.area_km2",
+      "value": 15941.222577718103,
+      "unit": "km2",
+      "pointer": "/payload/candidates/0/area_km2"
+    }
+  ],
+  "files": [],
+  "writer": "momentum-resilient-city-ad",
+  "note": "#i9. Copied from the tool answer by the agent; the preview outline (payload.candidates[0].preview) is left out.",
+  "id": "20261205T231919Z-find_place-d98900"
+}

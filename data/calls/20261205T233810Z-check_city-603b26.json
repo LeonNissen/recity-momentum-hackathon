@@ -1,0 +1,137 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233810Z",
+  "tool": "check_city",
+  "arguments": {
+    "boundary_ref": "8196f83aa80419a8"
+  },
+  "status": "finished",
+  "call_id": "31d23b412a785d99",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "31d23b412a785d99",
+    "data_version": "2026-12-02b",
+    "payload": {
+      "population_2025": 7059843.861020373,
+      "hazard_check": {
+        "count": 5,
+        "minimum": 2
+      },
+      "hazards": [
+        {
+          "layer": "flood_river",
+          "modelled": true,
+          "residents_in_zone": 89045.16371943108
+        },
+        {
+          "layer": "flood_coast",
+          "modelled": true,
+          "residents_in_zone": 31033.620697688304
+        },
+        {
+          "layer": "quake_pga",
+          "modelled": true,
+          "residents_in_zone": 0
+        },
+        {
+          "layer": "liquefaction",
+          "modelled": true,
+          "residents_in_zone": 0
+        },
+        {
+          "layer": "landslide",
+          "modelled": true,
+          "residents_in_zone": 2802664.6746316263
+        },
+        {
+          "layer": "wildfire",
+          "modelled": true,
+          "residents_in_zone": 4111729.077863484
+        },
+        {
+          "layer": "hot_days",
+          "modelled": true,
+          "residents_in_zone": 1162473.8058413384
+        }
+      ],
+      "land_today": {
+        "green_ha": 71465.97077246051,
+        "biomass_carbon_t": 3086707.0341263777
+      }
+    },
+    "pending": []
+  },
+  "numbers": [
+    {
+      "key": "rio_de_janeiro.residents_2025",
+      "value": 7059843.861020373,
+      "unit": "residents",
+      "pointer": "/payload/population_2025"
+    },
+    {
+      "key": "rio_de_janeiro.hazards_passing",
+      "value": 5,
+      "unit": "hazards",
+      "pointer": "/payload/hazard_check/count"
+    },
+    {
+      "key": "rio_de_janeiro.green_ha",
+      "value": 71465.97077246051,
+      "unit": "ha",
+      "pointer": "/payload/land_today/green_ha"
+    },
+    {
+      "key": "rio_de_janeiro.biomass_carbon_t",
+      "value": 3086707.0341263777,
+      "unit": "t C",
+      "pointer": "/payload/land_today/biomass_carbon_t"
+    },
+    {
+      "key": "rio_de_janeiro.flood_river.residents",
+      "value": 89045.16371943108,
+      "unit": "residents",
+      "pointer": "/payload/hazards/0/residents_in_zone"
+    },
+    {
+      "key": "rio_de_janeiro.flood_coast.residents",
+      "value": 31033.620697688304,
+      "unit": "residents",
+      "pointer": "/payload/hazards/1/residents_in_zone"
+    },
+    {
+      "key": "rio_de_janeiro.quake_pga.residents",
+      "value": 0,
+      "unit": "residents",
+      "pointer": "/payload/hazards/2/residents_in_zone"
+    },
+    {
+      "key": "rio_de_janeiro.liquefaction.residents",
+      "value": 0,
+      "unit": "residents",
+      "pointer": "/payload/hazards/3/residents_in_zone"
+    },
+    {
+      "key": "rio_de_janeiro.landslide.residents",
+      "value": 2802664.6746316263,
+      "unit": "residents",
+      "pointer": "/payload/hazards/4/residents_in_zone"
+    },
+    {
+      "key": "rio_de_janeiro.wildfire.residents",
+      "value": 4111729.077863484,
+      "unit": "residents",
+      "pointer": "/payload/hazards/5/residents_in_zone"
+    },
+    {
+      "key": "rio_de_janeiro.hot_days.residents",
+      "value": 1162473.8058413384,
+      "unit": "residents",
+      "pointer": "/payload/hazards/6/residents_in_zone"
+    }
+  ],
+  "files": [],
+  "writer": "momentum-resilient-city-6d",
+  "note": "#i21. Copied from the tool answer by the agent, value by value. Abridged: residents per hazard, population, hazard count, green and biomass only; built_m2, zone_share, coastal block, sources and caveats omitted. find_place call_id 51c63213230c5b08.",
+  "id": "20261205T233810Z-check_city-603b26"
+}

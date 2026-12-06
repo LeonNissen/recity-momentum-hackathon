@@ -1,0 +1,44 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261206T030528Z",
+  "tool": "export_grid",
+  "arguments": {
+    "area": {
+      "bbox": [
+        -123.2,
+        46.6,
+        -121.2,
+        48.2
+      ]
+    },
+    "layers": [
+      "elevation",
+      "slope",
+      "tree_height",
+      "land_cover",
+      "water_occurrence"
+    ],
+    "cell_m": 200
+  },
+  "status": "unfinished",
+  "call_id": null,
+  "data_version": null,
+  "response": {
+    "code": "area_too_large",
+    "message": "the area is 26,855 km2 over more than 64 grid tiles",
+    "hint": "export a smaller area, or one area per part",
+    "extras": {
+      "argument": "area",
+      "limit": {
+        "tiles": 64
+      },
+      "area_km2": 26855,
+      "tiles": 65
+    }
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "momentum-resilient-city-5d",
+  "note": "tool_use_id toolu_01KDBEJAwxuWr3qeKMGiNJE9",
+  "id": "20261206T030528Z-export_grid-46ca2b"
+}

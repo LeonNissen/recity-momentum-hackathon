@@ -1,0 +1,56 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T235544Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "f279439ff5347ad0"
+    },
+    "kind": "substations"
+  },
+  "status": "finished",
+  "call_id": "9010cf0c40b8b15d",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "9010cf0c40b8b15d",
+    "data_version": "2026-12-02b",
+    "summary": "86 substations in 601 km2",
+    "payload": {
+      "count": 86,
+      "kind": "substations",
+      "release": null
+    },
+    "files": [
+      {
+        "name": "substations_8a8a5cc2.geojson",
+        "media_type": "application/geo+json",
+        "ref": "8a8a5cc2ea471f47",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/8a8a5cc2ea471f47/substations_8a8a5cc2.geojson?Expires=1796515244&KeyName=pangeai-prod-cdn-signing-key&Signature=P85V_Lt_7LSZTVjoois8jLcL90U",
+        "url_expires_at": "2026-12-06T00:00:44.706Z"
+      }
+    ],
+    "pending": [],
+    "sources": [
+      {
+        "dataset_id": "geopackage/overture_substations_global/overture_substations_global.fgb",
+        "layer": "substations",
+        "licence": "ODbL 1.0, (c) OpenStreetMap contributors, Overture Maps Foundation"
+      }
+    ],
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [
+    {
+      "path": "data/toolkit/20261205T235544Z-export_features-f4d40d/substations_8a8a5cc2.geojson",
+      "sha256": "8a8a5cc2ea471f479cbde476626165aa1e385202400b00fb7851a9d7c37d7412",
+      "bytes": 13009,
+      "source_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/8a8a5cc2ea471f47/substations_8a8a5cc2.geojson?Expires=1796515244&KeyName=pangeai-prod-cdn-signing-key&Signature=P85V_Lt_7LSZTVjoois8jLcL90U"
+    }
+  ],
+  "writer": "momentum-resilient-city-24",
+  "note": "tool_use_id toolu_01KF3wJvBGyWfYRThb1G2v4x",
+  "id": "20261205T235544Z-export_features-f4d40d"
+}

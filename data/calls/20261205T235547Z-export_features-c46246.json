@@ -1,0 +1,58 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T235547Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "d9516e3cd18ba3e2"
+    },
+    "kind": "roads"
+  },
+  "status": "finished",
+  "call_id": "36781bd60c2f419d",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "36781bd60c2f419d",
+    "data_version": "2026-12-02b",
+    "summary": "43315 roads in 87 km2, Overture 2026-11-18.0",
+    "payload": {
+      "count": 43315,
+      "kind": "roads",
+      "release": "2026-11-18.0"
+    },
+    "files": [
+      {
+        "name": "roads_bc3ccc2b.geojson",
+        "media_type": "application/geo+json",
+        "ref": "bc3ccc2b47b3322c",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/bc3ccc2b47b3322c/roads_bc3ccc2b.geojson?Expires=1796515247&KeyName=pangeai-prod-cdn-signing-key&Signature=mR1-mOAIgmKXkrJdWq8HzyQAsGg",
+        "url_expires_at": "2026-12-06T00:00:47.770Z"
+      }
+    ],
+    "pending": [],
+    "sources": [
+      {
+        "dataset_id": "overture 2026-11-18.0 transportation",
+        "layer": "roads",
+        "licence": "ODbL 1.0, (c) OpenStreetMap contributors, Overture Maps Foundation"
+      }
+    ],
+    "caveats": [
+      "Overture, through export_features"
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [
+    {
+      "path": "data/toolkit/20261205T235547Z-export_features-c46246/roads_bc3ccc2b.geojson",
+      "sha256": "bc3ccc2b47b3322c02ad31292bc1d2e731f3ee39e7038f7190cfa4b2281edc30",
+      "bytes": 15173701,
+      "source_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/bc3ccc2b47b3322c/roads_bc3ccc2b.geojson?Expires=1796515247&KeyName=pangeai-prod-cdn-signing-key&Signature=mR1-mOAIgmKXkrJdWq8HzyQAsGg"
+    }
+  ],
+  "writer": "momentum-resilient-city-24",
+  "note": "tool_use_id toolu_01C26UMQWXfCac83LaSLoXee",
+  "id": "20261205T235547Z-export_features-c46246"
+}

@@ -1,0 +1,242 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T235000Z",
+  "tool": "read_sites",
+  "arguments": {
+    "sites_ref": "f15d4421aa619797",
+    "layers": [
+      "biomass",
+      "solar_pvout",
+      "solar_ghi",
+      "wind_speed_100m",
+      "wind_power_100m",
+      "night_lights",
+      "travel_time",
+      "soil_carbon",
+      "street_heat"
+    ]
+  },
+  "status": "finished",
+  "call_id": "39d5157a0786bc87",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "39d5157a0786bc87",
+    "data_version": "2026-12-02b",
+    "summary": "read 1 sites at 9 layers",
+    "payload": {
+      "sites": [
+        {
+          "id": "Charleston, Charleston County, South Carolina, USA",
+          "properties": {
+            "admin_level": 8,
+            "country": "USA",
+            "display_name": "Charleston, Charleston County, South Carolina, USA",
+            "source": "locationiq"
+          },
+          "outside_boundary": null,
+          "area_m2": 330289575.22137564,
+          "residents": null,
+          "built_m2": null,
+          "values": {
+            "biomass": {
+              "value": null,
+              "min": 0,
+              "mean": 1112795.7613205863,
+              "max": 114.91960144042969,
+              "p90": 93.56580352783203,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "solar_pvout": {
+              "value": null,
+              "min": 4.261000156402588,
+              "mean": 4.339556346693046,
+              "max": 4.459000110626221,
+              "p90": 4.416999816894531,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "solar_ghi": {
+              "value": null,
+              "min": 4.658999919891357,
+              "mean": 4.748180057690243,
+              "max": 4.888000011444092,
+              "p90": 4.842000007629395,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "wind_speed_100m": {
+              "value": null,
+              "min": 4.829926013946533,
+              "mean": 5.877721998306986,
+              "max": 7.442802429199219,
+              "p90": 6.482855796813965,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "wind_power_100m": {
+              "value": null,
+              "min": 97.9124755859375,
+              "mean": 191.21319041778685,
+              "max": 399.7354736328125,
+              "p90": 255.52700805664062,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "night_lights": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": "not available yet: unit not yet confirmed (the file carries none)"
+            },
+            "travel_time": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": "not available yet: pending: a PangeAI dataset or an Earth Engine read"
+            },
+            "soil_carbon": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": "not available yet: pending: raw values in 6 depth bands with no unit; a confirmed unit or an Earth Engine read"
+            },
+            "street_heat": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": "not available yet: pending: a PangeAI dataset or an Earth Engine read; becomes heat's zone when it lands"
+            }
+          },
+          "exposure": {
+            "flood_coast": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 45510.412940198155,
+              "built_m2_in_zone": 7764806.7643324835,
+              "zone_share": 0.5638335233080157,
+              "approx": false
+            },
+            "flood_river": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 9038.786614788636,
+              "built_m2_in_zone": 2137315.36333928,
+              "zone_share": 0.2734110385609697,
+              "approx": false
+            },
+            "hot_days": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 145401.64646603516,
+              "built_m2_in_zone": 20499121.69328937,
+              "zone_share": 1,
+              "approx": false
+            },
+            "landslide": {
+              "modelled": true,
+              "reason": "not modelled for 2.66% of this footprint: no data for this hazard inside the boundary",
+              "unmodelled_share": 0.02662783604457486,
+              "residents_in_zone": 0,
+              "built_m2_in_zone": 0,
+              "zone_share": 0,
+              "approx": false
+            },
+            "liquefaction": {
+              "modelled": true,
+              "reason": "not modelled for 8.17% of this footprint: no data for this hazard inside the boundary",
+              "unmodelled_share": 0.08171787186402213,
+              "residents_in_zone": 119919.53894206985,
+              "built_m2_in_zone": 16602096.592980493,
+              "zone_share": 0.7191327511954195,
+              "approx": false
+            },
+            "quake_pga": {
+              "modelled": true,
+              "reason": "not modelled for 0.01% of this footprint: no data for this hazard inside the boundary",
+              "unmodelled_share": 0.00013296536100093626,
+              "residents_in_zone": 145401.64646603516,
+              "built_m2_in_zone": 20499121.69328937,
+              "zone_share": 0.9998670346389991,
+              "approx": false
+            },
+            "wildfire": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 126014.4104931826,
+              "built_m2_in_zone": 18502124.762665845,
+              "zone_share": 0.5011690294239148,
+              "approx": false
+            }
+          }
+        }
+      ],
+      "next_offset": null,
+      "units": {
+        "biomass": "Mg C per hectare (above-ground living biomass carbon)",
+        "solar_pvout": "kWh per kWp per day",
+        "solar_ghi": "kWh per m2 per day",
+        "wind_speed_100m": "m/s",
+        "wind_power_100m": "W/m2"
+      },
+      "total_units": {
+        "biomass": "Mg C"
+      }
+    },
+    "files": [],
+    "pending": [],
+    "sources": "omitted in this copy",
+    "caveats": [
+      "night_lights is not available yet, so its values are null; the other layers are read.",
+      "travel_time is not available yet, so its values are null; the other layers are read.",
+      "soil_carbon is not available yet, so its values are null; the other layers are read.",
+      "street_heat is not available yet, so its values are null; the other layers are read."
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, Charleston SC (building_height_100m dropped after it stayed pending)",
+  "id": "20261205T235000Z-read_sites-a91ae1"
+}

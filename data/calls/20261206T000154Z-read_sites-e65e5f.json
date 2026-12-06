@@ -1,0 +1,243 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261206T000154Z",
+  "tool": "read_sites",
+  "arguments": {
+    "sites_ref": "f279439ff5347ad0",
+    "layers": [
+      "biomass",
+      "solar_pvout",
+      "solar_ghi",
+      "wind_speed_100m",
+      "wind_power_100m",
+      "night_lights",
+      "travel_time",
+      "soil_carbon",
+      "street_heat"
+    ]
+  },
+  "status": "finished",
+  "call_id": "a74b41a3b7993667",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "a74b41a3b7993667",
+    "data_version": "2026-12-02b",
+    "summary": "read 1 sites at 9 layers",
+    "payload": {
+      "sites": [
+        {
+          "id": "San Francisco, California, USA",
+          "properties": {
+            "admin_level": 6,
+            "country": "USA",
+            "display_name": "San Francisco, California, USA",
+            "source": "locationiq"
+          },
+          "outside_boundary": null,
+          "area_m2": 601385157.1563755,
+          "residents": null,
+          "built_m2": null,
+          "values": {
+            "biomass": {
+              "value": null,
+              "min": 0,
+              "mean": 147155.15810772867,
+              "max": 122.32679748535156,
+              "p90": 40.54389953613281,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "solar_pvout": {
+              "value": null,
+              "min": 4.2230000495910645,
+              "mean": 4.437202539741037,
+              "max": 4.776000022888184,
+              "p90": 4.730999946594238,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "solar_ghi": {
+              "value": null,
+              "min": 4.335000038146973,
+              "mean": 4.615373286066268,
+              "max": 5.051000118255615,
+              "p90": 4.997000217437744,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "wind_speed_100m": {
+              "value": null,
+              "min": 4.690509796142578,
+              "mean": 7.10623254532539,
+              "max": 9.28430461883545,
+              "p90": 9.087547302246094,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "wind_power_100m": {
+              "value": null,
+              "min": 135.30880737304688,
+              "mean": 472.9775823447161,
+              "max": 899.2843017578125,
+              "p90": 854.1427612304688,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "night_lights": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": "not available yet: unit not yet confirmed (the file carries none)"
+            },
+            "travel_time": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": "not available yet: pending: a PangeAI dataset or an Earth Engine read"
+            },
+            "soil_carbon": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": "not available yet: pending: raw values in 6 depth bands with no unit; a confirmed unit or an Earth Engine read"
+            },
+            "street_heat": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": "not available yet: pending: a PangeAI dataset or an Earth Engine read; becomes heat's zone when it lands"
+            }
+          },
+          "exposure": {
+            "flood_coast": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 2291.6445214576192,
+              "built_m2_in_zone": 1109524.2068437557,
+              "zone_share": 0.8073744112870177,
+              "approx": false
+            },
+            "flood_river": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 42.59888781151306,
+              "built_m2_in_zone": 36020.50676405149,
+              "zone_share": 0.0008196152322459675,
+              "approx": false
+            },
+            "hot_days": {
+              "modelled": true,
+              "reason": "not modelled for 25.5% of this footprint: no data for this hazard inside the boundary",
+              "unmodelled_share": 0.2549983603758682,
+              "residents_in_zone": 0,
+              "built_m2_in_zone": 0,
+              "zone_share": 0,
+              "approx": false
+            },
+            "landslide": {
+              "modelled": true,
+              "reason": "not modelled for 71.98% of this footprint: no data for this hazard inside the boundary",
+              "unmodelled_share": 0.7197970933971634,
+              "residents_in_zone": 318480.4284267679,
+              "built_m2_in_zone": 13433277.083294023,
+              "zone_share": 0.10146248698765682,
+              "approx": false
+            },
+            "liquefaction": {
+              "modelled": true,
+              "reason": "not modelled for 79.56% of this footprint: no data for this hazard inside the boundary",
+              "unmodelled_share": 0.7955836832269798,
+              "residents_in_zone": 92675.32628261934,
+              "built_m2_in_zone": 4980360.994775893,
+              "zone_share": 0.04298439673576358,
+              "approx": false
+            },
+            "quake_pga": {
+              "modelled": true,
+              "reason": "not modelled for 39.28% of this footprint: no data for this hazard inside the boundary",
+              "unmodelled_share": 0.39284528128772234,
+              "residents_in_zone": 832183.1455402407,
+              "built_m2_in_zone": 34121291.8143451,
+              "zone_share": 0.6071547187122777,
+              "approx": false
+            },
+            "wildfire": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 86158.16091986978,
+              "built_m2_in_zone": 3162773.9943381813,
+              "zone_share": 0.031524480395304914,
+              "approx": false
+            }
+          }
+        }
+      ],
+      "next_offset": null,
+      "units": {
+        "biomass": "Mg C per hectare (above-ground living biomass carbon)",
+        "solar_pvout": "kWh per kWp per day",
+        "solar_ghi": "kWh per m2 per day",
+        "wind_speed_100m": "m/s",
+        "wind_power_100m": "W/m2"
+      },
+      "total_units": {
+        "biomass": "Mg C"
+      }
+    },
+    "files": [],
+    "pending": [],
+    "sources": "OMITTED_IN_LOG_COPY",
+    "caveats": [
+      "night_lights is not available yet, so its values are null; the other layers are read.",
+      "travel_time is not available yet, so its values are null; the other layers are read.",
+      "soil_carbon is not available yet, so its values are null; the other layers are read.",
+      "street_heat is not available yet, so its values are null; the other layers are read."
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, San Francisco",
+  "id": "20261206T000154Z-read_sites-e65e5f"
+}

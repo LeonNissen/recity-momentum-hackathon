@@ -1,0 +1,621 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T122313Z",
+  "tool": "own",
+  "step": "tools/relocation_proof.py: exact current-style replay; observe stage-3 district OD flows, weighted centroid distances (internal zero), barrier chord screen; all-resident receiving floor and land budget; every style-freed cell's use, retention and public industrial/cleanup-point screens; wetland elevation/flood marginal-share bounds. Assumptions and incomplete physical feasibility explicit.",
+  "sources": [
+    {
+      "path": "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+      "sha256": "53b88e3520e482cfa50c0eb98a316011a7aa2fd35a17687139f6c66b1847bcf1"
+    },
+    {
+      "path": "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+      "sha256": "3040dc4dc5e13a989b45c3f509decaa4c77c3c34d442c805960bea1badc1374d"
+    },
+    {
+      "path": "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+      "sha256": "072491dc4340cd1618e49ed9daef813c0a7cc67931beef5b3b3bfebb07605245"
+    },
+    {
+      "path": "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+      "sha256": "2428dfe45d2b036b7a4f7bc0ee4a1ba8b339cbaf8cca44620268ed138d07e058"
+    },
+    {
+      "path": "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+      "sha256": "451870225d71c5cecbfd0e2f52e8825977ed2397d2d069c583a4947ed704d5f2"
+    },
+    {
+      "path": "data/toolkit/20261206T024800Z-export_features-ea847c/substations_fc315b3e.geojson",
+      "sha256": "fc315b3e1341a4b4da150a0b72416f58a6738f93cecc19fcc792be3b20ee62f4"
+    },
+    {
+      "path": "data/toolkit/20261206T024759Z-export_features-6f56dd/railways_e69b56d7.geojson",
+      "sha256": "e69b56d771da8073217f573885bd796d6cbe42d1d877f90355120a6869cffe70"
+    },
+    {
+      "path": "data/toolkit/20261206T024800Z-export_features-69f304/roads_506b97b3.geojson",
+      "sha256": "506b97b3d10fff8f76cdc0f16af4e88a6a9e67ca1e1ff210704f773e6d9980d6"
+    },
+    {
+      "path": "data/styles/seattle-compact_sponge.geojson",
+      "sha256": "0287c9ea82e50ef9c5dbb66a6598958c146211b3bcfe113b2b82891c5e61adde"
+    },
+    {
+      "path": "data/styles/seattle.json",
+      "sha256": "5d5d34c2435cb9340101e6b3ac2bef25d56fb7e410f6ac1b14840a4a83ec6aaa"
+    },
+    {
+      "path": "tools/styles.json",
+      "sha256": "81b4fe2c1f9e2780c4117eaa5d6290ed437fefcb0926aac40dafb9926960b2d5"
+    },
+    {
+      "path": "tools/designer.py",
+      "sha256": "e82b7ee1318dca93a6f0279fd7fbaa35de4de42ba7173d140cdd18f79394d6ea"
+    },
+    {
+      "path": "tools/rehousing.py",
+      "sha256": "a9846c186bc1f9220ae791a39142651788211f76d3bb130a2162d5c06893f83d"
+    },
+    {
+      "path": "tools/energy_constants.json",
+      "sha256": "d87b950988eb39d69be1028ecfdedb17073ea3e015a1a3d49a0ae6242f308976"
+    },
+    {
+      "path": "tools/scorecard_constants.json",
+      "sha256": "504786cca345a45803549ca24f85658b9e07c6ef644fb19b8c98137ffc191590"
+    },
+    {
+      "path": "tools/relocation_proof.py",
+      "sha256": "e0d5bb927ec1d8840277317c0557de7205dba65c99d2624bc329c99162c2bba1"
+    },
+    {
+      "path": "data/heritage/seattle-districts.geojson",
+      "sha256": "7647fb699fbec6227dbd6050fdbcf61566d61038e69d329ddd65043698fe23fb"
+    },
+    {
+      "path": "data/relocation-proof/sources/cleanup-metadata.json",
+      "sha256": "86860be742e0fe62b8dae288f35cb4a11bdfcaac3fa107210efa58db35b25afd"
+    },
+    {
+      "path": "data/relocation-proof/sources/cleanup.geojson",
+      "sha256": "2fb9b06f95ab039b3a9115086466a750a2f155a3591967a376f038fddef659ff"
+    },
+    {
+      "path": "data/relocation-proof/sources/industrial-metadata.json",
+      "sha256": "aa509b4ca8f679f5412a1a245c5935607177e9285e6184391cc423da2fa60cd7"
+    },
+    {
+      "path": "data/relocation-proof/sources/industrial.geojson",
+      "sha256": "37dfc3a9e5c3efdafa478e26e6f11de29d4863339bf702087f3d18e457447d1f"
+    },
+    {
+      "path": "data/relocation-proof/sources/requests.json",
+      "sha256": "0b74bc4a029f2265c87f8c9481bb13af22af1e58d5437d42be1aa5ce30419585"
+    },
+    {
+      "path": "data/relocation-proof/summary.json",
+      "sha256": "2ba332888695f48eb102d04bdea06c6677dacb8715fa624b390cdcfe1a45c835"
+    },
+    {
+      "path": "data/relocation-proof/od.csv",
+      "sha256": "ed746f36db537d335d0f885c1b2635faaa86f707d373cc86c4ca39b9442168af"
+    },
+    {
+      "path": "data/relocation-proof/receiving.csv",
+      "sha256": "6d2e485249c22dc6fd44275170be15b6507d715e06cff25cf7f776d4135b84eb"
+    },
+    {
+      "path": "data/relocation-proof/freed-cells.csv",
+      "sha256": "ddf535118db15a3884a22b6ed9ef445c1230b3730d66838780704437451d3bd7"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "seattle.relocation_proof.distance.residents_moving",
+      "value": 240211.59569634934,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.distance.od_rows",
+      "value": 133,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.distance.district_balance_max_error_residents",
+      "value": 3.637978807091713e-12,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.distance.solver_distance_km.mean",
+      "value": 0.5070081210334098,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.distance.solver_distance_km.median",
+      "value": 0.0,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.distance.solver_distance_km.p90",
+      "value": 1.9043660844053367,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.distance.solver_distance_km.max",
+      "value": 3.456693621169934,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.distance.within_district_residents",
+      "value": 167349.51913271178,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.distance.within_district_share",
+      "value": 0.6966754400327024,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.distance.barrier_internal_unknown_share",
+      "value": 0.6966754400327024,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.distance.motorway_features",
+      "value": 487,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.distance.water_chord_proxy_residents",
+      "value": 22452.603193012023,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.distance.water_chord_proxy_share_all_movers",
+      "value": 0.09347010550395861,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.distance.water_chord_proxy_share_interdistrict",
+      "value": 0.30815211769873146,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.distance.freeway_chord_proxy_residents",
+      "value": 19495.99080925998,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.distance.freeway_chord_proxy_share_all_movers",
+      "value": 0.08116173889417394,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.distance.freeway_chord_proxy_share_interdistrict",
+      "value": 0.2675739112682608,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.receiving_land.residents_today",
+      "value": 79833.11712156981,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.receiving_land.residents_after",
+      "value": 320044.26530869066,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.receiving_land.arrivals",
+      "value": 240211.1481871208,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.receiving_land.households_after_assumed",
+      "value": 160022.13265434533,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.receiving_land.gross_cell_ha",
+      "value": 1924.2074299966937,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.receiving_land.buildable_ha",
+      "value": 1124.2142123138751,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.receiving_land.reserve_ha",
+      "value": 112.42142123138751,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.receiving_land.residential_plot_ha",
+      "value": 505.8963955412438,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.receiving_land.streets_schools_services_ha_assumed",
+      "value": 505.8963955412438,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.receiving_land.residential_open_ha",
+      "value": 252.9481977706219,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.receiving_land.building_footprint_m2",
+      "value": 2529481.977706219,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.receiving_land.floor_area_needed_m2",
+      "value": 19970762.155262295,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.receiving_land.eight_storey_capacity_m2",
+      "value": 20235855.821649753,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.receiving_land.floor_area_spare_m2",
+      "value": 265093.66638745693,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.receiving_land.receiving_cells",
+      "value": 2859,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.receiving_land.height_limit_storeys",
+      "value": 8,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.receiving_land.style_reported_receiving_ha",
+      "value": 1011.7927910824876,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.receiving_land.floor_m2_per_person_assumed",
+      "value": 62.4,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.receiving_land.persons_per_household_assumed",
+      "value": 2.0,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.receiving_land.cells_over_capacity",
+      "value": 0,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.receiving_land.largest_cell_shortfall_m2",
+      "value": 0.0,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.receiving_land.net_residential_residents_per_ha",
+      "value": 632.6280798389256,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.receiving_land.gross_residents_per_cell_ha",
+      "value": 166.32524140562154,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.receiving_land.service_share_of_buildable",
+      "value": 0.45,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.receiving_land.service_share_of_gross_cells",
+      "value": 0.26291156954014727,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.style_freed_cells",
+      "value": 11259,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.audit_rows",
+      "value": 11411,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.freed_footprint_ha",
+      "value": 1680.75971364927,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.whole_cell_area_ha_not_freed_footprint",
+      "value": 7578.45663686465,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.physically_cleared_cells_threshold",
+      "value": 11259,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.remaining_residents_on_style_freed_cells",
+      "value": 0.0,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.historic_retained_departure_cells_not_freed",
+      "value": 152,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.industrial_intersecting_freed_cells",
+      "value": 1035,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.cleanup_point_freed_cells",
+      "value": 392,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.wetland.cells",
+      "value": 1399,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.wetland.freed_footprint_ha",
+      "value": 213.71177923210263,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.wetland.elevation_valid_cells",
+      "value": 1399,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.wetland.elevation_m_freed_footprint_weighted.mean",
+      "value": 6.234397181909617,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.wetland.elevation_m_freed_footprint_weighted.median",
+      "value": 5.480000019073486,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.wetland.elevation_m_freed_footprint_weighted.p90",
+      "value": 10.229999542236328,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.wetland.elevation_m_freed_footprint_weighted.max",
+      "value": 52.31999969482422,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.wetland.flood_coast_freed_footprint_share",
+      "value": 0.2027650703253273,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.wetland.flood_coast_intersecting_cells",
+      "value": 579,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.wetland.flood_river_freed_footprint_share",
+      "value": 0.785429441915973,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.wetland.flood_river_intersecting_cells",
+      "value": 1057,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.wetland.flood_union_share_lower",
+      "value": 0.9101276735635696,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.wetland.flood_union_share_upper",
+      "value": 0.919795787554438,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.aquatic_measures.cells",
+      "value": 3468,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.aquatic_measures.freed_footprint_ha",
+      "value": 568.6483540264547,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.aquatic_measures.elevation_valid_cells",
+      "value": 3468,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.aquatic_measures.elevation_m_freed_footprint_weighted.mean",
+      "value": 51.42377073335628,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.aquatic_measures.elevation_m_freed_footprint_weighted.median",
+      "value": 50.720001220703125,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.aquatic_measures.elevation_m_freed_footprint_weighted.p90",
+      "value": 109.16999816894531,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.aquatic_measures.elevation_m_freed_footprint_weighted.max",
+      "value": 140.17999267578125,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.aquatic_measures.flood_coast_freed_footprint_share",
+      "value": 0.06699813160119662,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.aquatic_measures.flood_coast_intersecting_cells",
+      "value": 472,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.aquatic_measures.flood_river_freed_footprint_share",
+      "value": 0.2747651995098152,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.aquatic_measures.flood_river_intersecting_cells",
+      "value": 973,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.aquatic_measures.flood_union_share_lower",
+      "value": 0.31325165895699375,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.aquatic_measures.flood_union_share_upper",
+      "value": 0.3164751008056463,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.groups.0.cells",
+      "value": 9860,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.groups.0.freed_footprint_ha",
+      "value": 1467.0479344171672,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.groups.1.cells",
+      "value": 1399,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.groups.1.freed_footprint_ha",
+      "value": 213.71177923210263,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.groups.2.cells",
+      "value": 520,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.groups.2.freed_footprint_ha",
+      "value": 42.20591569607258,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.groups.3.cells",
+      "value": 2419,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.groups.3.freed_footprint_ha",
+      "value": 397.99549691877365,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.groups.4.cells",
+      "value": 990,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.groups.4.freed_footprint_ha",
+      "value": 162.88648876388072,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.groups.5.cells",
+      "value": 6281,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.groups.5.freed_footprint_ha",
+      "value": 907.018955162862,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.groups.6.cells",
+      "value": 37,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.groups.6.freed_footprint_ha",
+      "value": 5.195856964111328,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.groups.7.cells",
+      "value": 294,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.groups.7.freed_footprint_ha",
+      "value": 26.8136192325294,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.groups.8.cells",
+      "value": 718,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.groups.8.freed_footprint_ha",
+      "value": 138.6433809110403,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.groups.9.cells",
+      "value": 9860,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.groups.9.freed_footprint_ha",
+      "value": 1467.0479344171672,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.groups.10.cells",
+      "value": 1399,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.freed_land.groups.10.freed_footprint_ha",
+      "value": 213.71177923210263,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.floor_source.value.US",
+      "value": 62.4,
+      "unit": null
+    },
+    {
+      "key": "seattle.relocation_proof.floor_source.value.JP",
+      "value": 40.0,
+      "unit": null
+    }
+  ],
+  "writer": "Codex: relocation proof",
+  "id": "20261206T122313Z-own-2687d1"
+}

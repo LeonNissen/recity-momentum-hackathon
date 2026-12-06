@@ -1,0 +1,1134 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T080331Z",
+  "tool": "own",
+  "step": "tools/residual_exposure.py: saved-plan cell attribution; existing bathtub/river masks and plan_on_fine; existing rehousing solver with binary clearance target and zero tolerance, same designer capacity/heritage/rail rules; separate variants only",
+  "sources": [
+    {
+      "path": "data/heritage/seattle-districts.geojson",
+      "sha256": "7647fb699fbec6227dbd6050fdbcf61566d61038e69d329ddd65043698fe23fb"
+    },
+    {
+      "path": "data/variants/seattle-before-zero-built-up/frozen-inputs/data/rehousing/seattle-plan-compact_sponge.tif",
+      "sha256": "07e79e56346ff3b310a09beeb401ec2b83704a30eef6f6e2a08057343fd7a57c"
+    },
+    {
+      "path": "data/residual-exposure/seattle/locks-source.json",
+      "sha256": "875d497ef0276fb38e66b580b389706c430918a73b9d5571f3c65fa1232703ce"
+    },
+    {
+      "path": "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+      "sha256": "53b88e3520e482cfa50c0eb98a316011a7aa2fd35a17687139f6c66b1847bcf1"
+    },
+    {
+      "path": "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+      "sha256": "3040dc4dc5e13a989b45c3f509decaa4c77c3c34d442c805960bea1badc1374d"
+    },
+    {
+      "path": "data/toolkit/20261206T024759Z-export_features-6f56dd/railways_e69b56d7.geojson",
+      "sha256": "e69b56d771da8073217f573885bd796d6cbe42d1d877f90355120a6869cffe70"
+    },
+    {
+      "path": "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+      "sha256": "451870225d71c5cecbfd0e2f52e8825977ed2397d2d069c583a4947ed704d5f2"
+    },
+    {
+      "path": "data/toolkit/20261206T024843Z-export_grid-bece5c/grid_20m_4cc9ee4f.tif",
+      "sha256": "4cc9ee4f773b45224543d5bdcf9bfc7626630aa1cdd34d49b36edb19d181289b"
+    },
+    {
+      "path": "data/toolkit/20261206T024852Z-export_grid-97377c/grid_20m_13a290d2.tif",
+      "sha256": "13a290d2f8d5822da755b4f8f0ee529a61a71ef09496f942a1a7733327945055"
+    },
+    {
+      "path": "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+      "sha256": "072491dc4340cd1618e49ed9daef813c0a7cc67931beef5b3b3bfebb07605245"
+    },
+    {
+      "path": "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+      "sha256": "2428dfe45d2b036b7a4f7bc0ee4a1ba8b339cbaf8cca44620268ed138d07e058"
+    },
+    {
+      "path": "data/variants/seattle-before-zero-built-up/frozen-inputs/tools/designer.py",
+      "sha256": "168b2692791391f37e8a87a9d553370a40233a0951e273d7568d11321ca45a92"
+    },
+    {
+      "path": "tools/energy_constants.json",
+      "sha256": "d87b950988eb39d69be1028ecfdedb17073ea3e015a1a3d49a0ae6242f308976"
+    },
+    {
+      "path": "tools/hazards/coast_flood.py",
+      "sha256": "ba4483419f060301f441e657d53e78135eab64299bf507a1f6ba4ba3fbe3fa82"
+    },
+    {
+      "path": "tools/hazards/hazcommon.py",
+      "sha256": "5fe8a13f5ff07ad043d90ed7aeb0684eda3fec30d43da47a8946b096e7de1c69"
+    },
+    {
+      "path": "tools/hazards/river_flood.py",
+      "sha256": "c5dd9760fbaf851d5ff9f0df0a6464cd543338cca35b4d30c02e770b5ceae154"
+    },
+    {
+      "path": "data/variants/seattle-before-zero-built-up/frozen-inputs/tools/rehousing.py",
+      "sha256": "b55d3a6ab8bdea6419e8ca3904a446a988c394b22e934d2406b00a54140c5689"
+    },
+    {
+      "path": "data/variants/seattle-before-zero-built-up/frozen-inputs/tools/residual_exposure.py",
+      "sha256": "091f876a53412f6bc11041775a4a6bdd73702c2b7509b097de862282c6b3bacb"
+    },
+    {
+      "path": "data/variants/seattle-before-zero-built-up/frozen-inputs/tools/styles.json",
+      "sha256": "1603f2b58d229a766099b6434f79b51805c089947ca75f6ece2ff78937342196"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "seattle.residual.variants.shown.residents_city",
+      "value": 709946.106205046,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.shown.moved_from_today",
+      "value": 220858.37736881917,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.shown.extra_moved_from_shown",
+      "value": 0.0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.shown.receiving_ground_ha",
+      "value": 921.5783210838969,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.shown.receiving_cells",
+      "value": 2523,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.shown.receiving_floors_median",
+      "value": 8.0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.shown.receiving_floors_max",
+      "value": 8.0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.shown.receiving_cells_above_eight_floors",
+      "value": 0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.shown.built_footprint_ha",
+      "value": 4088.1466372624545,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.shown.residents_in_zones.flood_river",
+      "value": 3.09738216808329,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.shown.residents_in_zones.flood_coast",
+      "value": 0.0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.shown.residents_in_zones.liquefaction",
+      "value": 653.7076199854414,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.shown.residents_in_zones.landslide",
+      "value": 6052.160456522497,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.shown.residents_in_zones.wildfire",
+      "value": 18.840225939730438,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.shown.built_m2_in_zones.flood_river",
+      "value": 4807057.794721877,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.shown.built_m2_in_zones.flood_coast",
+      "value": 1472256.5252795466,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.shown.built_m2_in_zones.liquefaction",
+      "value": 4629965.311601331,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.shown.built_m2_in_zones.landslide",
+      "value": 2297624.624506467,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.shown.built_m2_in_zones.wildfire",
+      "value": 180569.1786445073,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.shown.fine_water_residents.coast_bathtub",
+      "value": 933.5989209289411,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.shown.fine_water_residents.river_rp500",
+      "value": 8.363373283452722,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.shown.near_rail_residents",
+      "value": 225579.87277859822,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.zero_tolerance.residents_city",
+      "value": 709946.10634958,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.zero_tolerance.moved_from_today",
+      "value": 240211.59569634896,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.zero_tolerance.extra_moved_from_shown",
+      "value": 40919.90821742326,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.zero_tolerance.receiving_ground_ha",
+      "value": 996.8215894269672,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.zero_tolerance.receiving_cells",
+      "value": 2717,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.zero_tolerance.receiving_floors_median",
+      "value": 8.0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.zero_tolerance.receiving_floors_max",
+      "value": 8.0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.zero_tolerance.receiving_cells_above_eight_floors",
+      "value": 0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.zero_tolerance.built_footprint_ha",
+      "value": 3976.007017498495,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.zero_tolerance.residents_in_zones.flood_river",
+      "value": 0.0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.zero_tolerance.residents_in_zones.flood_coast",
+      "value": 0.0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.zero_tolerance.residents_in_zones.liquefaction",
+      "value": 0.0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.zero_tolerance.residents_in_zones.landslide",
+      "value": 4.0957460256365283e-11,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.zero_tolerance.residents_in_zones.wildfire",
+      "value": 0.0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.zero_tolerance.built_m2_in_zones.flood_river",
+      "value": 4806644.9501205105,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.zero_tolerance.built_m2_in_zones.flood_coast",
+      "value": 1472256.5252795466,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.zero_tolerance.built_m2_in_zones.liquefaction",
+      "value": 4585901.071832284,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.zero_tolerance.built_m2_in_zones.landslide",
+      "value": 1910315.8307908652,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.zero_tolerance.built_m2_in_zones.wildfire",
+      "value": 178317.52903221114,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.zero_tolerance.fine_water_residents.coast_bathtub",
+      "value": 927.5717884131639,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.zero_tolerance.fine_water_residents.river_rp500",
+      "value": 0.6358429412826514,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.zero_tolerance.near_rail_residents",
+      "value": 225579.87283093744,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.coastal_setback.residents_city",
+      "value": 709946.106205046,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.coastal_setback.moved_from_today",
+      "value": 222004.35184168463,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.coastal_setback.extra_moved_from_shown",
+      "value": 2481.576392814517,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.coastal_setback.receiving_ground_ha",
+      "value": 927.1261322852201,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.coastal_setback.receiving_cells",
+      "value": 2531,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.coastal_setback.receiving_floors_median",
+      "value": 8.0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.coastal_setback.receiving_floors_max",
+      "value": 8.0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.coastal_setback.receiving_cells_above_eight_floors",
+      "value": 0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.coastal_setback.built_footprint_ha",
+      "value": 4076.2276826883262,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.coastal_setback.residents_in_zones.flood_river",
+      "value": 3.09738216808329,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.coastal_setback.residents_in_zones.flood_coast",
+      "value": 0.0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.coastal_setback.residents_in_zones.liquefaction",
+      "value": 653.7076199854414,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.coastal_setback.residents_in_zones.landslide",
+      "value": 6043.443307769526,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.coastal_setback.residents_in_zones.wildfire",
+      "value": 18.840225939730438,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.coastal_setback.built_m2_in_zones.flood_river",
+      "value": 4807057.794721877,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.coastal_setback.built_m2_in_zones.flood_coast",
+      "value": 1472256.5252795466,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.coastal_setback.built_m2_in_zones.liquefaction",
+      "value": 4629965.311601331,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.coastal_setback.built_m2_in_zones.landslide",
+      "value": 2293700.4261238175,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.coastal_setback.built_m2_in_zones.wildfire",
+      "value": 180569.1786445073,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.coastal_setback.fine_water_residents.coast_bathtub",
+      "value": 1.2027693578657642e-14,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.coastal_setback.fine_water_residents.river_rp500",
+      "value": 8.363373283255049,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.coastal_setback.near_rail_residents",
+      "value": 225697.09622386558,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.coastal_setback.extra_move_mean_km",
+      "value": 0.531991734718966,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.coastal_setback.target_residents_before",
+      "value": 2481.576392814517,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.coastal_setback.target_residents_after",
+      "value": 1.509903313490213e-13,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.coastal_setback.extra_receiving_ground_ha",
+      "value": 5.54781120132327,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.landslide_clearance.residents_city",
+      "value": 709946.106205046,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.landslide_clearance.moved_from_today",
+      "value": 236618.15951065367,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.landslide_clearance.extra_moved_from_shown",
+      "value": 15759.782141834496,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.landslide_clearance.receiving_ground_ha",
+      "value": 985.522303206053,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.landslide_clearance.receiving_cells",
+      "value": 2697,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.landslide_clearance.receiving_floors_median",
+      "value": 8.0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.landslide_clearance.receiving_floors_max",
+      "value": 8.0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.landslide_clearance.receiving_cells_above_eight_floors",
+      "value": 0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.landslide_clearance.built_footprint_ha",
+      "value": 3999.7611869656816,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.landslide_clearance.residents_in_zones.flood_river",
+      "value": 3.09738216808329,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.landslide_clearance.residents_in_zones.flood_coast",
+      "value": 0.0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.landslide_clearance.residents_in_zones.liquefaction",
+      "value": 647.2922062240729,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.landslide_clearance.residents_in_zones.landslide",
+      "value": 1.3002932064409833e-12,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.landslide_clearance.residents_in_zones.wildfire",
+      "value": 17.225175720517694,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.landslide_clearance.built_m2_in_zones.flood_river",
+      "value": 4807057.794721877,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.landslide_clearance.built_m2_in_zones.flood_coast",
+      "value": 1472256.5252795466,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.landslide_clearance.built_m2_in_zones.liquefaction",
+      "value": 4629421.948031222,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.landslide_clearance.built_m2_in_zones.landslide",
+      "value": 1910315.8307908617,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.landslide_clearance.built_m2_in_zones.wildfire",
+      "value": 180287.40714718407,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.landslide_clearance.fine_water_residents.coast_bathtub",
+      "value": 928.0750393747553,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.landslide_clearance.fine_water_residents.river_rp500",
+      "value": 8.363682357630491,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.landslide_clearance.near_rail_residents",
+      "value": 226806.74497394505,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.landslide_clearance.extra_move_mean_km",
+      "value": 0.9511944610839751,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.landslide_clearance.target_residents_before",
+      "value": 15759.782141834497,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.landslide_clearance.target_residents_after",
+      "value": 1.3002932064409833e-12,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.landslide_clearance.extra_receiving_ground_ha",
+      "value": 63.94398212215617,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.five_zone_clearance.residents_city",
+      "value": 709946.106205046,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.five_zone_clearance.moved_from_today",
+      "value": 240211.59569634937,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.five_zone_clearance.extra_moved_from_shown",
+      "value": 19353.218327530194,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.five_zone_clearance.receiving_ground_ha",
+      "value": 1000.0928314887102,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.five_zone_clearance.receiving_cells",
+      "value": 2722,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.five_zone_clearance.receiving_floors_median",
+      "value": 8.0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.five_zone_clearance.receiving_floors_max",
+      "value": 8.0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.five_zone_clearance.receiving_cells_above_eight_floors",
+      "value": 0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.five_zone_clearance.built_footprint_ha",
+      "value": 3976.9251594527623,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.five_zone_clearance.residents_in_zones.flood_river",
+      "value": 0.0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.five_zone_clearance.residents_in_zones.flood_coast",
+      "value": 0.0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.five_zone_clearance.residents_in_zones.liquefaction",
+      "value": 0.0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.five_zone_clearance.residents_in_zones.landslide",
+      "value": 0.0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.five_zone_clearance.residents_in_zones.wildfire",
+      "value": 0.0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.five_zone_clearance.built_m2_in_zones.flood_river",
+      "value": 4806644.9501205105,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.five_zone_clearance.built_m2_in_zones.flood_coast",
+      "value": 1472256.5252795466,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.five_zone_clearance.built_m2_in_zones.liquefaction",
+      "value": 4585901.071832284,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.five_zone_clearance.built_m2_in_zones.landslide",
+      "value": 1910315.8307908615,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.five_zone_clearance.built_m2_in_zones.wildfire",
+      "value": 178317.52903221114,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.five_zone_clearance.fine_water_residents.coast_bathtub",
+      "value": 928.0750393611573,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.five_zone_clearance.fine_water_residents.river_rp500",
+      "value": 0.6358429413426722,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.five_zone_clearance.near_rail_residents",
+      "value": 225579.87277859822,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.five_zone_clearance.extra_move_mean_km",
+      "value": 0.861311809127836,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.five_zone_clearance.target_residents_before",
+      "value": 19353.218327530194,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.five_zone_clearance.target_residents_after",
+      "value": 0.0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.five_zone_clearance.extra_receiving_ground_ha",
+      "value": 78.51451040481334,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.zones_and_water_clearance.residents_city",
+      "value": 709946.106205046,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.zones_and_water_clearance.moved_from_today",
+      "value": 241360.0256345018,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.zones_and_water_clearance.extra_moved_from_shown",
+      "value": 21837.25018563168,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.zones_and_water_clearance.receiving_ground_ha",
+      "value": 1007.2325446987265,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.zones_and_water_clearance.receiving_cells",
+      "value": 2746,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.zones_and_water_clearance.receiving_floors_median",
+      "value": 8.0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.zones_and_water_clearance.receiving_floors_max",
+      "value": 8.0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.zones_and_water_clearance.receiving_cells_above_eight_floors",
+      "value": 0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.zones_and_water_clearance.built_footprint_ha",
+      "value": 3966.6059434901326,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.zones_and_water_clearance.residents_in_zones.flood_river",
+      "value": 0.0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.zones_and_water_clearance.residents_in_zones.flood_coast",
+      "value": 0.0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.zones_and_water_clearance.residents_in_zones.liquefaction",
+      "value": 0.0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.zones_and_water_clearance.residents_in_zones.landslide",
+      "value": 0.0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.zones_and_water_clearance.residents_in_zones.wildfire",
+      "value": 0.0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.zones_and_water_clearance.built_m2_in_zones.flood_river",
+      "value": 4806644.9501205105,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.zones_and_water_clearance.built_m2_in_zones.flood_coast",
+      "value": 1472256.5252795466,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.zones_and_water_clearance.built_m2_in_zones.liquefaction",
+      "value": 4585901.071832284,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.zones_and_water_clearance.built_m2_in_zones.landslide",
+      "value": 1910315.8307908615,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.zones_and_water_clearance.built_m2_in_zones.wildfire",
+      "value": 178317.52903221114,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.zones_and_water_clearance.fine_water_residents.coast_bathtub",
+      "value": 0.0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.zones_and_water_clearance.fine_water_residents.river_rp500",
+      "value": 0.0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.zones_and_water_clearance.near_rail_residents",
+      "value": 225579.8727785982,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.zones_and_water_clearance.extra_move_mean_km",
+      "value": 0.8224012736436472,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.zones_and_water_clearance.target_residents_before",
+      "value": 21837.25018563168,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.zones_and_water_clearance.target_residents_after",
+      "value": 0.0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.variants.zones_and_water_clearance.extra_receiving_ground_ha",
+      "value": 85.65422361482968,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.coast.today_water_residents",
+      "value": 2727.098554774112,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.coast.plan_water_residents",
+      "value": 933.5989209289411,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.coast.affected_cells",
+      "value": 87,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.coast.residents_in_affected_cells",
+      "value": 2481.576392814517,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.coast.exposure_in_heritage",
+      "value": 0.0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.coast.exposure_in_toolkit_coast_cells",
+      "value": 0.0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.coast.exposure_in_grown_cells",
+      "value": 664.0000906323472,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.coast.new_arrival_attributed_exposure",
+      "value": 612.4058281309252,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.residual_causes.flood_river.residents_in_zone",
+      "value": 3.09738216808329,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.residual_causes.flood_river.inhabited_cells_touching",
+      "value": 8,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.residual_causes.flood_river.residents_in_touched_cells",
+      "value": 115.72164350748062,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.residual_causes.flood_river.exposure_partial_cells",
+      "value": 3.09738216808329,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.residual_causes.flood_river.exposure_full_cells",
+      "value": 0.0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.residual_causes.flood_river.exposure_heritage",
+      "value": 0.0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.residual_causes.flood_river.min_share",
+      "value": 0.019999999552965164,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.residual_causes.flood_river.max_share",
+      "value": 0.029999999329447746,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.residual_causes.flood_coast.residents_in_zone",
+      "value": 0.0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.residual_causes.flood_coast.inhabited_cells_touching",
+      "value": 0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.residual_causes.flood_coast.residents_in_touched_cells",
+      "value": 0.0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.residual_causes.flood_coast.exposure_partial_cells",
+      "value": 0.0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.residual_causes.flood_coast.exposure_full_cells",
+      "value": 0.0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.residual_causes.flood_coast.exposure_heritage",
+      "value": 0.0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.residual_causes.liquefaction.residents_in_zone",
+      "value": 653.7076199854414,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.residual_causes.liquefaction.inhabited_cells_touching",
+      "value": 88,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.residual_causes.liquefaction.residents_in_touched_cells",
+      "value": 2859.245651960373,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.residual_causes.liquefaction.exposure_partial_cells",
+      "value": 653.7076199854414,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.residual_causes.liquefaction.exposure_full_cells",
+      "value": 0.0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.residual_causes.liquefaction.exposure_heritage",
+      "value": 0.0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.residual_causes.liquefaction.min_share",
+      "value": 0.03999999910593033,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.residual_causes.liquefaction.max_share",
+      "value": 0.4000000059604645,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.residual_causes.landslide.residents_in_zone",
+      "value": 6052.160456522497,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.residual_causes.landslide.inhabited_cells_touching",
+      "value": 620,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.residual_causes.landslide.residents_in_touched_cells",
+      "value": 15759.782141834497,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.residual_causes.landslide.exposure_partial_cells",
+      "value": 5195.025750666055,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.residual_causes.landslide.exposure_full_cells",
+      "value": 857.1347058564425,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.residual_causes.landslide.exposure_heritage",
+      "value": 0.0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.residual_causes.landslide.min_share",
+      "value": 0.019999999552965164,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.residual_causes.landslide.max_share",
+      "value": 1.0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.residual_causes.wildfire.residents_in_zone",
+      "value": 18.840225939730438,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.residual_causes.wildfire.inhabited_cells_touching",
+      "value": 62,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.residual_causes.wildfire.residents_in_touched_cells",
+      "value": 732.9340687175281,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.residual_causes.wildfire.exposure_partial_cells",
+      "value": 18.84022593973044,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.residual_causes.wildfire.exposure_full_cells",
+      "value": 0.0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.residual_causes.wildfire.exposure_heritage",
+      "value": 0.020531680125035034,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.residual_causes.wildfire.min_share",
+      "value": 0.009999999776482582,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.residual_causes.wildfire.max_share",
+      "value": 0.09000000357627869,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.raised_floors.freeboard_m_assumption",
+      "value": 0.5,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.raised_floors.extra_moves",
+      "value": 0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.raised_floors.extra_ground_ha",
+      "value": 0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.raised_floors.affected_cells",
+      "value": 87,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.raised_floors.residents_in_affected_cells",
+      "value": 2481.576392814517,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.raised_floors.max_required_raise_m",
+      "value": 2.017,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.raised_floors.max_added_nonhabitable_storeys_at_3m",
+      "value": 1,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.raised_floors.occupied_floor_area_to_raise_m2_assumption",
+      "value": 154850.36691162587,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.raised_floors.occupied_floors_below_model_water_after_assumption",
+      "value": 0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.raised_floors.coast_water_residents_after",
+      "value": 933.5989209289411,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.raised_floors.scored_coastal_zone_residents_after",
+      "value": 0.0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.lock_connectivity_sensitivity.barrier_cells",
+      "value": 765,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.lock_connectivity_sensitivity.water_residents_after_cut",
+      "value": 0.0,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.normalised_residual_objective",
+      "value": 0.05000000000789147,
+      "unit": "model output"
+    },
+    {
+      "key": "seattle.residual.allowed_objective_loss",
+      "value": 0.05,
+      "unit": "model output"
+    }
+  ],
+  "writer": "tools/residual_exposure.py",
+  "id": "20261206T080331Z-own-2a046f",
+  "variant_status": "historical before #i134; original numbers, source bytes and hashes preserved; not the revised shown plan"
+}

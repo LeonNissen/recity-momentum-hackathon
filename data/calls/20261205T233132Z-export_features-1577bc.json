@@ -1,0 +1,43 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233132Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "f4a0a11045ddc46b"
+    },
+    "kind": "waterways"
+  },
+  "status": "finished",
+  "call_id": "f1e0ff8ae4e5f2ee",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "f1e0ff8ae4e5f2ee",
+    "data_version": "2026-12-02b",
+    "summary": "195 waterways in 909 km2",
+    "payload": {
+      "kind": "waterways",
+      "count": 195,
+      "release": null
+    },
+    "files": [
+      {
+        "name": "waterways_500da0c2.geojson",
+        "media_type": "application/geo+json",
+        "ref": "500da0c22bbef6d9",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/500da0c22bbef6d9/waterways_500da0c2.geojson?Expires=1796513762&KeyName=pangeai-prod-cdn-signing-key&Signature=hZC5NvBBx1rdIUNoo0g4HpikBCs",
+        "url_expires_at": "2026-12-05T23:36:02.228Z"
+      }
+    ],
+    "pending": [],
+    "sources": [],
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, New Orleans",
+  "id": "20261205T233132Z-export_features-1577bc"
+}

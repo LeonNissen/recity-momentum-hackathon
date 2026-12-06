@@ -1,0 +1,79 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T021305Z",
+  "tool": "own",
+  "step": "tools/citybench.py on the 100 m grids: population band times each zone's in_zone share; union low = largest share per cell, high = sum capped at 1; clear = all five hazards modelled and absent",
+  "sources": [
+    {
+      "path": "data/toolkit/20261206T002322Z-export_grid-2bf41f/grid_100m_cbb617ed.tif",
+      "sha256": "cbb617ed4a5bb1a591726c9029af33d56b1fe44e99ccbb3122c894366382d5b9"
+    },
+    {
+      "path": "data/toolkit/20261206T002322Z-export_grid-3aa240/grid_100m_a42f228f.tif",
+      "sha256": "a42f228fcc78372c3c6506ac165ae89713fb12cf453fe91b9ae5f45ed53fca34"
+    },
+    {
+      "path": "data/toolkit/20261206T002558Z-export_features-cddc85/protected_areas_a1f78d50.geojson",
+      "sha256": "a1f78d50f8e49829a9ad266493ac7c4bf05bacf99b86f1d62b533af05a37f2ff"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "norfolk.bench.union_residents_low",
+      "value": 78751.8,
+      "unit": "residents"
+    },
+    {
+      "key": "norfolk.bench.union_residents_high",
+      "value": 82780.2,
+      "unit": "residents"
+    },
+    {
+      "key": "norfolk.bench.clear_residents",
+      "value": 125482.6,
+      "unit": "residents"
+    },
+    {
+      "key": "norfolk.bench.clear_ha",
+      "value": 5074.8,
+      "unit": "ha"
+    },
+    {
+      "key": "norfolk.bench.clear_built_up_ha",
+      "value": 2193.7,
+      "unit": "ha"
+    },
+    {
+      "key": "norfolk.bench.clear_open_ha",
+      "value": 472.9,
+      "unit": "ha"
+    },
+    {
+      "key": "norfolk.bench.clear_tree_ha",
+      "value": 2402.8,
+      "unit": "ha"
+    },
+    {
+      "key": "norfolk.bench.not_modelled_residents",
+      "value": 1268.2,
+      "unit": "residents"
+    },
+    {
+      "key": "norfolk.bench.needed_density_without_trees",
+      "value": 94.3,
+      "unit": "residents/ha"
+    },
+    {
+      "key": "norfolk.bench.four_zones_clear_residents",
+      "value": 131507.1,
+      "unit": "residents"
+    },
+    {
+      "key": "norfolk.bench.four_zones_clear_built_up_open_ha",
+      "value": 3109.6,
+      "unit": "ha"
+    }
+  ],
+  "writer": "tools/citybench.py",
+  "id": "20261206T021305Z-own-df2270"
+}

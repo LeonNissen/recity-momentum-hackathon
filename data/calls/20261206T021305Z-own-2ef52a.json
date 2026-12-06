@@ -1,0 +1,75 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T021305Z",
+  "tool": "own",
+  "step": "tools/citybench.py on the 100 m grids: population band times each zone's in_zone share; union low = largest share per cell, high = sum capped at 1; clear = all five hazards modelled and absent",
+  "sources": [
+    {
+      "path": "data/toolkit/20261206T020910Z-export_grid-9a99a6/grid_100m_a4195f4b.tif",
+      "sha256": "a4195f4b081fc95bcc3f51f92dabf72ea6e9262ea25190358753137ceb2119e0"
+    },
+    {
+      "path": "data/toolkit/20261206T020911Z-export_grid-ba0aeb/grid_100m_7f56931d.tif",
+      "sha256": "7f56931d474a426df0708179324adf77437b08145980d2b46a8d4396e21d754a"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "valencia.bench.union_residents_low",
+      "value": 110418.6,
+      "unit": "residents"
+    },
+    {
+      "key": "valencia.bench.union_residents_high",
+      "value": 111525.8,
+      "unit": "residents"
+    },
+    {
+      "key": "valencia.bench.clear_residents",
+      "value": 692623.6,
+      "unit": "residents"
+    },
+    {
+      "key": "valencia.bench.clear_ha",
+      "value": 5406.9,
+      "unit": "ha"
+    },
+    {
+      "key": "valencia.bench.clear_built_up_ha",
+      "value": 2967.5,
+      "unit": "ha"
+    },
+    {
+      "key": "valencia.bench.clear_open_ha",
+      "value": 1926.3,
+      "unit": "ha"
+    },
+    {
+      "key": "valencia.bench.clear_tree_ha",
+      "value": 497.2,
+      "unit": "ha"
+    },
+    {
+      "key": "valencia.bench.not_modelled_residents",
+      "value": 4122.2,
+      "unit": "residents"
+    },
+    {
+      "key": "valencia.bench.needed_density_without_trees",
+      "value": 175.7,
+      "unit": "residents/ha"
+    },
+    {
+      "key": "valencia.bench.four_zones_clear_residents",
+      "value": 701864.0,
+      "unit": "residents"
+    },
+    {
+      "key": "valencia.bench.four_zones_clear_built_up_open_ha",
+      "value": 5216.7,
+      "unit": "ha"
+    }
+  ],
+  "writer": "tools/citybench.py",
+  "id": "20261206T021305Z-own-2ef52a"
+}

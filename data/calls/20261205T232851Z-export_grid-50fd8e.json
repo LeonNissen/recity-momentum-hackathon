@@ -1,0 +1,42 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T232851Z",
+  "tool": "export_grid",
+  "arguments": {
+    "area": {
+      "shapes_ref": "f9418c9d27a7b753"
+    },
+    "layers": [
+      "solar_pvout",
+      "solar_ghi",
+      "wind_speed_100m",
+      "wind_power_100m",
+      "elevation",
+      "slope",
+      "tree_height",
+      "greenness",
+      "biomass",
+      "cooling_degree_days"
+    ],
+    "cell_m": 100
+  },
+  "status": "unfinished",
+  "call_id": null,
+  "data_version": null,
+  "response": {
+    "code": "too_many_cells",
+    "message": "2474 x 705 cells with 10 bands is over 1,000,000 cells or 16,000,000 across bands",
+    "hint": "use a larger cell_m, a smaller area or fewer layers",
+    "extras": {
+      "what_fits": {
+        "cell_m": 200,
+        "bands": 36
+      }
+    }
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "momentum-resilient-city-a6",
+  "note": "tool_use_id toolu_01YRPwkpP5h7sXiLefn2EEdL",
+  "id": "20261205T232851Z-export_grid-50fd8e"
+}

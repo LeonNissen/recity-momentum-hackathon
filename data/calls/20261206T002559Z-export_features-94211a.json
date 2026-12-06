@@ -1,0 +1,56 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261206T002559Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "1bc0e2f1c427fe82"
+    },
+    "kind": "protected_areas"
+  },
+  "status": "finished",
+  "call_id": "dd55108accf15d94",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "dd55108accf15d94",
+    "data_version": "2026-12-02b",
+    "summary": "81 protected_areas in 375 km2",
+    "payload": {
+      "count": 81,
+      "kind": "protected_areas",
+      "release": null
+    },
+    "files": [
+      {
+        "name": "protected_areas_d4fa7ed1.geojson",
+        "media_type": "application/geo+json",
+        "ref": "d4fa7ed1ddc8fa3a",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/d4fa7ed1ddc8fa3a/protected_areas_d4fa7ed1.geojson?Expires=1796517031&KeyName=pangeai-prod-cdn-signing-key&Signature=nGOtFsANtG-45EhzvYkXYUxJoaQ",
+        "url_expires_at": "2026-12-06T00:30:31.190Z"
+      }
+    ],
+    "pending": [],
+    "sources": [
+      {
+        "dataset_id": "geopackage/overture_protected_global/overture_protected_global.fgb",
+        "layer": "protected_areas",
+        "licence": "ODbL 1.0, (c) OpenStreetMap contributors, Overture Maps Foundation"
+      }
+    ],
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [
+    {
+      "path": "data/toolkit/20261206T002559Z-export_features-94211a/protected_areas_d4fa7ed1.geojson",
+      "sha256": "d4fa7ed1ddc8fa3af6eaa88c4b48e372a305e902ac05a4869c8f9eac43ca6257",
+      "bytes": 287725,
+      "source_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/d4fa7ed1ddc8fa3a/protected_areas_d4fa7ed1.geojson?Expires=1796517031&KeyName=pangeai-prod-cdn-signing-key&Signature=nGOtFsANtG-45EhzvYkXYUxJoaQ"
+    }
+  ],
+  "writer": "momentum-resilient-city-bf",
+  "note": "",
+  "id": "20261206T002559Z-export_features-94211a"
+}

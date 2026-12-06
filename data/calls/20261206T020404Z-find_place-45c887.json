@@ -1,0 +1,23 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261206T020404Z",
+  "tool": "find_place",
+  "arguments": {
+    "name": "Wellington City",
+    "country": "New Zealand"
+  },
+  "status": "unfinished",
+  "call_id": null,
+  "data_version": null,
+  "response": {
+    "code": "place_not_found",
+    "message": "The best match for 'Wellington City, New Zealand' is 'Wellington Central, Wellington, Wellington City, Wellington, 6011, New Zealand', which has no boundary polygon. A different place with the same name, 'Wellington, New Zealand', does have one, and it was not used.",
+    "hint": "call again with admin_level (2 country, 4 state or region, and 5 to 10 for districts and cities, which vary by country), or with the name of a containing area from the message; or draw the boundary and save it with save_shapes",
+    "extras": {}
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "momentum-resilient-city-bd",
+  "note": "tool_use_id toolu_01H1tNjoxRF7AHt2ECYimniS",
+  "id": "20261206T020404Z-find_place-45c887"
+}

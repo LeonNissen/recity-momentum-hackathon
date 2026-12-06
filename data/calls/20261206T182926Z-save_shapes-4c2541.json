@@ -1,0 +1,102 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261206T182926Z",
+  "tool": "save_shapes",
+  "arguments": {
+    "features": [
+      {
+        "type": "Feature",
+        "id": "zones-01110-1",
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  -122.343355,
+                  47.556811
+                ],
+                [
+                  -122.342457,
+                  47.556811
+                ],
+                [
+                  -122.342457,
+                  47.555015
+                ],
+                [
+                  -122.343355,
+                  47.555015
+                ],
+                [
+                  -122.343355,
+                  47.556811
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  -122.297541,
+                  47.526268
+                ],
+                [
+                  -122.296643,
+                  47.526268
+                ],
+                [
+                  -122.296643,
+                  47.52537
+                ],
+                [
+                  -122.297541,
+                  47.52537
+                ],
+                [
+                  -122.297541,
+                  47.526268
+                ]
+              ]
+            ]
+          ]
+        },
+        "properties": {
+          "residents": 0.0,
+          "built_m2": 1258.0,
+          "cells": 3,
+          "wholly_in_zones": [
+            "flood_coast",
+            "liquefaction",
+            "landslide"
+          ],
+          "kind": "merged cells, each wholly in or wholly out of every zone"
+        }
+      }
+    ],
+    "append_to": "cedca0aa7980e201"
+  },
+  "status": "finished",
+  "call_id": "ef992ecb5fe411b9",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "ef992ecb5fe411b9",
+    "data_version": "2026-12-02b",
+    "summary": "Saved 2456 features (135.4 km2 of polygon), centred 47.62 N, 122.34 W",
+    "payload": {
+      "ref": "3a8df6fa131cb33a",
+      "feature_count": 2456,
+      "area_km2": 135.44419326779257
+    },
+    "files": [],
+    "pending": [],
+    "sources": [],
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "Claude: PangeAI shapes save",
+  "note": "#i184 revised plan upload, call 65 of 75",
+  "id": "20261206T182926Z-save_shapes-4c2541"
+}

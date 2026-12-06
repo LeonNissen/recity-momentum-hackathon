@@ -1,0 +1,41 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233644Z",
+  "tool": "find_scenes",
+  "arguments": {
+    "point": [
+      -79.9311,
+      32.7765
+    ],
+    "start": "2025-01-01",
+    "end": "2026-12-05"
+  },
+  "status": "finished",
+  "call_id": "a17683f176c5947c",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "a17683f176c5947c",
+    "data_version": "2026-12-02b",
+    "summary": "Sentinel-2 scene of 2026-10-14 over [-79.9311, 32.7765]",
+    "payload": {
+      "scene": {
+        "date": "2026-10-14",
+        "href": "omitted in this copy",
+        "footprint": "omitted in this copy"
+      }
+    },
+    "files": [],
+    "pending": [],
+    "sources": "omitted in this copy",
+    "caveats": [
+      "find_scenes returns one whole scene; clip it yourself"
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, Charleston SC",
+  "id": "20261205T233644Z-find_scenes-93d571"
+}

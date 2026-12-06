@@ -1,0 +1,58 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261206T000503Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "0a2586a10653b60c"
+    },
+    "kind": "buildings"
+  },
+  "status": "finished",
+  "call_id": "2476c1dc610c4357",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "2476c1dc610c4357",
+    "data_version": "2026-12-02b",
+    "summary": "73925 buildings in 203 km2, Overture 2026-11-18.0",
+    "payload": {
+      "kind": "buildings",
+      "count": 73925,
+      "release": "2026-11-18.0"
+    },
+    "files": [
+      {
+        "name": "buildings_5dc0d076.geojson",
+        "media_type": "application/geo+json",
+        "ref": "5dc0d076414ab97d",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/5dc0d076414ab97d/buildings_5dc0d076.geojson?Expires=1796515803&KeyName=pangeai-prod-cdn-signing-key&Signature=JjhqAOJQFSg7aPMrqsMfxTBf6Lo",
+        "url_expires_at": "2026-12-06T00:10:03.268Z"
+      }
+    ],
+    "pending": [],
+    "sources": [
+      {
+        "layer": "buildings",
+        "dataset_id": "overture 2026-11-18.0 buildings",
+        "licence": "ODbL 1.0, (c) OpenStreetMap contributors, Overture Maps Foundation"
+      }
+    ],
+    "caveats": [
+      "Overture, through export_features; heights are sparse outside the US"
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [
+    {
+      "path": "data/toolkit/20261206T000503Z-export_features-67b048/buildings_5dc0d076.geojson",
+      "sha256": "5dc0d076414ab97dd955b806ac46fafa4b7787b4573b1b36a6d75ae9058b68f2",
+      "bytes": 28879587,
+      "source_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/5dc0d076414ab97d/buildings_5dc0d076.geojson?Expires=1796515803&KeyName=pangeai-prod-cdn-signing-key&Signature=JjhqAOJQFSg7aPMrqsMfxTBf6Lo"
+    }
+  ],
+  "writer": "momentum-resilient-city-da",
+  "note": "tool_use_id toolu_018Ubxx5S2Nh8BdUiaeMUk78",
+  "id": "20261206T000503Z-export_features-67b048"
+}

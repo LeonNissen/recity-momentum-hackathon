@@ -1,0 +1,70 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233945Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "bbox": [
+        133.515,
+        33.545,
+        133.565,
+        33.575
+      ]
+    },
+    "kind": "roads"
+  },
+  "status": "finished",
+  "call_id": "b85be5addf55e5a9",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "b85be5addf55e5a9",
+    "data_version": "2026-12-02b",
+    "summary": "10477 roads in 15 km2, Overture 2026-11-18.0",
+    "payload": {
+      "kind": "roads",
+      "count": 10477,
+      "release": "2026-11-18.0"
+    },
+    "files": [
+      {
+        "name": "roads_f02fe5e8.geojson",
+        "media_type": "application/geo+json",
+        "ref": "f02fe5e8dd75bea4",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/f02fe5e8dd75bea4/roads_f02fe5e8.geojson?Expires=1796514274&KeyName=pangeai-prod-cdn-signing-key&Signature=FBxZFHAWPGA4IiwjKaRgzqiyJIg",
+        "url_expires_at": "2026-12-05T23:44:34.195Z"
+      }
+    ],
+    "pending": [],
+    "sources": [
+      {
+        "layer": "roads",
+        "dataset_id": "overture 2026-11-18.0 transportation",
+        "licence": "ODbL 1.0, (c) OpenStreetMap contributors, Overture Maps Foundation"
+      }
+    ],
+    "caveats": [
+      "Overture, through export_features"
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [
+    {
+      "key": "kochi_centre_box.roads.count",
+      "value": 10477,
+      "unit": "road segments",
+      "pointer": "/payload/count"
+    }
+  ],
+  "files": [
+    {
+      "path": "data/toolkit/20261205T233945Z-export_features-aedf17/roads_f02fe5e8.geojson",
+      "sha256": "f02fe5e8dd75bea4f8168a591bfd84af49edd7b7609e1f58ff611240b1bd8fd0",
+      "bytes": 3407812,
+      "source_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/f02fe5e8dd75bea4/roads_f02fe5e8.geojson?Expires=1796514274&KeyName=pangeai-prod-cdn-signing-key&Signature=FBxZFHAWPGA4IiwjKaRgzqiyJIg"
+    }
+  ],
+  "writer": "",
+  "note": "",
+  "id": "20261205T233945Z-export_features-aedf17"
+}

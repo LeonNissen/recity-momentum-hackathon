@@ -1,0 +1,165 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T105709Z",
+  "tool": "own",
+  "step": "tools/hazards/ground.py: population band times class share, summed; buildings (centre), substations and road segments (midpoint) counted where the 100 m in_zone band is 0.5 or more",
+  "sources": [
+    {
+      "path": "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+      "sha256": "53b88e3520e482cfa50c0eb98a316011a7aa2fd35a17687139f6c66b1847bcf1"
+    },
+    {
+      "path": "data/toolkit/20261206T024800Z-export_features-69f304/roads_506b97b3.geojson",
+      "sha256": "506b97b3d10fff8f76cdc0f16af4e88a6a9e67ca1e1ff210704f773e6d9980d6"
+    },
+    {
+      "path": "data/toolkit/20261206T024800Z-export_features-ea847c/substations_fc315b3e.geojson",
+      "sha256": "fc315b3e1341a4b4da150a0b72416f58a6738f93cecc19fcc792be3b20ee62f4"
+    },
+    {
+      "path": "data/toolkit/20261206T024832Z-export_features-a93409/buildings_fcd05e8e.geojson",
+      "sha256": "fcd05e8e2cd475fe89d9740eed4f98960672602374a7d2cb7ad50ef74e9b44be"
+    },
+    {
+      "path": "data/toolkit/20261206T024833Z-export_features-4e7b80/buildings_fbaa13a0.geojson",
+      "sha256": "fbaa13a0731e9a871bec12350259a28b4a88d4bd7079ab2a72b3b84cb21459c5"
+    },
+    {
+      "path": "data/toolkit/20261206T024833Z-export_features-7e30f9/buildings_45212d2b.geojson",
+      "sha256": "45212d2b8c8257ba4801ff15ec44948b2fbbece2dbca2e21e21148f0cd258177"
+    },
+    {
+      "path": "data/toolkit/20261206T024834Z-export_features-48cd2b/buildings_25d49a9b.geojson",
+      "sha256": "25d49a9bebfee33952c544860fefc15fee43230eba8f1953a43ea4141e99afdc"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "seattle.sim.ground.liquefaction.buildings",
+      "value": 30519,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.sim.ground.liquefaction.substations",
+      "value": 5,
+      "unit": "substations"
+    },
+    {
+      "key": "seattle.sim.ground.liquefaction.road_km",
+      "value": 1477.4,
+      "unit": "km"
+    },
+    {
+      "key": "seattle.sim.ground.landslide.buildings",
+      "value": 70880,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.sim.ground.landslide.substations",
+      "value": 6,
+      "unit": "substations"
+    },
+    {
+      "key": "seattle.sim.ground.landslide.road_km",
+      "value": 2329.3,
+      "unit": "km"
+    },
+    {
+      "key": "seattle.sim.ground.wildfire.buildings",
+      "value": 8919,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.sim.ground.wildfire.substations",
+      "value": 1,
+      "unit": "substations"
+    },
+    {
+      "key": "seattle.sim.ground.wildfire.road_km",
+      "value": 497.2,
+      "unit": "km"
+    },
+    {
+      "key": "seattle.sim.ground.flood_river.buildings",
+      "value": 8449,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.sim.ground.flood_river.substations",
+      "value": 2,
+      "unit": "substations"
+    },
+    {
+      "key": "seattle.sim.ground.flood_river.road_km",
+      "value": 865.4,
+      "unit": "km"
+    },
+    {
+      "key": "seattle.sim.ground.flood_coast.buildings",
+      "value": 1971,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.sim.ground.flood_coast.substations",
+      "value": 0,
+      "unit": "substations"
+    },
+    {
+      "key": "seattle.sim.ground.flood_coast.road_km",
+      "value": 180.8,
+      "unit": "km"
+    },
+    {
+      "key": "seattle.sim.ground.liquefaction.class.very_low.residents",
+      "value": 65858,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.ground.liquefaction.class.low.residents",
+      "value": 62542,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.ground.liquefaction.class.moderate.residents",
+      "value": 479708,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.ground.liquefaction.class.high.residents",
+      "value": 52216,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.ground.liquefaction.class.very_high.residents",
+      "value": 28804,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.ground.landslide.class.very_low.residents",
+      "value": 56087,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.ground.landslide.class.low.residents",
+      "value": 504284,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.ground.landslide.class.moderate.residents",
+      "value": 140720,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.ground.landslide.class.high.residents",
+      "value": 8855,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.ground.landslide.class.very_high.residents",
+      "value": 0,
+      "unit": "residents"
+    }
+  ],
+  "writer": "tools/hazards",
+  "id": "20261206T105709Z-own-2084fe"
+}

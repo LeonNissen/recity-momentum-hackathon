@@ -1,0 +1,50 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T105831Z",
+  "tool": "own",
+  "step": "tools/hazards/cloudburst.py: landlab OverlandFlow on the elevation band of the box, uniform rain as given; water balance = water stored on core nodes divided by rain volume, minus 1",
+  "sources": [
+    {
+      "path": "data/toolkit/20261206T024843Z-export_grid-bece5c/grid_20m_4cc9ee4f.tif",
+      "sha256": "4cc9ee4f773b45224543d5bdcf9bfc7626630aa1cdd34d49b36edb19d181289b"
+    },
+    {
+      "path": "data/toolkit/20261206T024852Z-export_grid-97377c/grid_20m_13a290d2.tif",
+      "sha256": "13a290d2f8d5822da755b4f8f0ee529a61a71ef09496f942a1a7733327945055"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "seattle.sim.cloudburst.balance_error",
+      "value": 0.0,
+      "unit": "share"
+    },
+    {
+      "key": "seattle.sim.cloudburst.km2_over_30cm",
+      "value": 0.567,
+      "unit": "km2"
+    },
+    {
+      "key": "seattle.sim.cloudburst.residents_over_30cm",
+      "value": 975,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.cloudburst.plan.residents_over_30cm",
+      "value": 619,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.cloudburst.buildings_over_30cm",
+      "value": 389,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.sim.cloudburst.plan.buildings_over_30cm",
+      "value": 171,
+      "unit": "buildings"
+    }
+  ],
+  "writer": "tools/hazards",
+  "id": "20261206T105831Z-own-005ccb"
+}

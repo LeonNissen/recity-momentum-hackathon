@@ -1,0 +1,49 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233108Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "01cd067a22105cd7"
+    },
+    "kind": "protected_areas"
+  },
+  "status": "finished",
+  "call_id": "ac3b9bd3e919d3e2",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "ac3b9bd3e919d3e2",
+    "data_version": "2026-12-02b",
+    "summary": "1 protected_areas in 143 km2",
+    "payload": {
+      "kind": "protected_areas",
+      "count": 1,
+      "release": null
+    },
+    "files": [
+      {
+        "name": "protected_areas_90073316.geojson",
+        "media_type": "application/geo+json",
+        "ref": "90073316618aa450",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/90073316618aa450/protected_areas_90073316.geojson?Expires=1796513755&KeyName=pangeai-prod-cdn-signing-key&Signature=4ilBg6G1k0vnoY023iZ2BqvMd_8",
+        "url_expires_at": "2026-12-05T23:35:55.753Z"
+      }
+    ],
+    "pending": [],
+    "sources": [
+      {
+        "layer": "protected_areas",
+        "dataset_id": "geopackage/overture_protected_global/overture_protected_global.fgb",
+        "licence": "ODbL 1.0, (c) OpenStreetMap contributors, Overture Maps Foundation"
+      }
+    ],
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, Miami",
+  "id": "20261205T233108Z-export_features-0ef703"
+}

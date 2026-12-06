@@ -1,0 +1,130 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T011406Z",
+  "tool": "own",
+  "step": "response agent replay for the twin, kochi: the storm of 2019-10-12 at the Kushimoto gauge with its surge times 3.77 (peak at the 2.5 m worst-case level), 85 hours; orders by response_agent/rules.py on the LightGBM upper forecast, outcomes counted by response_agent/run.py; residents are the toolkit's population on our bathtub flood model (response_agent/impact.py)",
+  "sources": [
+    {
+      "path": "response_agent/results/kochi/timeline.json",
+      "sha256": "8c23d5b77ac5d6c1ae9ccc9f874b2ebc428aac726129520cfa4fb810276dfef3"
+    },
+    {
+      "path": "response_agent/results/kochi/twin/replay.json",
+      "sha256": "bde3c9273a19c0bc2895fd4fb52e1678ab9f14869365b8e13c6cf8a8b3ee8b2e"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "kochi.replay.hours",
+      "value": 85,
+      "unit": "h"
+    },
+    {
+      "key": "kochi.replay.worst_case_level_m",
+      "value": 2.5,
+      "unit": "m"
+    },
+    {
+      "key": "kochi.replay.observed_surge_peak_m",
+      "value": 0.588,
+      "unit": "m"
+    },
+    {
+      "key": "kochi.replay.surge_factor",
+      "value": 3.77,
+      "unit": null
+    },
+    {
+      "key": "kochi.replay.shelters",
+      "value": 65,
+      "unit": null
+    },
+    {
+      "key": "kochi.replay.residents_under_water_peak",
+      "value": 34816,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.replay.zone.in_time",
+      "value": 3,
+      "unit": null
+    },
+    {
+      "key": "kochi.replay.zone.late",
+      "value": 0,
+      "unit": null
+    },
+    {
+      "key": "kochi.replay.zone.false_alarm",
+      "value": 1,
+      "unit": null
+    },
+    {
+      "key": "kochi.replay.zone.missed",
+      "value": 0,
+      "unit": null
+    },
+    {
+      "key": "kochi.replay.substation.in_time",
+      "value": 1,
+      "unit": null
+    },
+    {
+      "key": "kochi.replay.substation.late",
+      "value": 0,
+      "unit": null
+    },
+    {
+      "key": "kochi.replay.substation.false_alarm",
+      "value": 0,
+      "unit": null
+    },
+    {
+      "key": "kochi.replay.substation.missed",
+      "value": 0,
+      "unit": null
+    },
+    {
+      "key": "kochi.replay.roads.in_time",
+      "value": 6,
+      "unit": null
+    },
+    {
+      "key": "kochi.replay.roads.late",
+      "value": 0,
+      "unit": null
+    },
+    {
+      "key": "kochi.replay.roads.false_alarm",
+      "value": 0,
+      "unit": null
+    },
+    {
+      "key": "kochi.replay.roads.missed",
+      "value": 0,
+      "unit": null
+    },
+    {
+      "key": "kochi.replay.residents.in_time",
+      "value": 26552,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.replay.residents.late",
+      "value": 0,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.replay.residents.false_alarm",
+      "value": 19280,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.replay.residents.missed",
+      "value": 0,
+      "unit": "residents"
+    }
+  ],
+  "writer": "momentum-resilient-city-b2",
+  "id": "20261206T011406Z-own-e9ac11"
+}

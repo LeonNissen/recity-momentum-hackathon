@@ -1,0 +1,51 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233108Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "01cd067a22105cd7"
+    },
+    "kind": "power_plants"
+  },
+  "status": "finished",
+  "call_id": "a717f6b364603cb3",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "a717f6b364603cb3",
+    "data_version": "2026-12-02b",
+    "summary": "1 power_plants in 143 km2",
+    "payload": {
+      "kind": "power_plants",
+      "count": 1,
+      "release": null
+    },
+    "files": [
+      {
+        "name": "power_plants_34e94b0d.geojson",
+        "media_type": "application/geo+json",
+        "ref": "34e94b0dc3df9f6d",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/34e94b0dc3df9f6d/power_plants_34e94b0d.geojson?Expires=1796513745&KeyName=pangeai-prod-cdn-signing-key&Signature=InAEoeu_OuttVBQqgVZssQvqklo",
+        "url_expires_at": "2026-12-05T23:35:45.899Z"
+      }
+    ],
+    "pending": [],
+    "sources": [
+      {
+        "layer": "power_plants",
+        "dataset_id": "geopackage/wri_power_plants_global/wri_power_plants_global.fgb",
+        "licence": "CC BY 4.0, WRI Global Power Plant Database v1.3.0"
+      }
+    ],
+    "caveats": [
+      "the source lists 13 plants for all of Nigeria; 0 here does not mean no plants"
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, Miami",
+  "id": "20261205T233108Z-export_features-9e4fbf"
+}

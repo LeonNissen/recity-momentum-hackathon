@@ -1,0 +1,190 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T110405Z",
+  "tool": "own",
+  "step": "response_agent/landslide.py: the USGS cumulative rain threshold (OFR 2006-1064, P3 = 88.9 - 0.67 * P15 mm) on the daily rain of Seattle-Tacoma International Airport (NOAA GHCN-Daily), replayed against the 577 dated landslides of the report's Table 1; slopes = connected 100 m cells of the landslide zone with residents in the plan of style compact_sponge",
+  "sources": [
+    {
+      "path": "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+      "sha256": "53b88e3520e482cfa50c0eb98a316011a7aa2fd35a17687139f6c66b1847bcf1"
+    },
+    {
+      "path": "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+      "sha256": "3040dc4dc5e13a989b45c3f509decaa4c77c3c34d442c805960bea1badc1374d"
+    },
+    {
+      "path": "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+      "sha256": "072491dc4340cd1618e49ed9daef813c0a7cc67931beef5b3b3bfebb07605245"
+    },
+    {
+      "path": "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+      "sha256": "2428dfe45d2b036b7a4f7bc0ee4a1ba8b339cbaf8cca44620268ed138d07e058"
+    },
+    {
+      "path": "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+      "sha256": "451870225d71c5cecbfd0e2f52e8825977ed2397d2d069c583a4947ed704d5f2"
+    },
+    {
+      "path": "data/toolkit/20261206T024800Z-export_features-ea847c/substations_fc315b3e.geojson",
+      "sha256": "fc315b3e1341a4b4da150a0b72416f58a6738f93cecc19fcc792be3b20ee62f4"
+    },
+    {
+      "path": "data/toolkit/20261206T024759Z-export_features-6f56dd/railways_e69b56d7.geojson",
+      "sha256": "e69b56d771da8073217f573885bd796d6cbe42d1d877f90355120a6869cffe70"
+    },
+    {
+      "path": "data/toolkit/20261206T024800Z-export_features-69f304/roads_506b97b3.geojson",
+      "sha256": "506b97b3d10fff8f76cdc0f16af4e88a6a9e67ca1e1ff210704f773e6d9980d6"
+    },
+    {
+      "path": "tools/styles.json",
+      "sha256": "81b4fe2c1f9e2780c4117eaa5d6290ed437fefcb0926aac40dafb9926960b2d5"
+    },
+    {
+      "path": "data/siting/seattle-shelters.geojson",
+      "sha256": "f3fd5cb15729d9a1711c3e1265d539390dafd318d1b73815dc601347dd32f879"
+    },
+    {
+      "path": "response_agent/data/rain_seattle.csv.gz",
+      "sha256": "5a22eea7c6a7044d5eab449afa3da93233780592dfb6a86d4c6062a051ac0d11"
+    },
+    {
+      "path": "response_agent/data/landslides_seattle_usgs.csv",
+      "sha256": "2625700672d306b16f1c5fb1dbf63e4cdef34601f0457b007d190546610b2690"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "seattle.landslide.slopes.count",
+      "value": 0,
+      "unit": "slopes"
+    },
+    {
+      "key": "seattle.landslide.slopes.residents_in_zone_plan",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.landslide.slopes.residents_in_zone_today",
+      "value": 149575.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.landslide.slopes.road_cells",
+      "value": 0,
+      "unit": "cells"
+    },
+    {
+      "key": "seattle.landslide.settings.watch_within_mm",
+      "value": 23.1,
+      "unit": "mm"
+    },
+    {
+      "key": "seattle.landslide.backtest.ct_days",
+      "value": 525,
+      "unit": "days"
+    },
+    {
+      "key": "seattle.landslide.backtest.ct_landslide_days",
+      "value": 71,
+      "unit": "days"
+    },
+    {
+      "key": "seattle.landslide.backtest.ct_share_of_days_with_a_landslide",
+      "value": 0.1352,
+      "unit": "share"
+    },
+    {
+      "key": "seattle.landslide.backtest.share_of_landslide_days_caught",
+      "value": 0.4128,
+      "unit": "share"
+    },
+    {
+      "key": "seattle.landslide.backtest.share_of_landslides_caught",
+      "value": 0.7816,
+      "unit": "share"
+    },
+    {
+      "key": "seattle.landslide.backtest.days_with_3_or_more_caught",
+      "value": 17,
+      "unit": "days"
+    },
+    {
+      "key": "seattle.landslide.backtest.days_with_3_or_more",
+      "value": 21,
+      "unit": "days"
+    },
+    {
+      "key": "seattle.landslide.backtest.episodes",
+      "value": 89,
+      "unit": "episodes"
+    },
+    {
+      "key": "seattle.landslide.backtest.episodes_with_warning_day_before",
+      "value": 79,
+      "unit": "episodes"
+    },
+    {
+      "key": "seattle.landslide.backtest.watch.days",
+      "value": 808,
+      "unit": "days"
+    },
+    {
+      "key": "seattle.landslide.backtest.watch.landslide_days",
+      "value": 26,
+      "unit": "days"
+    },
+    {
+      "key": "seattle.landslide.backtest.watch.landslides",
+      "value": 37,
+      "unit": "landslides"
+    },
+    {
+      "key": "seattle.landslide.routine.watch_days_mean",
+      "value": 29.63,
+      "unit": "days per wet season"
+    },
+    {
+      "key": "seattle.landslide.backtest.advisory.days",
+      "value": 435,
+      "unit": "days"
+    },
+    {
+      "key": "seattle.landslide.backtest.advisory.landslide_days",
+      "value": 37,
+      "unit": "days"
+    },
+    {
+      "key": "seattle.landslide.backtest.advisory.landslides",
+      "value": 54,
+      "unit": "landslides"
+    },
+    {
+      "key": "seattle.landslide.routine.advisory_days_mean",
+      "value": 20.86,
+      "unit": "days per wet season"
+    },
+    {
+      "key": "seattle.landslide.backtest.evacuate.days",
+      "value": 90,
+      "unit": "days"
+    },
+    {
+      "key": "seattle.landslide.backtest.evacuate.landslide_days",
+      "value": 34,
+      "unit": "days"
+    },
+    {
+      "key": "seattle.landslide.backtest.evacuate.landslides",
+      "value": 397,
+      "unit": "landslides"
+    },
+    {
+      "key": "seattle.landslide.routine.evacuate_days_mean",
+      "value": 3.26,
+      "unit": "days per wet season"
+    }
+  ],
+  "writer": "response_agent/landslide.py",
+  "id": "20261206T110405Z-own-e0ac22"
+}

@@ -1,0 +1,56 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T235527Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "373614c6f34c6fc9"
+    },
+    "kind": "substations"
+  },
+  "status": "finished",
+  "call_id": "9d8e28b77d8adf79",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "9d8e28b77d8adf79",
+    "data_version": "2026-12-02b",
+    "summary": "12 substations in 576 km2",
+    "payload": {
+      "count": 12,
+      "kind": "substations",
+      "release": null
+    },
+    "files": [
+      {
+        "name": "substations_1ab55758.geojson",
+        "media_type": "application/geo+json",
+        "ref": "1ab55758ad241f4f",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/1ab55758ad241f4f/substations_1ab55758.geojson?Expires=1796515227&KeyName=pangeai-prod-cdn-signing-key&Signature=UI6-Qtf4sqpJeqnw2AL9GSDoKIM",
+        "url_expires_at": "2026-12-06T00:00:27.792Z"
+      }
+    ],
+    "pending": [],
+    "sources": [
+      {
+        "dataset_id": "geopackage/overture_substations_global/overture_substations_global.fgb",
+        "layer": "substations",
+        "licence": "ODbL 1.0, (c) OpenStreetMap contributors, Overture Maps Foundation"
+      }
+    ],
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [
+    {
+      "path": "data/toolkit/20261205T235527Z-export_features-d08a88/substations_1ab55758.geojson",
+      "sha256": "1ab55758ad241f4fb6922534565900b884882fa5e68fa09d722d5aa85960ccc8",
+      "bytes": 1944,
+      "source_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/1ab55758ad241f4f/substations_1ab55758.geojson?Expires=1796515227&KeyName=pangeai-prod-cdn-signing-key&Signature=UI6-Qtf4sqpJeqnw2AL9GSDoKIM"
+    }
+  ],
+  "writer": "momentum-resilient-city-24",
+  "note": "tool_use_id toolu_018asU8NvxngTnkGx5nfZ8Nw",
+  "id": "20261205T235527Z-export_features-d08a88"
+}

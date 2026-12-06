@@ -1,0 +1,64 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T105711Z",
+  "tool": "own",
+  "step": "tools/hazards/grid_outage.py: population band summed over the 100 m cells whose nearest substation is switched off or has no path to a source in the substation and power-line graph (300 m snap)",
+  "sources": [
+    {
+      "path": "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+      "sha256": "53b88e3520e482cfa50c0eb98a316011a7aa2fd35a17687139f6c66b1847bcf1"
+    },
+    {
+      "path": "data/toolkit/20261206T024800Z-export_features-ea847c/substations_fc315b3e.geojson",
+      "sha256": "fc315b3e1341a4b4da150a0b72416f58a6738f93cecc19fcc792be3b20ee62f4"
+    },
+    {
+      "path": "data/toolkit/20261206T024805Z-export_features-ee1725/power_lines_d65bb175.geojson",
+      "sha256": "d65bb1752b5a87a025178b7a856f321731cce35562b3fad7b07d6eed4509b85e"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "seattle.sim.grid.nothing_removed.residents_dark",
+      "value": 0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.grid.n1_worst.residents_dark",
+      "value": 95939,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.grid.n2_worst.residents_dark",
+      "value": 188778,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.grid.liquefaction.residents_dark",
+      "value": 75006,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.grid.landslide.residents_dark",
+      "value": 146005,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.grid.flood_river.residents_dark",
+      "value": 16488,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.grid.flood_coast.residents_dark",
+      "value": 0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.grid.wildfire.residents_dark",
+      "value": 18013,
+      "unit": "residents"
+    }
+  ],
+  "writer": "tools/hazards",
+  "id": "20261206T105711Z-own-14ac2b"
+}

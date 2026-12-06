@@ -1,0 +1,56 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261206T115639Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "c5eb1ec14f218590"
+    },
+    "kind": "waterways"
+  },
+  "status": "finished",
+  "call_id": "c3db12858b9e0b6d",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "c3db12858b9e0b6d",
+    "data_version": "2026-12-02b",
+    "summary": "18 waterways in 373 km2",
+    "payload": {
+      "count": 18,
+      "kind": "waterways",
+      "release": null
+    },
+    "files": [
+      {
+        "name": "waterways_c696adbd.geojson",
+        "media_type": "application/geo+json",
+        "ref": "c696adbdc1d2a35b",
+        "download_url": "https://cdn.pangeai.com/private/organizations/AnGg3aFMENeuxDwOtUqkTRRAdaGZiWT9/outputs/hackathon/c696adbdc1d2a35b/waterways_c696adbd.geojson?Expires=1796558498&KeyName=pangeai-prod-cdn-signing-key&Signature=W47pfyH1Wrz56-ouGwfVQONh6d0",
+        "url_expires_at": "2026-12-06T12:01:38.946Z"
+      }
+    ],
+    "pending": [],
+    "sources": [
+      {
+        "dataset_id": "geopackage/overture_waterways_global/overture_waterways_global.fgb",
+        "layer": "waterways",
+        "licence": "ODbL 1.0, (c) OpenStreetMap contributors, Overture Maps Foundation"
+      }
+    ],
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [
+    {
+      "path": "data/toolkit/20261206T115639Z-export_features-1233fc/waterways_c696adbd.geojson",
+      "sha256": "c696adbdc1d2a35bee01a3e902667829b2898a4347a0e46c7f711eb0387a8e92",
+      "bytes": 6235,
+      "source_url": "https://cdn.pangeai.com/private/organizations/AnGg3aFMENeuxDwOtUqkTRRAdaGZiWT9/outputs/hackathon/c696adbdc1d2a35b/waterways_c696adbd.geojson?Expires=1796558498&KeyName=pangeai-prod-cdn-signing-key&Signature=W47pfyH1Wrz56-ouGwfVQONh6d0"
+    }
+  ],
+  "writer": "25dadb1a-f744-4796-b3f4-84f47176ceb6",
+  "note": "",
+  "id": "20261206T115639Z-export_features-1233fc"
+}

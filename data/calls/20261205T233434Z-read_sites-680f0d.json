@@ -1,0 +1,266 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233434Z",
+  "tool": "read_sites",
+  "arguments": {
+    "sites_ref": "373614c6f34c6fc9",
+    "layers": [
+      "hot_days",
+      "cooling_degree_days",
+      "population",
+      "built_surface",
+      "land_cover",
+      "tree_height",
+      "greenness",
+      "water_occurrence",
+      "elevation",
+      "slope"
+    ]
+  },
+  "status": "finished",
+  "call_id": "8024aed82d588280",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "8024aed82d588280",
+    "data_version": "2026-12-02b",
+    "summary": "read 1 sites at 10 layers",
+    "payload": {
+      "sites": [
+        {
+          "id": "Kōchi, Kochi Prefecture, 780-8571, Japan",
+          "properties": {
+            "admin_level": 7,
+            "country": "Japan",
+            "display_name": "Kōchi, Kochi Prefecture, 780-8571, Japan",
+            "source": "locationiq"
+          },
+          "outside_boundary": null,
+          "area_m2": 576219983.0207604,
+          "residents": null,
+          "built_m2": null,
+          "values": {
+            "hot_days": {
+              "value": null,
+              "min": 1.449112057685852,
+              "mean": 6.773116860623018,
+              "max": 11.414344787597656,
+              "p90": 11.414344787597656,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "cooling_degree_days": {
+              "value": null,
+              "min": 1226.56005859375,
+              "mean": 1526.787645204028,
+              "max": 1768.819580078125,
+              "p90": 1768.819580078125,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "population": {
+              "value": null,
+              "min": 0,
+              "mean": 293206.88645529875,
+              "max": 184.24021911621094,
+              "p90": 36.30231857299805,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "built_surface": {
+              "value": null,
+              "min": 0,
+              "mean": 27177972.572219506,
+              "max": 8604,
+              "p90": 2205,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "land_cover": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": {
+                "tree cover": 0.37339734499952876,
+                "grassland": 0.013310362335877375,
+                "cropland": 0.029061573559510195,
+                "built-up": 0.10465067443027495,
+                "bare": 0.0047676798816292205,
+                "water": 0.47464263689038855,
+                "wetland": 0.00016972790279094156
+              },
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "tree_height": {
+              "value": null,
+              "min": 0,
+              "mean": 21.818315284727394,
+              "max": 37,
+              "p90": 28,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "greenness": {
+              "value": null,
+              "min": -0.12099999934434891,
+              "mean": 0.6502854777311385,
+              "max": 0.886900007724762,
+              "p90": 0.8486999869346619,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "water_occurrence": {
+              "value": null,
+              "min": 0,
+              "mean": 41.3133708912758,
+              "max": 100,
+              "p90": 98,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "elevation": {
+              "value": null,
+              "min": -6,
+              "mean": 128.21016460318762,
+              "max": 1175,
+              "p90": 485,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "slope": {
+              "value": null,
+              "min": 0,
+              "mean": 9.958689663545817,
+              "max": 63.79200744628906,
+              "p90": 31.854248046875,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            }
+          },
+          "exposure": {
+            "flood_coast": {
+              "modelled": true,
+              "reason": "not modelled for 6.9% of this footprint: nearest storm-tide station 30.3 km away (limit 25 km)",
+              "unmodelled_share": 0.06896264066596847,
+              "residents_in_zone": 35445.98533145081,
+              "built_m2_in_zone": 3647544.142003323,
+              "zone_share": 0.4324183469512553,
+              "approx": false
+            },
+            "flood_river": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 190121.69352833318,
+              "built_m2_in_zone": 17105952.249164384,
+              "zone_share": 0.11803002480827314,
+              "approx": false
+            },
+            "hot_days": {
+              "modelled": true,
+              "reason": "not modelled for 0.07% of this footprint: no data for this hazard inside the boundary",
+              "unmodelled_share": 0.0007310134588742745,
+              "residents_in_zone": 0,
+              "built_m2_in_zone": 0,
+              "zone_share": 0,
+              "approx": false
+            },
+            "landslide": {
+              "modelled": true,
+              "reason": "not modelled for 43.67% of this footprint: no data for this hazard inside the boundary",
+              "unmodelled_share": 0.436741501373194,
+              "residents_in_zone": 127373.59392000071,
+              "built_m2_in_zone": 13093058.74050319,
+              "zone_share": 0.4499273099844892,
+              "approx": false
+            },
+            "liquefaction": {
+              "modelled": true,
+              "reason": "not modelled for 46.31% of this footprint: no data for this hazard inside the boundary",
+              "unmodelled_share": 0.4631457363730215,
+              "residents_in_zone": 190797.74431000507,
+              "built_m2_in_zone": 16696842.2800014,
+              "zone_share": 0.1401873097506804,
+              "approx": false
+            },
+            "quake_pga": {
+              "modelled": true,
+              "reason": "not modelled for 35.64% of this footprint: no data for this hazard inside the boundary",
+              "unmodelled_share": 0.35639785432756355,
+              "residents_in_zone": 293206.88645529875,
+              "built_m2_in_zone": 27177972.572219506,
+              "zone_share": 0.6436021456724365,
+              "approx": false
+            },
+            "wildfire": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 228002.7598939024,
+              "built_m2_in_zone": 20572518.5737875,
+              "zone_share": 0.2834164437183862,
+              "approx": false
+            }
+          }
+        }
+      ],
+      "next_offset": null,
+      "units": {
+        "hot_days": "days per year",
+        "cooling_degree_days": "degree days per year (base 18 C)",
+        "population": "people per hectare (GHSL 100 m Mollweide cell, resampled to lat-lon)",
+        "built_surface": "m2 per hectare (GHSL 100 m Mollweide cell, resampled to lat-lon)",
+        "land_cover": "share of the site (0-1) by class",
+        "tree_height": "m",
+        "greenness": "NDVI",
+        "water_occurrence": "% of months with water, 1984-2021",
+        "elevation": "m",
+        "slope": "degrees"
+      },
+      "total_units": {
+        "population": "people",
+        "built_surface": "m2"
+      }
+    },
+    "files": [],
+    "pending": [],
+    "sources": "OMITTED_IN_LOG_COPY",
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, Kochi",
+  "id": "20261205T233434Z-read_sites-680f0d"
+}

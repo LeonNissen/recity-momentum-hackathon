@@ -1,0 +1,75 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T021305Z",
+  "tool": "own",
+  "step": "tools/citybench.py on the 100 m grids: population band times each zone's in_zone share; union low = largest share per cell, high = sum capped at 1; clear = all five hazards modelled and absent",
+  "sources": [
+    {
+      "path": "data/toolkit/20261206T021158Z-export_grid-d41641/grid_100m_8f02b436.tif",
+      "sha256": "8f02b4364d1ab56caa751528a1f879580db60aa7cd0dc2ce649f66a6849b3b5b"
+    },
+    {
+      "path": "data/toolkit/20261206T021201Z-export_grid-ae5bbb/grid_100m_f0551304.tif",
+      "sha256": "f05513045343c5ac7d48c6cc84894b03298620d52f5c406d1691e142dfc2d9ff"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "vancouver.bench.union_residents_low",
+      "value": 354643.8,
+      "unit": "residents"
+    },
+    {
+      "key": "vancouver.bench.union_residents_high",
+      "value": 354820.5,
+      "unit": "residents"
+    },
+    {
+      "key": "vancouver.bench.clear_residents",
+      "value": 353688.4,
+      "unit": "residents"
+    },
+    {
+      "key": "vancouver.bench.clear_ha",
+      "value": 4508.1,
+      "unit": "ha"
+    },
+    {
+      "key": "vancouver.bench.clear_built_up_ha",
+      "value": 2791.9,
+      "unit": "ha"
+    },
+    {
+      "key": "vancouver.bench.clear_open_ha",
+      "value": 226.7,
+      "unit": "ha"
+    },
+    {
+      "key": "vancouver.bench.clear_tree_ha",
+      "value": 1480.8,
+      "unit": "ha"
+    },
+    {
+      "key": "vancouver.bench.not_modelled_residents",
+      "value": 4951.3,
+      "unit": "residents"
+    },
+    {
+      "key": "vancouver.bench.needed_density_without_trees",
+      "value": 242.7,
+      "unit": "residents/ha"
+    },
+    {
+      "key": "vancouver.bench.four_zones_clear_residents",
+      "value": 476254.5,
+      "unit": "residents"
+    },
+    {
+      "key": "vancouver.bench.four_zones_clear_built_up_open_ha",
+      "value": 4144.3,
+      "unit": "ha"
+    }
+  ],
+  "writer": "tools/citybench.py",
+  "id": "20261206T021305Z-own-d0c66f"
+}

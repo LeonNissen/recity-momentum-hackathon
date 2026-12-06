@@ -1,0 +1,24 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233044Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "point": [
+        -122.4194,
+        37.7749
+      ],
+      "buffer_km": 2
+    },
+    "kind": "buildings"
+  },
+  "status": "unfinished",
+  "call_id": null,
+  "data_version": null,
+  "response": "retry: call this tool again with the same arguments after 10 seconds.\n{\"code\":\"busy\",\"message\":\"you already have 2 slow calls running\",\"hint\":\"wait for one to finish, then call again in 10 s\",\"extras\":{\"retry_after_s\":10}}",
+  "numbers": [],
+  "files": [],
+  "writer": "momentum-resilient-city-a6",
+  "note": "tool_use_id toolu_01F2ZahXG3YjQvyWznp4z65V",
+  "id": "20261205T233044Z-export_features-8ce6f5"
+}

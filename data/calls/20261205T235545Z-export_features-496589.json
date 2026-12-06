@@ -1,0 +1,58 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T235545Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "f279439ff5347ad0"
+    },
+    "kind": "power_lines"
+  },
+  "status": "finished",
+  "call_id": "34449435cb3ed5c9",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "34449435cb3ed5c9",
+    "data_version": "2026-12-02b",
+    "summary": "389 power_lines in 601 km2",
+    "payload": {
+      "count": 389,
+      "kind": "power_lines",
+      "release": null
+    },
+    "files": [
+      {
+        "name": "power_lines_f0602f28.geojson",
+        "media_type": "application/geo+json",
+        "ref": "f0602f285ec8026f",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/f0602f285ec8026f/power_lines_f0602f28.geojson?Expires=1796515245&KeyName=pangeai-prod-cdn-signing-key&Signature=GkvHSlN9UTUjPuepT6NheG8q1T8",
+        "url_expires_at": "2026-12-06T00:00:45.210Z"
+      }
+    ],
+    "pending": [],
+    "sources": [
+      {
+        "dataset_id": "geopackage/power_lines_global_osm/power_lines_global_osm.fgb",
+        "layer": "power_lines",
+        "licence": "ODbL 1.0, (c) OpenStreetMap contributors, Overture Maps Foundation"
+      }
+    ],
+    "caveats": [
+      "OpenStreetMap lines with voltages"
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [
+    {
+      "path": "data/toolkit/20261205T235545Z-export_features-496589/power_lines_f0602f28.geojson",
+      "sha256": "f0602f285ec8026f6d3479c99bd106e5d135814c5e7fe956d7af785f3b578863",
+      "bytes": 163516,
+      "source_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/f0602f285ec8026f/power_lines_f0602f28.geojson?Expires=1796515245&KeyName=pangeai-prod-cdn-signing-key&Signature=GkvHSlN9UTUjPuepT6NheG8q1T8"
+    }
+  ],
+  "writer": "momentum-resilient-city-24",
+  "note": "tool_use_id toolu_016uUyhrSqFkLcpNKzzEnwyt",
+  "id": "20261205T235545Z-export_features-496589"
+}

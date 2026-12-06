@@ -1,0 +1,43 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233543Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "d9516e3cd18ba3e2"
+    },
+    "kind": "substations"
+  },
+  "status": "finished",
+  "call_id": "62dad19c98755e6b",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "62dad19c98755e6b",
+    "data_version": "2026-12-02b",
+    "summary": "70 substations in 87 km2",
+    "payload": {
+      "kind": "substations",
+      "count": 70,
+      "release": null
+    },
+    "files": [
+      {
+        "name": "substations_823f279e.geojson",
+        "media_type": "application/geo+json",
+        "ref": "823f279e80d2e5ac",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/823f279e80d2e5ac/substations_823f279e.geojson?Expires=1796514028&KeyName=pangeai-prod-cdn-signing-key&Signature=pnoOVMRIzhHl1c0taRqpNKIQVzM",
+        "url_expires_at": "2026-12-05T23:40:28.704Z"
+      }
+    ],
+    "pending": [],
+    "sources": "OMITTED_IN_LOG_COPY",
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, Lisbon",
+  "id": "20261205T233543Z-export_features-694c15"
+}

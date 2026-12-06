@@ -1,0 +1,43 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233650Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "373614c6f34c6fc9"
+    },
+    "kind": "substations"
+  },
+  "status": "finished",
+  "call_id": "9d8e28b77d8adf79",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "9d8e28b77d8adf79",
+    "data_version": "2026-12-02b",
+    "summary": "12 substations in 576 km2",
+    "payload": {
+      "kind": "substations",
+      "count": 12,
+      "release": null
+    },
+    "files": [
+      {
+        "name": "substations_1ab55758.geojson",
+        "media_type": "application/geo+json",
+        "ref": "1ab55758ad241f4f",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/1ab55758ad241f4f/substations_1ab55758.geojson?Expires=1796514080&KeyName=pangeai-prod-cdn-signing-key&Signature=JEDxDw1XV0r54OYrogbZlnFptUM",
+        "url_expires_at": "2026-12-05T23:41:20.268Z"
+      }
+    ],
+    "pending": [],
+    "sources": "OMITTED_IN_LOG_COPY",
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, Kochi",
+  "id": "20261205T233650Z-export_features-b427e5"
+}

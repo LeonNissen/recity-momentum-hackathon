@@ -1,0 +1,75 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T021305Z",
+  "tool": "own",
+  "step": "tools/citybench.py on the 100 m grids: population band times each zone's in_zone share; union low = largest share per cell, high = sum capped at 1; clear = all five hazards modelled and absent",
+  "sources": [
+    {
+      "path": "data/toolkit/20261206T021136Z-export_grid-e1ad03/grid_100m_6e4d85a6.tif",
+      "sha256": "6e4d85a64321926f62b5d980b484e8c260682bc8bc25c3573f0a0b1321ea3067"
+    },
+    {
+      "path": "data/toolkit/20261206T021145Z-export_grid-b48fa7/grid_100m_c85b4ef1.tif",
+      "sha256": "c85b4ef16f29400b45f85cbc30eb7718e186c9c0484b5db225c5c2f725d09408"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "antakya.bench.union_residents_low",
+      "value": 403145.2,
+      "unit": "residents"
+    },
+    {
+      "key": "antakya.bench.union_residents_high",
+      "value": 403604.8,
+      "unit": "residents"
+    },
+    {
+      "key": "antakya.bench.clear_residents",
+      "value": 109619.1,
+      "unit": "residents"
+    },
+    {
+      "key": "antakya.bench.clear_ha",
+      "value": 6030.6,
+      "unit": "ha"
+    },
+    {
+      "key": "antakya.bench.clear_built_up_ha",
+      "value": 735.9,
+      "unit": "ha"
+    },
+    {
+      "key": "antakya.bench.clear_open_ha",
+      "value": 4532.4,
+      "unit": "ha"
+    },
+    {
+      "key": "antakya.bench.clear_tree_ha",
+      "value": 737.6,
+      "unit": "ha"
+    },
+    {
+      "key": "antakya.bench.not_modelled_residents",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "antakya.bench.needed_density_without_trees",
+      "value": 99.8,
+      "unit": "residents/ha"
+    },
+    {
+      "key": "antakya.bench.four_zones_clear_residents",
+      "value": 249410.0,
+      "unit": "residents"
+    },
+    {
+      "key": "antakya.bench.four_zones_clear_built_up_open_ha",
+      "value": 8821.6,
+      "unit": "ha"
+    }
+  ],
+  "writer": "tools/citybench.py",
+  "id": "20261206T021305Z-own-24f970"
+}

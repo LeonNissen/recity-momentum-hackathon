@@ -1,0 +1,702 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T053151Z",
+  "tool": "own",
+  "step": "tools/flair_sites.py: each site of data/flair/seattle-sites.json rasterised onto the 100 m grid (any touch counts), zones touched = share above 0.001 on any cell of the five worst-case zones, residents today and in the plan of style compact_sponge (tools/designer.py) summed over the cells",
+  "sources": [
+    {
+      "path": "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+      "sha256": "53b88e3520e482cfa50c0eb98a316011a7aa2fd35a17687139f6c66b1847bcf1"
+    },
+    {
+      "path": "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+      "sha256": "3040dc4dc5e13a989b45c3f509decaa4c77c3c34d442c805960bea1badc1374d"
+    },
+    {
+      "path": "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+      "sha256": "072491dc4340cd1618e49ed9daef813c0a7cc67931beef5b3b3bfebb07605245"
+    },
+    {
+      "path": "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+      "sha256": "2428dfe45d2b036b7a4f7bc0ee4a1ba8b339cbaf8cca44620268ed138d07e058"
+    },
+    {
+      "path": "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+      "sha256": "451870225d71c5cecbfd0e2f52e8825977ed2397d2d069c583a4947ed704d5f2"
+    },
+    {
+      "path": "data/toolkit/20261206T024800Z-export_features-ea847c/substations_fc315b3e.geojson",
+      "sha256": "fc315b3e1341a4b4da150a0b72416f58a6738f93cecc19fcc792be3b20ee62f4"
+    },
+    {
+      "path": "data/toolkit/20261206T024759Z-export_features-6f56dd/railways_e69b56d7.geojson",
+      "sha256": "e69b56d771da8073217f573885bd796d6cbe42d1d877f90355120a6869cffe70"
+    },
+    {
+      "path": "data/flair/seattle-sites.json",
+      "sha256": "1bc8c5160048b71535eac3de259625c0f6d6307e015e9d97379840409068feef"
+    },
+    {
+      "path": "data/variants/seattle-before-zero-built-up/frozen-inputs/data/siting/seattle-shelters.geojson",
+      "sha256": "401371aa3ce448ed8ba6fd95815d859100aabc0452459a3bc370adf9d15648e2"
+    },
+    {
+      "path": "data/heritage/seattle-districts.geojson",
+      "sha256": "7647fb699fbec6227dbd6050fdbcf61566d61038e69d329ddd65043698fe23fb"
+    },
+    {
+      "path": "data/variants/seattle-before-zero-built-up/frozen-inputs/tools/styles.json",
+      "sha256": "1603f2b58d229a766099b6434f79b51805c089947ca75f6ece2ff78937342196"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "seattle.flair_sites.compact_sponge.F01.cells",
+      "value": 2523,
+      "unit": "cells"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F01.residents_today",
+      "value": 70265.3,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F01.residents_plan",
+      "value": 291123.5,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F01.cells_clear",
+      "value": 2523,
+      "unit": "cells"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F01.residents_plan_on_blocked_cells",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F01.verdict",
+      "value": "pass",
+      "unit": null
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F02.cells",
+      "value": 983,
+      "unit": "cells"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F02.residents_today",
+      "value": 13953.8,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F02.residents_plan",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F02.cells_clear",
+      "value": 559,
+      "unit": "cells"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F02.residents_plan_on_blocked_cells",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F02.verdict",
+      "value": "fail",
+      "unit": null
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F02.residents_plan_in.flood_river",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F02.residents_plan_in.flood_coast",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F02.residents_plan_in.liquefaction",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F02.residents_plan_in.landslide",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F02.residents_plan_in.wildfire",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F03.cells",
+      "value": 1,
+      "unit": "cells"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F03.residents_today",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F03.residents_plan",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F03.cells_clear",
+      "value": 1,
+      "unit": "cells"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F03.residents_plan_on_blocked_cells",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F03.verdict",
+      "value": "pass",
+      "unit": null
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F04.cells",
+      "value": 86,
+      "unit": "cells"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F04.residents_today",
+      "value": 2087.4,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F04.residents_plan",
+      "value": 4164.8,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F04.cells_clear",
+      "value": 86,
+      "unit": "cells"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F04.residents_plan_on_blocked_cells",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F04.verdict",
+      "value": "pass",
+      "unit": null
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F05.cells",
+      "value": 1,
+      "unit": "cells"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F05.residents_today",
+      "value": 31.7,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F05.residents_plan",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F05.cells_clear",
+      "value": 0,
+      "unit": "cells"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F05.residents_plan_on_blocked_cells",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F05.verdict",
+      "value": "fail",
+      "unit": null
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F05.residents_plan_in.liquefaction",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F06.cells",
+      "value": 1,
+      "unit": "cells"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F06.residents_today",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F06.residents_plan",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F06.cells_clear",
+      "value": 1,
+      "unit": "cells"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F06.residents_plan_on_blocked_cells",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F06.verdict",
+      "value": "pass",
+      "unit": null
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F07.cells",
+      "value": 1,
+      "unit": "cells"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F07.residents_today",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F07.residents_plan",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F07.cells_clear",
+      "value": 0,
+      "unit": "cells"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F07.residents_plan_on_blocked_cells",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F07.verdict",
+      "value": "fail",
+      "unit": null
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F07.residents_plan_in.flood_river",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F08.cells",
+      "value": 40,
+      "unit": "cells"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F08.residents_today",
+      "value": 1057.4,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F08.residents_plan",
+      "value": 1757.5,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F08.cells_clear",
+      "value": 27,
+      "unit": "cells"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F08.residents_plan_on_blocked_cells",
+      "value": 94.3,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F08.verdict",
+      "value": "pass",
+      "unit": null
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F08.residents_plan_in.flood_river",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F08.residents_plan_in.liquefaction",
+      "value": 37.7,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F09.cells",
+      "value": 84,
+      "unit": "cells"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F09.residents_today",
+      "value": 3254.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F09.residents_plan",
+      "value": 5326.7,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F09.cells_clear",
+      "value": 84,
+      "unit": "cells"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F09.residents_plan_on_blocked_cells",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F09.verdict",
+      "value": "pass",
+      "unit": null
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F09.residents_plan_in.liquefaction",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F09.residents_plan_in.landslide",
+      "value": 34.4,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F10.cells",
+      "value": 101,
+      "unit": "cells"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F10.residents_today",
+      "value": 2801.1,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F10.residents_plan",
+      "value": 480.9,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F10.cells_clear",
+      "value": 52,
+      "unit": "cells"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F10.residents_plan_on_blocked_cells",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F10.verdict",
+      "value": "fail",
+      "unit": null
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F10.residents_plan_in.flood_river",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F10.residents_plan_in.flood_coast",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F10.residents_plan_in.liquefaction",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F11.cells",
+      "value": 18,
+      "unit": "cells"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F11.residents_today",
+      "value": 1203.7,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F11.residents_plan",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F11.cells_clear",
+      "value": 17,
+      "unit": "cells"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F11.residents_plan_on_blocked_cells",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F11.verdict",
+      "value": "fail",
+      "unit": null
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F11.residents_plan_in.flood_coast",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F11.residents_plan_in.liquefaction",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F12.cells",
+      "value": 2453,
+      "unit": "cells"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F12.residents_today",
+      "value": 258.4,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F12.residents_plan",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F12.cells_clear",
+      "value": 1789,
+      "unit": "cells"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F12.residents_plan_on_blocked_cells",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F12.verdict",
+      "value": "fail",
+      "unit": null
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F12.residents_plan_in.flood_river",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F12.residents_plan_in.flood_coast",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F12.residents_plan_in.liquefaction",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F12.residents_plan_in.landslide",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F12.residents_plan_in.wildfire",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F13.cells",
+      "value": 0,
+      "unit": "cells"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F13.residents_today",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F13.residents_plan",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F13.cells_clear",
+      "value": 0,
+      "unit": "cells"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F13.residents_plan_on_blocked_cells",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F13.verdict",
+      "value": "fail",
+      "unit": null
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F14.cells",
+      "value": 85,
+      "unit": "cells"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F14.residents_today",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F14.residents_plan",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F14.cells_clear",
+      "value": 79,
+      "unit": "cells"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F14.residents_plan_on_blocked_cells",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F14.verdict",
+      "value": "fail",
+      "unit": null
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F14.residents_plan_in.landslide",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F15.cells",
+      "value": 585,
+      "unit": "cells"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F15.residents_today",
+      "value": 757.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F15.residents_plan",
+      "value": 732.9,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F15.cells_clear",
+      "value": 287,
+      "unit": "cells"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F15.residents_plan_on_blocked_cells",
+      "value": 74.1,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F15.verdict",
+      "value": "pass",
+      "unit": null
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F15.residents_plan_in.flood_river",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F15.residents_plan_in.flood_coast",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F15.residents_plan_in.liquefaction",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F15.residents_plan_in.landslide",
+      "value": 20.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F15.residents_plan_in.wildfire",
+      "value": 18.8,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F16.cells",
+      "value": 1,
+      "unit": "cells"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F16.residents_today",
+      "value": 29.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F16.residents_plan",
+      "value": 77.5,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F16.cells_clear",
+      "value": 1,
+      "unit": "cells"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F16.residents_plan_on_blocked_cells",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F16.verdict",
+      "value": "pass",
+      "unit": null
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F17.cells",
+      "value": 1,
+      "unit": "cells"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F17.residents_today",
+      "value": 108.1,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F17.residents_plan",
+      "value": 108.1,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F17.cells_clear",
+      "value": 1,
+      "unit": "cells"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F17.residents_plan_on_blocked_cells",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.flair_sites.compact_sponge.F17.verdict",
+      "value": "pass",
+      "unit": null
+    }
+  ],
+  "writer": "tools/flair_sites.py",
+  "id": "20261206T053151Z-own-901826",
+  "variant_status": "historical before #i134; original numbers, source bytes and hashes preserved; not the revised shown plan"
+}

@@ -1,0 +1,51 @@
+{
+  "kind": "own",
+  "time_utc": "20261205T232949Z",
+  "tool": "own",
+  "step": "uv run --with rasterio python tools/playground/safe_ground.py <grid.tif>: cells of the 100 m grid with a population value, where the in_zone share of every named hazard band is 0; residents = sum of the population band on those cells",
+  "sources": [
+    {
+      "path": "data/toolkit/kochi-grid-4bdada90/grid_100m_3ff294c2.tif",
+      "sha256": "3ff294c204d3aa06833c32cff2ed7bc0c246948b4616a1ae44fb39bcb7956eac"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "kochi.safe_ground.outside_four_zones.cells",
+      "value": 412,
+      "unit": "cells of 1 ha"
+    },
+    {
+      "key": "kochi.safe_ground.outside_four_zones.residents_today",
+      "value": 10377,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.safe_ground.outside_both_floods.cells",
+      "value": 27502,
+      "unit": "cells of 1 ha"
+    },
+    {
+      "key": "kochi.safe_ground.outside_both_floods.residents_today",
+      "value": 75170,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.grid100m.cells_with_population_value",
+      "value": 43833,
+      "unit": "cells of 1 ha"
+    },
+    {
+      "key": "kochi.grid100m.population_sum",
+      "value": 293207,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.grid100m.population_x_flood_river_in_zone",
+      "value": 190122,
+      "unit": "residents"
+    }
+  ],
+  "writer": "momentum-resilient-city-c6",
+  "id": "20261205T232949Z-own-fd1645"
+}

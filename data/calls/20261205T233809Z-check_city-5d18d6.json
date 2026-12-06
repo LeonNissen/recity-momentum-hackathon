@@ -1,0 +1,137 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233809Z",
+  "tool": "check_city",
+  "arguments": {
+    "boundary_ref": "713995ba09c53eef"
+  },
+  "status": "finished",
+  "call_id": "ac5930b971cc8d74",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "ac5930b971cc8d74",
+    "data_version": "2026-12-02b",
+    "payload": {
+      "population_2025": 688626.3024187142,
+      "hazard_check": {
+        "count": 2,
+        "minimum": 2
+      },
+      "hazards": [
+        {
+          "layer": "flood_river",
+          "modelled": true,
+          "residents_in_zone": 0
+        },
+        {
+          "layer": "flood_coast",
+          "modelled": true,
+          "residents_in_zone": 30258.756506048256
+        },
+        {
+          "layer": "quake_pga",
+          "modelled": true,
+          "residents_in_zone": 0
+        },
+        {
+          "layer": "liquefaction",
+          "modelled": true,
+          "residents_in_zone": 0
+        },
+        {
+          "layer": "landslide",
+          "modelled": true,
+          "residents_in_zone": 0
+        },
+        {
+          "layer": "wildfire",
+          "modelled": true,
+          "residents_in_zone": 226301.8510200226
+        },
+        {
+          "layer": "hot_days",
+          "modelled": true,
+          "residents_in_zone": 0
+        }
+      ],
+      "land_today": {
+        "green_ha": 3748.153153625075,
+        "biomass_carbon_t": 69829.81296835489
+      }
+    },
+    "pending": []
+  },
+  "numbers": [
+    {
+      "key": "copenhagen.residents_2025",
+      "value": 688626.3024187142,
+      "unit": "residents",
+      "pointer": "/payload/population_2025"
+    },
+    {
+      "key": "copenhagen.hazards_passing",
+      "value": 2,
+      "unit": "hazards",
+      "pointer": "/payload/hazard_check/count"
+    },
+    {
+      "key": "copenhagen.green_ha",
+      "value": 3748.153153625075,
+      "unit": "ha",
+      "pointer": "/payload/land_today/green_ha"
+    },
+    {
+      "key": "copenhagen.biomass_carbon_t",
+      "value": 69829.81296835489,
+      "unit": "t C",
+      "pointer": "/payload/land_today/biomass_carbon_t"
+    },
+    {
+      "key": "copenhagen.flood_river.residents",
+      "value": 0,
+      "unit": "residents",
+      "pointer": "/payload/hazards/0/residents_in_zone"
+    },
+    {
+      "key": "copenhagen.flood_coast.residents",
+      "value": 30258.756506048256,
+      "unit": "residents",
+      "pointer": "/payload/hazards/1/residents_in_zone"
+    },
+    {
+      "key": "copenhagen.quake_pga.residents",
+      "value": 0,
+      "unit": "residents",
+      "pointer": "/payload/hazards/2/residents_in_zone"
+    },
+    {
+      "key": "copenhagen.liquefaction.residents",
+      "value": 0,
+      "unit": "residents",
+      "pointer": "/payload/hazards/3/residents_in_zone"
+    },
+    {
+      "key": "copenhagen.landslide.residents",
+      "value": 0,
+      "unit": "residents",
+      "pointer": "/payload/hazards/4/residents_in_zone"
+    },
+    {
+      "key": "copenhagen.wildfire.residents",
+      "value": 226301.8510200226,
+      "unit": "residents",
+      "pointer": "/payload/hazards/5/residents_in_zone"
+    },
+    {
+      "key": "copenhagen.hot_days.residents",
+      "value": 0,
+      "unit": "residents",
+      "pointer": "/payload/hazards/6/residents_in_zone"
+    }
+  ],
+  "files": [],
+  "writer": "momentum-resilient-city-6d",
+  "note": "#i21. Copied from the tool answer by the agent, value by value. Abridged: residents per hazard, population, hazard count, green and biomass only; built_m2, zone_share, coastal block, sources and caveats omitted. find_place call_id 7aa490d100a1384a.",
+  "id": "20261205T233809Z-check_city-5d18d6"
+}

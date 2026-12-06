@@ -1,0 +1,85 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261206T115833Z",
+  "tool": "export_grid",
+  "arguments": {
+    "area": {
+      "bbox": [
+        -122.4597,
+        47.481,
+        -122.2244,
+        47.6076
+      ]
+    },
+    "layers": [
+      "elevation",
+      "tree_height"
+    ],
+    "cell_m": 20
+  },
+  "status": "finished",
+  "call_id": "1a2c27510cf2e287",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "1a2c27510cf2e287",
+    "data_version": "2026-12-02b",
+    "summary": "2 bands, 1311 x 705 cells of 20 m over 249 km2",
+    "payload": {
+      "cell_m": 20,
+      "width": 1311,
+      "height": 705,
+      "bands": [
+        {
+          "layer": "elevation",
+          "unit": "m",
+          "aggregation": "mean"
+        },
+        {
+          "layer": "tree_height",
+          "unit": "m",
+          "aggregation": "mean"
+        }
+      ]
+    },
+    "files": [
+      {
+        "name": "grid_20m_99569af4.tif",
+        "media_type": "image/tiff",
+        "ref": "99569af403763cee",
+        "download_url": "https://cdn.pangeai.com/private/organizations/AnGg3aFMENeuxDwOtUqkTRRAdaGZiWT9/outputs/hackathon/99569af403763cee/grid_20m_99569af4.tif?Expires=1796558613&KeyName=pangeai-prod-cdn-signing-key&Signature=ojyvMmaBXBDrmkVJ8taqjH00144",
+        "url_expires_at": "2026-12-06T12:03:33.736Z"
+      }
+    ],
+    "pending": [],
+    "sources": [
+      {
+        "layer": "elevation",
+        "dataset_id": "tiff/dem_glo30_global_30m/dem_glo30_global_30m.vrt",
+        "licence": "Copernicus DEM GLO-30 (free use with attribution; excludes Armenia and Azerbaijan)"
+      },
+      {
+        "layer": "tree_height",
+        "dataset_id": "tiff/eth_canopyheight_2020_global_10m/eth_canopyheight_2020_global_10m.vrt",
+        "licence": "ETH Zurich global canopy height; reported CC BY 4.0, terms not read"
+      }
+    ],
+    "caveats": [
+      "a surface model (includes buildings and trees), heights on EGM2008",
+      "Cells on the area's edge count only the part inside the area"
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [
+    {
+      "path": "data/toolkit/20261206T115833Z-export_grid-b5058e/grid_20m_99569af4.tif",
+      "sha256": "99569af403763ceea227c7ff8812be2e939402411d8283ebf680bbabb18bef76",
+      "bytes": 1152616,
+      "source_url": "https://cdn.pangeai.com/private/organizations/AnGg3aFMENeuxDwOtUqkTRRAdaGZiWT9/outputs/hackathon/99569af403763cee/grid_20m_99569af4.tif?Expires=1796558613&KeyName=pangeai-prod-cdn-signing-key&Signature=ojyvMmaBXBDrmkVJ8taqjH00144"
+    }
+  ],
+  "writer": "25dadb1a-f744-4796-b3f4-84f47176ceb6",
+  "note": "",
+  "id": "20261206T115833Z-export_grid-b5058e"
+}

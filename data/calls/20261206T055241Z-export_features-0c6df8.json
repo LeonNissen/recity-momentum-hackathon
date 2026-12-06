@@ -1,0 +1,56 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261206T055241Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "131fb03a48c7e0ef"
+    },
+    "kind": "substations"
+  },
+  "status": "finished",
+  "call_id": "b1e3f41ed4389697",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "b1e3f41ed4389697",
+    "data_version": "2026-12-02b",
+    "summary": "37 substations in 129 km2",
+    "payload": {
+      "kind": "substations",
+      "count": 37,
+      "release": null
+    },
+    "files": [
+      {
+        "name": "substations_86b0c246.geojson",
+        "media_type": "application/geo+json",
+        "ref": "86b0c246e77bbfd2",
+        "download_url": "https://cdn.pangeai.com/private/organizations/AnGg3aFMENeuxDwOtUqkTRRAdaGZiWT9/outputs/hackathon/86b0c246e77bbfd2/substations_86b0c246.geojson?Expires=1796536661&KeyName=pangeai-prod-cdn-signing-key&Signature=vumF3Ab7jG3bxmW7F9Vb1N550mk",
+        "url_expires_at": "2026-12-06T05:57:41.550Z"
+      }
+    ],
+    "pending": [],
+    "sources": [
+      {
+        "layer": "substations",
+        "dataset_id": "geopackage/overture_substations_global/overture_substations_global.fgb",
+        "licence": "ODbL 1.0, (c) OpenStreetMap contributors, Overture Maps Foundation"
+      }
+    ],
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [
+    {
+      "path": "data/toolkit/20261206T055241Z-export_features-0c6df8/substations_86b0c246.geojson",
+      "sha256": "86b0c246e77bbfd20c06d2f7035746426083a018e3cb5b9961bde051521e04bf",
+      "bytes": 5825,
+      "source_url": "https://cdn.pangeai.com/private/organizations/AnGg3aFMENeuxDwOtUqkTRRAdaGZiWT9/outputs/hackathon/86b0c246e77bbfd2/substations_86b0c246.geojson?Expires=1796536661&KeyName=pangeai-prod-cdn-signing-key&Signature=vumF3Ab7jG3bxmW7F9Vb1N550mk"
+    }
+  ],
+  "writer": "67ad7393-7aad-4055-b179-8bf7402f816e",
+  "note": "",
+  "id": "20261206T055241Z-export_features-0c6df8"
+}

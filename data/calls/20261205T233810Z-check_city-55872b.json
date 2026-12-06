@@ -1,0 +1,137 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233810Z",
+  "tool": "check_city",
+  "arguments": {
+    "boundary_ref": "66f38415ca1012c1"
+  },
+  "status": "finished",
+  "call_id": "6b69d314e80bd477",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "6b69d314e80bd477",
+    "data_version": "2026-12-02b",
+    "payload": {
+      "population_2025": 9170637.426824797,
+      "hazard_check": {
+        "count": 4,
+        "minimum": 2
+      },
+      "hazards": [
+        {
+          "layer": "flood_river",
+          "modelled": true,
+          "residents_in_zone": 2673423.3598091747
+        },
+        {
+          "layer": "flood_coast",
+          "modelled": true,
+          "residents_in_zone": 1043286.87071056
+        },
+        {
+          "layer": "quake_pga",
+          "modelled": true,
+          "residents_in_zone": 9170192.481612591
+        },
+        {
+          "layer": "liquefaction",
+          "modelled": true,
+          "residents_in_zone": 8919667.071421826
+        },
+        {
+          "layer": "landslide",
+          "modelled": true,
+          "residents_in_zone": 59396.185012358335
+        },
+        {
+          "layer": "wildfire",
+          "modelled": true,
+          "residents_in_zone": 918.1662760504958
+        },
+        {
+          "layer": "hot_days",
+          "modelled": true,
+          "residents_in_zone": 0
+        }
+      ],
+      "land_today": {
+        "green_ha": 6716.252204498433,
+        "biomass_carbon_t": 174806.36104610082
+      }
+    },
+    "pending": []
+  },
+  "numbers": [
+    {
+      "key": "tokyo.residents_2025",
+      "value": 9170637.426824797,
+      "unit": "residents",
+      "pointer": "/payload/population_2025"
+    },
+    {
+      "key": "tokyo.hazards_passing",
+      "value": 4,
+      "unit": "hazards",
+      "pointer": "/payload/hazard_check/count"
+    },
+    {
+      "key": "tokyo.green_ha",
+      "value": 6716.252204498433,
+      "unit": "ha",
+      "pointer": "/payload/land_today/green_ha"
+    },
+    {
+      "key": "tokyo.biomass_carbon_t",
+      "value": 174806.36104610082,
+      "unit": "t C",
+      "pointer": "/payload/land_today/biomass_carbon_t"
+    },
+    {
+      "key": "tokyo.flood_river.residents",
+      "value": 2673423.3598091747,
+      "unit": "residents",
+      "pointer": "/payload/hazards/0/residents_in_zone"
+    },
+    {
+      "key": "tokyo.flood_coast.residents",
+      "value": 1043286.87071056,
+      "unit": "residents",
+      "pointer": "/payload/hazards/1/residents_in_zone"
+    },
+    {
+      "key": "tokyo.quake_pga.residents",
+      "value": 9170192.481612591,
+      "unit": "residents",
+      "pointer": "/payload/hazards/2/residents_in_zone"
+    },
+    {
+      "key": "tokyo.liquefaction.residents",
+      "value": 8919667.071421826,
+      "unit": "residents",
+      "pointer": "/payload/hazards/3/residents_in_zone"
+    },
+    {
+      "key": "tokyo.landslide.residents",
+      "value": 59396.185012358335,
+      "unit": "residents",
+      "pointer": "/payload/hazards/4/residents_in_zone"
+    },
+    {
+      "key": "tokyo.wildfire.residents",
+      "value": 918.1662760504958,
+      "unit": "residents",
+      "pointer": "/payload/hazards/5/residents_in_zone"
+    },
+    {
+      "key": "tokyo.hot_days.residents",
+      "value": 0,
+      "unit": "residents",
+      "pointer": "/payload/hazards/6/residents_in_zone"
+    }
+  ],
+  "files": [],
+  "writer": "momentum-resilient-city-6d",
+  "note": "#i21. Copied from the tool answer by the agent, value by value. Abridged: residents per hazard, population, hazard count, green and biomass only; built_m2, zone_share, coastal block, sources and caveats omitted. find_place call_id 1d99fa103ab8dc0c. 23 wards 724 km2; quake city-wide",
+  "id": "20261205T233810Z-check_city-55872b"
+}

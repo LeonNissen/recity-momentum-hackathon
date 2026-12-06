@@ -1,0 +1,49 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233347Z",
+  "tool": "find_place",
+  "arguments": {
+    "name": "Portland, Oregon",
+    "country": "US"
+  },
+  "status": "finished",
+  "call_id": "ff5bc61a4d835981",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "ff5bc61a4d835981",
+    "data_version": "2026-12-02b",
+    "summary": "Portland, Multnomah County, Oregon, USA: 375 km2",
+    "payload": {
+      "candidates": [
+        {
+          "ref": "1bc0e2f1c427fe82",
+          "display_name": "Portland, Multnomah County, Oregon, USA",
+          "country": "USA",
+          "admin_level": 8,
+          "source": "locationiq",
+          "area_km2": 374.56754841042454,
+          "bbox": [
+            -122.8367489,
+            45.432536,
+            -122.4720252,
+            45.6528812
+          ],
+          "preview": "omitted in this copy"
+        }
+      ]
+    },
+    "files": [],
+    "pending": [],
+    "sources": "omitted in this copy",
+    "caveats": [
+      "If this is not the place you meant, call find_place again with country or admin_level (2 country, 4 state or region, and 5 to 10 for districts and cities, which vary by country)."
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "scout of 8 US cities; logged copy omits the sources list and the preview polygon",
+  "id": "20261205T233347Z-find_place-13edcb"
+}

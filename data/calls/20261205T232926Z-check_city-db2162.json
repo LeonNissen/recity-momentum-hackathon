@@ -1,0 +1,145 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T232926Z",
+  "tool": "check_city",
+  "arguments": {
+    "boundary_ref": "921c7352296f0b1e",
+    "official_ref": "373614c6f34c6fc9"
+  },
+  "status": "finished",
+  "call_id": "07b5206e563dce81",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "07b5206e563dce81",
+    "data_version": "2026-12-02b",
+    "summary": "752 residents (under the 100,000 lock); 3 of 6 hazards reach the threshold",
+    "payload": {
+      "population_2025": 752.2748655411577,
+      "population_check": {
+        "minimum": 100000,
+        "passes": false
+      },
+      "hazards": [
+        {
+          "layer": "flood_river",
+          "modelled": true,
+          "reason": null,
+          "unmodelled_resident_share": 0,
+          "residents_in_zone": 505.6806817334574,
+          "built_m2_in_zone": 15538.872014228917,
+          "zone_share": 0.5,
+          "meets_threshold": true,
+          "city_wide": false,
+          "comparison": "yes"
+        },
+        {
+          "layer": "flood_coast",
+          "modelled": true,
+          "reason": null,
+          "unmodelled_resident_share": 0,
+          "residents_in_zone": 0,
+          "built_m2_in_zone": 0,
+          "zone_share": 0,
+          "meets_threshold": false,
+          "city_wide": false,
+          "comparison": "yes"
+        },
+        {
+          "layer": "quake_pga",
+          "modelled": true,
+          "reason": null,
+          "unmodelled_resident_share": 0,
+          "residents_in_zone": 752.2748655411577,
+          "built_m2_in_zone": 29416.614026901978,
+          "zone_share": 1,
+          "meets_threshold": true,
+          "city_wide": true,
+          "comparison": "via liquefaction"
+        },
+        {
+          "layer": "liquefaction",
+          "modelled": true,
+          "reason": null,
+          "unmodelled_resident_share": 0,
+          "residents_in_zone": 505.6806817334574,
+          "built_m2_in_zone": 15538.872014228917,
+          "zone_share": 0.5,
+          "meets_threshold": true,
+          "city_wide": false,
+          "comparison": "yes"
+        },
+        {
+          "layer": "landslide",
+          "modelled": true,
+          "reason": null,
+          "unmodelled_resident_share": 0,
+          "residents_in_zone": 0,
+          "built_m2_in_zone": 0,
+          "zone_share": 0,
+          "meets_threshold": false,
+          "city_wide": false,
+          "comparison": "yes"
+        },
+        {
+          "layer": "wildfire",
+          "modelled": true,
+          "reason": null,
+          "unmodelled_resident_share": 0,
+          "residents_in_zone": 751.2901504988466,
+          "built_m2_in_zone": 29387.33120328211,
+          "zone_share": 0.9989669421487604,
+          "meets_threshold": true,
+          "city_wide": true,
+          "comparison": "yes"
+        },
+        {
+          "layer": "hot_days",
+          "modelled": true,
+          "reason": null,
+          "unmodelled_resident_share": 0,
+          "residents_in_zone": 0,
+          "built_m2_in_zone": 0,
+          "zone_share": 0,
+          "meets_threshold": false,
+          "city_wide": false,
+          "comparison": "no, city-wide"
+        }
+      ],
+      "hazard_check": {
+        "minimum": 2,
+        "count": 3,
+        "unknown": 0,
+        "passes": true
+      },
+      "land_today": {
+        "green_ha": 1.132079868090953,
+        "biomass_carbon_t": 28.130274471424194,
+        "soil_carbon_t": null
+      },
+      "official_cover": 0.002565679389852417
+    },
+    "files": [],
+    "pending": [],
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [
+    {
+      "key": "playground.toy.check_city.population",
+      "value": 752.2748655411577,
+      "unit": "residents",
+      "pointer": "/payload/population_2025"
+    },
+    {
+      "key": "playground.toy.check_city.flood_river.residents",
+      "value": 505.6806817334574,
+      "unit": "residents",
+      "pointer": "/payload/hazards/0/residents_in_zone"
+    }
+  ],
+  "files": [],
+  "writer": "momentum-resilient-city-c6",
+  "note": "Playground. Copied from the tool answer by the agent; the sources list and long outlines are left out. check_city on the toy shapes: it counts today's population on the polygons, not the 10,000 residents placed.",
+  "id": "20261205T232926Z-check_city-db2162"
+}

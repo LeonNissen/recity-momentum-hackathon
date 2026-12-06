@@ -1,0 +1,178 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T111401Z",
+  "tool": "own",
+  "step": "tools/heritage.py style compact: the style solved with the buildings of the historic districts kept (no new homes there, residents may move) and again without the rule; a cell is in a district at 20% cover, emptied when more than half of its built m2 is removed",
+  "sources": [
+    {
+      "path": "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+      "sha256": "53b88e3520e482cfa50c0eb98a316011a7aa2fd35a17687139f6c66b1847bcf1"
+    },
+    {
+      "path": "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+      "sha256": "3040dc4dc5e13a989b45c3f509decaa4c77c3c34d442c805960bea1badc1374d"
+    },
+    {
+      "path": "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+      "sha256": "072491dc4340cd1618e49ed9daef813c0a7cc67931beef5b3b3bfebb07605245"
+    },
+    {
+      "path": "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+      "sha256": "2428dfe45d2b036b7a4f7bc0ee4a1ba8b339cbaf8cca44620268ed138d07e058"
+    },
+    {
+      "path": "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+      "sha256": "451870225d71c5cecbfd0e2f52e8825977ed2397d2d069c583a4947ed704d5f2"
+    },
+    {
+      "path": "data/toolkit/20261206T024800Z-export_features-ea847c/substations_fc315b3e.geojson",
+      "sha256": "fc315b3e1341a4b4da150a0b72416f58a6738f93cecc19fcc792be3b20ee62f4"
+    },
+    {
+      "path": "data/toolkit/20261206T024759Z-export_features-6f56dd/railways_e69b56d7.geojson",
+      "sha256": "e69b56d771da8073217f573885bd796d6cbe42d1d877f90355120a6869cffe70"
+    },
+    {
+      "path": "data/heritage/seattle-districts.geojson",
+      "sha256": "7647fb699fbec6227dbd6050fdbcf61566d61038e69d329ddd65043698fe23fb"
+    },
+    {
+      "path": "tools/styles.json",
+      "sha256": "81b4fe2c1f9e2780c4117eaa5d6290ed437fefcb0926aac40dafb9926960b2d5"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "seattle.heritage.compact.cells_emptied",
+      "value": 0,
+      "unit": "cells"
+    },
+    {
+      "key": "seattle.heritage.compact.cells_emptied_without_rule",
+      "value": 174,
+      "unit": "cells"
+    },
+    {
+      "key": "seattle.heritage.compact.residents_held",
+      "value": 9651,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.heritage.compact.residents_moved_out",
+      "value": 7782,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.heritage.compact.built_m2_kept",
+      "value": 679033,
+      "unit": "m2"
+    },
+    {
+      "key": "seattle.heritage.compact.built_m2_kept_without_rule",
+      "value": 361464,
+      "unit": "m2"
+    },
+    {
+      "key": "seattle.heritage.compact.flood_river.residents",
+      "value": 3,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.heritage.compact.flood_river.residents_without_rule",
+      "value": 3,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.heritage.compact.flood_river.built_m2",
+      "value": 4807058,
+      "unit": "m2"
+    },
+    {
+      "key": "seattle.heritage.compact.flood_river.built_m2_without_rule",
+      "value": 4780849,
+      "unit": "m2"
+    },
+    {
+      "key": "seattle.heritage.compact.flood_coast.residents",
+      "value": 0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.heritage.compact.flood_coast.residents_without_rule",
+      "value": 0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.heritage.compact.flood_coast.built_m2",
+      "value": 1472257,
+      "unit": "m2"
+    },
+    {
+      "key": "seattle.heritage.compact.flood_coast.built_m2_without_rule",
+      "value": 1471515,
+      "unit": "m2"
+    },
+    {
+      "key": "seattle.heritage.compact.landslide.residents",
+      "value": 6060,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.heritage.compact.landslide.residents_without_rule",
+      "value": 6060,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.heritage.compact.landslide.built_m2",
+      "value": 2297592,
+      "unit": "m2"
+    },
+    {
+      "key": "seattle.heritage.compact.landslide.built_m2_without_rule",
+      "value": 2160771,
+      "unit": "m2"
+    },
+    {
+      "key": "seattle.heritage.compact.liquefaction.residents",
+      "value": 654,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.heritage.compact.liquefaction.residents_without_rule",
+      "value": 654,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.heritage.compact.liquefaction.built_m2",
+      "value": 4629965,
+      "unit": "m2"
+    },
+    {
+      "key": "seattle.heritage.compact.liquefaction.built_m2_without_rule",
+      "value": 4466936,
+      "unit": "m2"
+    },
+    {
+      "key": "seattle.heritage.compact.wildfire.residents",
+      "value": 18,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.heritage.compact.wildfire.residents_without_rule",
+      "value": 18,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.heritage.compact.wildfire.built_m2",
+      "value": 180438,
+      "unit": "m2"
+    },
+    {
+      "key": "seattle.heritage.compact.wildfire.built_m2_without_rule",
+      "value": 175989,
+      "unit": "m2"
+    }
+  ],
+  "writer": "tools/heritage.py",
+  "id": "20261206T111401Z-own-dd9b9c"
+}

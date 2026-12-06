@@ -1,0 +1,279 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233021Z",
+  "tool": "read_sites",
+  "arguments": {
+    "sites_ref": "f4a0a11045ddc46b",
+    "layers": [
+      "flood_river",
+      "flood_river_rp100",
+      "flood_river_rp10",
+      "flood_coast",
+      "sea_level_2100",
+      "storm_tide_rp1000",
+      "quake_pga",
+      "liquefaction",
+      "landslide",
+      "wildfire"
+    ]
+  },
+  "status": "finished",
+  "call_id": "04612c67be317f01",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "04612c67be317f01",
+    "data_version": "2026-12-02b",
+    "summary": "read 1 sites at 10 layers",
+    "payload": {
+      "sites": [
+        {
+          "id": "New Orleans, Orleans Parish, Louisiana, USA",
+          "properties": {
+            "admin_level": 8,
+            "country": "USA",
+            "display_name": "New Orleans, Orleans Parish, Louisiana, USA",
+            "source": "locationiq"
+          },
+          "outside_boundary": null,
+          "area_m2": 908959973.9284301,
+          "residents": null,
+          "built_m2": null,
+          "values": {
+            "flood_river": {
+              "value": null,
+              "min": 0,
+              "mean": 3.07256832006394,
+              "max": 9.977999687194824,
+              "p90": 7.3470001220703125,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [
+                10.607000350952148,
+                10.600000381469727,
+                10.588000297546387,
+                10.418999671936035,
+                10.293999671936035
+              ],
+              "reason": null
+            },
+            "flood_river_rp100": {
+              "value": null,
+              "min": 0,
+              "mean": 2.445960132080801,
+              "max": 9.399999618530273,
+              "p90": 6.050000190734863,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "flood_river_rp10": {
+              "value": null,
+              "min": 0,
+              "mean": 1.5057119751282313,
+              "max": 7.260000228881836,
+              "p90": 4.048999786376953,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "flood_coast": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "sea_level_2100": {
+              "value": 1.647,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": null,
+              "station_km": 34.14216980902863,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "storm_tide_rp1000": {
+              "value": 6.475,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": null,
+              "station_km": 5.363340341558682,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "quake_pga": {
+              "value": null,
+              "min": 0.01688588596880436,
+              "mean": 0.017573120931425063,
+              "max": 0.018083689734339714,
+              "p90": 0.017896389588713646,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "liquefaction": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": {
+                "very low": 0.0250834960308415,
+                "low": 0.0024190183334147817,
+                "moderate": 0.01733194084998669,
+                "high": 0.23917251358166788,
+                "very high": 0.7159930312040892
+              },
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "landslide": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": {
+                "very low": 0.9977336834556932,
+                "low": 0.0013040630557986403,
+                "very high": 0.0009622534885081422
+              },
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "wildfire": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": {
+                "water": 0.5581866497228023,
+                "WUI intermix, forest/shrubland/wetland": 0.0496162199544368,
+                "WUI interface, forest/shrubland/wetland": 0.027254513239671416,
+                "WUI intermix, grassland": 0.02431486285110883,
+                "WUI interface, grassland": 0.03307222929481793,
+                "non-WUI wildland, forest/shrubland/wetland": 0.16640391151233858,
+                "non-WUI wildland, grassland": 0.0008275506323204212,
+                "non-WUI dense built-up": 0.11832636069023474,
+                "non-WUI other land cover": 0.021997702102268975
+              },
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            }
+          },
+          "exposure": {
+            "flood_river": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 364151.51809703524,
+              "built_m2_in_zone": 47669281.430007264,
+              "zone_share": 0.4711393496197879,
+              "approx": false
+            },
+            "flood_coast": {
+              "modelled": true,
+              "reason": "not modelled for 31.39% of this footprint: nearest storm-tide station 25.4 km away (limit 25 km) (and 2 other reasons)",
+              "unmodelled_share": 0.31386421071729786,
+              "residents_in_zone": 18023.71641051682,
+              "built_m2_in_zone": 3381492.7341225026,
+              "zone_share": 0.6839862072996779,
+              "approx": false
+            },
+            "quake_pga": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 0,
+              "built_m2_in_zone": 0,
+              "zone_share": 0,
+              "approx": false
+            },
+            "liquefaction": {
+              "modelled": true,
+              "reason": "not modelled for 44.47% of this footprint: no data for this hazard inside the boundary",
+              "unmodelled_share": 0.44465820384410126,
+              "residents_in_zone": 0,
+              "built_m2_in_zone": 0,
+              "zone_share": 0,
+              "approx": false
+            },
+            "landslide": {
+              "modelled": true,
+              "reason": "not modelled for 37.06% of this footprint: no data for this hazard inside the boundary",
+              "unmodelled_share": 0.3706451345982019,
+              "residents_in_zone": 1816.4544732710401,
+              "built_m2_in_zone": 93600.1740563136,
+              "zone_share": 0.0006055989147424525,
+              "approx": false
+            },
+            "wildfire": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 105297.64186654791,
+              "built_m2_in_zone": 16574571.964247104,
+              "zone_share": 0.13425782534003497,
+              "approx": false
+            },
+            "hot_days": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 368943.14929594763,
+              "built_m2_in_zone": 49198728.68586349,
+              "zone_share": 1,
+              "approx": false
+            }
+          }
+        }
+      ],
+      "next_offset": null,
+      "units": {
+        "flood_river": "m",
+        "flood_river_rp100": "m",
+        "flood_river_rp10": "m",
+        "flood_coast": "m",
+        "sea_level_2100": "m",
+        "storm_tide_rp1000": "m",
+        "quake_pga": "g",
+        "liquefaction": "share of the site (0-1) by class",
+        "landslide": "share of the site (0-1) by class",
+        "wildfire": "share of the site (0-1) by class"
+      },
+      "total_units": {}
+    },
+    "files": [],
+    "pending": [],
+    "sources": [],
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, New Orleans",
+  "id": "20261205T233021Z-read_sites-da5760"
+}

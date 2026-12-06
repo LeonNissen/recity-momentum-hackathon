@@ -1,0 +1,483 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T112151Z",
+  "tool": "own",
+  "step": "tools/building_uses.py: retained original footprints on resident-free scored cells; planning-only uses from heritage/hazard classes; unknown original use stays unknown; no building exposure credit",
+  "sources": [
+    {
+      "path": "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+      "sha256": "53b88e3520e482cfa50c0eb98a316011a7aa2fd35a17687139f6c66b1847bcf1"
+    },
+    {
+      "path": "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+      "sha256": "3040dc4dc5e13a989b45c3f509decaa4c77c3c34d442c805960bea1badc1374d"
+    },
+    {
+      "path": "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+      "sha256": "072491dc4340cd1618e49ed9daef813c0a7cc67931beef5b3b3bfebb07605245"
+    },
+    {
+      "path": "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+      "sha256": "2428dfe45d2b036b7a4f7bc0ee4a1ba8b339cbaf8cca44620268ed138d07e058"
+    },
+    {
+      "path": "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+      "sha256": "451870225d71c5cecbfd0e2f52e8825977ed2397d2d069c583a4947ed704d5f2"
+    },
+    {
+      "path": "data/toolkit/20261206T024800Z-export_features-ea847c/substations_fc315b3e.geojson",
+      "sha256": "fc315b3e1341a4b4da150a0b72416f58a6738f93cecc19fcc792be3b20ee62f4"
+    },
+    {
+      "path": "data/toolkit/20261206T024759Z-export_features-6f56dd/railways_e69b56d7.geojson",
+      "sha256": "e69b56d771da8073217f573885bd796d6cbe42d1d877f90355120a6869cffe70"
+    },
+    {
+      "path": "data/toolkit/20261206T024832Z-export_features-a93409/buildings_fcd05e8e.geojson",
+      "sha256": "fcd05e8e2cd475fe89d9740eed4f98960672602374a7d2cb7ad50ef74e9b44be"
+    },
+    {
+      "path": "data/toolkit/20261206T024833Z-export_features-7e30f9/buildings_45212d2b.geojson",
+      "sha256": "45212d2b8c8257ba4801ff15ec44948b2fbbece2dbca2e21e21148f0cd258177"
+    },
+    {
+      "path": "data/toolkit/20261206T024833Z-export_features-4e7b80/buildings_fbaa13a0.geojson",
+      "sha256": "fbaa13a0731e9a871bec12350259a28b4a88d4bd7079ab2a72b3b84cb21459c5"
+    },
+    {
+      "path": "data/toolkit/20261206T024834Z-export_features-48cd2b/buildings_25d49a9b.geojson",
+      "sha256": "25d49a9bebfee33952c544860fefc15fee43230eba8f1953a43ea4141e99afdc"
+    },
+    {
+      "path": "data/heritage/seattle-districts.geojson",
+      "sha256": "7647fb699fbec6227dbd6050fdbcf61566d61038e69d329ddd65043698fe23fb"
+    },
+    {
+      "path": "data/exposure/seattle-building-flags.csv",
+      "sha256": "33a6514761722480122ff88153b775cba9f8af24705721973d643c9064afdb57"
+    },
+    {
+      "path": "data/styles/seattle-compact_sponge.geojson",
+      "sha256": "0287c9ea82e50ef9c5dbb66a6598958c146211b3bcfe113b2b82891c5e61adde"
+    },
+    {
+      "path": "data/exposure/seattle--compact_sponge-buildings.json",
+      "sha256": "f21db3b07e95f1bafa82d1f16ade41af0c9fcb8ef527a77289e0f113781af38a"
+    },
+    {
+      "path": "data/building-uses/seattle-compact_sponge.csv",
+      "sha256": "70ea7af740ced1f3a50ca7977c21420b1fa4403f42fdc2caac7f7e70ebfe732a"
+    },
+    {
+      "path": "data/building-uses/seattle-compact_sponge.json",
+      "sha256": "7f84095caa4072a8fcb62f3dc3f72a2209c0078c9700813c526fed091185e878"
+    },
+    {
+      "path": "data/functional-exposure/facilities.geojson",
+      "sha256": "bdd272582bc679790fc023b91717d4476446611e8bfff8c2828734cb5240ce30"
+    },
+    {
+      "path": "tools/building_uses.py",
+      "sha256": "4e430f088d82b6f1d8f7ac19e62d5546f11dd4d692ac84e0e416364fc6165466"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "seattle.building_uses.compact_sponge.flood_river.nonoccupied_heritage_preservation.weighted_buildings",
+      "value": 53.50000037625432,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.flood_river.nonoccupied_heritage_preservation.touch_buildings",
+      "value": 68.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.flood_river.flood_tolerant_nonoccupied_storage.weighted_buildings",
+      "value": 574.1900026872754,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.flood_river.flood_tolerant_nonoccupied_storage.touch_buildings",
+      "value": 691.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.flood_river.nonoccupied_restricted_asset.weighted_buildings",
+      "value": 2651.2637996990234,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.flood_river.nonoccupied_restricted_asset.touch_buildings",
+      "value": 2797.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.flood_coast.nonoccupied_heritage_preservation.weighted_buildings",
+      "value": 3.1499999538064003,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.flood_coast.nonoccupied_heritage_preservation.touch_buildings",
+      "value": 4.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.flood_coast.flood_tolerant_nonoccupied_storage.weighted_buildings",
+      "value": 258.74000130966306,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.flood_coast.flood_tolerant_nonoccupied_storage.touch_buildings",
+      "value": 268.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.flood_coast.nonoccupied_restricted_asset.weighted_buildings",
+      "value": 846.5342873837799,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.flood_coast.nonoccupied_restricted_asset.touch_buildings",
+      "value": 1053.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.liquefaction.nonoccupied_heritage_preservation.weighted_buildings",
+      "value": 310.10000044107437,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.liquefaction.nonoccupied_heritage_preservation.touch_buildings",
+      "value": 306.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.liquefaction.flood_tolerant_nonoccupied_storage.weighted_buildings",
+      "value": 0.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.liquefaction.flood_tolerant_nonoccupied_storage.touch_buildings",
+      "value": 0.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.liquefaction.nonoccupied_restricted_asset.weighted_buildings",
+      "value": 2939.880002297461,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.liquefaction.nonoccupied_restricted_asset.touch_buildings",
+      "value": 2953.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.landslide.nonoccupied_heritage_preservation.weighted_buildings",
+      "value": 470.42000041902065,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.landslide.nonoccupied_heritage_preservation.touch_buildings",
+      "value": 476.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.landslide.flood_tolerant_nonoccupied_storage.weighted_buildings",
+      "value": 0.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.landslide.flood_tolerant_nonoccupied_storage.touch_buildings",
+      "value": 0.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.landslide.nonoccupied_restricted_asset.weighted_buildings",
+      "value": 2167.8833352904767,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.landslide.nonoccupied_restricted_asset.touch_buildings",
+      "value": 2199.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.wildfire.nonoccupied_heritage_preservation.weighted_buildings",
+      "value": 57.15999999642372,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.wildfire.nonoccupied_heritage_preservation.touch_buildings",
+      "value": 57.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.wildfire.flood_tolerant_nonoccupied_storage.weighted_buildings",
+      "value": 0.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.wildfire.flood_tolerant_nonoccupied_storage.touch_buildings",
+      "value": 0.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.wildfire.nonoccupied_restricted_asset.weighted_buildings",
+      "value": 596.5199987087399,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.wildfire.nonoccupied_restricted_asset.touch_buildings",
+      "value": 639.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.unique_retained_footprints",
+      "value": 7154,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.nonoccupied_heritage_preservation.unique_footprints",
+      "value": 837,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.flood_tolerant_nonoccupied_storage.unique_footprints",
+      "value": 1136,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.nonoccupied_restricted_asset.unique_footprints",
+      "value": 5181,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.flood_river.occupied_cell_touch_excluded",
+      "value": 21.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.flood_coast.occupied_cell_touch_excluded",
+      "value": 3.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.liquefaction.occupied_cell_touch_excluded",
+      "value": 0.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.landslide.occupied_cell_touch_excluded",
+      "value": 0.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.wildfire.occupied_cell_touch_excluded",
+      "value": 6.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.facility.flood_river.school.mapped_exposed_sites_subject_to_rule",
+      "value": 6,
+      "unit": "sites"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.facility.flood_river.school.mapped_sites_with_unknown_hazard_cells",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.facility.flood_river.hospital.mapped_exposed_sites_subject_to_rule",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.facility.flood_river.hospital.mapped_sites_with_unknown_hazard_cells",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.facility.flood_river.port.mapped_exposed_sites_subject_to_rule",
+      "value": 10,
+      "unit": "sites"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.facility.flood_river.port.mapped_sites_with_unknown_hazard_cells",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.facility.flood_river.hazmat.mapped_exposed_sites_subject_to_rule",
+      "value": 5,
+      "unit": "sites"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.facility.flood_river.hazmat.mapped_sites_with_unknown_hazard_cells",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.facility.flood_coast.school.mapped_exposed_sites_subject_to_rule",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.facility.flood_coast.school.mapped_sites_with_unknown_hazard_cells",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.facility.flood_coast.hospital.mapped_exposed_sites_subject_to_rule",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.facility.flood_coast.hospital.mapped_sites_with_unknown_hazard_cells",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.facility.flood_coast.port.mapped_exposed_sites_subject_to_rule",
+      "value": 11,
+      "unit": "sites"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.facility.flood_coast.port.mapped_sites_with_unknown_hazard_cells",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.facility.flood_coast.hazmat.mapped_exposed_sites_subject_to_rule",
+      "value": 5,
+      "unit": "sites"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.facility.flood_coast.hazmat.mapped_sites_with_unknown_hazard_cells",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.facility.landslide.school.mapped_exposed_sites_subject_to_rule",
+      "value": 58,
+      "unit": "sites"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.facility.landslide.school.mapped_sites_with_unknown_hazard_cells",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.facility.landslide.hospital.mapped_exposed_sites_subject_to_rule",
+      "value": 1,
+      "unit": "sites"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.facility.landslide.hospital.mapped_sites_with_unknown_hazard_cells",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.facility.landslide.port.mapped_exposed_sites_subject_to_rule",
+      "value": 6,
+      "unit": "sites"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.facility.landslide.port.mapped_sites_with_unknown_hazard_cells",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.facility.landslide.hazmat.mapped_exposed_sites_subject_to_rule",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.facility.landslide.hazmat.mapped_sites_with_unknown_hazard_cells",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.facility.liquefaction.school.mapped_exposed_sites_subject_to_rule",
+      "value": 27,
+      "unit": "sites"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.facility.liquefaction.school.mapped_sites_with_unknown_hazard_cells",
+      "value": 3,
+      "unit": "sites"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.facility.liquefaction.hospital.mapped_exposed_sites_subject_to_rule",
+      "value": 1,
+      "unit": "sites"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.facility.liquefaction.hospital.mapped_sites_with_unknown_hazard_cells",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.facility.liquefaction.port.mapped_exposed_sites_subject_to_rule",
+      "value": 8,
+      "unit": "sites"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.facility.liquefaction.port.mapped_sites_with_unknown_hazard_cells",
+      "value": 2,
+      "unit": "sites"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.facility.liquefaction.hazmat.mapped_exposed_sites_subject_to_rule",
+      "value": 4,
+      "unit": "sites"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.facility.liquefaction.hazmat.mapped_sites_with_unknown_hazard_cells",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.facility.wildfire.school.mapped_exposed_sites_subject_to_rule",
+      "value": 7,
+      "unit": "sites"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.facility.wildfire.school.mapped_sites_with_unknown_hazard_cells",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.facility.wildfire.hospital.mapped_exposed_sites_subject_to_rule",
+      "value": 2,
+      "unit": "sites"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.facility.wildfire.hospital.mapped_sites_with_unknown_hazard_cells",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.facility.wildfire.port.mapped_exposed_sites_subject_to_rule",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.facility.wildfire.port.mapped_sites_with_unknown_hazard_cells",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.facility.wildfire.hazmat.mapped_exposed_sites_subject_to_rule",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.facility.wildfire.hazmat.mapped_sites_with_unknown_hazard_cells",
+      "value": 0,
+      "unit": "sites"
+    }
+  ],
+  "writer": "Codex: adopt revised plan",
+  "id": "20261206T112151Z-own-31da9e"
+}

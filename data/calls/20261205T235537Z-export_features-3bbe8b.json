@@ -1,0 +1,58 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T235537Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "d9516e3cd18ba3e2"
+    },
+    "kind": "power_plants"
+  },
+  "status": "finished",
+  "call_id": "0b493566e65b3e57",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "0b493566e65b3e57",
+    "data_version": "2026-12-02b",
+    "summary": "0 power_plants in 87 km2",
+    "payload": {
+      "count": 0,
+      "kind": "power_plants",
+      "release": null
+    },
+    "files": [
+      {
+        "name": "power_plants_ad37fe62.geojson",
+        "media_type": "application/geo+json",
+        "ref": "ad37fe6278e0c7ca",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/ad37fe6278e0c7ca/power_plants_ad37fe62.geojson?Expires=1796515237&KeyName=pangeai-prod-cdn-signing-key&Signature=21soSGI_kIGmEz_KEdCOfqtlahI",
+        "url_expires_at": "2026-12-06T00:00:37.912Z"
+      }
+    ],
+    "pending": [],
+    "sources": [
+      {
+        "dataset_id": "geopackage/wri_power_plants_global/wri_power_plants_global.fgb",
+        "layer": "power_plants",
+        "licence": "CC BY 4.0, WRI Global Power Plant Database v1.3.0"
+      }
+    ],
+    "caveats": [
+      "the source lists 13 plants for all of Nigeria; 0 here does not mean no plants"
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [
+    {
+      "path": "data/toolkit/20261205T235537Z-export_features-3bbe8b/power_plants_ad37fe62.geojson",
+      "sha256": "ad37fe6278e0c7caf3b77c1c5068a56e18a6c87b78ed5a840ee22a0f961ea7a8",
+      "bytes": 42,
+      "source_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/ad37fe6278e0c7ca/power_plants_ad37fe62.geojson?Expires=1796515237&KeyName=pangeai-prod-cdn-signing-key&Signature=21soSGI_kIGmEz_KEdCOfqtlahI"
+    }
+  ],
+  "writer": "momentum-resilient-city-24",
+  "note": "tool_use_id toolu_01XCNZ8JARfuPBQvXzYABYxA",
+  "id": "20261205T235537Z-export_features-3bbe8b"
+}

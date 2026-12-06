@@ -1,0 +1,73 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233103Z",
+  "tool": "find_scenes",
+  "arguments": {
+    "point": [
+      106.824,
+      -6.126
+    ],
+    "start": "2018-01-01",
+    "end": "2018-12-31"
+  },
+  "status": "finished",
+  "call_id": "c783ce28aca0d5d0",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "c783ce28aca0d5d0",
+    "data_version": "2026-12-02b",
+    "summary": "Sentinel-2 scene of 2018-08-13 over [106.824, -6.126]",
+    "payload": {
+      "scene": {
+        "href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/YU/2018/8/S2B_48MYU_20180813_0_L2A/TCI.tif",
+        "date": "2018-08-13",
+        "footprint": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                106.80473680176586,
+                -5.4255400352817755
+              ],
+              [
+                107.79505557931385,
+                -5.421772365591495
+              ],
+              [
+                107.80004747563063,
+                -6.413851528612357
+              ],
+              [
+                106.80796300689815,
+                -6.418313745931316
+              ],
+              [
+                106.80473680176586,
+                -5.4255400352817755
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "files": [],
+    "pending": [],
+    "sources": [
+      {
+        "layer": "scene",
+        "dataset_id": "earth-search sentinel-2-l2a",
+        "licence": "Copernicus Sentinel-2 via Earth Search, free and open"
+      }
+    ],
+    "caveats": [
+      "find_scenes returns one whole scene; clip it yourself"
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "momentum-resilient-city-39",
+  "note": "#i19 bonus model",
+  "id": "20261205T233103Z-find_scenes-cc39b5"
+}

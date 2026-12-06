@@ -1,0 +1,263 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233644Z",
+  "tool": "read_sites",
+  "arguments": {
+    "sites_ref": "a0257a542b1a7c12",
+    "layers": [
+      "hot_days",
+      "cooling_degree_days",
+      "population",
+      "built_surface",
+      "land_cover",
+      "tree_height",
+      "greenness",
+      "water_occurrence",
+      "elevation",
+      "slope"
+    ]
+  },
+  "status": "finished",
+  "call_id": "0d2ce0cce70a4731",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "0d2ce0cce70a4731",
+    "data_version": "2026-12-02b",
+    "summary": "read 1 sites at 10 layers",
+    "payload": {
+      "sites": [
+        {
+          "id": "Norfolk, Virginia, USA",
+          "properties": {
+            "admin_level": 6,
+            "country": "USA",
+            "display_name": "Norfolk, Virginia, USA",
+            "source": "locationiq"
+          },
+          "outside_boundary": null,
+          "area_m2": 171941401.1296548,
+          "residents": null,
+          "built_m2": null,
+          "values": {
+            "hot_days": {
+              "value": null,
+              "min": 36.1738395690918,
+              "mean": 40.06202125187417,
+              "max": 42.44487762451172,
+              "p90": 42.44487762451172,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "cooling_degree_days": {
+              "value": null,
+              "min": 1740.5465087890625,
+              "mean": 1772.0952757250518,
+              "max": 1791.4298095703125,
+              "p90": 1791.4298095703125,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "population": {
+              "value": null,
+              "min": 0,
+              "mean": 251383.0251560649,
+              "max": 5799.4404296875,
+              "p90": 39.016387939453125,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "built_surface": {
+              "value": null,
+              "min": 0,
+              "mean": 29149300.99473781,
+              "max": 10000,
+              "p90": 3615,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "land_cover": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": {
+                "tree cover": 0.322937900842829,
+                "grassland": 0.11164338886425834,
+                "cropland": 0.0003282181745591454,
+                "built-up": 0.3501164083554041,
+                "bare": 0.014005213423055586,
+                "water": 0.19054109574732306,
+                "wetland": 0.010427774592570755
+              },
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "tree_height": {
+              "value": null,
+              "min": 0,
+              "mean": 18.206515080806774,
+              "max": 34,
+              "p90": 24,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "greenness": {
+              "value": null,
+              "min": -0.19120000302791595,
+              "mean": 0.391932019492772,
+              "max": 0.7354999780654907,
+              "p90": 0.5861999988555908,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "water_occurrence": {
+              "value": null,
+              "min": 0,
+              "mean": 16.754825202959296,
+              "max": 100,
+              "p90": 98,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "elevation": {
+              "value": null,
+              "min": -10,
+              "mean": 3.7926279945666574,
+              "max": 35,
+              "p90": 8,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "slope": {
+              "value": null,
+              "min": 0,
+              "mean": 2.7955750981764855,
+              "max": 30.471845626831055,
+              "p90": 6.246473789215088,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            }
+          },
+          "exposure": {
+            "flood_river": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 18196.8212583928,
+              "built_m2_in_zone": 2453203.9420932573,
+              "zone_share": 0.10848748058893574,
+              "approx": false
+            },
+            "flood_coast": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 67231.76263797206,
+              "built_m2_in_zone": 9381568.190580916,
+              "zone_share": 0.48419655022736185,
+              "approx": false
+            },
+            "quake_pga": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 0,
+              "built_m2_in_zone": 0,
+              "zone_share": 0,
+              "approx": false
+            },
+            "liquefaction": {
+              "modelled": true,
+              "reason": "not modelled for 10.56% of this footprint: no data for this hazard inside the boundary",
+              "unmodelled_share": 0.1056073312891268,
+              "residents_in_zone": 0,
+              "built_m2_in_zone": 0,
+              "zone_share": 0,
+              "approx": false
+            },
+            "landslide": {
+              "modelled": true,
+              "reason": "not modelled for 2.95% of this footprint: no data for this hazard inside the boundary",
+              "unmodelled_share": 0.029507603102056357,
+              "residents_in_zone": 0,
+              "built_m2_in_zone": 0,
+              "zone_share": 0,
+              "approx": false
+            },
+            "wildfire": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 13686.079824910923,
+              "built_m2_in_zone": 1984452.4015026412,
+              "zone_share": 0.13542922534475674,
+              "approx": false
+            },
+            "hot_days": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 251383.0251560649,
+              "built_m2_in_zone": 29149300.99473781,
+              "zone_share": 1,
+              "approx": false
+            }
+          }
+        }
+      ],
+      "next_offset": null,
+      "units": {
+        "hot_days": "days per year",
+        "cooling_degree_days": "degree days per year (base 18 C)",
+        "population": "people per hectare (GHSL 100 m Mollweide cell, resampled to lat-lon)",
+        "built_surface": "m2 per hectare (GHSL 100 m Mollweide cell, resampled to lat-lon)",
+        "land_cover": "share of the site (0-1) by class",
+        "tree_height": "m",
+        "greenness": "NDVI",
+        "water_occurrence": "% of months with water, 1984-2021",
+        "elevation": "m",
+        "slope": "degrees"
+      },
+      "total_units": {
+        "population": "people",
+        "built_surface": "m2"
+      }
+    },
+    "files": [],
+    "pending": [],
+    "sources": "omitted in this copy",
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, Norfolk VA",
+  "id": "20261205T233644Z-read_sites-1f7471"
+}

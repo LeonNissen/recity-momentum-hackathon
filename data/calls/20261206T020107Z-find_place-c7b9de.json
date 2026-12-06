@@ -1,0 +1,23 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261206T020107Z",
+  "tool": "find_place",
+  "arguments": {
+    "name": "Chattogram City Corporation",
+    "country": "Bangladesh"
+  },
+  "status": "unfinished",
+  "call_id": null,
+  "data_version": null,
+  "response": {
+    "code": "place_not_found",
+    "message": "No administrative boundary polygon was found for 'Chattogram City Corporation, Bangladesh' — only point results were returned. It may be a point of interest or natural feature (e.g. a desert or mountain range) rather than an administrative region. The place found was 'S Trading Corporation, Unnamed Road, Bhatiari, Chattogram, Sitakunda Upazila, Chattogram District, Chattogram Division, 4315, Bangladesh'.",
+    "hint": "call again with admin_level (2 country, 4 state or region, and 5 to 10 for districts and cities, which vary by country), or with the name of a containing area from the message; or draw the boundary and save it with save_shapes",
+    "extras": {}
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "momentum-resilient-city-bd",
+  "note": "tool_use_id toolu_01RBeZFhBGu6udhHwT2aa2c2",
+  "id": "20261206T020107Z-find_place-c7b9de"
+}

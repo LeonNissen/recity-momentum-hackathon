@@ -1,0 +1,75 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T021305Z",
+  "tool": "own",
+  "step": "tools/citybench.py on the 100 m grids: population band times each zone's in_zone share; union low = largest share per cell, high = sum capped at 1; clear = all five hazards modelled and absent",
+  "sources": [
+    {
+      "path": "data/toolkit/20261206T002116Z-export_grid-26f164/grid_100m_fa18840d.tif",
+      "sha256": "fa18840da15b4c00b65c420ec17fd5f6ed7bc7211cd5e3763d28367f56b9890b"
+    },
+    {
+      "path": "data/toolkit/20261206T002116Z-export_grid-a1b647/grid_100m_b3900a7e.tif",
+      "sha256": "b3900a7e8e7e68c1da5e1c6ed6ec8a01a6a7342402876e8be08b790dbcb6d2d6"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "rotterdam.bench.union_residents_low",
+      "value": 293281.9,
+      "unit": "residents"
+    },
+    {
+      "key": "rotterdam.bench.union_residents_high",
+      "value": 295093.1,
+      "unit": "residents"
+    },
+    {
+      "key": "rotterdam.bench.clear_residents",
+      "value": 17108.4,
+      "unit": "residents"
+    },
+    {
+      "key": "rotterdam.bench.clear_ha",
+      "value": 217.4,
+      "unit": "ha"
+    },
+    {
+      "key": "rotterdam.bench.clear_built_up_ha",
+      "value": 171.2,
+      "unit": "ha"
+    },
+    {
+      "key": "rotterdam.bench.clear_open_ha",
+      "value": 3.6,
+      "unit": "ha"
+    },
+    {
+      "key": "rotterdam.bench.clear_tree_ha",
+      "value": 41.6,
+      "unit": "ha"
+    },
+    {
+      "key": "rotterdam.bench.not_modelled_residents",
+      "value": 51661.7,
+      "unit": "residents"
+    },
+    {
+      "key": "rotterdam.bench.needed_density_without_trees",
+      "value": 2329.2,
+      "unit": "residents/ha"
+    },
+    {
+      "key": "rotterdam.bench.four_zones_clear_residents",
+      "value": 17132.9,
+      "unit": "residents"
+    },
+    {
+      "key": "rotterdam.bench.four_zones_clear_built_up_open_ha",
+      "value": 197.4,
+      "unit": "ha"
+    }
+  ],
+  "writer": "tools/citybench.py",
+  "id": "20261206T021305Z-own-eef9fa"
+}

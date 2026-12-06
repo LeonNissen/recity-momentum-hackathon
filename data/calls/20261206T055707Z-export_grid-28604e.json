@@ -1,0 +1,153 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261206T055707Z",
+  "tool": "export_grid",
+  "arguments": {
+    "area": {
+      "shapes_ref": "603c57d92739c426"
+    },
+    "layers": [
+      "flood_river_rp100",
+      "flood_river_rp10",
+      "land_cover",
+      "water_occurrence"
+    ],
+    "cell_m": 100
+  },
+  "status": "finished",
+  "call_id": "02930eaf2995cd61",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "02930eaf2995cd61",
+    "data_version": "2026-12-02b",
+    "summary": "14 bands, 269 x 285 cells of 100 m over 204 km2",
+    "payload": {
+      "cell_m": 100,
+      "width": 269,
+      "height": 285,
+      "bands": [
+        {
+          "layer": "flood_river_rp100",
+          "unit": "m",
+          "aggregation": "mean"
+        },
+        {
+          "layer": "flood_river_rp10",
+          "unit": "m",
+          "aggregation": "mean"
+        },
+        {
+          "layer": "land_cover:tree cover",
+          "unit": "share",
+          "aggregation": "class_share"
+        },
+        {
+          "layer": "land_cover:shrubland",
+          "unit": "share",
+          "aggregation": "class_share"
+        },
+        {
+          "layer": "land_cover:grassland",
+          "unit": "share",
+          "aggregation": "class_share"
+        },
+        {
+          "layer": "land_cover:cropland",
+          "unit": "share",
+          "aggregation": "class_share"
+        },
+        {
+          "layer": "land_cover:built-up",
+          "unit": "share",
+          "aggregation": "class_share"
+        },
+        {
+          "layer": "land_cover:bare",
+          "unit": "share",
+          "aggregation": "class_share"
+        },
+        {
+          "layer": "land_cover:snow and ice",
+          "unit": "share",
+          "aggregation": "class_share"
+        },
+        {
+          "layer": "land_cover:water",
+          "unit": "share",
+          "aggregation": "class_share"
+        },
+        {
+          "layer": "land_cover:wetland",
+          "unit": "share",
+          "aggregation": "class_share"
+        },
+        {
+          "layer": "land_cover:mangroves",
+          "unit": "share",
+          "aggregation": "class_share"
+        },
+        {
+          "layer": "land_cover:moss and lichen",
+          "unit": "share",
+          "aggregation": "class_share"
+        },
+        {
+          "layer": "water_occurrence",
+          "unit": "% of months with water, 1984-2021",
+          "aggregation": "mean"
+        }
+      ]
+    },
+    "files": [
+      {
+        "name": "grid_100m_078a327c.tif",
+        "media_type": "image/tiff",
+        "ref": "078a327c35f20de8",
+        "download_url": "https://cdn.pangeai.com/private/organizations/AnGg3aFMENeuxDwOtUqkTRRAdaGZiWT9/outputs/hackathon/078a327c35f20de8/grid_100m_078a327c.tif?Expires=1796536926&KeyName=pangeai-prod-cdn-signing-key&Signature=4skpURON5E2fQh3CSjNYFrN29Eo",
+        "url_expires_at": "2026-12-06T06:02:06.825Z"
+      }
+    ],
+    "pending": [],
+    "sources": [
+      {
+        "layer": "flood_river_rp100",
+        "dataset_id": "tiff/jrc_glofas_floodhazard_global_90m/jrc_glofas_floodhazard_global_90m.vrt",
+        "licence": "JRC global river flood hazard v2.1; reported CC BY 4.0, terms not read"
+      },
+      {
+        "layer": "flood_river_rp10",
+        "dataset_id": "tiff/jrc_glofas_floodhazard_global_90m/jrc_glofas_floodhazard_global_90m.vrt",
+        "licence": "JRC global river flood hazard v2.1; reported CC BY 4.0, terms not read"
+      },
+      {
+        "layer": "land_cover",
+        "dataset_id": "tiff/esa_worldcover_2021_v200_global_10m/esa_worldcover_2021_v200_global_10m.vrt",
+        "licence": "ESA WorldCover 2021 v200, CC BY 4.0"
+      },
+      {
+        "layer": "water_occurrence",
+        "dataset_id": "tiff/jrc_surfacewater_global_30m/jrc_surfacewater_global_30m.vrt",
+        "licence": "JRC Global Surface Water v1.4, credit EC JRC/Google"
+      }
+    ],
+    "caveats": [
+      "value layer; the zone uses RP500",
+      "255 means water was never seen, so it reads as 0%; band 1 = occurrence, inferred from value ranges",
+      "Cells on the area's edge count only the part inside the area"
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [
+    {
+      "path": "data/toolkit/20261206T055707Z-export_grid-28604e/grid_100m_078a327c.tif",
+      "sha256": "078a327c35f20de8fcb10e84b4e042eb680fa3e641067ec5e065a36df39b6baf",
+      "bytes": 137265,
+      "source_url": "https://cdn.pangeai.com/private/organizations/AnGg3aFMENeuxDwOtUqkTRRAdaGZiWT9/outputs/hackathon/078a327c35f20de8/grid_100m_078a327c.tif?Expires=1796536926&KeyName=pangeai-prod-cdn-signing-key&Signature=4skpURON5E2fQh3CSjNYFrN29Eo"
+    }
+  ],
+  "writer": "df4c6972-67cf-486f-87e3-95116e1fa89c",
+  "note": "",
+  "id": "20261206T055707Z-export_grid-28604e"
+}

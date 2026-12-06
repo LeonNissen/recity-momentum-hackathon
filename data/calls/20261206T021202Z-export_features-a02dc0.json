@@ -1,0 +1,39 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261206T021202Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "point": [
+        130.7079,
+        32.8031
+      ],
+      "buffer_km": 1
+    },
+    "kind": "buildings"
+  },
+  "status": "unfinished",
+  "call_id": null,
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": null,
+    "data_version": "2026-12-02b",
+    "summary": "3 buildings cells still being read; at least 0 buildings found so far in 0 cells read (limit 150,000). Overture reads go on between calls, one cell about every 5 s with 3 reads queued across all users; a crowded cell splits into 4, so this list can grow. 3 parts still to build (listed in pending): call again with the same arguments in about 15 s; asking sooner does not speed it up.",
+    "payload": null,
+    "files": [],
+    "pending": [
+      "1351_248/202",
+      "1351_248/203",
+      "1351_248/220"
+    ],
+    "sources": [],
+    "caveats": [],
+    "retry_after_s": 15
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "momentum-resilient-city-bd",
+  "note": "tool_use_id toolu_01AXRYGE7zXsinvLcsZ4a4w1",
+  "id": "20261206T021202Z-export_features-a02dc0"
+}

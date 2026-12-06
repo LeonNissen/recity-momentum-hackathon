@@ -1,0 +1,244 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261206T000154Z",
+  "tool": "read_sites",
+  "arguments": {
+    "sites_ref": "373614c6f34c6fc9",
+    "layers": [
+      "biomass",
+      "solar_pvout",
+      "solar_ghi",
+      "wind_speed_100m",
+      "wind_power_100m",
+      "night_lights",
+      "travel_time",
+      "soil_carbon",
+      "street_heat"
+    ]
+  },
+  "status": "finished",
+  "call_id": "cb41f4171fc6ee35",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "cb41f4171fc6ee35",
+    "data_version": "2026-12-02b",
+    "summary": "read 1 sites at 9 layers",
+    "payload": {
+      "sites": [
+        {
+          "id": "Kōchi, Kochi Prefecture, 780-8571, Japan",
+          "properties": {
+            "admin_level": 7,
+            "country": "Japan",
+            "display_name": "Kōchi, Kochi Prefecture, 780-8571, Japan",
+            "source": "locationiq"
+          },
+          "outside_boundary": null,
+          "area_m2": 576219983.0207604,
+          "residents": null,
+          "built_m2": null,
+          "values": {
+            "biomass": {
+              "value": null,
+              "min": 0,
+              "mean": 1248872.1611768382,
+              "max": 101.38330078125,
+              "p90": 73.22209930419922,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "solar_pvout": {
+              "value": null,
+              "min": 3.4719998836517334,
+              "mean": 3.889226290346574,
+              "max": 4.0229997634887695,
+              "p90": 3.989000082015991,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "solar_ghi": {
+              "value": null,
+              "min": 3.368000030517578,
+              "mean": 4.152082617128927,
+              "max": 4.301000118255615,
+              "p90": 4.27400016784668,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "wind_speed_100m": {
+              "value": null,
+              "min": 2.488626003265381,
+              "mean": 4.501646188796515,
+              "max": 6.387068271636963,
+              "p90": 5.655497074127197,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "wind_power_100m": {
+              "value": null,
+              "min": 35.6447639465332,
+              "mean": 194.1216898767271,
+              "max": 471.69476318359375,
+              "p90": 292.3357849121094,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "night_lights": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": "not available yet: unit not yet confirmed (the file carries none)"
+            },
+            "travel_time": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": "not available yet: pending: a PangeAI dataset or an Earth Engine read"
+            },
+            "soil_carbon": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": "not available yet: pending: raw values in 6 depth bands with no unit; a confirmed unit or an Earth Engine read"
+            },
+            "street_heat": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": "not available yet: pending: a PangeAI dataset or an Earth Engine read; becomes heat's zone when it lands"
+            }
+          },
+          "exposure": {
+            "flood_coast": {
+              "modelled": true,
+              "reason": "not modelled for 6.9% of this footprint: nearest storm-tide station 30.3 km away (limit 25 km)",
+              "unmodelled_share": 0.06896264066596847,
+              "residents_in_zone": 35445.98533145081,
+              "built_m2_in_zone": 3647544.142003323,
+              "zone_share": 0.4324183469512553,
+              "approx": false
+            },
+            "flood_river": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 190121.69352833318,
+              "built_m2_in_zone": 17105952.249164384,
+              "zone_share": 0.11803002480827314,
+              "approx": false
+            },
+            "hot_days": {
+              "modelled": true,
+              "reason": "not modelled for 0.07% of this footprint: no data for this hazard inside the boundary",
+              "unmodelled_share": 0.0007310134588742745,
+              "residents_in_zone": 0,
+              "built_m2_in_zone": 0,
+              "zone_share": 0,
+              "approx": false
+            },
+            "landslide": {
+              "modelled": true,
+              "reason": "not modelled for 43.67% of this footprint: no data for this hazard inside the boundary",
+              "unmodelled_share": 0.436741501373194,
+              "residents_in_zone": 127373.59392000071,
+              "built_m2_in_zone": 13093058.74050319,
+              "zone_share": 0.4499273099844892,
+              "approx": false
+            },
+            "liquefaction": {
+              "modelled": true,
+              "reason": "not modelled for 46.31% of this footprint: no data for this hazard inside the boundary",
+              "unmodelled_share": 0.4631457363730215,
+              "residents_in_zone": 190797.74431000507,
+              "built_m2_in_zone": 16696842.2800014,
+              "zone_share": 0.1401873097506804,
+              "approx": false
+            },
+            "quake_pga": {
+              "modelled": true,
+              "reason": "not modelled for 35.64% of this footprint: no data for this hazard inside the boundary",
+              "unmodelled_share": 0.35639785432756355,
+              "residents_in_zone": 293206.88645529875,
+              "built_m2_in_zone": 27177972.572219506,
+              "zone_share": 0.6436021456724365,
+              "approx": false
+            },
+            "wildfire": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 228002.7598939024,
+              "built_m2_in_zone": 20572518.5737875,
+              "zone_share": 0.2834164437183862,
+              "approx": false
+            }
+          }
+        }
+      ],
+      "next_offset": null,
+      "units": {
+        "biomass": "Mg C per hectare (above-ground living biomass carbon)",
+        "solar_pvout": "kWh per kWp per day",
+        "solar_ghi": "kWh per m2 per day",
+        "wind_speed_100m": "m/s",
+        "wind_power_100m": "W/m2"
+      },
+      "total_units": {
+        "biomass": "Mg C"
+      }
+    },
+    "files": [],
+    "pending": [],
+    "sources": "OMITTED_IN_LOG_COPY",
+    "caveats": [
+      "night_lights is not available yet, so its values are null; the other layers are read.",
+      "travel_time is not available yet, so its values are null; the other layers are read.",
+      "soil_carbon is not available yet, so its values are null; the other layers are read.",
+      "street_heat is not available yet, so its values are null; the other layers are read."
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, Kochi",
+  "id": "20261206T000154Z-read_sites-81b51c"
+}

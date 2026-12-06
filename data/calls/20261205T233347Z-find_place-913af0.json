@@ -1,0 +1,49 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233347Z",
+  "tool": "find_place",
+  "arguments": {
+    "name": "Norfolk, Virginia",
+    "country": "US"
+  },
+  "status": "finished",
+  "call_id": "f946546e106fcde8",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "f946546e106fcde8",
+    "data_version": "2026-12-02b",
+    "summary": "Norfolk, Virginia, USA: 172 km2",
+    "payload": {
+      "candidates": [
+        {
+          "ref": "a0257a542b1a7c12",
+          "display_name": "Norfolk, Virginia, USA",
+          "country": "USA",
+          "admin_level": 6,
+          "source": "locationiq",
+          "area_km2": 171.9414011296548,
+          "bbox": [
+            -76.3448722,
+            36.8207991,
+            -76.1767248,
+            36.9697231
+          ],
+          "preview": "omitted in this copy"
+        }
+      ]
+    },
+    "files": [],
+    "pending": [],
+    "sources": "omitted in this copy",
+    "caveats": [
+      "If this is not the place you meant, call find_place again with country or admin_level (2 country, 4 state or region, and 5 to 10 for districts and cities, which vary by country)."
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "scout of 8 US cities; logged copy omits the sources list and the preview polygon",
+  "id": "20261205T233347Z-find_place-913af0"
+}

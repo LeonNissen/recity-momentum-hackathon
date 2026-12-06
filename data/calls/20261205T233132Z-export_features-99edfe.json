@@ -1,0 +1,45 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233132Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "f4a0a11045ddc46b"
+    },
+    "kind": "power_lines"
+  },
+  "status": "finished",
+  "call_id": "6845d50afd576079",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "6845d50afd576079",
+    "data_version": "2026-12-02b",
+    "summary": "131 power_lines in 909 km2",
+    "payload": {
+      "kind": "power_lines",
+      "count": 131,
+      "release": null
+    },
+    "files": [
+      {
+        "name": "power_lines_503a9fe5.geojson",
+        "media_type": "application/geo+json",
+        "ref": "503a9fe54f1f8d20",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/503a9fe54f1f8d20/power_lines_503a9fe5.geojson?Expires=1796513749&KeyName=pangeai-prod-cdn-signing-key&Signature=ZfZWH8jRSK9-EeBhh62OL7iDO6E",
+        "url_expires_at": "2026-12-05T23:35:49.362Z"
+      }
+    ],
+    "pending": [],
+    "sources": [],
+    "caveats": [
+      "OpenStreetMap lines with voltages"
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, New Orleans",
+  "id": "20261205T233132Z-export_features-99edfe"
+}

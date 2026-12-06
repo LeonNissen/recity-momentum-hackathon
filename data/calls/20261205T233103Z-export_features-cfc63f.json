@@ -1,0 +1,49 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233103Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "be31484f8dc940a2"
+    },
+    "kind": "substations"
+  },
+  "status": "finished",
+  "call_id": "f1eac1a0d5109b6e",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "f1eac1a0d5109b6e",
+    "data_version": "2026-12-02b",
+    "summary": "135 substations in 129 km2",
+    "payload": {
+      "kind": "substations",
+      "count": 135,
+      "release": null
+    },
+    "files": [
+      {
+        "name": "substations_2f9331dd.geojson",
+        "media_type": "application/geo+json",
+        "ref": "2f9331dd265a92aa",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/2f9331dd265a92aa/substations_2f9331dd.geojson?Expires=1796513717&KeyName=pangeai-prod-cdn-signing-key&Signature=CY3u1AYGIAXK0MbXmOF89zJQjr4",
+        "url_expires_at": "2026-12-05T23:35:17.869Z"
+      }
+    ],
+    "pending": [],
+    "sources": [
+      {
+        "layer": "substations",
+        "dataset_id": "geopackage/overture_substations_global/overture_substations_global.fgb",
+        "licence": "ODbL 1.0, (c) OpenStreetMap contributors, Overture Maps Foundation"
+      }
+    ],
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, Rotterdam",
+  "id": "20261205T233103Z-export_features-cfc63f"
+}

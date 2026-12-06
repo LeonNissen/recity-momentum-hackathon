@@ -1,0 +1,56 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T235546Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "f279439ff5347ad0"
+    },
+    "kind": "waterways"
+  },
+  "status": "finished",
+  "call_id": "6e89ca04e867085d",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "6e89ca04e867085d",
+    "data_version": "2026-12-02b",
+    "summary": "4 waterways in 601 km2",
+    "payload": {
+      "count": 4,
+      "kind": "waterways",
+      "release": null
+    },
+    "files": [
+      {
+        "name": "waterways_34c759b2.geojson",
+        "media_type": "application/geo+json",
+        "ref": "34c759b21f14f117",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/34c759b21f14f117/waterways_34c759b2.geojson?Expires=1796515246&KeyName=pangeai-prod-cdn-signing-key&Signature=awXQVnJEFXgGpXYYeMTPqI6OmTc",
+        "url_expires_at": "2026-12-06T00:00:46.702Z"
+      }
+    ],
+    "pending": [],
+    "sources": [
+      {
+        "dataset_id": "geopackage/overture_waterways_global/overture_waterways_global.fgb",
+        "layer": "waterways",
+        "licence": "ODbL 1.0, (c) OpenStreetMap contributors, Overture Maps Foundation"
+      }
+    ],
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [
+    {
+      "path": "data/toolkit/20261205T235546Z-export_features-49790d/waterways_34c759b2.geojson",
+      "sha256": "34c759b21f14f117f71eaf80e776d64a8295708a613dcc63d26dc1083f7a8ec6",
+      "bytes": 3208,
+      "source_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/34c759b21f14f117/waterways_34c759b2.geojson?Expires=1796515246&KeyName=pangeai-prod-cdn-signing-key&Signature=awXQVnJEFXgGpXYYeMTPqI6OmTc"
+    }
+  ],
+  "writer": "momentum-resilient-city-24",
+  "note": "tool_use_id toolu_01CRrVbtSQ26oRzn4BXLoKdr",
+  "id": "20261205T235546Z-export_features-49790d"
+}

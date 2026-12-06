@@ -1,0 +1,137 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233810Z",
+  "tool": "check_city",
+  "arguments": {
+    "boundary_ref": "d893fb8b05ef4611"
+  },
+  "status": "finished",
+  "call_id": "19b9c4517f704fcd",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "19b9c4517f704fcd",
+    "data_version": "2026-12-02b",
+    "payload": {
+      "population_2025": 378637.59557111916,
+      "hazard_check": {
+        "count": 3,
+        "minimum": 2
+      },
+      "hazards": [
+        {
+          "layer": "flood_river",
+          "modelled": true,
+          "residents_in_zone": 4175.239841889467
+        },
+        {
+          "layer": "flood_coast",
+          "modelled": true,
+          "residents_in_zone": 5173.925093903763
+        },
+        {
+          "layer": "quake_pga",
+          "modelled": true,
+          "residents_in_zone": 378637.59557111916
+        },
+        {
+          "layer": "liquefaction",
+          "modelled": true,
+          "residents_in_zone": 309108.5090110785
+        },
+        {
+          "layer": "landslide",
+          "modelled": true,
+          "residents_in_zone": 27264.683650955143
+        },
+        {
+          "layer": "wildfire",
+          "modelled": true,
+          "residents_in_zone": 184426.75498073234
+        },
+        {
+          "layer": "hot_days",
+          "modelled": true,
+          "residents_in_zone": 0
+        }
+      ],
+      "land_today": {
+        "green_ha": 16908.77512388606,
+        "biomass_carbon_t": 596490.8797816816
+      }
+    },
+    "pending": []
+  },
+  "numbers": [
+    {
+      "key": "christchurch.residents_2025",
+      "value": 378637.59557111916,
+      "unit": "residents",
+      "pointer": "/payload/population_2025"
+    },
+    {
+      "key": "christchurch.hazards_passing",
+      "value": 3,
+      "unit": "hazards",
+      "pointer": "/payload/hazard_check/count"
+    },
+    {
+      "key": "christchurch.green_ha",
+      "value": 16908.77512388606,
+      "unit": "ha",
+      "pointer": "/payload/land_today/green_ha"
+    },
+    {
+      "key": "christchurch.biomass_carbon_t",
+      "value": 596490.8797816816,
+      "unit": "t C",
+      "pointer": "/payload/land_today/biomass_carbon_t"
+    },
+    {
+      "key": "christchurch.flood_river.residents",
+      "value": 4175.239841889467,
+      "unit": "residents",
+      "pointer": "/payload/hazards/0/residents_in_zone"
+    },
+    {
+      "key": "christchurch.flood_coast.residents",
+      "value": 5173.925093903763,
+      "unit": "residents",
+      "pointer": "/payload/hazards/1/residents_in_zone"
+    },
+    {
+      "key": "christchurch.quake_pga.residents",
+      "value": 378637.59557111916,
+      "unit": "residents",
+      "pointer": "/payload/hazards/2/residents_in_zone"
+    },
+    {
+      "key": "christchurch.liquefaction.residents",
+      "value": 309108.5090110785,
+      "unit": "residents",
+      "pointer": "/payload/hazards/3/residents_in_zone"
+    },
+    {
+      "key": "christchurch.landslide.residents",
+      "value": 27264.683650955143,
+      "unit": "residents",
+      "pointer": "/payload/hazards/4/residents_in_zone"
+    },
+    {
+      "key": "christchurch.wildfire.residents",
+      "value": 184426.75498073234,
+      "unit": "residents",
+      "pointer": "/payload/hazards/5/residents_in_zone"
+    },
+    {
+      "key": "christchurch.hot_days.residents",
+      "value": 0,
+      "unit": "residents",
+      "pointer": "/payload/hazards/6/residents_in_zone"
+    }
+  ],
+  "files": [],
+  "writer": "momentum-resilient-city-6d",
+  "note": "#i21. Copied from the tool answer by the agent, value by value. Abridged: residents per hazard, population, hazard count, green and biomass only; built_m2, zone_share, coastal block, sources and caveats omitted. find_place call_id b36e49977dafcdd5. quake city-wide; boundary matched Christchurch Central 295 km2",
+  "id": "20261205T233810Z-check_city-1c6168"
+}

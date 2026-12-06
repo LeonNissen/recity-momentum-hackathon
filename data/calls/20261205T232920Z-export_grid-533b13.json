@@ -1,0 +1,169 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T232920Z",
+  "tool": "export_grid",
+  "arguments": {
+    "area": {
+      "shapes_ref": "373614c6f34c6fc9"
+    },
+    "layers": [
+      "solar_pvout",
+      "solar_ghi",
+      "wind_speed_100m",
+      "wind_power_100m",
+      "elevation",
+      "slope",
+      "tree_height",
+      "greenness",
+      "biomass",
+      "cooling_degree_days"
+    ],
+    "cell_m": 100
+  },
+  "status": "finished",
+  "call_id": "976a2feec34e3c28",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "976a2feec34e3c28",
+    "data_version": "2026-12-02b",
+    "summary": "10 bands, 357 x 494 cells of 100 m over 576 km2",
+    "payload": {
+      "cell_m": 100,
+      "width": 357,
+      "height": 494,
+      "bands": [
+        {
+          "layer": "solar_pvout",
+          "unit": "kWh per kWp per day",
+          "aggregation": "mean"
+        },
+        {
+          "layer": "solar_ghi",
+          "unit": "kWh per m2 per day",
+          "aggregation": "mean"
+        },
+        {
+          "layer": "wind_speed_100m",
+          "unit": "m/s",
+          "aggregation": "mean"
+        },
+        {
+          "layer": "wind_power_100m",
+          "unit": "W/m2",
+          "aggregation": "mean"
+        },
+        {
+          "layer": "elevation",
+          "unit": "m",
+          "aggregation": "mean"
+        },
+        {
+          "layer": "slope",
+          "unit": "degrees",
+          "aggregation": "mean"
+        },
+        {
+          "layer": "tree_height",
+          "unit": "m",
+          "aggregation": "mean"
+        },
+        {
+          "layer": "greenness",
+          "unit": "NDVI",
+          "aggregation": "mean"
+        },
+        {
+          "layer": "biomass",
+          "unit": "Mg C per cell",
+          "aggregation": "sum"
+        },
+        {
+          "layer": "cooling_degree_days",
+          "unit": "degree days per year (base 18 C)",
+          "aggregation": "mean"
+        }
+      ]
+    },
+    "files": [
+      {
+        "name": "grid_100m_8c102908.tif",
+        "media_type": "image/tiff",
+        "ref": "8c102908ea6e2ff7",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/8c102908ea6e2ff7/grid_100m_8c102908.tif?Expires=1796513660&KeyName=pangeai-prod-cdn-signing-key&Signature=0h8E87rZcWMFFNiP5wLyJ9G2uqI",
+        "url_expires_at": "2026-12-05T23:34:20.222Z"
+      }
+    ],
+    "pending": [],
+    "sources": [
+      {
+        "layer": "solar_pvout",
+        "dataset_id": "tiff/gsa_pvout_global_1km/gsa_pvout_global_1km.tif",
+        "licence": "Global Solar Atlas 2.0 (Solargis, World Bank/ESMAP), CC BY 4.0 with a WIPO/UNCITRAL dispute clause"
+      },
+      {
+        "layer": "solar_ghi",
+        "dataset_id": "tiff/gsa_ghi_global_250m/gsa_ghi_global_250m.tif",
+        "licence": "Global Solar Atlas 2.0 (Solargis, World Bank/ESMAP), CC BY 4.0 with a WIPO/UNCITRAL dispute clause"
+      },
+      {
+        "layer": "wind_speed_100m",
+        "dataset_id": "tiff/gwa_windspeed_100m_global_1km/gwa_windspeed_100m_global_1km.tif",
+        "licence": "Global Wind Atlas 3 (DTU, World Bank/ESMAP), CC BY 4.0"
+      },
+      {
+        "layer": "wind_power_100m",
+        "dataset_id": "tiff/gwa_powerdensity_100m_global_1km/gwa_powerdensity_100m_global_1km.tif",
+        "licence": "Global Wind Atlas 3 (DTU, World Bank/ESMAP), CC BY 4.0"
+      },
+      {
+        "layer": "elevation",
+        "dataset_id": "tiff/dem_glo30_global_30m/dem_glo30_global_30m.vrt",
+        "licence": "Copernicus DEM GLO-30 (free use with attribution; excludes Armenia and Azerbaijan)"
+      },
+      {
+        "layer": "slope",
+        "dataset_id": "tiff/dem_glo30_global_30m/dem_glo30_global_30m.vrt",
+        "licence": "Derived from Copernicus DEM GLO-30"
+      },
+      {
+        "layer": "tree_height",
+        "dataset_id": "tiff/eth_canopyheight_2020_global_10m/eth_canopyheight_2020_global_10m.vrt",
+        "licence": "ETH Zurich global canopy height; reported CC BY 4.0, terms not read"
+      },
+      {
+        "layer": "greenness",
+        "dataset_id": "tiff/ndvi_2024_global/ndvi_2024_global.vrt",
+        "licence": "NASA MODIS MOD13Q1 (CC0), 2024 annual median by PangeAI"
+      },
+      {
+        "layer": "biomass",
+        "dataset_id": "tiff/biomass_carbon_2010_global_300m/biomass_carbon_2010_global_300m.vrt",
+        "licence": "NASA ORNL DAAC (Spawn and Gibbs 2020), openly shared, no named licence"
+      },
+      {
+        "layer": "cooling_degree_days",
+        "dataset_id": "tiff/nexgddp_cdd18_ssp585_2041_2060/nexgddp_cdd18_ssp585_2041_2060.vrt",
+        "licence": "NASA NEX-GDDP-CMIP6, processed by PangeAI; CC0 since Sept 2022 (earlier copies CC BY-SA 4.0)"
+      }
+    ],
+    "caveats": [
+      "tiny negative values are artefacts: listed as suspect, left out of statistics",
+      "a surface model (includes buildings and trees), heights on EGM2008",
+      "Cells on the area's edge count only the part inside the area"
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [
+    {
+      "path": "data/toolkit/20261205T232920Z-export_grid-533b13/grid_100m_8c102908.tif",
+      "sha256": "8c102908ea6e2ff7f820dc51cee172483c363102b5b1fcbe5f8b6f55b04088fd",
+      "bytes": 742635,
+      "source_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/8c102908ea6e2ff7/grid_100m_8c102908.tif?Expires=1796513660&KeyName=pangeai-prod-cdn-signing-key&Signature=0h8E87rZcWMFFNiP5wLyJ9G2uqI"
+    }
+  ],
+  "writer": "momentum-resilient-city-a6",
+  "note": "tool_use_id toolu_0171uLnowQAw9BKWvEj6Q9xh",
+  "id": "20261205T232920Z-export_grid-533b13"
+}

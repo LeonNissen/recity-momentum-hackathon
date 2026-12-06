@@ -1,0 +1,56 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T235527Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "f9418c9d27a7b753"
+    },
+    "kind": "protected_areas"
+  },
+  "status": "finished",
+  "call_id": "e0301259070f0cb0",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "e0301259070f0cb0",
+    "data_version": "2026-12-02b",
+    "summary": "64 protected_areas in 981 km2",
+    "payload": {
+      "count": 64,
+      "kind": "protected_areas",
+      "release": null
+    },
+    "files": [
+      {
+        "name": "protected_areas_5211c2c8.geojson",
+        "media_type": "application/geo+json",
+        "ref": "5211c2c8fbb8c4ae",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/5211c2c8fbb8c4ae/protected_areas_5211c2c8.geojson?Expires=1796515227&KeyName=pangeai-prod-cdn-signing-key&Signature=rcMc9qU9_RJuHPC47IRUTrnhlLo",
+        "url_expires_at": "2026-12-06T00:00:27.100Z"
+      }
+    ],
+    "pending": [],
+    "sources": [
+      {
+        "dataset_id": "geopackage/overture_protected_global/overture_protected_global.fgb",
+        "layer": "protected_areas",
+        "licence": "ODbL 1.0, (c) OpenStreetMap contributors, Overture Maps Foundation"
+      }
+    ],
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [
+    {
+      "path": "data/toolkit/20261205T235527Z-export_features-da400c/protected_areas_5211c2c8.geojson",
+      "sha256": "5211c2c8fbb8c4aeddcff64c7436b8aa3b648d69d3a97a2c43de94cba9ce0a1c",
+      "bytes": 424051,
+      "source_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/5211c2c8fbb8c4ae/protected_areas_5211c2c8.geojson?Expires=1796515227&KeyName=pangeai-prod-cdn-signing-key&Signature=rcMc9qU9_RJuHPC47IRUTrnhlLo"
+    }
+  ],
+  "writer": "momentum-resilient-city-24",
+  "note": "tool_use_id toolu_01TGzN2ycYKDhkzLGuarJyin",
+  "id": "20261205T235527Z-export_features-da400c"
+}

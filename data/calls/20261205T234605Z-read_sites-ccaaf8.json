@@ -1,0 +1,242 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T234605Z",
+  "tool": "read_sites",
+  "arguments": {
+    "sites_ref": "f4a0a11045ddc46b",
+    "layers": [
+      "biomass",
+      "solar_pvout",
+      "solar_ghi",
+      "wind_speed_100m",
+      "wind_power_100m",
+      "night_lights",
+      "travel_time",
+      "soil_carbon",
+      "street_heat"
+    ]
+  },
+  "status": "finished",
+  "call_id": "6700baecc10610cd",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "6700baecc10610cd",
+    "data_version": "2026-12-02b",
+    "summary": "read 1 sites at 9 layers",
+    "payload": {
+      "sites": [
+        {
+          "id": "New Orleans, Orleans Parish, Louisiana, USA",
+          "properties": {
+            "admin_level": 8,
+            "country": "USA",
+            "display_name": "New Orleans, Orleans Parish, Louisiana, USA",
+            "source": "locationiq"
+          },
+          "outside_boundary": null,
+          "area_m2": 908959973.9284301,
+          "residents": null,
+          "built_m2": null,
+          "values": {
+            "biomass": {
+              "value": null,
+              "min": 0,
+              "mean": 451885.2324677452,
+              "max": 80.3759994506836,
+              "p90": 28.56599998474121,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "solar_pvout": {
+              "value": null,
+              "min": 4.188000202178955,
+              "mean": 4.3111707826502395,
+              "max": 4.410999774932861,
+              "p90": 4.388000011444092,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "solar_ghi": {
+              "value": null,
+              "min": 4.729000091552734,
+              "mean": 4.844864414664335,
+              "max": 4.943999767303467,
+              "p90": 4.925000190734863,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "wind_speed_100m": {
+              "value": null,
+              "min": 5.438710689544678,
+              "mean": 6.432850828014743,
+              "max": 6.889988899230957,
+              "p90": 6.778195858001709,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "wind_power_100m": {
+              "value": null,
+              "min": 149.0869903564453,
+              "mean": 255.80249677948208,
+              "max": 317.056884765625,
+              "p90": 297.38958740234375,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "night_lights": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": "not available yet: unit not yet confirmed (the file carries none)"
+            },
+            "travel_time": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": "not available yet: pending: a PangeAI dataset or an Earth Engine read"
+            },
+            "soil_carbon": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": "not available yet: pending: raw values in 6 depth bands with no unit; a confirmed unit or an Earth Engine read"
+            },
+            "street_heat": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": "not available yet: pending: a PangeAI dataset or an Earth Engine read; becomes heat's zone when it lands"
+            }
+          },
+          "exposure": {
+            "flood_coast": {
+              "modelled": true,
+              "reason": "not modelled for 31.39% of this footprint: nearest storm-tide station 25.4 km away (limit 25 km) (and 2 other reasons)",
+              "unmodelled_share": 0.31386421071729786,
+              "residents_in_zone": 18023.71641051682,
+              "built_m2_in_zone": 3381492.7341225026,
+              "zone_share": 0.6839862072996779,
+              "approx": false
+            },
+            "flood_river": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 364151.51809703524,
+              "built_m2_in_zone": 47669281.430007264,
+              "zone_share": 0.4711393496197879,
+              "approx": false
+            },
+            "hot_days": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 368943.14929594763,
+              "built_m2_in_zone": 49198728.68586349,
+              "zone_share": 1,
+              "approx": false
+            },
+            "landslide": {
+              "modelled": true,
+              "reason": "not modelled for 37.06% of this footprint: no data for this hazard inside the boundary",
+              "unmodelled_share": 0.3706451345982019,
+              "residents_in_zone": 1816.4544732710401,
+              "built_m2_in_zone": 93600.1740563136,
+              "zone_share": 0.0006055989147424525,
+              "approx": false
+            },
+            "liquefaction": {
+              "modelled": true,
+              "reason": "not modelled for 44.47% of this footprint: no data for this hazard inside the boundary",
+              "unmodelled_share": 0.44465820384410126,
+              "residents_in_zone": 0,
+              "built_m2_in_zone": 0,
+              "zone_share": 0,
+              "approx": false
+            },
+            "quake_pga": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 0,
+              "built_m2_in_zone": 0,
+              "zone_share": 0,
+              "approx": false
+            },
+            "wildfire": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 105297.64186654791,
+              "built_m2_in_zone": 16574571.964247104,
+              "zone_share": 0.13425782534003497,
+              "approx": false
+            }
+          }
+        }
+      ],
+      "next_offset": null,
+      "units": {
+        "biomass": "Mg C per hectare (above-ground living biomass carbon)",
+        "solar_pvout": "kWh per kWp per day",
+        "solar_ghi": "kWh per m2 per day",
+        "wind_speed_100m": "m/s",
+        "wind_power_100m": "W/m2"
+      },
+      "total_units": {
+        "biomass": "Mg C"
+      }
+    },
+    "files": [],
+    "pending": [],
+    "sources": [],
+    "caveats": [
+      "night_lights is not available yet, so its values are null; the other layers are read.",
+      "travel_time is not available yet, so its values are null; the other layers are read.",
+      "soil_carbon is not available yet, so its values are null; the other layers are read.",
+      "street_heat is not available yet, so its values are null; the other layers are read."
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, New Orleans; building_height_100m left out after 10 pending retries",
+  "id": "20261205T234605Z-read_sites-ccaaf8"
+}

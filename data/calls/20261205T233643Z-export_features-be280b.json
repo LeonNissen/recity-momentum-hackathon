@@ -1,0 +1,40 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233643Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "f15d4421aa619797"
+    },
+    "kind": "substations"
+  },
+  "status": "finished",
+  "call_id": "38836c14bd60ca6f",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "38836c14bd60ca6f",
+    "data_version": "2026-12-02b",
+    "summary": "24 substations in 330 km2",
+    "payload": {
+      "kind": "substations",
+      "count": 24,
+      "release": null
+    },
+    "files": [
+      {
+        "name": "substations.geojson",
+        "download_url": "link expired, omitted in this copy"
+      }
+    ],
+    "pending": [],
+    "sources": "omitted in this copy",
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, Charleston SC",
+  "id": "20261205T233643Z-export_features-be280b"
+}

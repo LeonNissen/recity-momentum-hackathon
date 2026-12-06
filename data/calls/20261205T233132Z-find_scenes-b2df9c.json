@@ -1,0 +1,71 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233132Z",
+  "tool": "find_scenes",
+  "arguments": {
+    "point": [
+      -90.0715,
+      29.9511
+    ],
+    "start": "2025-01-01",
+    "end": "2026-12-05"
+  },
+  "status": "finished",
+  "call_id": "5c3f90351b2037fa",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "5c3f90351b2037fa",
+    "data_version": "2026-12-02b",
+    "summary": "Sentinel-2 scene of 2026-10-11 over [-90.0715, 29.9511]",
+    "payload": {
+      "scene": {
+        "href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/15/R/YP/2026/10/S2C_15RYP_20261011_0_L2A/TCI.tif",
+        "date": "2026-10-11",
+        "footprint": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -90.91180387272512,
+                30.716261196067205
+              ],
+              [
+                -90.93260752211293,
+                29.726966255607053
+              ],
+              [
+                -89.88393807107892,
+                29.70696621919667
+              ],
+              [
+                -89.78782023045869,
+                30.041765820881636
+              ],
+              [
+                -89.76644818690039,
+                30.692774366334145
+              ],
+              [
+                -90.91180387272512,
+                30.716261196067205
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "files": [],
+    "pending": [],
+    "sources": [],
+    "caveats": [
+      "find_scenes returns one whole scene; clip it yourself"
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, New Orleans",
+  "id": "20261205T233132Z-find_scenes-b2df9c"
+}

@@ -1,0 +1,182 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T105407Z",
+  "tool": "own",
+  "step": "tools/designer.py style sponge (tools/styles.json): rehousing.py rules v2 with the style's cap, green reserve and the 300 m edge rule, then scorecard.py on the plan; floors from residents, floor m2 per person, residential share and site coverage",
+  "sources": [
+    {
+      "path": "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+      "sha256": "53b88e3520e482cfa50c0eb98a316011a7aa2fd35a17687139f6c66b1847bcf1"
+    },
+    {
+      "path": "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+      "sha256": "3040dc4dc5e13a989b45c3f509decaa4c77c3c34d442c805960bea1badc1374d"
+    },
+    {
+      "path": "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+      "sha256": "072491dc4340cd1618e49ed9daef813c0a7cc67931beef5b3b3bfebb07605245"
+    },
+    {
+      "path": "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+      "sha256": "2428dfe45d2b036b7a4f7bc0ee4a1ba8b339cbaf8cca44620268ed138d07e058"
+    },
+    {
+      "path": "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+      "sha256": "451870225d71c5cecbfd0e2f52e8825977ed2397d2d069c583a4947ed704d5f2"
+    },
+    {
+      "path": "data/toolkit/20261206T024800Z-export_features-ea847c/substations_fc315b3e.geojson",
+      "sha256": "fc315b3e1341a4b4da150a0b72416f58a6738f93cecc19fcc792be3b20ee62f4"
+    },
+    {
+      "path": "data/toolkit/20261206T024759Z-export_features-6f56dd/railways_e69b56d7.geojson",
+      "sha256": "e69b56d771da8073217f573885bd796d6cbe42d1d877f90355120a6869cffe70"
+    },
+    {
+      "path": "tools/styles.json",
+      "sha256": "81b4fe2c1f9e2780c4117eaa5d6290ed437fefcb0926aac40dafb9926960b2d5"
+    },
+    {
+      "path": "tools/scorecard_constants.json",
+      "sha256": "504786cca345a45803549ca24f85658b9e07c6ef644fb19b8c98137ffc191590"
+    },
+    {
+      "path": "tools/energy_constants.json",
+      "sha256": "d87b950988eb39d69be1028ecfdedb17073ea3e015a1a3d49a0ae6242f308976"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "seattle.styles.sponge.moved",
+      "value": 220858.4,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.styles.sponge.mean_move_km",
+      "value": 0.9,
+      "unit": "km"
+    },
+    {
+      "key": "seattle.styles.sponge.floors_median",
+      "value": 5.0,
+      "unit": "floors"
+    },
+    {
+      "key": "seattle.styles.sponge.receiving_ha",
+      "value": 2213.5,
+      "unit": "ha"
+    },
+    {
+      "key": "seattle.styles.sponge.freed_built_ha",
+      "value": 1546.3,
+      "unit": "ha"
+    },
+    {
+      "key": "seattle.styles.sponge.rooftop_mwp_outside_flood",
+      "value": 2419.5,
+      "unit": "MWp"
+    },
+    {
+      "key": "seattle.styles.sponge.battery_mwh",
+      "value": 4493.7,
+      "unit": "MWh"
+    },
+    {
+      "key": "seattle.styles.sponge.within_300m_green",
+      "value": 0.9645,
+      "unit": "share"
+    },
+    {
+      "key": "seattle.styles.sponge.within_500m_rail",
+      "value": 0.3177,
+      "unit": "share"
+    },
+    {
+      "key": "seattle.styles.sponge.measure.root_forest_with_terraces.freed_built_ha",
+      "value": 870.5,
+      "unit": "ha"
+    },
+    {
+      "key": "seattle.styles.sponge.measure.groundwater_canals_and_ponds.freed_built_ha",
+      "value": 398.0,
+      "unit": "ha"
+    },
+    {
+      "key": "seattle.styles.sponge.measure.wetland_and_pond_chain.freed_built_ha",
+      "value": 138.6,
+      "unit": "ha"
+    },
+    {
+      "key": "seattle.styles.sponge.measure.park.freed_built_ha",
+      "value": 65.0,
+      "unit": "ha"
+    },
+    {
+      "key": "seattle.styles.sponge.measure.firebreak_orchard_and_meadow.freed_built_ha",
+      "value": 42.2,
+      "unit": "ha"
+    },
+    {
+      "key": "seattle.styles.sponge.measure.tidal_marsh.freed_built_ha",
+      "value": 26.8,
+      "unit": "ha"
+    },
+    {
+      "key": "seattle.styles.sponge.measure.salt_marsh.freed_built_ha",
+      "value": 5.2,
+      "unit": "ha"
+    },
+    {
+      "key": "seattle.styles.sponge.flood_river.residents",
+      "value": 2.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.styles.sponge.flood_coast.residents",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.styles.sponge.liquefaction.residents",
+      "value": 627.8,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.styles.sponge.landslide.residents",
+      "value": 6162.9,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.styles.sponge.wildfire.residents",
+      "value": 13.7,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.styles.sponge.flood_river.built_m2",
+      "value": 4806971.8,
+      "unit": "m2"
+    },
+    {
+      "key": "seattle.styles.sponge.flood_coast.built_m2",
+      "value": 1472256.5,
+      "unit": "m2"
+    },
+    {
+      "key": "seattle.styles.sponge.liquefaction.built_m2",
+      "value": 4625736.5,
+      "unit": "m2"
+    },
+    {
+      "key": "seattle.styles.sponge.landslide.built_m2",
+      "value": 2332698.8,
+      "unit": "m2"
+    },
+    {
+      "key": "seattle.styles.sponge.wildfire.built_m2",
+      "value": 179824.9,
+      "unit": "m2"
+    }
+  ],
+  "writer": "tools/designer.py",
+  "id": "20261206T105407Z-own-8be841"
+}

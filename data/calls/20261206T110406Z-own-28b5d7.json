@@ -1,0 +1,66 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T110406Z",
+  "tool": "own",
+  "step": "response_agent/drill.py: counts of checks that pass, fail or cannot be tested, read from the result files of the response chains as they stand on the day of the drill",
+  "sources": [
+    {
+      "path": "data/escape/seattle.json",
+      "sha256": "a4d23f0f7c27e7b6ad93eb80c5d272bae0e3d05e521844bfe63a887c7a34ace3"
+    },
+    {
+      "path": "data/hazards/seattle/grid_outage.json",
+      "sha256": "f7f6ec672cf49f457cfc30a09d56e3938cd4bd1b760a2fe2ea127cc06674a325"
+    },
+    {
+      "path": "data/siting/seattle.json",
+      "sha256": "a2064880e7e91d1ad36d4bfee2e482dadf869ba925d775c0151df9a1cb4537d7"
+    },
+    {
+      "path": "response_agent/results/seattle/landslide.json",
+      "sha256": "c04fd5a1d51a2dededcfa162bc5bce1a483e7458f922a4da1c53b67794e2f14c"
+    },
+    {
+      "path": "response_agent/results/seattle/quake.json",
+      "sha256": "f77c2197dd03be114470f7b945487941771c7d834e39d2fb9836ddfe3133101b"
+    },
+    {
+      "path": "response_agent/results/seattle/slopes.geojson",
+      "sha256": "40731612d393519f9ce8894e0a22139bce972cb36b00166016106230d200d110"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "seattle.drill.2026-12-05.landslide.pass",
+      "value": 10,
+      "unit": "checks"
+    },
+    {
+      "key": "seattle.drill.2026-12-05.landslide.fail",
+      "value": 3,
+      "unit": "checks"
+    },
+    {
+      "key": "seattle.drill.2026-12-05.landslide.untested",
+      "value": 3,
+      "unit": "checks"
+    },
+    {
+      "key": "seattle.drill.2026-12-05.quake.pass",
+      "value": 7,
+      "unit": "checks"
+    },
+    {
+      "key": "seattle.drill.2026-12-05.quake.fail",
+      "value": 4,
+      "unit": "checks"
+    },
+    {
+      "key": "seattle.drill.2026-12-05.quake.untested",
+      "value": 3,
+      "unit": "checks"
+    }
+  ],
+  "writer": "response_agent/drill.py",
+  "id": "20261206T110406Z-own-28b5d7"
+}

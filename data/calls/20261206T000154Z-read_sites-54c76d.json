@@ -1,0 +1,241 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261206T000154Z",
+  "tool": "read_sites",
+  "arguments": {
+    "sites_ref": "d9516e3cd18ba3e2",
+    "layers": [
+      "biomass",
+      "solar_pvout",
+      "solar_ghi",
+      "wind_speed_100m",
+      "wind_power_100m",
+      "night_lights",
+      "travel_time",
+      "soil_carbon",
+      "street_heat"
+    ]
+  },
+  "status": "finished",
+  "call_id": "74761b3a792c0de3",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "74761b3a792c0de3",
+    "data_version": "2026-12-02b",
+    "summary": "read 1 sites at 9 layers",
+    "payload": {
+      "sites": [
+        {
+          "id": "Lisbon, Portugal",
+          "properties": {
+            "admin_level": 7,
+            "country": "Portugal",
+            "display_name": "Lisbon, Portugal",
+            "source": "locationiq"
+          },
+          "outside_boundary": null,
+          "area_m2": 86847692.85242191,
+          "residents": null,
+          "built_m2": null,
+          "values": {
+            "biomass": {
+              "value": null,
+              "min": 0,
+              "mean": 53460.73592449483,
+              "max": 54.80649948120117,
+              "p90": 29.18830108642578,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "solar_pvout": {
+              "value": null,
+              "min": 4.323999881744385,
+              "mean": 4.414783355425433,
+              "max": 4.454999923706055,
+              "p90": 4.440999984741211,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "solar_ghi": {
+              "value": null,
+              "min": 4.625999927520752,
+              "mean": 4.727160733316931,
+              "max": 4.757999897003174,
+              "p90": 4.745999813079834,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "wind_speed_100m": {
+              "value": null,
+              "min": 6.052175045013428,
+              "mean": 6.529286549399195,
+              "max": 7.273868083953857,
+              "p90": 6.866930961608887,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "wind_power_100m": {
+              "value": null,
+              "min": 225.1318817138672,
+              "mean": 281.39078952659673,
+              "max": 378.9904479980469,
+              "p90": 329.9353942871094,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "night_lights": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": "not available yet: unit not yet confirmed (the file carries none)"
+            },
+            "travel_time": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": "not available yet: pending: a PangeAI dataset or an Earth Engine read"
+            },
+            "soil_carbon": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": "not available yet: pending: raw values in 6 depth bands with no unit; a confirmed unit or an Earth Engine read"
+            },
+            "street_heat": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": "not available yet: pending: a PangeAI dataset or an Earth Engine read; becomes heat's zone when it lands"
+            }
+          },
+          "exposure": {
+            "flood_coast": {
+              "modelled": true,
+              "reason": "not modelled for 39.54% of this footprint: nearest storm-tide station 25.2 km away (limit 25 km) (and 1 other reason)",
+              "unmodelled_share": 0.39540864824147637,
+              "residents_in_zone": 249.45462515167455,
+              "built_m2_in_zone": 493656.24407554645,
+              "zone_share": 0.02875154689097333,
+              "approx": false
+            },
+            "flood_river": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 7144.480060410924,
+              "built_m2_in_zone": 1083844.6700543447,
+              "zone_share": 0.044549563283533905,
+              "approx": false
+            },
+            "hot_days": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 0,
+              "built_m2_in_zone": 0,
+              "zone_share": 0,
+              "approx": false
+            },
+            "landslide": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 173895.3982942786,
+              "built_m2_in_zone": 4449221.881891856,
+              "zone_share": 0.2729289595925175,
+              "approx": false
+            },
+            "liquefaction": {
+              "modelled": true,
+              "reason": "not modelled for 3.21% of this footprint: no data for this hazard inside the boundary",
+              "unmodelled_share": 0.03207489642556094,
+              "residents_in_zone": 8850.89241804116,
+              "built_m2_in_zone": 313991.4650024807,
+              "zone_share": 0.012695266961995803,
+              "approx": false
+            },
+            "quake_pga": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 584017.4926269215,
+              "built_m2_in_zone": 18922255.88756256,
+              "zone_share": 1,
+              "approx": false
+            },
+            "wildfire": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 238236.95252627158,
+              "built_m2_in_zone": 7586904.145679468,
+              "zone_share": 0.4811073049123877,
+              "approx": false
+            }
+          }
+        }
+      ],
+      "next_offset": null,
+      "units": {
+        "biomass": "Mg C per hectare (above-ground living biomass carbon)",
+        "solar_pvout": "kWh per kWp per day",
+        "solar_ghi": "kWh per m2 per day",
+        "wind_speed_100m": "m/s",
+        "wind_power_100m": "W/m2"
+      },
+      "total_units": {
+        "biomass": "Mg C"
+      }
+    },
+    "files": [],
+    "pending": [],
+    "sources": "OMITTED_IN_LOG_COPY",
+    "caveats": [
+      "night_lights is not available yet, so its values are null; the other layers are read.",
+      "travel_time is not available yet, so its values are null; the other layers are read.",
+      "soil_carbon is not available yet, so its values are null; the other layers are read.",
+      "street_heat is not available yet, so its values are null; the other layers are read."
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, Lisbon",
+  "id": "20261206T000154Z-read_sites-54c76d"
+}

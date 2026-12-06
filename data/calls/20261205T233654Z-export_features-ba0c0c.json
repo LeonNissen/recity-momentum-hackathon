@@ -1,0 +1,68 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233654Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "bbox": [
+        133.42,
+        33.48,
+        133.68,
+        33.64
+      ]
+    },
+    "kind": "substations"
+  },
+  "status": "finished",
+  "call_id": "67278030bffd1ded",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "67278030bffd1ded",
+    "data_version": "2026-12-02b",
+    "summary": "13 substations in 428 km2",
+    "payload": {
+      "kind": "substations",
+      "count": 13,
+      "release": null
+    },
+    "files": [
+      {
+        "name": "substations_552728fd.geojson",
+        "media_type": "application/geo+json",
+        "ref": "552728fd5ea3fe85",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/552728fd5ea3fe85/substations_552728fd.geojson?Expires=1796514093&KeyName=pangeai-prod-cdn-signing-key&Signature=qhBQanU9FkM0B9cwMl4mGnOxN8M",
+        "url_expires_at": "2026-12-05T23:41:33.318Z"
+      }
+    ],
+    "pending": [],
+    "sources": [
+      {
+        "layer": "substations",
+        "dataset_id": "geopackage/overture_substations_global/overture_substations_global.fgb",
+        "licence": "ODbL 1.0, (c) OpenStreetMap contributors, Overture Maps Foundation"
+      }
+    ],
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [
+    {
+      "key": "kochi_box.substations.count",
+      "value": 13,
+      "unit": "substations",
+      "pointer": "/payload/count"
+    }
+  ],
+  "files": [
+    {
+      "path": "data/toolkit/20261205T233654Z-export_features-ba0c0c/substations_552728fd.geojson",
+      "sha256": "552728fd5ea3fe85e7a927425bc04c9c9fe4a2b2fcc94a3d8187eefa40f7b040",
+      "bytes": 2098,
+      "source_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/552728fd5ea3fe85/substations_552728fd.geojson?Expires=1796514093&KeyName=pangeai-prod-cdn-signing-key&Signature=qhBQanU9FkM0B9cwMl4mGnOxN8M"
+    }
+  ],
+  "writer": "",
+  "note": "",
+  "id": "20261205T233654Z-export_features-ba0c0c"
+}

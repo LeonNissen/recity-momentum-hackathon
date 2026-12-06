@@ -1,0 +1,407 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T105527Z",
+  "tool": "own",
+  "step": "tools/buildings_after.py style compact_sponge: each footprint with its zone flag (tools/building_flags.py) and the zone share of its 100 m cell; a cell that loses a share of its residents loses that share of its buildings, buildings on cells without residents stay, new footprint of the plan counted in buildings of today's mean footprint by cell share",
+  "sources": [
+    {
+      "path": "data/toolkit/20261206T032509Z-export_grid-007ed6/grid_10m_f29e481a.tif",
+      "sha256": "f29e481a95788b5db0f924e2822cc7ca72a5ea34cc77bd6b1b55c8f8ec0b6c04"
+    },
+    {
+      "path": "data/toolkit/20261206T032516Z-export_grid-1768f2/grid_10m_b32b81dc.tif",
+      "sha256": "b32b81dcfce557123ab316df5e76106e68746255dcf0e15d9336de846cc34440"
+    },
+    {
+      "path": "data/toolkit/20261206T032521Z-export_grid-ebb7fd/grid_10m_4f9ca1f4.tif",
+      "sha256": "4f9ca1f4d27db0d244f1bd31f5e0b3fde6bb0076ab2fb79bb334ea52ab1d5377"
+    },
+    {
+      "path": "data/toolkit/20261206T032525Z-export_grid-0bd9db/grid_10m_7a0cb9ec.tif",
+      "sha256": "7a0cb9ecf4be86cd375e0e30828b721429f6d9421f122465231a1b444314018b"
+    },
+    {
+      "path": "data/toolkit/20261206T032530Z-export_grid-a164b5/grid_10m_d8decc74.tif",
+      "sha256": "d8decc74a539a2f8f366f3cf77bfc5361fd27c7dcf1abbb67eab5f6653249118"
+    },
+    {
+      "path": "data/toolkit/20261206T032535Z-export_grid-5221f2/grid_10m_5f0f5af3.tif",
+      "sha256": "5f0f5af380361512e6a7af2ca67a87b38510aed7d0ab9858ee4daca49df877e3"
+    },
+    {
+      "path": "data/toolkit/20261206T032540Z-export_grid-728623/grid_10m_9dce0328.tif",
+      "sha256": "9dce0328245c61c3e93eecfa0873ae6f2b61cae73c3709786cba3b2954dca9d6"
+    },
+    {
+      "path": "data/toolkit/20261206T032545Z-export_grid-f9a2de/grid_10m_87b00106.tif",
+      "sha256": "87b001066b8aba261830319297e8e5903ac2cbf33749de669e3049786fd135f8"
+    },
+    {
+      "path": "data/toolkit/20261206T024832Z-export_features-a93409/buildings_fcd05e8e.geojson",
+      "sha256": "fcd05e8e2cd475fe89d9740eed4f98960672602374a7d2cb7ad50ef74e9b44be"
+    },
+    {
+      "path": "data/toolkit/20261206T024833Z-export_features-7e30f9/buildings_45212d2b.geojson",
+      "sha256": "45212d2b8c8257ba4801ff15ec44948b2fbbece2dbca2e21e21148f0cd258177"
+    },
+    {
+      "path": "data/toolkit/20261206T024833Z-export_features-4e7b80/buildings_fbaa13a0.geojson",
+      "sha256": "fbaa13a0731e9a871bec12350259a28b4a88d4bd7079ab2a72b3b84cb21459c5"
+    },
+    {
+      "path": "data/toolkit/20261206T024834Z-export_features-48cd2b/buildings_25d49a9b.geojson",
+      "sha256": "25d49a9bebfee33952c544860fefc15fee43230eba8f1953a43ea4141e99afdc"
+    },
+    {
+      "path": "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+      "sha256": "53b88e3520e482cfa50c0eb98a316011a7aa2fd35a17687139f6c66b1847bcf1"
+    },
+    {
+      "path": "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+      "sha256": "3040dc4dc5e13a989b45c3f509decaa4c77c3c34d442c805960bea1badc1374d"
+    },
+    {
+      "path": "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+      "sha256": "072491dc4340cd1618e49ed9daef813c0a7cc67931beef5b3b3bfebb07605245"
+    },
+    {
+      "path": "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+      "sha256": "2428dfe45d2b036b7a4f7bc0ee4a1ba8b339cbaf8cca44620268ed138d07e058"
+    },
+    {
+      "path": "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+      "sha256": "451870225d71c5cecbfd0e2f52e8825977ed2397d2d069c583a4947ed704d5f2"
+    },
+    {
+      "path": "data/toolkit/20261206T024800Z-export_features-ea847c/substations_fc315b3e.geojson",
+      "sha256": "fc315b3e1341a4b4da150a0b72416f58a6738f93cecc19fcc792be3b20ee62f4"
+    },
+    {
+      "path": "data/toolkit/20261206T024759Z-export_features-6f56dd/railways_e69b56d7.geojson",
+      "sha256": "e69b56d771da8073217f573885bd796d6cbe42d1d877f90355120a6869cffe70"
+    },
+    {
+      "path": "tools/styles.json",
+      "sha256": "81b4fe2c1f9e2780c4117eaa5d6290ed437fefcb0926aac40dafb9926960b2d5"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "seattle.exposure.compact_sponge.flood_river.buildings_leave",
+      "value": 5077.7,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.flood_river.buildings_touch_leave",
+      "value": 5524.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.flood_river.buildings_stay_lived",
+      "value": 27.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.flood_river.buildings_touch_stay_lived",
+      "value": 56.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.flood_river.buildings_stay_empty",
+      "value": 3252.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.flood_river.buildings_touch_stay_empty",
+      "value": 3521.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.flood_river.buildings_new",
+      "value": 0.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.flood_river.buildings_touch_new",
+      "value": 0.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.flood_river.buildings_after",
+      "value": 3279.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.flood_river.buildings_touch_after",
+      "value": 3577.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.flood_river.buildings_touch_today",
+      "value": 9101.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.flood_coast.buildings_leave",
+      "value": 913.2,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.flood_coast.buildings_touch_leave",
+      "value": 903.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.flood_coast.buildings_stay_lived",
+      "value": 1.8,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.flood_coast.buildings_touch_stay_lived",
+      "value": 5.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.flood_coast.buildings_stay_empty",
+      "value": 1106.6,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.flood_coast.buildings_touch_stay_empty",
+      "value": 1323.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.flood_coast.buildings_new",
+      "value": 0.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.flood_coast.buildings_touch_new",
+      "value": 0.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.flood_coast.buildings_after",
+      "value": 1108.4,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.flood_coast.buildings_touch_after",
+      "value": 1328.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.flood_coast.buildings_touch_today",
+      "value": 2231.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.liquefaction.buildings_leave",
+      "value": 27080.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.liquefaction.buildings_touch_leave",
+      "value": 27259.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.liquefaction.buildings_stay_lived",
+      "value": 247.6,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.liquefaction.buildings_touch_stay_lived",
+      "value": 242.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.liquefaction.buildings_stay_empty",
+      "value": 3002.4,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.liquefaction.buildings_touch_stay_empty",
+      "value": 3017.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.liquefaction.buildings_new",
+      "value": 0.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.liquefaction.buildings_touch_new",
+      "value": 0.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.liquefaction.buildings_after",
+      "value": 3250.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.liquefaction.buildings_touch_after",
+      "value": 3259.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.liquefaction.buildings_touch_today",
+      "value": 30518.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.landslide.buildings_leave",
+      "value": 67602.4,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.landslide.buildings_touch_leave",
+      "value": 68204.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.landslide.buildings_stay_lived",
+      "value": 402.1,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.landslide.buildings_touch_stay_lived",
+      "value": 408.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.landslide.buildings_stay_empty",
+      "value": 2236.2,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.landslide.buildings_touch_stay_empty",
+      "value": 2267.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.landslide.buildings_new",
+      "value": 0.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.landslide.buildings_touch_new",
+      "value": 0.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.landslide.buildings_after",
+      "value": 2638.3,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.landslide.buildings_touch_after",
+      "value": 2675.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.landslide.buildings_touch_today",
+      "value": 70879.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.wildfire.buildings_leave",
+      "value": 8450.5,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.wildfire.buildings_touch_leave",
+      "value": 9234.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.wildfire.buildings_stay_lived",
+      "value": 11.2,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.wildfire.buildings_touch_stay_lived",
+      "value": 17.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.wildfire.buildings_stay_empty",
+      "value": 642.5,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.wildfire.buildings_touch_stay_empty",
+      "value": 685.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.wildfire.buildings_new",
+      "value": 0.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.wildfire.buildings_touch_new",
+      "value": 0.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.wildfire.buildings_after",
+      "value": 653.7,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.wildfire.buildings_touch_after",
+      "value": 702.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.wildfire.buildings_touch_today",
+      "value": 9936.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.city.buildings_today",
+      "value": 300577.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.city.buildings_leave",
+      "value": 101680.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.city.buildings_stay_lived",
+      "value": 188047.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.city.buildings_stay_empty",
+      "value": 10850.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.city.buildings_new",
+      "value": 17607.1,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.city.buildings_after",
+      "value": 216504.1,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.city.new_footprint_m2",
+      "value": 2513558.5,
+      "unit": "m2"
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.city.mean_footprint_m2",
+      "value": 142.8,
+      "unit": "m2"
+    }
+  ],
+  "writer": "tools/buildings_after.py",
+  "id": "20261206T105527Z-own-a724aa"
+}

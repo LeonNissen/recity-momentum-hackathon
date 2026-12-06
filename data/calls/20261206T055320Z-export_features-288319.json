@@ -1,0 +1,58 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261206T055320Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "131fb03a48c7e0ef"
+    },
+    "kind": "power_lines"
+  },
+  "status": "finished",
+  "call_id": "0350857e67ab3d28",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "0350857e67ab3d28",
+    "data_version": "2026-12-02b",
+    "summary": "239 power_lines in 129 km2",
+    "payload": {
+      "kind": "power_lines",
+      "count": 239,
+      "release": null
+    },
+    "files": [
+      {
+        "name": "power_lines_3047f3a1.geojson",
+        "media_type": "application/geo+json",
+        "ref": "3047f3a16f32dfd6",
+        "download_url": "https://cdn.pangeai.com/private/organizations/AnGg3aFMENeuxDwOtUqkTRRAdaGZiWT9/outputs/hackathon/3047f3a16f32dfd6/power_lines_3047f3a1.geojson?Expires=1796536700&KeyName=pangeai-prod-cdn-signing-key&Signature=JKttrtslAQZwKpjHY5TrlndrDwo",
+        "url_expires_at": "2026-12-06T05:58:20.398Z"
+      }
+    ],
+    "pending": [],
+    "sources": [
+      {
+        "layer": "power_lines",
+        "dataset_id": "geopackage/power_lines_global_osm/power_lines_global_osm.fgb",
+        "licence": "ODbL 1.0, (c) OpenStreetMap contributors, Overture Maps Foundation"
+      }
+    ],
+    "caveats": [
+      "OpenStreetMap lines with voltages"
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [
+    {
+      "path": "data/toolkit/20261206T055320Z-export_features-288319/power_lines_3047f3a1.geojson",
+      "sha256": "3047f3a16f32dfd6a749cc30b0ee006918eba5502e8d882fd5c0f3e543e32315",
+      "bytes": 153018,
+      "source_url": "https://cdn.pangeai.com/private/organizations/AnGg3aFMENeuxDwOtUqkTRRAdaGZiWT9/outputs/hackathon/3047f3a16f32dfd6/power_lines_3047f3a1.geojson?Expires=1796536700&KeyName=pangeai-prod-cdn-signing-key&Signature=JKttrtslAQZwKpjHY5TrlndrDwo"
+    }
+  ],
+  "writer": "67ad7393-7aad-4055-b179-8bf7402f816e",
+  "note": "",
+  "id": "20261206T055320Z-export_features-288319"
+}

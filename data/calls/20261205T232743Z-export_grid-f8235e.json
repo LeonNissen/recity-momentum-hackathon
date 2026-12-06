@@ -1,0 +1,42 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T232743Z",
+  "tool": "export_grid",
+  "arguments": {
+    "area": {
+      "shapes_ref": "f9418c9d27a7b753"
+    },
+    "layers": [
+      "flood_river",
+      "flood_coast",
+      "quake_pga",
+      "liquefaction",
+      "landslide",
+      "wildfire",
+      "hot_days",
+      "population",
+      "built_surface",
+      "building_height_100m"
+    ],
+    "cell_m": 100
+  },
+  "status": "unfinished",
+  "call_id": null,
+  "data_version": null,
+  "response": {
+    "code": "too_many_cells",
+    "message": "2474 x 705 cells with 32 bands is over 1,000,000 cells or 16,000,000 across bands",
+    "hint": "use a larger cell_m, a smaller area or fewer layers",
+    "extras": {
+      "what_fits": {
+        "cell_m": 200,
+        "bands": 36
+      }
+    }
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "momentum-resilient-city-a6",
+  "note": "tool_use_id toolu_01BS6VvW4VJiYCnkVBcPzG4U",
+  "id": "20261205T232743Z-export_grid-f8235e"
+}

@@ -1,0 +1,31 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T232926Z",
+  "tool": "save_shapes",
+  "arguments": {
+    "features": "4 toy features near Kōchi: homes_in_flood (polygon, residents 5000, built_m2 20000, 133.5448..133.5468 E, 33.5569..33.5589 N), homes_on_safe_ground (polygon, residents 5000, built_m2 20000, 133.4963..133.4983 E, 33.5605..33.5625 N), shelter_point (133.4973, 33.5615), evac_route (line 133.5458,33.5579 > 133.52,33.56 > 133.4973,33.5615)"
+  },
+  "status": "finished",
+  "call_id": "53e2ac0e5a592807",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "53e2ac0e5a592807",
+    "data_version": "2026-12-02b",
+    "summary": "Saved 4 features (0.1 km2 of polygon), centred 33.56 N, 133.52 E",
+    "payload": {
+      "ref": "921c7352296f0b1e",
+      "feature_count": 4,
+      "area_km2": 0.08239498588812351
+    },
+    "files": [],
+    "pending": [],
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "momentum-resilient-city-c6",
+  "note": "Playground, the redesign-loop test. The arguments are described, not copied verbatim.",
+  "id": "20261205T232926Z-save_shapes-7bc74a"
+}

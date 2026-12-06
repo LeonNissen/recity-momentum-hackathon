@@ -1,0 +1,60 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T232053Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "point": [
+        133.5311,
+        33.5597
+      ],
+      "buffer_km": 1
+    },
+    "kind": "buildings"
+  },
+  "status": "finished",
+  "call_id": "839e5f9414398ab6",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "839e5f9414398ab6",
+    "data_version": "2026-12-02b",
+    "summary": "7200 buildings in 3 km2, Overture 2026-11-18.0",
+    "payload": {
+      "kind": "buildings",
+      "count": 7200,
+      "release": "2026-11-18.0"
+    },
+    "files": [
+      {
+        "name": "buildings_064807f1.geojson",
+        "media_type": "application/geo+json",
+        "ref": "064807f1d834af73"
+      }
+    ],
+    "pending": [],
+    "sources": [
+      {
+        "layer": "buildings",
+        "dataset_id": "overture 2026-11-18.0 buildings",
+        "licence": "ODbL 1.0, (c) OpenStreetMap contributors, Overture Maps Foundation"
+      }
+    ],
+    "caveats": [
+      "Overture, through export_features; heights are sparse outside the US"
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [
+    {
+      "key": "kochi.sample_centre_1km.buildings",
+      "value": 7200,
+      "unit": "buildings",
+      "pointer": "/payload/count"
+    }
+  ],
+  "files": [],
+  "writer": "momentum-resilient-city-ad",
+  "note": "#i9 sample, 1 km around the centre. Copied from the tool answer by the agent; the signed download link is left out and the file was not committed (a sample). Counted in the downloaded file: 0 of 7200 features carry height_m, 10 carry num_floors.",
+  "id": "20261205T232053Z-export_features-7829d3"
+}

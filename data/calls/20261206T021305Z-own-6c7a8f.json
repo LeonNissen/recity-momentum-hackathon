@@ -1,0 +1,79 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T021305Z",
+  "tool": "own",
+  "step": "tools/citybench.py on the 100 m grids: population band times each zone's in_zone share; union low = largest share per cell, high = sum capped at 1; clear = all five hazards modelled and absent",
+  "sources": [
+    {
+      "path": "data/toolkit/20261206T002144Z-export_grid-836f4e/grid_100m_7fd9b95e.tif",
+      "sha256": "7fd9b95e5184e16ddc049a5a53479c889f2d2c1b6ed9e97259514eb030320919"
+    },
+    {
+      "path": "data/toolkit/20261206T002144Z-export_grid-746463/grid_100m_f628b6fd.tif",
+      "sha256": "f628b6fd47b49e7321b71d268533e7adc1f3bee95087879afea5d99092948471"
+    },
+    {
+      "path": "data/toolkit/20261206T002557Z-export_features-e56f93/protected_areas_90073316.geojson",
+      "sha256": "90073316618aa4505cbd0124f644e45b20d0db2222515d2a21b5a216f97e3e50"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "miami.bench.union_residents_low",
+      "value": 43309.2,
+      "unit": "residents"
+    },
+    {
+      "key": "miami.bench.union_residents_high",
+      "value": 44610.3,
+      "unit": "residents"
+    },
+    {
+      "key": "miami.bench.clear_residents",
+      "value": 360278.8,
+      "unit": "residents"
+    },
+    {
+      "key": "miami.bench.clear_ha",
+      "value": 7345.2,
+      "unit": "ha"
+    },
+    {
+      "key": "miami.bench.clear_built_up_ha",
+      "value": 5411.5,
+      "unit": "ha"
+    },
+    {
+      "key": "miami.bench.clear_open_ha",
+      "value": 283.5,
+      "unit": "ha"
+    },
+    {
+      "key": "miami.bench.clear_tree_ha",
+      "value": 1616.1,
+      "unit": "ha"
+    },
+    {
+      "key": "miami.bench.not_modelled_residents",
+      "value": 11339.5,
+      "unit": "residents"
+    },
+    {
+      "key": "miami.bench.needed_density_without_trees",
+      "value": 80.5,
+      "unit": "residents/ha"
+    },
+    {
+      "key": "miami.bench.four_zones_clear_residents",
+      "value": 360469.4,
+      "unit": "residents"
+    },
+    {
+      "key": "miami.bench.four_zones_clear_built_up_open_ha",
+      "value": 5702.4,
+      "unit": "ha"
+    }
+  ],
+  "writer": "tools/citybench.py",
+  "id": "20261206T021305Z-own-6c7a8f"
+}

@@ -1,0 +1,58 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T235528Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "373614c6f34c6fc9"
+    },
+    "kind": "power_lines"
+  },
+  "status": "finished",
+  "call_id": "6941e3a4a7b5132a",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "6941e3a4a7b5132a",
+    "data_version": "2026-12-02b",
+    "summary": "75 power_lines in 576 km2",
+    "payload": {
+      "count": 75,
+      "kind": "power_lines",
+      "release": null
+    },
+    "files": [
+      {
+        "name": "power_lines_b3dd3fed.geojson",
+        "media_type": "application/geo+json",
+        "ref": "b3dd3fed3abf5762",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/b3dd3fed3abf5762/power_lines_b3dd3fed.geojson?Expires=1796515228&KeyName=pangeai-prod-cdn-signing-key&Signature=txqVIRmrtJazud6fSK1KNQacRo4",
+        "url_expires_at": "2026-12-06T00:00:28.593Z"
+      }
+    ],
+    "pending": [],
+    "sources": [
+      {
+        "dataset_id": "geopackage/power_lines_global_osm/power_lines_global_osm.fgb",
+        "layer": "power_lines",
+        "licence": "ODbL 1.0, (c) OpenStreetMap contributors, Overture Maps Foundation"
+      }
+    ],
+    "caveats": [
+      "OpenStreetMap lines with voltages"
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [
+    {
+      "path": "data/toolkit/20261205T235528Z-export_features-e57c4f/power_lines_b3dd3fed.geojson",
+      "sha256": "b3dd3fed3abf5762653e9daaeb931862d505e01c9f17b857450db5b43915d7c1",
+      "bytes": 28866,
+      "source_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/b3dd3fed3abf5762/power_lines_b3dd3fed.geojson?Expires=1796515228&KeyName=pangeai-prod-cdn-signing-key&Signature=txqVIRmrtJazud6fSK1KNQacRo4"
+    }
+  ],
+  "writer": "momentum-resilient-city-24",
+  "note": "tool_use_id toolu_012fYMm3DjNb7QvS2baieaUo",
+  "id": "20261205T235528Z-export_features-e57c4f"
+}

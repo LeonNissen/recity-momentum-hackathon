@@ -1,0 +1,137 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233809Z",
+  "tool": "check_city",
+  "arguments": {
+    "boundary_ref": "be31484f8dc940a2"
+  },
+  "status": "finished",
+  "call_id": "e1d4879133584f73",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "e1d4879133584f73",
+    "data_version": "2026-12-02b",
+    "payload": {
+      "population_2025": 407166.50341479183,
+      "hazard_check": {
+        "count": 3,
+        "minimum": 2
+      },
+      "hazards": [
+        {
+          "layer": "flood_river",
+          "modelled": true,
+          "residents_in_zone": 198484.32766282026
+        },
+        {
+          "layer": "flood_coast",
+          "modelled": true,
+          "residents_in_zone": 153036.70231570984
+        },
+        {
+          "layer": "quake_pga",
+          "modelled": true,
+          "residents_in_zone": 0
+        },
+        {
+          "layer": "liquefaction",
+          "modelled": true,
+          "residents_in_zone": 0
+        },
+        {
+          "layer": "landslide",
+          "modelled": true,
+          "residents_in_zone": 0
+        },
+        {
+          "layer": "wildfire",
+          "modelled": true,
+          "residents_in_zone": 128348.8514562034
+        },
+        {
+          "layer": "hot_days",
+          "modelled": true,
+          "residents_in_zone": 0
+        }
+      ],
+      "land_today": {
+        "green_ha": 5363.686758971017,
+        "biomass_carbon_t": 155414.4841901123
+      }
+    },
+    "pending": []
+  },
+  "numbers": [
+    {
+      "key": "rotterdam.residents_2025",
+      "value": 407166.50341479183,
+      "unit": "residents",
+      "pointer": "/payload/population_2025"
+    },
+    {
+      "key": "rotterdam.hazards_passing",
+      "value": 3,
+      "unit": "hazards",
+      "pointer": "/payload/hazard_check/count"
+    },
+    {
+      "key": "rotterdam.green_ha",
+      "value": 5363.686758971017,
+      "unit": "ha",
+      "pointer": "/payload/land_today/green_ha"
+    },
+    {
+      "key": "rotterdam.biomass_carbon_t",
+      "value": 155414.4841901123,
+      "unit": "t C",
+      "pointer": "/payload/land_today/biomass_carbon_t"
+    },
+    {
+      "key": "rotterdam.flood_river.residents",
+      "value": 198484.32766282026,
+      "unit": "residents",
+      "pointer": "/payload/hazards/0/residents_in_zone"
+    },
+    {
+      "key": "rotterdam.flood_coast.residents",
+      "value": 153036.70231570984,
+      "unit": "residents",
+      "pointer": "/payload/hazards/1/residents_in_zone"
+    },
+    {
+      "key": "rotterdam.quake_pga.residents",
+      "value": 0,
+      "unit": "residents",
+      "pointer": "/payload/hazards/2/residents_in_zone"
+    },
+    {
+      "key": "rotterdam.liquefaction.residents",
+      "value": 0,
+      "unit": "residents",
+      "pointer": "/payload/hazards/3/residents_in_zone"
+    },
+    {
+      "key": "rotterdam.landslide.residents",
+      "value": 0,
+      "unit": "residents",
+      "pointer": "/payload/hazards/4/residents_in_zone"
+    },
+    {
+      "key": "rotterdam.wildfire.residents",
+      "value": 128348.8514562034,
+      "unit": "residents",
+      "pointer": "/payload/hazards/5/residents_in_zone"
+    },
+    {
+      "key": "rotterdam.hot_days.residents",
+      "value": 0,
+      "unit": "residents",
+      "pointer": "/payload/hazards/6/residents_in_zone"
+    }
+  ],
+  "files": [],
+  "writer": "momentum-resilient-city-6d",
+  "note": "#i21. Copied from the tool answer by the agent, value by value. Abridged: residents per hazard, population, hazard count, green and biomass only; built_m2, zone_share, coastal block, sources and caveats omitted. find_place call_id 7f2e6bde12ebcfe8. coast not modelled for 48.85% of residents",
+  "id": "20261205T233809Z-check_city-bcac86"
+}

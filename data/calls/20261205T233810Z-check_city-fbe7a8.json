@@ -1,0 +1,137 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233810Z",
+  "tool": "check_city",
+  "arguments": {
+    "boundary_ref": "81fd1a5bb3d4c89c"
+  },
+  "status": "finished",
+  "call_id": "1059bed427d29864",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "1059bed427d29864",
+    "data_version": "2026-12-02b",
+    "payload": {
+      "population_2025": 7483910.809939815,
+      "hazard_check": {
+        "count": 4,
+        "minimum": 2
+      },
+      "hazards": [
+        {
+          "layer": "flood_river",
+          "modelled": true,
+          "residents_in_zone": 249510.68785685528
+        },
+        {
+          "layer": "flood_coast",
+          "modelled": true,
+          "residents_in_zone": 201783.37472794703
+        },
+        {
+          "layer": "quake_pga",
+          "modelled": true,
+          "residents_in_zone": 0
+        },
+        {
+          "layer": "liquefaction",
+          "modelled": true,
+          "residents_in_zone": 0
+        },
+        {
+          "layer": "landslide",
+          "modelled": true,
+          "residents_in_zone": 5600301.454653483
+        },
+        {
+          "layer": "wildfire",
+          "modelled": true,
+          "residents_in_zone": 6315751.154388744
+        },
+        {
+          "layer": "hot_days",
+          "modelled": true,
+          "residents_in_zone": 0
+        }
+      ],
+      "land_today": {
+        "green_ha": 87712.58242999723,
+        "biomass_carbon_t": 2326028.9800241576
+      }
+    },
+    "pending": []
+  },
+  "numbers": [
+    {
+      "key": "hong_kong.residents_2025",
+      "value": 7483910.809939815,
+      "unit": "residents",
+      "pointer": "/payload/population_2025"
+    },
+    {
+      "key": "hong_kong.hazards_passing",
+      "value": 4,
+      "unit": "hazards",
+      "pointer": "/payload/hazard_check/count"
+    },
+    {
+      "key": "hong_kong.green_ha",
+      "value": 87712.58242999723,
+      "unit": "ha",
+      "pointer": "/payload/land_today/green_ha"
+    },
+    {
+      "key": "hong_kong.biomass_carbon_t",
+      "value": 2326028.9800241576,
+      "unit": "t C",
+      "pointer": "/payload/land_today/biomass_carbon_t"
+    },
+    {
+      "key": "hong_kong.flood_river.residents",
+      "value": 249510.68785685528,
+      "unit": "residents",
+      "pointer": "/payload/hazards/0/residents_in_zone"
+    },
+    {
+      "key": "hong_kong.flood_coast.residents",
+      "value": 201783.37472794703,
+      "unit": "residents",
+      "pointer": "/payload/hazards/1/residents_in_zone"
+    },
+    {
+      "key": "hong_kong.quake_pga.residents",
+      "value": 0,
+      "unit": "residents",
+      "pointer": "/payload/hazards/2/residents_in_zone"
+    },
+    {
+      "key": "hong_kong.liquefaction.residents",
+      "value": 0,
+      "unit": "residents",
+      "pointer": "/payload/hazards/3/residents_in_zone"
+    },
+    {
+      "key": "hong_kong.landslide.residents",
+      "value": 5600301.454653483,
+      "unit": "residents",
+      "pointer": "/payload/hazards/4/residents_in_zone"
+    },
+    {
+      "key": "hong_kong.wildfire.residents",
+      "value": 6315751.154388744,
+      "unit": "residents",
+      "pointer": "/payload/hazards/5/residents_in_zone"
+    },
+    {
+      "key": "hong_kong.hot_days.residents",
+      "value": 0,
+      "unit": "residents",
+      "pointer": "/payload/hazards/6/residents_in_zone"
+    }
+  ],
+  "files": [],
+  "writer": "momentum-resilient-city-6d",
+  "note": "#i21. Copied from the tool answer by the agent, value by value. Abridged: residents per hazard, population, hazard count, green and biomass only; built_m2, zone_share, coastal block, sources and caveats omitted. find_place call_id 9baaa4999931e13c. boundary 2755 km2 incl. sea",
+  "id": "20261205T233810Z-check_city-fbe7a8"
+}

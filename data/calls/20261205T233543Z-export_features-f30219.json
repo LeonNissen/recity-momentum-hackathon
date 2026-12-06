@@ -1,0 +1,43 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233543Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "f279439ff5347ad0"
+    },
+    "kind": "railways"
+  },
+  "status": "finished",
+  "call_id": "543cef9aac7e1a20",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "543cef9aac7e1a20",
+    "data_version": "2026-12-02b",
+    "summary": "457 railways in 601 km2",
+    "payload": {
+      "kind": "railways",
+      "count": 457,
+      "release": null
+    },
+    "files": [
+      {
+        "name": "railways_38dd47e8.geojson",
+        "media_type": "application/geo+json",
+        "ref": "38dd47e897880b14",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/38dd47e897880b14/railways_38dd47e8.geojson?Expires=1796514010&KeyName=pangeai-prod-cdn-signing-key&Signature=7IVxk59PBL249XGLnoLfJR-nnc4",
+        "url_expires_at": "2026-12-05T23:40:10.443Z"
+      }
+    ],
+    "pending": [],
+    "sources": "OMITTED_IN_LOG_COPY",
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, San Francisco",
+  "id": "20261205T233543Z-export_features-f30219"
+}

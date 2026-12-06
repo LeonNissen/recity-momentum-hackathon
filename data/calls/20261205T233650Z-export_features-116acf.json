@@ -1,0 +1,43 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233650Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "373614c6f34c6fc9"
+    },
+    "kind": "railways"
+  },
+  "status": "finished",
+  "call_id": "aee7daf2c8e8b938",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "aee7daf2c8e8b938",
+    "data_version": "2026-12-02b",
+    "summary": "91 railways in 576 km2",
+    "payload": {
+      "kind": "railways",
+      "count": 91,
+      "release": null
+    },
+    "files": [
+      {
+        "name": "railways_6ea22897.geojson",
+        "media_type": "application/geo+json",
+        "ref": "6ea228971c48d917",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/6ea228971c48d917/railways_6ea22897.geojson?Expires=1796514092&KeyName=pangeai-prod-cdn-signing-key&Signature=Yvw1zBbxcou7ExZAB6Kh-U-rEG0",
+        "url_expires_at": "2026-12-05T23:41:32.461Z"
+      }
+    ],
+    "pending": [],
+    "sources": "OMITTED_IN_LOG_COPY",
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, Kochi",
+  "id": "20261205T233650Z-export_features-116acf"
+}

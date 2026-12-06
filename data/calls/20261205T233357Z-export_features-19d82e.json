@@ -1,0 +1,51 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233357Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "be31484f8dc940a2"
+    },
+    "kind": "roads"
+  },
+  "status": "finished",
+  "call_id": "8a1a21db9f8a6c80",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "8a1a21db9f8a6c80",
+    "data_version": "2026-12-02b",
+    "summary": "42531 roads in 129 km2, Overture 2026-11-18.0",
+    "payload": {
+      "kind": "roads",
+      "count": 42531,
+      "release": "2026-11-18.0"
+    },
+    "files": [
+      {
+        "name": "roads_242fe097.geojson",
+        "media_type": "application/geo+json",
+        "ref": "242fe097e461b9bb",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/242fe097e461b9bb/roads_242fe097.geojson?Expires=1796513927&KeyName=pangeai-prod-cdn-signing-key&Signature=l5q92u2W6Ze1TEhh58i_EvUJWeo",
+        "url_expires_at": "2026-12-05T23:38:47.233Z"
+      }
+    ],
+    "pending": [],
+    "sources": [
+      {
+        "layer": "roads",
+        "dataset_id": "overture 2026-11-18.0 transportation",
+        "licence": "ODbL 1.0, (c) OpenStreetMap contributors, Overture Maps Foundation"
+      }
+    ],
+    "caveats": [
+      "Overture, through export_features"
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, Rotterdam",
+  "id": "20261205T233357Z-export_features-19d82e"
+}

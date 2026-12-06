@@ -1,0 +1,42 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261206T000358Z",
+  "tool": "export_grid",
+  "arguments": {
+    "area": {
+      "shapes_ref": "f279439ff5347ad0"
+    },
+    "layers": [
+      "building_height_100m"
+    ],
+    "cell_m": 100
+  },
+  "status": "unfinished",
+  "call_id": null,
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": null,
+    "data_version": "2026-12-02b",
+    "summary": "built 0 of 7 grid pieces. building_height_100m is waiting on an Earth Engine export, which takes a few minutes. 7 parts still to build (listed in pending): call again with the same arguments in about 60 s; asking sooner does not speed it up.",
+    "payload": null,
+    "files": [],
+    "pending": [
+      "grid:building_height_100m:247_226",
+      "grid:building_height_100m:249_226",
+      "grid:building_height_100m:250_226",
+      "grid:building_height_100m:247_227",
+      "grid:building_height_100m:248_227",
+      "grid:building_height_100m:249_227",
+      "grid:building_height_100m:250_227"
+    ],
+    "sources": [],
+    "caveats": [],
+    "retry_after_s": 60
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "momentum-resilient-city-da",
+  "note": "tool_use_id toolu_01Nbt8wkzKsGdPyXvZJwg3Xj",
+  "id": "20261206T000358Z-export_grid-4a6fdc"
+}

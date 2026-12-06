@@ -1,0 +1,43 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233434Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "f9418c9d27a7b753"
+    },
+    "kind": "substations"
+  },
+  "status": "finished",
+  "call_id": "f86f20652f251edc",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "f86f20652f251edc",
+    "data_version": "2026-12-02b",
+    "summary": "391 substations in 981 km2",
+    "payload": {
+      "kind": "substations",
+      "count": 391,
+      "release": null
+    },
+    "files": [
+      {
+        "name": "substations_87b77899.geojson",
+        "media_type": "application/geo+json",
+        "ref": "87b778995161237b",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/87b778995161237b/substations_87b77899.geojson?Expires=1796513698&KeyName=pangeai-prod-cdn-signing-key&Signature=8QUyxqMk4K68Ge5U-dvEq-qhHXc",
+        "url_expires_at": "2026-12-05T23:34:58.472Z"
+      }
+    ],
+    "pending": [],
+    "sources": "OMITTED_IN_LOG_COPY",
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, Hamburg",
+  "id": "20261205T233434Z-export_features-3d16d4"
+}

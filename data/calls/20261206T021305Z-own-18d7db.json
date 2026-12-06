@@ -1,0 +1,83 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T021305Z",
+  "tool": "own",
+  "step": "tools/citybench.py on the 100 m grids: population band times each zone's in_zone share; union low = largest share per cell, high = sum capped at 1; clear = all five hazards modelled and absent",
+  "sources": [
+    {
+      "path": "data/toolkit/20261205T233555Z-export_grid-d9524d/grid_100m_887c6bed.tif",
+      "sha256": "887c6bed1a0445df73610dbf8c0c84d9039a02283fcd68d7c76bd844b0ad10c7"
+    },
+    {
+      "path": "data/toolkit/20261205T232920Z-export_grid-533b13/grid_100m_8c102908.tif",
+      "sha256": "8c102908ea6e2ff7f820dc51cee172483c363102b5b1fcbe5f8b6f55b04088fd"
+    },
+    {
+      "path": "data/toolkit/20261206T000232Z-export_grid-49f460/grid_100m_07702885.tif",
+      "sha256": "077028852f71c2daea7443461b546225b9b9e63a7dbad5427bb150c24dea4432"
+    },
+    {
+      "path": "data/toolkit/20261205T235536Z-export_features-2fd164/protected_areas_ad37fe62.geojson",
+      "sha256": "ad37fe6278e0c7caf3b77c1c5068a56e18a6c87b78ed5a840ee22a0f961ea7a8"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "kochi.bench.union_residents_low",
+      "value": 291344.5,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.bench.union_residents_high",
+      "value": 291658.4,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.bench.clear_residents",
+      "value": 383.1,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.bench.clear_ha",
+      "value": 15.8,
+      "unit": "ha"
+    },
+    {
+      "key": "kochi.bench.clear_built_up_ha",
+      "value": 12.6,
+      "unit": "ha"
+    },
+    {
+      "key": "kochi.bench.clear_open_ha",
+      "value": 1.8,
+      "unit": "ha"
+    },
+    {
+      "key": "kochi.bench.clear_tree_ha",
+      "value": 0.7,
+      "unit": "ha"
+    },
+    {
+      "key": "kochi.bench.not_modelled_residents",
+      "value": 173.7,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.bench.needed_density_without_trees",
+      "value": 20468.5,
+      "unit": "residents/ha"
+    },
+    {
+      "key": "kochi.bench.four_zones_clear_residents",
+      "value": 10203.2,
+      "unit": "residents"
+    },
+    {
+      "key": "kochi.bench.four_zones_clear_built_up_open_ha",
+      "value": 201.8,
+      "unit": "ha"
+    }
+  ],
+  "writer": "tools/citybench.py",
+  "id": "20261206T021305Z-own-18d7db"
+}

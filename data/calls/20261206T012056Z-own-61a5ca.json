@@ -1,0 +1,232 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T012056Z",
+  "tool": "own",
+  "step": "tools/energy.py on the 100 m grids (docs/research/energy-sizing.md): cooling = residents x floor m2 per person x cooling degree days x kWh per m2 per degree day / seasonal COP; rooftop = built surface x usable share x kWp per m2 x PVOUT x 365; fields and wind only on open ground clear of the zones flood_river, flood_coast, liquefaction, landslide, wildfire, not protected, not steep, no trees, biomass <= 0 Mg C per ha; battery = smallest that serves cooling through a 72 h grid cut on design hot days with the rooftop solar outside both flood zones. Constants: roof_usable_share=0.32; pv_kwp_per_m2=0.2; ground_pv_mwp_per_km2=86.0; wind_mw_per_km2=3.0; wind_min_speed_ms=6.0; turbine_cut_in_ms=4.0; turbine_rated_ms=9.8; turbine_cut_out_ms=25.0; pv_max_slope_deg=1.72; wind_max_slope_deg=11.31; battery_round_trip=0.85; ac_seasonal_cop=4.2; electricity_kwh_per_capita=13061; floor_m2_per_person=62.4; cooling_kwh_th_per_m2_cdd=0.05; cdd_base_c=18.0; design_day_tmax_c=35.0; diurnal_range_k=8.0; wind_setback_m=500.0; field_min_ha=1.0",
+  "sources": [
+    {
+      "path": "data/toolkit/20261205T233546Z-export_grid-1da81b/grid_100m_fc69f452.tif",
+      "sha256": "fc69f4522a0a4d3a29f56c3a9e8051a2f241b47fb05154c90a07092ae243094b"
+    },
+    {
+      "path": "data/toolkit/20261205T232850Z-export_grid-a742ad/grid_100m_01146664.tif",
+      "sha256": "01146664d1ba3d3204ef62ee68cc8dcce1018fddae2a792cd951e6dcaf5c7c79"
+    },
+    {
+      "path": "data/toolkit/20261206T000313Z-export_grid-1d3b96/grid_100m_df0626eb.tif",
+      "sha256": "df0626ebd6444426235ba693b307158e3859e83e4540aaf3306f6a38e5cdd7c5"
+    },
+    {
+      "path": "data/toolkit/20261205T235547Z-export_features-41b968/protected_areas_97ae52e1.geojson",
+      "sha256": "97ae52e16c40d00a61b0bc6f40b1dad6e2cd75d1e59a2c16487eec3d0a4817ee"
+    },
+    {
+      "path": "data/toolkit/20261205T235544Z-export_features-f4d40d/substations_8a8a5cc2.geojson",
+      "sha256": "8a8a5cc2ea471f479cbde476626165aa1e385202400b00fb7851a9d7c37d7412"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "san_francisco.energy.residents",
+      "value": 832183,
+      "unit": "residents"
+    },
+    {
+      "key": "san_francisco.energy.cdd_2041_2060",
+      "value": 680.6,
+      "unit": "degree days per year"
+    },
+    {
+      "key": "san_francisco.energy.cooling_gwh",
+      "value": 420.7,
+      "unit": "GWh per year"
+    },
+    {
+      "key": "san_francisco.energy.peak_cooling_mw",
+      "value": 437.0,
+      "unit": "MW"
+    },
+    {
+      "key": "san_francisco.energy.design_day_cooling_mwh",
+      "value": 8037,
+      "unit": "MWh"
+    },
+    {
+      "key": "san_francisco.energy.electricity_today_gwh",
+      "value": 10869,
+      "unit": "GWh per year"
+    },
+    {
+      "key": "san_francisco.energy.built_surface_m2",
+      "value": 34121292,
+      "unit": "m2"
+    },
+    {
+      "key": "san_francisco.energy.rooftop_mwp",
+      "value": 2183.8,
+      "unit": "MWp"
+    },
+    {
+      "key": "san_francisco.energy.rooftop_gwh",
+      "value": 3695.3,
+      "unit": "GWh per year"
+    },
+    {
+      "key": "san_francisco.energy.rooftop_pvout",
+      "value": 4.636,
+      "unit": "kWh per kWp per day"
+    },
+    {
+      "key": "san_francisco.energy.rooftop_mwp_outside_flood_zones",
+      "value": 2112.0,
+      "unit": "MWp"
+    },
+    {
+      "key": "san_francisco.energy.rooftop_gwh_outside_flood_zones",
+      "value": 3572.1,
+      "unit": "GWh per year"
+    },
+    {
+      "key": "san_francisco.energy.fields",
+      "value": 0,
+      "unit": "fields"
+    },
+    {
+      "key": "san_francisco.energy.field_ha",
+      "value": 0.0,
+      "unit": "ha"
+    },
+    {
+      "key": "san_francisco.energy.field_mwp",
+      "value": 0.0,
+      "unit": "MWp"
+    },
+    {
+      "key": "san_francisco.energy.field_gwh",
+      "value": 0.0,
+      "unit": "GWh per year"
+    },
+    {
+      "key": "san_francisco.energy.field_biomass_mgc",
+      "value": 0.0,
+      "unit": "Mg C"
+    },
+    {
+      "key": "san_francisco.energy.field_tree_cover_ha",
+      "value": 0.0,
+      "unit": "ha"
+    },
+    {
+      "key": "san_francisco.energy.wind_median_ms",
+      "value": 5.85,
+      "unit": "m/s"
+    },
+    {
+      "key": "san_francisco.energy.wind_max_on_eligible_ground_ms",
+      "value": 6.02,
+      "unit": "m/s"
+    },
+    {
+      "key": "san_francisco.energy.wind_max_ms",
+      "value": 9.21,
+      "unit": "m/s"
+    },
+    {
+      "key": "san_francisco.energy.wind_city_ha_windy_enough",
+      "value": 17356.6,
+      "unit": "ha"
+    },
+    {
+      "key": "san_francisco.energy.wind_open_ground_windy_enough_ha",
+      "value": 367.0,
+      "unit": "ha"
+    },
+    {
+      "key": "san_francisco.energy.wind_eligible_ha",
+      "value": 7.5,
+      "unit": "ha"
+    },
+    {
+      "key": "san_francisco.energy.wind_eligible_windy_ha",
+      "value": 0.6,
+      "unit": "ha"
+    },
+    {
+      "key": "san_francisco.energy.wind_sited_ha",
+      "value": 0.0,
+      "unit": "ha"
+    },
+    {
+      "key": "san_francisco.energy.wind_mw",
+      "value": 0.0,
+      "unit": "MW"
+    },
+    {
+      "key": "san_francisco.energy.wind_gwh",
+      "value": 0.0,
+      "unit": "GWh per year"
+    },
+    {
+      "key": "san_francisco.energy.substations",
+      "value": 86,
+      "unit": "substations"
+    },
+    {
+      "key": "san_francisco.energy.substations_on_a_flood_zone_cell",
+      "value": 34,
+      "unit": "substations"
+    },
+    {
+      "key": "san_francisco.energy.battery_mwh",
+      "value": 3475,
+      "unit": "MWh"
+    },
+    {
+      "key": "san_francisco.energy.battery_mw",
+      "value": 372.6,
+      "unit": "MW"
+    },
+    {
+      "key": "san_francisco.energy.cut_served_without_battery",
+      "value": 0.601,
+      "unit": "share"
+    },
+    {
+      "key": "san_francisco.energy.biomass_today_mgc",
+      "value": 147155,
+      "unit": "Mg C"
+    },
+    {
+      "key": "san_francisco.energy.biomass_after_mgc",
+      "value": 147155,
+      "unit": "Mg C"
+    },
+    {
+      "key": "san_francisco.energy.tree_cover_today_ha",
+      "value": 2090.4,
+      "unit": "ha"
+    },
+    {
+      "key": "san_francisco.energy.tree_cover_after_ha",
+      "value": 2090.4,
+      "unit": "ha"
+    },
+    {
+      "key": "san_francisco.energy.clean_gwh",
+      "value": 3695.3,
+      "unit": "GWh per year"
+    },
+    {
+      "key": "san_francisco.energy.clean_over_cooling",
+      "value": 8.78,
+      "unit": "ratio"
+    },
+    {
+      "key": "san_francisco.energy.clean_share_of_electricity",
+      "value": 0.34,
+      "unit": "share"
+    }
+  ],
+  "writer": "tools/energy.py",
+  "id": "20261206T012056Z-own-61a5ca"
+}

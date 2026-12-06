@@ -1,0 +1,75 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T021305Z",
+  "tool": "own",
+  "step": "tools/citybench.py on the 100 m grids: population band times each zone's in_zone share; union low = largest share per cell, high = sum capped at 1; clear = all five hazards modelled and absent",
+  "sources": [
+    {
+      "path": "data/toolkit/20261206T020842Z-export_grid-fffea7/grid_100m_56fa6900.tif",
+      "sha256": "56fa690075df4abb0965b2a15c9012bf6add2714e282bc730fff898426afc78b"
+    },
+    {
+      "path": "data/toolkit/20261206T020848Z-export_grid-fae440/grid_100m_dbfed93c.tif",
+      "sha256": "dbfed93cd630ee63ff1165d284412a7aaec58c5d6d7304097d8d75b54ca886ac"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "kumamoto.bench.union_residents_low",
+      "value": 623599.3,
+      "unit": "residents"
+    },
+    {
+      "key": "kumamoto.bench.union_residents_high",
+      "value": 624250.3,
+      "unit": "residents"
+    },
+    {
+      "key": "kumamoto.bench.clear_residents",
+      "value": 46003.8,
+      "unit": "residents"
+    },
+    {
+      "key": "kumamoto.bench.clear_ha",
+      "value": 1684.8,
+      "unit": "ha"
+    },
+    {
+      "key": "kumamoto.bench.clear_built_up_ha",
+      "value": 888.7,
+      "unit": "ha"
+    },
+    {
+      "key": "kumamoto.bench.clear_open_ha",
+      "value": 425.0,
+      "unit": "ha"
+    },
+    {
+      "key": "kumamoto.bench.clear_tree_ha",
+      "value": 318.7,
+      "unit": "ha"
+    },
+    {
+      "key": "kumamoto.bench.not_modelled_residents",
+      "value": 2543.3,
+      "unit": "residents"
+    },
+    {
+      "key": "kumamoto.bench.needed_density_without_trees",
+      "value": 517.7,
+      "unit": "residents/ha"
+    },
+    {
+      "key": "kumamoto.bench.four_zones_clear_residents",
+      "value": 107007.8,
+      "unit": "residents"
+    },
+    {
+      "key": "kumamoto.bench.four_zones_clear_built_up_open_ha",
+      "value": 3145.7,
+      "unit": "ha"
+    }
+  ],
+  "writer": "tools/citybench.py",
+  "id": "20261206T021305Z-own-14c08d"
+}

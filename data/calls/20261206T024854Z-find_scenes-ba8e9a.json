@@ -1,0 +1,77 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261206T024854Z",
+  "tool": "find_scenes",
+  "arguments": {
+    "point": [
+      -122.33,
+      47.61
+    ],
+    "start": "2018-05-01",
+    "end": "2018-09-30"
+  },
+  "status": "finished",
+  "call_id": "6bebb730455ca399",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "6bebb730455ca399",
+    "data_version": "2026-12-02b",
+    "summary": "Sentinel-2 scene of 2018-07-30 over [-122.33, 47.61]",
+    "payload": {
+      "scene": {
+        "href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/10/T/ET/2018/7/S2A_10TET_20180730_1_L2A/TCI.tif",
+        "date": "2018-07-30",
+        "footprint": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                -123.0002539897306,
+                47.85369284462768
+              ],
+              [
+                -123.00024929613083,
+                46.86660877493746
+              ],
+              [
+                -121.67921003414445,
+                46.85952788076575
+              ],
+              [
+                -121.55213922564349,
+                47.1432717274109
+              ],
+              [
+                -121.53273623803058,
+                47.84431622235519
+              ],
+              [
+                -123.0002539897306,
+                47.85369284462768
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "files": [],
+    "pending": [],
+    "sources": [
+      {
+        "layer": "scene",
+        "dataset_id": "earth-search sentinel-2-l2a",
+        "licence": "Copernicus Sentinel-2 via Earth Search, free and open"
+      }
+    ],
+    "caveats": [
+      "find_scenes returns one whole scene; clip it yourself"
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "claude-6c-i31",
+  "note": "tool_use_id toolu_01KTEBVUYHymUroNsEFVrBHU",
+  "id": "20261206T024854Z-find_scenes-ba8e9a"
+}

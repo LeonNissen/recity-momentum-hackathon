@@ -1,0 +1,45 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233650Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "373614c6f34c6fc9"
+    },
+    "kind": "power_plants"
+  },
+  "status": "finished",
+  "call_id": "d4ceb047a7a07544",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "d4ceb047a7a07544",
+    "data_version": "2026-12-02b",
+    "summary": "1 power_plants in 576 km2",
+    "payload": {
+      "kind": "power_plants",
+      "count": 1,
+      "release": null
+    },
+    "files": [
+      {
+        "name": "power_plants_b4c2e6d3.geojson",
+        "media_type": "application/geo+json",
+        "ref": "b4c2e6d345b0930c",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/b4c2e6d345b0930c/power_plants_b4c2e6d3.geojson?Expires=1796514083&KeyName=pangeai-prod-cdn-signing-key&Signature=GiyO03fJMJ3HB_l_K-He8J6aPDs",
+        "url_expires_at": "2026-12-05T23:41:23.455Z"
+      }
+    ],
+    "pending": [],
+    "sources": "OMITTED_IN_LOG_COPY",
+    "caveats": [
+      "the source lists 13 plants for all of Nigeria; 0 here does not mean no plants"
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, Kochi",
+  "id": "20261205T233650Z-export_features-5e86a7"
+}

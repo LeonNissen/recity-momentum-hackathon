@@ -1,0 +1,74 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T021305Z",
+  "tool": "own",
+  "step": "tools/citybench.py on the 100 m grids: population band times each zone's in_zone share; union low = largest share per cell, high = sum capped at 1; clear = all five hazards modelled and absent",
+  "sources": [
+    {
+      "path": "data/toolkit/20261206T002508Z-export_grid-3a1b5a/grid_100m_015c2a55.tif",
+      "sha256": "015c2a553a1bea36b0ec8d0381cb6c5e809e0f3f055fe8ceb55d1650639add7f"
+    },
+    {
+      "path": "data/toolkit/20261206T002509Z-export_grid-0f2714/grid_100m_3baf6e4d.tif",
+      "sha256": "3baf6e4dd93b45b6b30a4b0d8e09585ce71cb500837820065c9f28c9e29e78da"
+    },
+    {
+      "path": "data/toolkit/20261206T002559Z-export_features-94211a/protected_areas_d4fa7ed1.geojson",
+      "sha256": "d4fa7ed1ddc8fa3af6eaa88c4b48e372a305e902ac05a4869c8f9eac43ca6257"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "portland.bench.union_residents_low",
+      "value": 342873.7,
+      "unit": "residents"
+    },
+    {
+      "key": "portland.bench.union_residents_high",
+      "value": 343194.6,
+      "unit": "residents"
+    },
+    {
+      "key": "portland.bench.clear_residents",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "portland.bench.clear_ha",
+      "value": 0.0,
+      "unit": "ha"
+    },
+    {
+      "key": "portland.bench.clear_built_up_ha",
+      "value": 0.0,
+      "unit": "ha"
+    },
+    {
+      "key": "portland.bench.clear_open_ha",
+      "value": 0.0,
+      "unit": "ha"
+    },
+    {
+      "key": "portland.bench.clear_tree_ha",
+      "value": 0.0,
+      "unit": "ha"
+    },
+    {
+      "key": "portland.bench.not_modelled_residents",
+      "value": 340549.3,
+      "unit": "residents"
+    },
+    {
+      "key": "portland.bench.four_zones_clear_residents",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "portland.bench.four_zones_clear_built_up_open_ha",
+      "value": 0.0,
+      "unit": "ha"
+    }
+  ],
+  "writer": "tools/citybench.py",
+  "id": "20261206T021305Z-own-f5f064"
+}

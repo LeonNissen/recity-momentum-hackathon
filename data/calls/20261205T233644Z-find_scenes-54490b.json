@@ -1,0 +1,41 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233644Z",
+  "tool": "find_scenes",
+  "arguments": {
+    "point": [
+      -76.2859,
+      36.8508
+    ],
+    "start": "2025-01-01",
+    "end": "2026-12-05"
+  },
+  "status": "finished",
+  "call_id": "63c06b0a59024a86",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "63c06b0a59024a86",
+    "data_version": "2026-12-02b",
+    "summary": "Sentinel-2 scene of 2025-01-29 over [-76.2859, 36.8508]",
+    "payload": {
+      "scene": {
+        "date": "2025-01-29",
+        "href": "omitted in this copy",
+        "footprint": "omitted in this copy"
+      }
+    },
+    "files": [],
+    "pending": [],
+    "sources": "omitted in this copy",
+    "caveats": [
+      "find_scenes returns one whole scene; clip it yourself"
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, Norfolk VA",
+  "id": "20261205T233644Z-find_scenes-54490b"
+}

@@ -1,0 +1,271 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233643Z",
+  "tool": "read_sites",
+  "arguments": {
+    "sites_ref": "f15d4421aa619797",
+    "layers": [
+      "flood_river",
+      "flood_river_rp100",
+      "flood_river_rp10",
+      "flood_coast",
+      "sea_level_2100",
+      "storm_tide_rp1000",
+      "quake_pga",
+      "liquefaction",
+      "landslide",
+      "wildfire"
+    ]
+  },
+  "status": "finished",
+  "call_id": "57e660233fddf87f",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "57e660233fddf87f",
+    "data_version": "2026-12-02b",
+    "summary": "read 1 sites at 10 layers",
+    "payload": {
+      "sites": [
+        {
+          "id": "Charleston, Charleston County, South Carolina, USA",
+          "properties": {
+            "admin_level": 8,
+            "country": "USA",
+            "display_name": "Charleston, Charleston County, South Carolina, USA",
+            "source": "locationiq"
+          },
+          "outside_boundary": null,
+          "area_m2": 330289575.22137564,
+          "residents": null,
+          "built_m2": null,
+          "values": {
+            "flood_river": {
+              "value": null,
+              "min": 0,
+              "mean": 0.26977529619718094,
+              "max": 2.4149999618530273,
+              "p90": 1,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "flood_river_rp100": {
+              "value": null,
+              "min": 0,
+              "mean": 0.27961252391777597,
+              "max": 2.124000072479248,
+              "p90": 1,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "flood_river_rp10": {
+              "value": null,
+              "min": 0,
+              "mean": 0.2933196095800636,
+              "max": 1.4490000009536743,
+              "p90": 1,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "flood_coast": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "sea_level_2100": {
+              "value": 1.289,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": null,
+              "station_km": 4.4519543884433075,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "storm_tide_rp1000": {
+              "value": 4.829,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": null,
+              "station_km": 2.799843433498334,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "quake_pga": {
+              "value": null,
+              "min": 0.18833820521831512,
+              "mean": 0.2861537337063645,
+              "max": 0.4496676027774811,
+              "p90": 0.3581697940826416,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "liquefaction": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": {
+                "very low": 0.018247580161134685,
+                "low": 0.0008115869301620742,
+                "moderate": 0.19781250103624481,
+                "high": 0.6505810155530674,
+                "very high": 0.1325473163193911
+              },
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "landslide": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": {
+                "very low": 1
+              },
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "wildfire": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": {
+                "water": 0.2714543669986064,
+                "WUI intermix, forest/shrubland/wetland": 0.33128446568732434,
+                "WUI interface, forest/shrubland/wetland": 0.11613813781504417,
+                "WUI intermix, grassland": 0.010566432437864069,
+                "WUI interface, grassland": 0.0225690937750896,
+                "non-WUI wildland, forest/shrubland/wetland": 0.21505624637770893,
+                "non-WUI wildland, grassland": 0.004878864496117107,
+                "non-WUI dense built-up": 0.01633697685489216,
+                "non-WUI other land cover": 0.011715415557353238
+              },
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            }
+          },
+          "exposure": {
+            "flood_coast": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 45510.412940198155,
+              "built_m2_in_zone": 7764806.7643324835,
+              "zone_share": 0.5638335233080157,
+              "approx": false
+            },
+            "flood_river": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 9038.786614788636,
+              "built_m2_in_zone": 2137315.36333928,
+              "zone_share": 0.2734110385609697,
+              "approx": false
+            },
+            "hot_days": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 145401.64646603516,
+              "built_m2_in_zone": 20499121.69328937,
+              "zone_share": 1,
+              "approx": false
+            },
+            "landslide": {
+              "modelled": true,
+              "reason": "not modelled for 2.66% of this footprint: no data for this hazard inside the boundary",
+              "unmodelled_share": 0.02662783604457486,
+              "residents_in_zone": 0,
+              "built_m2_in_zone": 0,
+              "zone_share": 0,
+              "approx": false
+            },
+            "liquefaction": {
+              "modelled": true,
+              "reason": "not modelled for 8.17% of this footprint: no data for this hazard inside the boundary",
+              "unmodelled_share": 0.08171787186402213,
+              "residents_in_zone": 119919.53894206985,
+              "built_m2_in_zone": 16602096.592980493,
+              "zone_share": 0.7191327511954195,
+              "approx": false
+            },
+            "quake_pga": {
+              "modelled": true,
+              "reason": "not modelled for 0.01% of this footprint: no data for this hazard inside the boundary",
+              "unmodelled_share": 0.00013296536100093626,
+              "residents_in_zone": 145401.64646603516,
+              "built_m2_in_zone": 20499121.69328937,
+              "zone_share": 0.9998670346389991,
+              "approx": false
+            },
+            "wildfire": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 126014.4104931826,
+              "built_m2_in_zone": 18502124.762665845,
+              "zone_share": 0.5011690294239148,
+              "approx": false
+            }
+          }
+        }
+      ],
+      "next_offset": null,
+      "units": {
+        "flood_river": "m",
+        "flood_river_rp100": "m",
+        "flood_river_rp10": "m",
+        "flood_coast": "m",
+        "sea_level_2100": "m",
+        "storm_tide_rp1000": "m",
+        "quake_pga": "g",
+        "liquefaction": "share of the site (0-1) by class",
+        "landslide": "share of the site (0-1) by class",
+        "wildfire": "share of the site (0-1) by class"
+      },
+      "total_units": {}
+    },
+    "files": [],
+    "pending": [],
+    "sources": "omitted in this copy",
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, Charleston SC",
+  "id": "20261205T233643Z-read_sites-8679a1"
+}

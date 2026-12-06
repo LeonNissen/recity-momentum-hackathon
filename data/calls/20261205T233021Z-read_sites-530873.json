@@ -1,0 +1,264 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233021Z",
+  "tool": "read_sites",
+  "arguments": {
+    "sites_ref": "f4a0a11045ddc46b",
+    "layers": [
+      "hot_days",
+      "cooling_degree_days",
+      "population",
+      "built_surface",
+      "land_cover",
+      "tree_height",
+      "greenness",
+      "water_occurrence",
+      "elevation",
+      "slope"
+    ]
+  },
+  "status": "finished",
+  "call_id": "0c5e5f8adc5d701b",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "0c5e5f8adc5d701b",
+    "data_version": "2026-12-02b",
+    "summary": "read 1 sites at 10 layers",
+    "payload": {
+      "sites": [
+        {
+          "id": "New Orleans, Orleans Parish, Louisiana, USA",
+          "properties": {
+            "admin_level": 8,
+            "country": "USA",
+            "display_name": "New Orleans, Orleans Parish, Louisiana, USA",
+            "source": "locationiq"
+          },
+          "outside_boundary": null,
+          "area_m2": 908959973.9284301,
+          "residents": null,
+          "built_m2": null,
+          "values": {
+            "hot_days": {
+              "value": null,
+              "min": 58.054168701171875,
+              "mean": 70.20711945346214,
+              "max": 75.7182388305664,
+              "p90": 75.7182388305664,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "cooling_degree_days": {
+              "value": null,
+              "min": 2561.154541015625,
+              "mean": 2583.4188696204446,
+              "max": 2608.34765625,
+              "p90": 2608.34765625,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "population": {
+              "value": null,
+              "min": 0,
+              "mean": 368943.14929594763,
+              "max": 768.3001708984375,
+              "p90": 11.935746192932129,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "built_surface": {
+              "value": null,
+              "min": 0,
+              "mean": 49198728.68586349,
+              "max": 9577,
+              "p90": 2740,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "land_cover": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": {
+                "tree cover": 0.08937755590829968,
+                "grassland": 0.08203284240156503,
+                "cropland": 0.0004717067071740413,
+                "built-up": 0.12309761093031077,
+                "bare": 0.0048155646702209304,
+                "water": 0.5322430655033702,
+                "wetland": 0.16796165387905937
+              },
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "tree_height": {
+              "value": null,
+              "min": 0,
+              "mean": 9.557427445950571,
+              "max": 30,
+              "p90": 15,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "greenness": {
+              "value": null,
+              "min": -0.20000000298023224,
+              "mean": 0.43070953003828855,
+              "max": 0.8711000084877014,
+              "p90": 0.642799973487854,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "water_occurrence": {
+              "value": null,
+              "min": 0,
+              "mean": 51.423996206481206,
+              "max": 100,
+              "p90": 99,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "elevation": {
+              "value": null,
+              "min": -13,
+              "mean": 0.43016823501023865,
+              "max": 50,
+              "p90": 2,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "slope": {
+              "value": null,
+              "min": 0,
+              "mean": 0.6144583194386728,
+              "max": 29.581972122192383,
+              "p90": 2.2156155109405518,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            }
+          },
+          "exposure": {
+            "flood_coast": {
+              "modelled": true,
+              "reason": "not modelled for 31.39% of this footprint: nearest storm-tide station 25.4 km away (limit 25 km) (and 2 other reasons)",
+              "unmodelled_share": 0.31386421071729786,
+              "residents_in_zone": 18023.71641051682,
+              "built_m2_in_zone": 3381492.7341225026,
+              "zone_share": 0.6839862072996779,
+              "approx": false
+            },
+            "flood_river": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 364151.51809703524,
+              "built_m2_in_zone": 47669281.430007264,
+              "zone_share": 0.4711393496197879,
+              "approx": false
+            },
+            "hot_days": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 368943.14929594763,
+              "built_m2_in_zone": 49198728.68586349,
+              "zone_share": 1,
+              "approx": false
+            },
+            "landslide": {
+              "modelled": true,
+              "reason": "not modelled for 37.06% of this footprint: no data for this hazard inside the boundary",
+              "unmodelled_share": 0.3706451345982019,
+              "residents_in_zone": 1816.4544732710401,
+              "built_m2_in_zone": 93600.1740563136,
+              "zone_share": 0.0006055989147424525,
+              "approx": false
+            },
+            "liquefaction": {
+              "modelled": true,
+              "reason": "not modelled for 44.47% of this footprint: no data for this hazard inside the boundary",
+              "unmodelled_share": 0.44465820384410126,
+              "residents_in_zone": 0,
+              "built_m2_in_zone": 0,
+              "zone_share": 0,
+              "approx": false
+            },
+            "quake_pga": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 0,
+              "built_m2_in_zone": 0,
+              "zone_share": 0,
+              "approx": false
+            },
+            "wildfire": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 105297.64186654791,
+              "built_m2_in_zone": 16574571.964247104,
+              "zone_share": 0.13425782534003497,
+              "approx": false
+            }
+          }
+        }
+      ],
+      "next_offset": null,
+      "units": {
+        "hot_days": "days per year",
+        "cooling_degree_days": "degree days per year (base 18 C)",
+        "population": "people per hectare (GHSL 100 m Mollweide cell, resampled to lat-lon)",
+        "built_surface": "m2 per hectare (GHSL 100 m Mollweide cell, resampled to lat-lon)",
+        "land_cover": "share of the site (0-1) by class",
+        "tree_height": "m",
+        "greenness": "NDVI",
+        "water_occurrence": "% of months with water, 1984-2021",
+        "elevation": "m",
+        "slope": "degrees"
+      },
+      "total_units": {
+        "population": "people",
+        "built_surface": "m2"
+      }
+    },
+    "files": [],
+    "pending": [],
+    "sources": [],
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, New Orleans",
+  "id": "20261205T233021Z-read_sites-530873"
+}

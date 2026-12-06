@@ -1,0 +1,43 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233543Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "f279439ff5347ad0"
+    },
+    "kind": "substations"
+  },
+  "status": "finished",
+  "call_id": "9010cf0c40b8b15d",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "9010cf0c40b8b15d",
+    "data_version": "2026-12-02b",
+    "summary": "86 substations in 601 km2",
+    "payload": {
+      "kind": "substations",
+      "count": 86,
+      "release": null
+    },
+    "files": [
+      {
+        "name": "substations_8a8a5cc2.geojson",
+        "media_type": "application/geo+json",
+        "ref": "8a8a5cc2ea471f47",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/8a8a5cc2ea471f47/substations_8a8a5cc2.geojson?Expires=1796513991&KeyName=pangeai-prod-cdn-signing-key&Signature=6dk2r6moxKjFZtMAwtjBIN6_bRI",
+        "url_expires_at": "2026-12-05T23:39:51.836Z"
+      }
+    ],
+    "pending": [],
+    "sources": "OMITTED_IN_LOG_COPY",
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, San Francisco",
+  "id": "20261205T233543Z-export_features-765eae"
+}

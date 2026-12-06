@@ -1,0 +1,44 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233644Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "point": [
+        -76.2859,
+        36.8508
+      ],
+      "buffer_km": 2
+    },
+    "kind": "buildings"
+  },
+  "status": "finished",
+  "call_id": "6da2fba747bd2db9",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "6da2fba747bd2db9",
+    "data_version": "2026-12-02b",
+    "summary": "4333 buildings in 13 km2, Overture 2026-11-18.0",
+    "payload": {
+      "kind": "buildings",
+      "count": 4333,
+      "release": "2026-11-18.0"
+    },
+    "files": [
+      {
+        "name": "buildings.geojson",
+        "download_url": "link expired, omitted in this copy"
+      }
+    ],
+    "pending": [],
+    "sources": "omitted in this copy",
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, Norfolk VA (buildings sample, centre 2 km)",
+  "id": "20261205T233644Z-export_features-414a5f"
+}

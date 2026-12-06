@@ -1,0 +1,137 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233810Z",
+  "tool": "check_city",
+  "arguments": {
+    "boundary_ref": "e6b83a0ff4670379"
+  },
+  "status": "finished",
+  "call_id": "560965e82c15a000",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "560965e82c15a000",
+    "data_version": "2026-12-02b",
+    "payload": {
+      "population_2025": 12370720.173566388,
+      "hazard_check": {
+        "count": 5,
+        "minimum": 2
+      },
+      "hazards": [
+        {
+          "layer": "flood_river",
+          "modelled": true,
+          "residents_in_zone": 9717998.717491498
+        },
+        {
+          "layer": "flood_coast",
+          "modelled": true,
+          "residents_in_zone": 536572.519803752
+        },
+        {
+          "layer": "quake_pga",
+          "modelled": true,
+          "residents_in_zone": 0
+        },
+        {
+          "layer": "liquefaction",
+          "modelled": true,
+          "residents_in_zone": 0
+        },
+        {
+          "layer": "landslide",
+          "modelled": true,
+          "residents_in_zone": 15935.722458178294
+        },
+        {
+          "layer": "wildfire",
+          "modelled": true,
+          "residents_in_zone": 132784.8203343812
+        },
+        {
+          "layer": "hot_days",
+          "modelled": true,
+          "residents_in_zone": 12370720.173566388
+        }
+      ],
+      "land_today": {
+        "green_ha": 70768.35640568788,
+        "biomass_carbon_t": 1011317.0983520633
+      }
+    },
+    "pending": []
+  },
+  "numbers": [
+    {
+      "key": "bangkok.residents_2025",
+      "value": 12370720.173566388,
+      "unit": "residents",
+      "pointer": "/payload/population_2025"
+    },
+    {
+      "key": "bangkok.hazards_passing",
+      "value": 5,
+      "unit": "hazards",
+      "pointer": "/payload/hazard_check/count"
+    },
+    {
+      "key": "bangkok.green_ha",
+      "value": 70768.35640568788,
+      "unit": "ha",
+      "pointer": "/payload/land_today/green_ha"
+    },
+    {
+      "key": "bangkok.biomass_carbon_t",
+      "value": 1011317.0983520633,
+      "unit": "t C",
+      "pointer": "/payload/land_today/biomass_carbon_t"
+    },
+    {
+      "key": "bangkok.flood_river.residents",
+      "value": 9717998.717491498,
+      "unit": "residents",
+      "pointer": "/payload/hazards/0/residents_in_zone"
+    },
+    {
+      "key": "bangkok.flood_coast.residents",
+      "value": 536572.519803752,
+      "unit": "residents",
+      "pointer": "/payload/hazards/1/residents_in_zone"
+    },
+    {
+      "key": "bangkok.quake_pga.residents",
+      "value": 0,
+      "unit": "residents",
+      "pointer": "/payload/hazards/2/residents_in_zone"
+    },
+    {
+      "key": "bangkok.liquefaction.residents",
+      "value": 0,
+      "unit": "residents",
+      "pointer": "/payload/hazards/3/residents_in_zone"
+    },
+    {
+      "key": "bangkok.landslide.residents",
+      "value": 15935.722458178294,
+      "unit": "residents",
+      "pointer": "/payload/hazards/4/residents_in_zone"
+    },
+    {
+      "key": "bangkok.wildfire.residents",
+      "value": 132784.8203343812,
+      "unit": "residents",
+      "pointer": "/payload/hazards/5/residents_in_zone"
+    },
+    {
+      "key": "bangkok.hot_days.residents",
+      "value": 12370720.173566388,
+      "unit": "residents",
+      "pointer": "/payload/hazards/6/residents_in_zone"
+    }
+  ],
+  "files": [],
+  "writer": "momentum-resilient-city-6d",
+  "note": "#i21. Copied from the tool answer by the agent, value by value. Abridged: residents per hazard, population, hazard count, green and biomass only; built_m2, zone_share, coastal block, sources and caveats omitted. find_place call_id 849348a6cb7f497d. coast not modelled for 88.6% of residents; hot_days city-wide",
+  "id": "20261205T233810Z-check_city-866bd4"
+}

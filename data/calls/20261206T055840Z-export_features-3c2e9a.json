@@ -1,0 +1,58 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261206T055840Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "603c57d92739c426"
+    },
+    "kind": "roads"
+  },
+  "status": "finished",
+  "call_id": "958f58fff1569cde",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "958f58fff1569cde",
+    "data_version": "2026-12-02b",
+    "summary": "32987 roads in 204 km2, Overture 2026-11-18.0",
+    "payload": {
+      "kind": "roads",
+      "count": 32987,
+      "release": "2026-11-18.0"
+    },
+    "files": [
+      {
+        "name": "roads_d31aa856.geojson",
+        "media_type": "application/geo+json",
+        "ref": "d31aa8566333a86c",
+        "download_url": "https://cdn.pangeai.com/private/organizations/AnGg3aFMENeuxDwOtUqkTRRAdaGZiWT9/outputs/hackathon/d31aa8566333a86c/roads_d31aa856.geojson?Expires=1796537020&KeyName=pangeai-prod-cdn-signing-key&Signature=h1Nrh2h8adzzMdnDj8Gu8D4iRu4",
+        "url_expires_at": "2026-12-06T06:03:40.494Z"
+      }
+    ],
+    "pending": [],
+    "sources": [
+      {
+        "layer": "roads",
+        "dataset_id": "overture 2026-11-18.0 transportation",
+        "licence": "ODbL 1.0, (c) OpenStreetMap contributors, Overture Maps Foundation"
+      }
+    ],
+    "caveats": [
+      "Overture, through export_features"
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [
+    {
+      "path": "data/toolkit/20261206T055840Z-export_features-3c2e9a/roads_d31aa856.geojson",
+      "sha256": "d31aa8566333a86c7d1a07680d93cc8aef0edd71c23a9c954c7a910db92327c1",
+      "bytes": 12307262,
+      "source_url": "https://cdn.pangeai.com/private/organizations/AnGg3aFMENeuxDwOtUqkTRRAdaGZiWT9/outputs/hackathon/d31aa8566333a86c/roads_d31aa856.geojson?Expires=1796537020&KeyName=pangeai-prod-cdn-signing-key&Signature=h1Nrh2h8adzzMdnDj8Gu8D4iRu4"
+    }
+  ],
+  "writer": "df4c6972-67cf-486f-87e3-95116e1fa89c",
+  "note": "",
+  "id": "20261206T055840Z-export_features-3c2e9a"
+}

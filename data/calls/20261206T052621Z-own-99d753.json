@@ -1,0 +1,192 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T052621Z",
+  "tool": "own",
+  "step": "tools/exposure.py: footprints of export_features binned to the 100 m grid by the mean corner of their largest part, each counted times the zone's in_zone share of its cell; after: tools/exposure.py on seattle-plan-v2.tif: residents per cell after the design times the zone's share; a cell that loses residents loses the same share of its buildings and built m2; new residents bring the city's average built m2 per resident and one building per 2.4 residents",
+  "sources": [
+    {
+      "path": "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+      "sha256": "53b88e3520e482cfa50c0eb98a316011a7aa2fd35a17687139f6c66b1847bcf1"
+    },
+    {
+      "path": "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+      "sha256": "3040dc4dc5e13a989b45c3f509decaa4c77c3c34d442c805960bea1badc1374d"
+    },
+    {
+      "path": "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+      "sha256": "072491dc4340cd1618e49ed9daef813c0a7cc67931beef5b3b3bfebb07605245"
+    },
+    {
+      "path": "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+      "sha256": "2428dfe45d2b036b7a4f7bc0ee4a1ba8b339cbaf8cca44620268ed138d07e058"
+    },
+    {
+      "path": "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+      "sha256": "451870225d71c5cecbfd0e2f52e8825977ed2397d2d069c583a4947ed704d5f2"
+    },
+    {
+      "path": "data/toolkit/20261206T024832Z-export_features-a93409/buildings_fcd05e8e.geojson",
+      "sha256": "fcd05e8e2cd475fe89d9740eed4f98960672602374a7d2cb7ad50ef74e9b44be"
+    },
+    {
+      "path": "data/toolkit/20261206T024833Z-export_features-7e30f9/buildings_45212d2b.geojson",
+      "sha256": "45212d2b8c8257ba4801ff15ec44948b2fbbece2dbca2e21e21148f0cd258177"
+    },
+    {
+      "path": "data/toolkit/20261206T024833Z-export_features-4e7b80/buildings_fbaa13a0.geojson",
+      "sha256": "fbaa13a0731e9a871bec12350259a28b4a88d4bd7079ab2a72b3b84cb21459c5"
+    },
+    {
+      "path": "data/toolkit/20261206T024834Z-export_features-48cd2b/buildings_25d49a9b.geojson",
+      "sha256": "25d49a9bebfee33952c544860fefc15fee43230eba8f1953a43ea4141e99afdc"
+    },
+    {
+      "path": "data/rehousing/seattle-plan-v2.tif",
+      "sha256": "e68aede2701d6281f94d75348c6bb2312d3266877d408bf8df4436e9cd1b81a4"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "seattle.exposure.flood_river.buildings_today",
+      "value": 8356.7,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.rehousing-v2-cap150.flood_river.residents_after",
+      "value": 3.6,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.exposure.rehousing-v2-cap150.flood_river.buildings_after",
+      "value": 3253.8,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.rehousing-v2-cap150.flood_river.built_m2_after",
+      "value": 4780925.4,
+      "unit": "m2"
+    },
+    {
+      "key": "seattle.exposure.flood_coast.buildings_today",
+      "value": 2021.6,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.rehousing-v2-cap150.flood_coast.residents_after",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.exposure.rehousing-v2-cap150.flood_coast.buildings_after",
+      "value": 1106.6,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.rehousing-v2-cap150.flood_coast.built_m2_after",
+      "value": 1471515.4,
+      "unit": "m2"
+    },
+    {
+      "key": "seattle.exposure.liquefaction.buildings_today",
+      "value": 30330.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.rehousing-v2-cap150.liquefaction.residents_after",
+      "value": 717.6,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.exposure.rehousing-v2-cap150.liquefaction.buildings_after",
+      "value": 3274.9,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.rehousing-v2-cap150.liquefaction.built_m2_after",
+      "value": 4468902.0,
+      "unit": "m2"
+    },
+    {
+      "key": "seattle.exposure.landslide.buildings_today",
+      "value": 70240.7,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.rehousing-v2-cap150.landslide.residents_after",
+      "value": 5905.7,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.exposure.rehousing-v2-cap150.landslide.buildings_after",
+      "value": 5241.1,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.rehousing-v2-cap150.landslide.built_m2_after",
+      "value": 2194939.7,
+      "unit": "m2"
+    },
+    {
+      "key": "seattle.exposure.wildfire.buildings_today",
+      "value": 9104.1,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.rehousing-v2-cap150.wildfire.residents_after",
+      "value": 21.2,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.exposure.rehousing-v2-cap150.wildfire.buildings_after",
+      "value": 654.1,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.rehousing-v2-cap150.wildfire.built_m2_after",
+      "value": 176108.3,
+      "unit": "m2"
+    },
+    {
+      "key": "seattle.exposure.hot_days.buildings_today",
+      "value": 0.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.rehousing-v2-cap150.hot_days.residents_after",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.exposure.rehousing-v2-cap150.hot_days.buildings_after",
+      "value": 0.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.rehousing-v2-cap150.hot_days.built_m2_after",
+      "value": 0.0,
+      "unit": "m2"
+    },
+    {
+      "key": "seattle.exposure.quake_pga.buildings_today",
+      "value": 300577.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.rehousing-v2-cap150.quake_pga.residents_after",
+      "value": 709946.1,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.exposure.rehousing-v2-cap150.quake_pga.buildings_after",
+      "value": 300648.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.exposure.rehousing-v2-cap150.quake_pga.built_m2_after",
+      "value": 55135249.8,
+      "unit": "m2"
+    }
+  ],
+  "writer": "tools/exposure.py",
+  "id": "20261206T052621Z-own-99d753"
+}

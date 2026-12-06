@@ -1,0 +1,134 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T053214Z",
+  "tool": "own",
+  "step": "response_agent/quake.py on the plan of style compact_sponge: residents in the liquefaction zone = plan residents times the zone share of the 100 m cell; triage by residents at 500 footprints a day; docks = shore cells outside the liquefaction and landslide zones by greedy coverage within 3000 m; rail and substations counted on the grid",
+  "sources": [
+    {
+      "path": "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+      "sha256": "53b88e3520e482cfa50c0eb98a316011a7aa2fd35a17687139f6c66b1847bcf1"
+    },
+    {
+      "path": "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+      "sha256": "3040dc4dc5e13a989b45c3f509decaa4c77c3c34d442c805960bea1badc1374d"
+    },
+    {
+      "path": "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+      "sha256": "072491dc4340cd1618e49ed9daef813c0a7cc67931beef5b3b3bfebb07605245"
+    },
+    {
+      "path": "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+      "sha256": "2428dfe45d2b036b7a4f7bc0ee4a1ba8b339cbaf8cca44620268ed138d07e058"
+    },
+    {
+      "path": "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+      "sha256": "451870225d71c5cecbfd0e2f52e8825977ed2397d2d069c583a4947ed704d5f2"
+    },
+    {
+      "path": "data/toolkit/20261206T024800Z-export_features-ea847c/substations_fc315b3e.geojson",
+      "sha256": "fc315b3e1341a4b4da150a0b72416f58a6738f93cecc19fcc792be3b20ee62f4"
+    },
+    {
+      "path": "data/toolkit/20261206T024759Z-export_features-6f56dd/railways_e69b56d7.geojson",
+      "sha256": "e69b56d771da8073217f573885bd796d6cbe42d1d877f90355120a6869cffe70"
+    },
+    {
+      "path": "data/exposure/seattle-building-flags.csv",
+      "sha256": "33a6514761722480122ff88153b775cba9f8af24705721973d643c9064afdb57"
+    },
+    {
+      "path": "data/variants/seattle-before-zero-built-up/frozen-inputs/tools/styles.json",
+      "sha256": "1603f2b58d229a766099b6434f79b51805c089947ca75f6ece2ff78937342196"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "seattle.quake.liquefaction.residents_in_zone_plan",
+      "value": 653.7,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.quake.liquefaction.residents_in_zone_today",
+      "value": 81020.4,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.quake.triage.cells",
+      "value": 88,
+      "unit": "cells"
+    },
+    {
+      "key": "seattle.quake.triage.buildings",
+      "value": 0,
+      "unit": "footprints"
+    },
+    {
+      "key": "seattle.quake.triage.days_to_inspect_all",
+      "value": 0.0,
+      "unit": "days"
+    },
+    {
+      "key": "seattle.quake.triage.days_until_half_the_residents_are_cleared",
+      "value": 0.0,
+      "unit": "days"
+    },
+    {
+      "key": "seattle.quake.triage_today.cells",
+      "value": 3294,
+      "unit": "cells"
+    },
+    {
+      "key": "seattle.quake.triage_today.buildings",
+      "value": 27501,
+      "unit": "footprints"
+    },
+    {
+      "key": "seattle.quake.triage_today.days_to_inspect_all",
+      "value": 56.0,
+      "unit": "days"
+    },
+    {
+      "key": "seattle.quake.docks.count",
+      "value": 2,
+      "unit": "docks"
+    },
+    {
+      "key": "seattle.quake.docks.residents_covered",
+      "value": 497.6,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.quake.assets.rail_cells",
+      "value": 712,
+      "unit": "cells"
+    },
+    {
+      "key": "seattle.quake.assets.rail_cells_in_liquefaction_zone",
+      "value": 210,
+      "unit": "cells"
+    },
+    {
+      "key": "seattle.quake.assets.substations",
+      "value": 30,
+      "unit": "substations"
+    },
+    {
+      "key": "seattle.quake.assets.substations_in_liquefaction_zone",
+      "value": 5,
+      "unit": "substations"
+    },
+    {
+      "key": "seattle.quake.docks.D01.residents_within_reach",
+      "value": 383.6,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.quake.docks.D02.residents_within_reach",
+      "value": 114.0,
+      "unit": "residents"
+    }
+  ],
+  "writer": "response_agent/quake.py",
+  "id": "20261206T053214Z-own-4ff055",
+  "variant_status": "historical before #i134; original numbers, source bytes and hashes preserved; not the revised shown plan"
+}

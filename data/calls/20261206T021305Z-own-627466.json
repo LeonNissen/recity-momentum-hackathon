@@ -1,0 +1,75 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T021305Z",
+  "tool": "own",
+  "step": "tools/citybench.py on the 100 m grids: population band times each zone's in_zone share; union low = largest share per cell, high = sum capped at 1; clear = all five hazards modelled and absent",
+  "sources": [
+    {
+      "path": "data/toolkit/20261206T021105Z-export_grid-17db16/grid_100m_cd76ebd7.tif",
+      "sha256": "cd76ebd7b0a6d8e3a72d7aa42464b8f4d5ca7db14b22253aa04889a38ab07634"
+    },
+    {
+      "path": "data/toolkit/20261206T021111Z-export_grid-d725b5/grid_100m_0de5424b.tif",
+      "sha256": "0de5424bb39e110b751296e6efe0f5477b3efc56a46b22bcd6cc3d50dbcb15b4"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "maputo.bench.union_residents_low",
+      "value": 365748.6,
+      "unit": "residents"
+    },
+    {
+      "key": "maputo.bench.union_residents_high",
+      "value": 367580.9,
+      "unit": "residents"
+    },
+    {
+      "key": "maputo.bench.clear_residents",
+      "value": 796825.4,
+      "unit": "residents"
+    },
+    {
+      "key": "maputo.bench.clear_ha",
+      "value": 10062.1,
+      "unit": "ha"
+    },
+    {
+      "key": "maputo.bench.clear_built_up_ha",
+      "value": 6296.4,
+      "unit": "ha"
+    },
+    {
+      "key": "maputo.bench.clear_open_ha",
+      "value": 1530.4,
+      "unit": "ha"
+    },
+    {
+      "key": "maputo.bench.clear_tree_ha",
+      "value": 2175.4,
+      "unit": "ha"
+    },
+    {
+      "key": "maputo.bench.not_modelled_residents",
+      "value": 3633.2,
+      "unit": "residents"
+    },
+    {
+      "key": "maputo.bench.needed_density_without_trees",
+      "value": 152.4,
+      "unit": "residents/ha"
+    },
+    {
+      "key": "maputo.bench.four_zones_clear_residents",
+      "value": 1041096.6,
+      "unit": "residents"
+    },
+    {
+      "key": "maputo.bench.four_zones_clear_built_up_open_ha",
+      "value": 16324.1,
+      "unit": "ha"
+    }
+  ],
+  "writer": "tools/citybench.py",
+  "id": "20261206T021305Z-own-627466"
+}

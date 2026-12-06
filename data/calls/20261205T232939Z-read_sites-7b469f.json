@@ -1,0 +1,264 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T232939Z",
+  "tool": "read_sites",
+  "arguments": {
+    "sites_ref": "01cd067a22105cd7",
+    "layers": [
+      "hot_days",
+      "cooling_degree_days",
+      "population",
+      "built_surface",
+      "land_cover",
+      "tree_height",
+      "greenness",
+      "water_occurrence",
+      "elevation",
+      "slope"
+    ]
+  },
+  "status": "finished",
+  "call_id": "a6de65e11fcd2795",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "a6de65e11fcd2795",
+    "data_version": "2026-12-02b",
+    "summary": "read 1 sites at 10 layers",
+    "payload": {
+      "sites": [
+        {
+          "id": "Miami, Miami-Dade County, Florida, USA",
+          "properties": {
+            "admin_level": 8,
+            "country": "USA",
+            "display_name": "Miami, Miami-Dade County, Florida, USA",
+            "source": "locationiq"
+          },
+          "outside_boundary": null,
+          "area_m2": 143202692.46159574,
+          "residents": null,
+          "built_m2": null,
+          "values": {
+            "hot_days": {
+              "value": null,
+              "min": 54.98066711425781,
+              "mean": 56.26219026094024,
+              "max": 59.153072357177734,
+              "p90": 59.153072357177734,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "cooling_degree_days": {
+              "value": null,
+              "min": 3606.69140625,
+              "mean": 3615.9939992819945,
+              "max": 3635.940673828125,
+              "p90": 3625.0419921875,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "population": {
+              "value": null,
+              "min": 0,
+              "mean": 458584.9773034032,
+              "max": 1520.8890380859375,
+              "p90": 86.4413833618164,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "built_surface": {
+              "value": null,
+              "min": 0,
+              "mean": 29940168.980991393,
+              "max": 9671,
+              "p90": 4225,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "land_cover": {
+              "value": null,
+              "min": null,
+              "mean": null,
+              "max": null,
+              "p90": null,
+              "shares": {
+                "tree cover": 0.13017220109039399,
+                "grassland": 0.03186515486074494,
+                "cropland": 7.577399060903502e-05,
+                "built-up": 0.4751260916777614,
+                "bare": 0.0024197578488703415,
+                "water": 0.34144762138554935,
+                "wetland": 0.00889373731098773,
+                "mangroves": 0.009999661835083232
+              },
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "tree_height": {
+              "value": null,
+              "min": 0,
+              "mean": 11.910722100609465,
+              "max": 30,
+              "p90": 15,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "greenness": {
+              "value": null,
+              "min": -0.17520000040531158,
+              "mean": 0.31305105366660163,
+              "max": 0.8805999755859375,
+              "p90": 0.5115000009536743,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "water_occurrence": {
+              "value": null,
+              "min": 0,
+              "mean": 32.60304327560862,
+              "max": 100,
+              "p90": 99,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "elevation": {
+              "value": null,
+              "min": -11,
+              "mean": 3.0178303190282834,
+              "max": 33,
+              "p90": 7,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            },
+            "slope": {
+              "value": null,
+              "min": 0,
+              "mean": 1.6697053917956945,
+              "max": 28.508424758911133,
+              "p90": 4.233670711517334,
+              "shares": null,
+              "station_km": null,
+              "km": null,
+              "suspect": [],
+              "reason": null
+            }
+          },
+          "exposure": {
+            "flood_coast": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 42272.9209204713,
+              "built_m2_in_zone": 2934475.5068831993,
+              "zone_share": 0.4103775298180046,
+              "approx": false
+            },
+            "flood_river": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 2798.6340761277925,
+              "built_m2_in_zone": 217178.62805000704,
+              "zone_share": 0.010296495484245898,
+              "approx": false
+            },
+            "hot_days": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 458584.9773034032,
+              "built_m2_in_zone": 29940168.980991393,
+              "zone_share": 1,
+              "approx": false
+            },
+            "landslide": {
+              "modelled": true,
+              "reason": "not modelled for 12.13% of this footprint: no data for this hazard inside the boundary",
+              "unmodelled_share": 0.12125654568294908,
+              "residents_in_zone": 0,
+              "built_m2_in_zone": 0,
+              "zone_share": 0,
+              "approx": false
+            },
+            "liquefaction": {
+              "modelled": true,
+              "reason": "not modelled for 35.98% of this footprint: no data for this hazard inside the boundary",
+              "unmodelled_share": 0.35980997636602974,
+              "residents_in_zone": 0,
+              "built_m2_in_zone": 0,
+              "zone_share": 0,
+              "approx": false
+            },
+            "quake_pga": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 0,
+              "built_m2_in_zone": 0,
+              "zone_share": 0,
+              "approx": false
+            },
+            "wildfire": {
+              "modelled": true,
+              "reason": null,
+              "residents_in_zone": 114.07199613257681,
+              "built_m2_in_zone": 90019.32010279318,
+              "zone_share": 0.01469577055886136,
+              "approx": false
+            }
+          }
+        }
+      ],
+      "next_offset": null,
+      "units": {
+        "hot_days": "days per year",
+        "cooling_degree_days": "degree days per year (base 18 C)",
+        "population": "people per hectare (GHSL 100 m Mollweide cell, resampled to lat-lon)",
+        "built_surface": "m2 per hectare (GHSL 100 m Mollweide cell, resampled to lat-lon)",
+        "land_cover": "share of the site (0-1) by class",
+        "tree_height": "m",
+        "greenness": "NDVI",
+        "water_occurrence": "% of months with water, 1984-2021",
+        "elevation": "m",
+        "slope": "degrees"
+      },
+      "total_units": {
+        "population": "people",
+        "built_surface": "m2"
+      }
+    },
+    "files": [],
+    "pending": [],
+    "sources": [],
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, Miami",
+  "id": "20261205T232939Z-read_sites-7b469f"
+}

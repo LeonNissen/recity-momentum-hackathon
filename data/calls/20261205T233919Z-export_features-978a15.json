@@ -1,0 +1,45 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233919Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "d9516e3cd18ba3e2"
+    },
+    "kind": "buildings"
+  },
+  "status": "finished",
+  "call_id": "bbc9d38530bb3598",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "bbc9d38530bb3598",
+    "data_version": "2026-12-02b",
+    "summary": "59135 buildings in 87 km2",
+    "payload": {
+      "kind": "buildings",
+      "count": 59135,
+      "release": null
+    },
+    "files": [
+      {
+        "name": "buildings_3b187158.geojson",
+        "media_type": "application/geo+json",
+        "ref": "3b187158e50f212c",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/3b187158e50f212c/buildings_3b187158.geojson?Expires=1796514242&KeyName=pangeai-prod-cdn-signing-key&Signature=OfXdVNsR8A0JVzbtxXiT5sUTg_E",
+        "url_expires_at": "2026-12-05T23:44:02.800Z"
+      }
+    ],
+    "pending": [],
+    "sources": "OMITTED_IN_LOG_COPY",
+    "caveats": [
+      "Overture, through export_features; heights are sparse outside the US"
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, Lisbon",
+  "id": "20261205T233919Z-export_features-978a15"
+}

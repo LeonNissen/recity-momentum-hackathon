@@ -1,0 +1,103 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T012229Z",
+  "tool": "own",
+  "step": "tools/exposure.py: footprints of export_features binned to the 100 m grid by the mean corner of their largest part, each counted times the zone's in_zone share of its cell",
+  "sources": [
+    {
+      "path": "data/toolkit/20261205T233612Z-export_grid-a106cd/grid_100m_be8214f3.tif",
+      "sha256": "be8214f331a02d6f55c7426cca2118dbf7a7ff89ba7f4fbb040a0fba2fa9513e"
+    },
+    {
+      "path": "data/toolkit/20261205T233228Z-export_grid-9bc3ae/grid_100m_ba0bacbf.tif",
+      "sha256": "ba0bacbf5a868f30b4136bb8bd67f1e92362f93a614d7959dbecdb583af884f7"
+    },
+    {
+      "path": "data/toolkit/20261206T000350Z-export_grid-a5c6c7/grid_100m_d4bed5ea.tif",
+      "sha256": "d4bed5ead6adc9eecdf835cf78d6d1eed44e553f779cf21cb6f5e74380885faf"
+    },
+    {
+      "path": "data/toolkit/20261206T002612Z-export_grid-e964a4/grid_100m_9202b8ac.tif",
+      "sha256": "9202b8ac4ee689dde66474eb4e87401bb6569fc66ef4f5b59a481b8c1b18d667"
+    },
+    {
+      "path": "data/toolkit/20261206T002612Z-export_grid-7828ac/grid_100m_a52dd61f.tif",
+      "sha256": "a52dd61f4da672effe326cbb4ddc52906f35c34e4e9be248b3f531da15db4362"
+    },
+    {
+      "path": "data/toolkit/20261206T002633Z-export_grid-085e32/grid_100m_95622440.tif",
+      "sha256": "956224404d19358b76466318aa8ebbd45be0e0c0444e77540712fd44798cb252"
+    },
+    {
+      "path": "data/toolkit/20261206T002634Z-export_grid-cf0516/grid_100m_07f171bb.tif",
+      "sha256": "07f171bb1520a955ff57e4a77fc8708c62a94a38f25e9a77be1210158ca51eb3"
+    },
+    {
+      "path": "data/toolkit/20261206T002634Z-export_grid-2c4857/grid_100m_7b183fa1.tif",
+      "sha256": "7b183fa1b3153ab28901af81c72a1d09d36b3f8eec8dd31317d075f9b82bf10b"
+    },
+    {
+      "path": "data/toolkit/20261206T002635Z-export_grid-f4aaac/grid_100m_ab93c370.tif",
+      "sha256": "ab93c37065c3cbec7cd87366bb8687d89c548633a486b148cf4c8b452d1de811"
+    },
+    {
+      "path": "data/toolkit/20261205T235527Z-export_features-da400c/protected_areas_5211c2c8.geojson",
+      "sha256": "5211c2c8fbb8c4aeddcff64c7436b8aa3b648d69d3a97a2c43de94cba9ce0a1c"
+    },
+    {
+      "path": "data/toolkit/20261206T000412Z-export_features-ccab9a/buildings_311eaa15.geojson",
+      "sha256": "311eaa156c58bb547fe9a655c6aa3c072010573a3a5d205a4f76fd803ffe0814"
+    },
+    {
+      "path": "data/toolkit/20261206T000429Z-export_features-dd0b05/buildings_c627a48f.geojson",
+      "sha256": "c627a48f04d1adb174ad9b598567a97780e5eb536c4c2a89c262d0ae331fc30a"
+    },
+    {
+      "path": "data/toolkit/20261206T000440Z-export_features-5882b1/buildings_96f3d0cd.geojson",
+      "sha256": "96f3d0cd405ed8f8d4b08b7497e5b083e9929e37ec0802d4bbe0c9539e28e19c"
+    },
+    {
+      "path": "data/toolkit/20261206T000503Z-export_features-67b048/buildings_5dc0d076.geojson",
+      "sha256": "5dc0d076414ab97dd955b806ac46fafa4b7787b4573b1b36a6d75ae9058b68f2"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "hamburg.exposure.flood_river.buildings_today",
+      "value": 74970.7,
+      "unit": "buildings"
+    },
+    {
+      "key": "hamburg.exposure.flood_coast.buildings_today",
+      "value": 0.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "hamburg.exposure.liquefaction.buildings_today",
+      "value": 0.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "hamburg.exposure.landslide.buildings_today",
+      "value": 691.3,
+      "unit": "buildings"
+    },
+    {
+      "key": "hamburg.exposure.wildfire.buildings_today",
+      "value": 332569.4,
+      "unit": "buildings"
+    },
+    {
+      "key": "hamburg.exposure.hot_days.buildings_today",
+      "value": 0.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "hamburg.exposure.quake_pga.buildings_today",
+      "value": 0.0,
+      "unit": "buildings"
+    }
+  ],
+  "writer": "tools/exposure.py",
+  "id": "20261206T012229Z-own-a1965d"
+}

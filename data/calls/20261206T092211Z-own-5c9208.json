@@ -1,0 +1,53 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T092211Z",
+  "tool": "own",
+  "step": "tools/hazards/evacuation.py: SUMO run on a network built from the toolkit's roads in the box; cars from the population band inside the flood_river zone; percentiles of arrival time at the nearest shelter",
+  "sources": [
+    {
+      "path": "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+      "sha256": "53b88e3520e482cfa50c0eb98a316011a7aa2fd35a17687139f6c66b1847bcf1"
+    },
+    {
+      "path": "data/toolkit/20261206T024800Z-export_features-69f304/roads_506b97b3.geojson",
+      "sha256": "506b97b3d10fff8f76cdc0f16af4e88a6a9e67ca1e1ff210704f773e6d9980d6"
+    },
+    {
+      "path": "data/toolkit/20261206T024843Z-export_grid-bece5c/grid_20m_4cc9ee4f.tif",
+      "sha256": "4cc9ee4f773b45224543d5bdcf9bfc7626630aa1cdd34d49b36edb19d181289b"
+    },
+    {
+      "path": "data/toolkit/20261206T024852Z-export_grid-97377c/grid_20m_13a290d2.tif",
+      "sha256": "13a290d2f8d5822da755b4f8f0ee529a61a71ef09496f942a1a7733327945055"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "seattle.sim.evacuation.shelters3.minutes_95_percent",
+      "value": 62.6,
+      "unit": "minutes"
+    },
+    {
+      "key": "seattle.sim.evacuation.shelters3.minutes_50_percent",
+      "value": 31.8,
+      "unit": "minutes"
+    },
+    {
+      "key": "seattle.sim.evacuation.shelters8.minutes_95_percent",
+      "value": 49.0,
+      "unit": "minutes"
+    },
+    {
+      "key": "seattle.sim.evacuation.shelters8.minutes_50_percent",
+      "value": 25.0,
+      "unit": "minutes"
+    },
+    {
+      "key": "seattle.sim.evacuation.cars_simulated",
+      "value": 1974,
+      "unit": "cars"
+    }
+  ],
+  "writer": "tools/hazards",
+  "id": "20261206T092211Z-own-5c9208"
+}

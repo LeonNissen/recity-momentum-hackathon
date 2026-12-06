@@ -1,0 +1,43 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233543Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "f279439ff5347ad0"
+    },
+    "kind": "waterways"
+  },
+  "status": "finished",
+  "call_id": "6e89ca04e867085d",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "6e89ca04e867085d",
+    "data_version": "2026-12-02b",
+    "summary": "4 waterways in 601 km2",
+    "payload": {
+      "kind": "waterways",
+      "count": 4,
+      "release": null
+    },
+    "files": [
+      {
+        "name": "waterways_34c759b2.geojson",
+        "media_type": "application/geo+json",
+        "ref": "34c759b21f14f117",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/34c759b21f14f117/waterways_34c759b2.geojson?Expires=1796514022&KeyName=pangeai-prod-cdn-signing-key&Signature=mRJ8q8Pq17bLu02uYxb8V7g-RJ0",
+        "url_expires_at": "2026-12-05T23:40:22.260Z"
+      }
+    ],
+    "pending": [],
+    "sources": "OMITTED_IN_LOG_COPY",
+    "caveats": [],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, San Francisco",
+  "id": "20261205T233543Z-export_features-432ad6"
+}

@@ -1,0 +1,45 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T233919Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "d9516e3cd18ba3e2"
+    },
+    "kind": "roads"
+  },
+  "status": "finished",
+  "call_id": "36781bd60c2f419d",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "36781bd60c2f419d",
+    "data_version": "2026-12-02b",
+    "summary": "43315 roads in 87 km2",
+    "payload": {
+      "kind": "roads",
+      "count": 43315,
+      "release": null
+    },
+    "files": [
+      {
+        "name": "roads_bc3ccc2b.geojson",
+        "media_type": "application/geo+json",
+        "ref": "bc3ccc2b47b3322c",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/bc3ccc2b47b3322c/roads_bc3ccc2b.geojson?Expires=1796514234&KeyName=pangeai-prod-cdn-signing-key&Signature=tGp98PeHnBS3FmxJiVg59OYNVlM",
+        "url_expires_at": "2026-12-05T23:43:54.437Z"
+      }
+    ],
+    "pending": [],
+    "sources": "OMITTED_IN_LOG_COPY",
+    "caveats": [
+      "Overture, through export_features"
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "",
+  "note": "coverage protocol, Lisbon",
+  "id": "20261205T233919Z-export_features-702629"
+}

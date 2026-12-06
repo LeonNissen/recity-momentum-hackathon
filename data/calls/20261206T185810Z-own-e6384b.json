@@ -1,0 +1,606 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T185810Z",
+  "tool": "own",
+  "step": "tools/smart_capacity.py: fixed saved plan and shelter cells; clipped toolkit building footprints x floors x 0.5 / 4.5 m2 (Sphere 2018 standard 3, source URL in output); unique capacity within 800 m of residual-zone cells; GTFS rail boarding points existing today and existing plus sited after; positive population deltas for the same mover cohort. Unverified usable share and building availability, no capacity allocation.",
+  "sources": [
+    {
+      "path": "data/toolkit/20261206T115616Z-export_grid-6b3e2b/grid_100m_53b88e35.tif",
+      "sha256": "53b88e3520e482cfa50c0eb98a316011a7aa2fd35a17687139f6c66b1847bcf1"
+    },
+    {
+      "path": "data/toolkit/20261206T115619Z-export_grid-a965a9/grid_100m_3040dc4d.tif",
+      "sha256": "3040dc4dc5e13a989b45c3f509decaa4c77c3c34d442c805960bea1badc1374d"
+    },
+    {
+      "path": "data/toolkit/20261206T115622Z-export_grid-c56929/grid_100m_072491dc.tif",
+      "sha256": "072491dc4340cd1618e49ed9daef813c0a7cc67931beef5b3b3bfebb07605245"
+    },
+    {
+      "path": "data/toolkit/20261206T115625Z-export_grid-97da35/grid_100m_2428dfe4.tif",
+      "sha256": "2428dfe45d2b036b7a4f7bc0ee4a1ba8b339cbaf8cca44620268ed138d07e058"
+    },
+    {
+      "path": "data/toolkit/20261206T115628Z-export_features-4c5741/protected_areas_45187022.geojson",
+      "sha256": "451870225d71c5cecbfd0e2f52e8825977ed2397d2d069c583a4947ed704d5f2"
+    },
+    {
+      "path": "data/toolkit/20261206T115651Z-export_features-9c0b40/buildings_fcd05e8e.geojson",
+      "sha256": "fcd05e8e2cd475fe89d9740eed4f98960672602374a7d2cb7ad50ef74e9b44be"
+    },
+    {
+      "path": "data/toolkit/20261206T115655Z-export_features-fcaf91/buildings_45212d2b.geojson",
+      "sha256": "45212d2b8c8257ba4801ff15ec44948b2fbbece2dbca2e21e21148f0cd258177"
+    },
+    {
+      "path": "data/toolkit/20261206T115658Z-export_features-6464f9/buildings_fbaa13a0.geojson",
+      "sha256": "fbaa13a0731e9a871bec12350259a28b4a88d4bd7079ab2a72b3b84cb21459c5"
+    },
+    {
+      "path": "data/toolkit/20261206T115702Z-export_features-b40a18/buildings_25d49a9b.geojson",
+      "sha256": "25d49a9bebfee33952c544860fefc15fee43230eba8f1953a43ea4141e99afdc"
+    },
+    {
+      "path": "data/shapes/seattle-compact_sponge.geojson",
+      "sha256": "7f5f3a3c13b6a75d824cf8be80de711ec144087572f57c8a7859c65c98d9a0f1"
+    },
+    {
+      "path": "data/siting/seattle-shelters.geojson",
+      "sha256": "f3fd5cb15729d9a1711c3e1265d539390dafd318d1b73815dc601347dd32f879"
+    },
+    {
+      "path": "data/siting/seattle-stops.geojson",
+      "sha256": "01d319fac8f60439c1b601380e4a8cf1b4005964b9451f640ceedcf5b23f4adb"
+    },
+    {
+      "path": "tools/smart_capacity.py",
+      "sha256": "9813582072f79cdb6e733f990c75a359da630d83a8804e0ae4f7a74079048e37"
+    },
+    {
+      "path": "tools/exposure.py",
+      "sha256": "0bce20d90746e5f06a1bcba9f4e4ae60d7b3707b7fe0326567067e9d96260703"
+    },
+    {
+      "path": "tools/protect.py",
+      "sha256": "e7125c9bc6f21622df676fa19b898425cf6c3ab1c78d1da3d534596948fb158b"
+    },
+    {
+      "path": "data/siting/rail-inputs/sound-transit.zip",
+      "sha256": "4238bbfeb113c4079486443e93b0e892b9513b1a2d9746b17fb0e131e03e9ef3"
+    },
+    {
+      "path": "data/siting/rail-inputs/king-county.zip",
+      "sha256": "dbcea36bdf4dca4f22f6e5d55255a8e2a6ed95f296826871363d78b0e0500872"
+    },
+    {
+      "path": "data/siting/rail-inputs/monorail.zip",
+      "sha256": "f8c0c0baf5d11d088c0205b811cec787dacf5df31cf0baa51e69338493e4f1af"
+    },
+    {
+      "path": "data/siting/rail-inputs/manifest.json",
+      "sha256": "a8691333b80273e3a11425df0df3af264065604322adbf80b507c40867552733"
+    },
+    {
+      "path": "data/siting/seattle-smart-capacity.json",
+      "sha256": "d3cbd5a35e15b7621f46da3a2081574089905bdb6bb782c2474f3c729ad4c4b2"
+    },
+    {
+      "path": "data/siting/seattle-existing-rail.geojson",
+      "sha256": "93ed3656e77d67128ab72594db69b5ff31960948757a3f7a7f61e2cab8921e49"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "seattle.smart_capacity.compact_sponge.shelters.sites",
+      "value": 86,
+      "unit": "count"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.shelters.empty_sites",
+      "value": 2,
+      "unit": "count"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.shelters.capacity_all_sites",
+      "value": 36572,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.shelters.zone_residents",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.shelters.capacity_within_800m_of_zone",
+      "value": 0,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.shelters.places_per_zone_resident",
+      "value": null,
+      "unit": "places/resident"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.shelters.zone_residents_with_nonzero_capacity_in_reach",
+      "value": 0.0,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.shelters.zone_residents_with_any_site_in_reach",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.transport.movers",
+      "value": 240211.59569634937,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.transport.arrivals",
+      "value": 240211.6085060318,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.transport.old_home_near_existing",
+      "value": 28765.118495147675,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.transport.new_home_near_existing_plus_sited",
+      "value": 71461.03018739104,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.transport.share_old",
+      "value": 0.11974908376825222,
+      "unit": "share"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.transport.share_new",
+      "value": 0.29749200899412315,
+      "unit": "share"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.transport.old_home_near_existing_plus_sited",
+      "value": 33843.168897327036,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.transport.new_home_near_existing",
+      "value": 57257.25379599929,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S01.capacity_persons",
+      "value": 3038,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S02.capacity_persons",
+      "value": 1947,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S03.capacity_persons",
+      "value": 754,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S04.capacity_persons",
+      "value": 332,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S05.capacity_persons",
+      "value": 688,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S06.capacity_persons",
+      "value": 713,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S07.capacity_persons",
+      "value": 467,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S08.capacity_persons",
+      "value": 41,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S09.capacity_persons",
+      "value": 305,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S10.capacity_persons",
+      "value": 124,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S11.capacity_persons",
+      "value": 723,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S12.capacity_persons",
+      "value": 144,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S13.capacity_persons",
+      "value": 348,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S14.capacity_persons",
+      "value": 351,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S15.capacity_persons",
+      "value": 30,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S16.capacity_persons",
+      "value": 352,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S17.capacity_persons",
+      "value": 346,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S18.capacity_persons",
+      "value": 520,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S19.capacity_persons",
+      "value": 0,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S20.capacity_persons",
+      "value": 55,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S21.capacity_persons",
+      "value": 421,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S22.capacity_persons",
+      "value": 199,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S23.capacity_persons",
+      "value": 428,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S24.capacity_persons",
+      "value": 324,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S25.capacity_persons",
+      "value": 1232,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S26.capacity_persons",
+      "value": 258,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S27.capacity_persons",
+      "value": 608,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S28.capacity_persons",
+      "value": 156,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S29.capacity_persons",
+      "value": 398,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S30.capacity_persons",
+      "value": 73,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S31.capacity_persons",
+      "value": 33,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S32.capacity_persons",
+      "value": 463,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S33.capacity_persons",
+      "value": 0,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S34.capacity_persons",
+      "value": 412,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S35.capacity_persons",
+      "value": 532,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S36.capacity_persons",
+      "value": 227,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S37.capacity_persons",
+      "value": 290,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S38.capacity_persons",
+      "value": 400,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S39.capacity_persons",
+      "value": 296,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S40.capacity_persons",
+      "value": 398,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S41.capacity_persons",
+      "value": 0,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S42.capacity_persons",
+      "value": 462,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S43.capacity_persons",
+      "value": 410,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S44.capacity_persons",
+      "value": 290,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S45.capacity_persons",
+      "value": 306,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S46.capacity_persons",
+      "value": 295,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S47.capacity_persons",
+      "value": 196,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S48.capacity_persons",
+      "value": 255,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S49.capacity_persons",
+      "value": 255,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S50.capacity_persons",
+      "value": 222,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S51.capacity_persons",
+      "value": 396,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S52.capacity_persons",
+      "value": 408,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S53.capacity_persons",
+      "value": 3582,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S54.capacity_persons",
+      "value": 354,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S55.capacity_persons",
+      "value": 531,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S56.capacity_persons",
+      "value": 0,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S57.capacity_persons",
+      "value": 682,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S58.capacity_persons",
+      "value": 431,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S59.capacity_persons",
+      "value": 235,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S60.capacity_persons",
+      "value": 235,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S61.capacity_persons",
+      "value": 341,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S62.capacity_persons",
+      "value": 294,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S63.capacity_persons",
+      "value": 184,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S64.capacity_persons",
+      "value": 116,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S65.capacity_persons",
+      "value": 256,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S66.capacity_persons",
+      "value": 3,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S67.capacity_persons",
+      "value": 23,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S68.capacity_persons",
+      "value": 247,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S69.capacity_persons",
+      "value": 1977,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S70.capacity_persons",
+      "value": 320,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S71.capacity_persons",
+      "value": 228,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S72.capacity_persons",
+      "value": 374,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S73.capacity_persons",
+      "value": 377,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S74.capacity_persons",
+      "value": 375,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S75.capacity_persons",
+      "value": 528,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S76.capacity_persons",
+      "value": 157,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S77.capacity_persons",
+      "value": 283,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S78.capacity_persons",
+      "value": 280,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S79.capacity_persons",
+      "value": 285,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S80.capacity_persons",
+      "value": 173,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S81.capacity_persons",
+      "value": 348,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S82.capacity_persons",
+      "value": 251,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S83.capacity_persons",
+      "value": 269,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S84.capacity_persons",
+      "value": 351,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S85.capacity_persons",
+      "value": 281,
+      "unit": "persons"
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.site.S86.capacity_persons",
+      "value": 280,
+      "unit": "persons"
+    }
+  ],
+  "writer": "Codex: shelter capacity and mover transit",
+  "id": "20261206T185810Z-own-e6384b"
+}

@@ -1,0 +1,30 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261206T015735Z",
+  "tool": "check_city",
+  "arguments": {
+    "boundary_ref": "eeeee6f228d9c0ef"
+  },
+  "status": "unfinished",
+  "call_id": null,
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": null,
+    "data_version": "2026-12-02b",
+    "summary": "built 4 of 5 tiles. 1 part still to build (listed in pending): call again with the same arguments to resume.",
+    "payload": null,
+    "files": [],
+    "pending": [
+      "806_129"
+    ],
+    "sources": [],
+    "caveats": [],
+    "retry_after_s": 0
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "momentum-resilient-city-bd",
+  "note": "tool_use_id toolu_016psN4kcpB2beAxQ5Tfkcpk",
+  "id": "20261206T015735Z-check_city-90f893"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261206T020413Z",
+  "tool": "find_place",
+  "arguments": {
+    "name": "Christchurch City",
+    "country": "New Zealand",
+    "admin_level": 7
+  },
+  "status": "unfinished",
+  "call_id": null,
+  "data_version": null,
+  "response": {
+    "code": "place_not_found",
+    "message": "No boundary polygon at OSM admin level 7 was found for 'Christchurch City, New Zealand'. The matches were: Christchurch Central, Christchurch, Christchurch City, Canterbury, New Zealand (no admin level).",
+    "hint": "call again with admin_level (2 country, 4 state or region, and 5 to 10 for districts and cities, which vary by country), or with the name of a containing area from the message; or draw the boundary and save it with save_shapes",
+    "extras": {}
+  },
+  "numbers": [],
+  "files": [],
+  "writer": "momentum-resilient-city-bd",
+  "note": "tool_use_id toolu_01RXHo1AZjiGmjfHnnBX4tbi",
+  "id": "20261206T020413Z-find_place-e5b1eb"
+}

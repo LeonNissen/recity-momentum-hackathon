@@ -1,0 +1,58 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261205T235633Z",
+  "tool": "export_features",
+  "arguments": {
+    "area": {
+      "shapes_ref": "fe750dd3d2339a1b"
+    },
+    "kind": "roads"
+  },
+  "status": "finished",
+  "call_id": "48b2e28ecb24b283",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "48b2e28ecb24b283",
+    "data_version": "2026-12-02b",
+    "summary": "109 roads in 233 km2, Overture 2026-11-18.0",
+    "payload": {
+      "kind": "roads",
+      "count": 109,
+      "release": "2026-11-18.0"
+    },
+    "files": [
+      {
+        "name": "roads_7e30667d.geojson",
+        "media_type": "application/geo+json",
+        "ref": "7e30667d6a067c63",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/7e30667d6a067c63/roads_7e30667d.geojson?Expires=1796515293&KeyName=pangeai-prod-cdn-signing-key&Signature=Dy3csgou07BHKzOyoO96atuBLWQ",
+        "url_expires_at": "2026-12-06T00:01:33.413Z"
+      }
+    ],
+    "pending": [],
+    "sources": [
+      {
+        "layer": "roads",
+        "dataset_id": "overture 2026-11-18.0 transportation",
+        "licence": "ODbL 1.0, (c) OpenStreetMap contributors, Overture Maps Foundation"
+      }
+    ],
+    "caveats": [
+      "Overture, through export_features"
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [
+    {
+      "path": "data/toolkit/20261205T235633Z-export_features-dfcd8b/roads_7e30667d.geojson",
+      "sha256": "7e30667d6a067c6335daeb0ac46cdd2124d6dbfcfffbac189413798753cd1b2e",
+      "bytes": 45913,
+      "source_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/7e30667d6a067c63/roads_7e30667d.geojson?Expires=1796515293&KeyName=pangeai-prod-cdn-signing-key&Signature=Dy3csgou07BHKzOyoO96atuBLWQ"
+    }
+  ],
+  "writer": "momentum-resilient-city-24",
+  "note": "tool_use_id toolu_01PXK2H2uFbqWQdVcDvcWSee",
+  "id": "20261205T235633Z-export_features-dfcd8b"
+}

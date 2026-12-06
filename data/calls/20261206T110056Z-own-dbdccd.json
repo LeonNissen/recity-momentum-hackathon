@@ -1,0 +1,134 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T110056Z",
+  "tool": "own",
+  "step": "tools/hazards/physical_flood.py: own local-inertial scenario; per-city peak exposure and independent water-volume ledger; numerical calibration does not replace toolkit scored map",
+  "sources": [
+    {
+      "path": "data/hazards/seattle/physical_river.npz",
+      "sha256": "7617fef6b33eaa9e9b01dff5de8ee92a3fe81f95c0dfae919d4911b9afba7f04"
+    },
+    {
+      "path": "data/rehousing/seattle-plan-compact_sponge.tif",
+      "sha256": "d3461518a1c6ff99e71cd8ccb37fd061092981692f673f227e4ee3b1e790622d"
+    },
+    {
+      "path": "data/styles/seattle-compact_sponge.geojson",
+      "sha256": "0287c9ea82e50ef9c5dbb66a6598958c146211b3bcfe113b2b82891c5e61adde"
+    },
+    {
+      "path": "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+      "sha256": "53b88e3520e482cfa50c0eb98a316011a7aa2fd35a17687139f6c66b1847bcf1"
+    },
+    {
+      "path": "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+      "sha256": "3040dc4dc5e13a989b45c3f509decaa4c77c3c34d442c805960bea1badc1374d"
+    },
+    {
+      "path": "data/toolkit/20261206T024832Z-export_features-a93409/buildings_fcd05e8e.geojson",
+      "sha256": "fcd05e8e2cd475fe89d9740eed4f98960672602374a7d2cb7ad50ef74e9b44be"
+    },
+    {
+      "path": "data/toolkit/20261206T024833Z-export_features-4e7b80/buildings_fbaa13a0.geojson",
+      "sha256": "fbaa13a0731e9a871bec12350259a28b4a88d4bd7079ab2a72b3b84cb21459c5"
+    },
+    {
+      "path": "data/toolkit/20261206T024833Z-export_features-7e30f9/buildings_45212d2b.geojson",
+      "sha256": "45212d2b8c8257ba4801ff15ec44948b2fbbece2dbca2e21e21148f0cd258177"
+    },
+    {
+      "path": "data/toolkit/20261206T024834Z-export_features-48cd2b/buildings_25d49a9b.geojson",
+      "sha256": "25d49a9bebfee33952c544860fefc15fee43230eba8f1953a43ea4141e99afdc"
+    },
+    {
+      "path": "data/toolkit/20261206T024843Z-export_grid-bece5c/grid_20m_4cc9ee4f.tif",
+      "sha256": "4cc9ee4f773b45224543d5bdcf9bfc7626630aa1cdd34d49b36edb19d181289b"
+    },
+    {
+      "path": "data/toolkit/20261206T024852Z-export_grid-97377c/grid_20m_13a290d2.tif",
+      "sha256": "13a290d2f8d5822da755b4f8f0ee529a61a71ef09496f942a1a7733327945055"
+    },
+    {
+      "path": "tools/hazards/cities.json",
+      "sha256": "8ed3f066d284fd4b6d05690fd7a94a1e130799a5fac25d568e41c5057f5edfa7"
+    },
+    {
+      "path": "tools/hazards/coast_flood.py",
+      "sha256": "ba4483419f060301f441e657d53e78135eab64299bf507a1f6ba4ba3fbe3fa82"
+    },
+    {
+      "path": "tools/hazards/flood_wave.py",
+      "sha256": "e5d588d769f2d0565746bc65d48fe105fc8f0b27d14ce01c8eefe9ffebd725fc"
+    },
+    {
+      "path": "tools/hazards/hazcommon.py",
+      "sha256": "5fe8a13f5ff07ad043d90ed7aeb0684eda3fec30d43da47a8946b096e7de1c69"
+    },
+    {
+      "path": "tools/hazards/physical_flood.py",
+      "sha256": "f07f94d5d05c3ba1168dbeb6b6e7a0f05d4d8605c1dc1be85be41dedd60467d1"
+    },
+    {
+      "path": "tools/hazards/shallow_water.py",
+      "sha256": "104ca342dea6b66f8d9d6440ab580bd1ead36b4cf6df2c43aa7a95c2fb91bec1"
+    },
+    {
+      "path": "tools/hazards/sponge.py",
+      "sha256": "d8c27f937d9df88e76e6e1be9e3d564a1b879a2515930c9c35ea854658e29f38"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "seattle.sim.physical_river.today.residents_at_resident_peak",
+      "value": 5448.353,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.physical_river.today.buildings_at_resident_peak",
+      "value": 5548,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.sim.physical_river.today.first_resident_water_to_peak",
+      "value": 380.0,
+      "unit": "minutes"
+    },
+    {
+      "key": "seattle.sim.physical_river.today.max_relative_mass_residual",
+      "value": 2.6719135513703254e-15,
+      "unit": "share"
+    },
+    {
+      "key": "seattle.sim.physical_river.plan.residents_at_resident_peak",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.physical_river.plan.buildings_at_resident_peak",
+      "value": 0.0,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.sim.physical_river.plan.first_resident_water_to_peak",
+      "value": null,
+      "unit": "minutes"
+    },
+    {
+      "key": "seattle.sim.physical_river.plan.max_relative_mass_residual",
+      "value": 3.700499422218402e-15,
+      "unit": "share"
+    },
+    {
+      "key": "seattle.sim.physical_river.rp500_extent_iou",
+      "value": 0.757,
+      "unit": "share"
+    },
+    {
+      "key": "seattle.sim.physical_river.rp500_depth_rmse",
+      "value": 2.726733067827815,
+      "unit": "m"
+    }
+  ],
+  "writer": "tools/hazards",
+  "id": "20261206T110056Z-own-dbdccd"
+}

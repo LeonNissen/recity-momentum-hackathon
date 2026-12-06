@@ -1,0 +1,68 @@
+{
+  "kind": "own",
+  "time_utc": "20261206T105838Z",
+  "tool": "own",
+  "step": "tools/hazards/flood_wave.py: last frame = the toolkit's river depth band in the box (depth over 0, water occurrence under 75%, inside the boundary); population band, building centres, the plan raster and the style's park and wetland cells summed under it; frames before it by an assumed arrival and rise",
+  "sources": [
+    {
+      "path": "data/rehousing/seattle-plan-compact_sponge.tif",
+      "sha256": "d3461518a1c6ff99e71cd8ccb37fd061092981692f673f227e4ee3b1e790622d"
+    },
+    {
+      "path": "data/styles/seattle-compact_sponge.geojson",
+      "sha256": "0287c9ea82e50ef9c5dbb66a6598958c146211b3bcfe113b2b82891c5e61adde"
+    },
+    {
+      "path": "data/toolkit/20261206T024843Z-export_grid-bece5c/grid_20m_4cc9ee4f.tif",
+      "sha256": "4cc9ee4f773b45224543d5bdcf9bfc7626630aa1cdd34d49b36edb19d181289b"
+    },
+    {
+      "path": "data/toolkit/20261206T024852Z-export_grid-97377c/grid_20m_13a290d2.tif",
+      "sha256": "13a290d2f8d5822da755b4f8f0ee529a61a71ef09496f942a1a7733327945055"
+    }
+  ],
+  "numbers": [
+    {
+      "key": "seattle.sim.wave.rp100.frames",
+      "value": 61,
+      "unit": "frames"
+    },
+    {
+      "key": "seattle.sim.wave.rp100.minutes_to_final_map",
+      "value": 570,
+      "unit": "minutes"
+    },
+    {
+      "key": "seattle.sim.wave.rp100.final.wet_km2",
+      "value": 18.09,
+      "unit": "km2"
+    },
+    {
+      "key": "seattle.sim.wave.rp100.final.residents_in_water",
+      "value": 5234,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.wave.rp100.final.buildings_in_water",
+      "value": 5286,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.sim.wave.rp100.final.plan.residents_in_water",
+      "value": 0,
+      "unit": "residents"
+    },
+    {
+      "key": "seattle.sim.wave.rp100.final.plan.buildings_in_water",
+      "value": 2572,
+      "unit": "buildings"
+    },
+    {
+      "key": "seattle.sim.wave.rp100.final.share_of_wet_ground_on_plan_park_or_wetland",
+      "value": 0.223,
+      "unit": "share"
+    }
+  ],
+  "writer": "tools/hazards",
+  "id": "20261206T105838Z-own-bf44a5"
+}

@@ -1,0 +1,129 @@
+{
+  "kind": "toolkit",
+  "time_utc": "20261206T020905Z",
+  "tool": "export_grid",
+  "arguments": {
+    "area": {
+      "shapes_ref": "4bba545ae9ff46a7"
+    },
+    "layers": [
+      "slope",
+      "land_cover"
+    ],
+    "cell_m": 100
+  },
+  "status": "finished",
+  "call_id": "776d70d9e93e6916",
+  "data_version": "2026-12-02b",
+  "response": {
+    "ok": true,
+    "call_id": "776d70d9e93e6916",
+    "data_version": "2026-12-02b",
+    "summary": "12 bands, 300 x 262 cells of 100 m over 342 km2",
+    "payload": {
+      "cell_m": 100,
+      "width": 300,
+      "height": 262,
+      "bands": [
+        {
+          "layer": "slope",
+          "unit": "degrees",
+          "aggregation": "mean"
+        },
+        {
+          "layer": "land_cover:tree cover",
+          "unit": "share",
+          "aggregation": "class_share"
+        },
+        {
+          "layer": "land_cover:shrubland",
+          "unit": "share",
+          "aggregation": "class_share"
+        },
+        {
+          "layer": "land_cover:grassland",
+          "unit": "share",
+          "aggregation": "class_share"
+        },
+        {
+          "layer": "land_cover:cropland",
+          "unit": "share",
+          "aggregation": "class_share"
+        },
+        {
+          "layer": "land_cover:built-up",
+          "unit": "share",
+          "aggregation": "class_share"
+        },
+        {
+          "layer": "land_cover:bare",
+          "unit": "share",
+          "aggregation": "class_share"
+        },
+        {
+          "layer": "land_cover:snow and ice",
+          "unit": "share",
+          "aggregation": "class_share"
+        },
+        {
+          "layer": "land_cover:water",
+          "unit": "share",
+          "aggregation": "class_share"
+        },
+        {
+          "layer": "land_cover:wetland",
+          "unit": "share",
+          "aggregation": "class_share"
+        },
+        {
+          "layer": "land_cover:mangroves",
+          "unit": "share",
+          "aggregation": "class_share"
+        },
+        {
+          "layer": "land_cover:moss and lichen",
+          "unit": "share",
+          "aggregation": "class_share"
+        }
+      ]
+    },
+    "files": [
+      {
+        "name": "grid_100m_7f482232.tif",
+        "media_type": "image/tiff",
+        "ref": "7f482232aacea32e",
+        "download_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/7f482232aacea32e/grid_100m_7f482232.tif?Expires=1796523245&KeyName=pangeai-prod-cdn-signing-key&Signature=JgP9PDTpRQmLdUkoD9mzUra0NAQ",
+        "url_expires_at": "2026-12-06T02:14:05.902Z"
+      }
+    ],
+    "pending": [],
+    "sources": [
+      {
+        "layer": "slope",
+        "dataset_id": "tiff/dem_glo30_global_30m/dem_glo30_global_30m.vrt",
+        "licence": "Derived from Copernicus DEM GLO-30"
+      },
+      {
+        "layer": "land_cover",
+        "dataset_id": "tiff/esa_worldcover_2021_v200_global_10m/esa_worldcover_2021_v200_global_10m.vrt",
+        "licence": "ESA WorldCover 2021 v200, CC BY 4.0"
+      }
+    ],
+    "caveats": [
+      "Cells on the area's edge count only the part inside the area"
+    ],
+    "retry_after_s": null
+  },
+  "numbers": [],
+  "files": [
+    {
+      "path": "data/toolkit/20261206T020905Z-export_grid-9073e7/grid_100m_7f482232.tif",
+      "sha256": "7f482232aacea32edea2e27c27f770ad0deb1890ba6f6db10bb739e422ab62c2",
+      "bytes": 320835,
+      "source_url": "https://cdn.pangeai.com/private/organizations/xIPfUeU9zAbPGviJ9xWVcyAdeaqrvpOF/outputs/hackathon/7f482232aacea32e/grid_100m_7f482232.tif?Expires=1796523245&KeyName=pangeai-prod-cdn-signing-key&Signature=JgP9PDTpRQmLdUkoD9mzUra0NAQ"
+    }
+  ],
+  "writer": "momentum-resilient-city-bd",
+  "note": "tool_use_id toolu_01VYrEkCg6TmXeGHRRCAk6Rv",
+  "id": "20261206T020905Z-export_grid-9073e7"
+}
