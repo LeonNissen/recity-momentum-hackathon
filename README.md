@@ -2,7 +2,7 @@
 
 Our entry to PangeAI's "Utopia vs the Earth" challenge at the MomenTUM Hackathon, San Francisco, 5–6 December 2026.
 
-**Team:** **TODO: registered team name** · **PangeAI organisation:** **TODO: PangeAI organisation name** · **Film:** **TODO: film link (YouTube) or zipped MP4 in `film/`**
+**Team:** FFL · **PangeAI organisation:** Leon Nissen's Organization + Florian Hörberg's Organization + Felix Schäfer's Organization · **Film:** **TODO: film link (YouTube) or zipped MP4 in `film/`**
 
 ![Seattle 2080, proposed city](twin/future/preview.jpg)
 
