@@ -1,0 +1,51 @@
+{
+  "kind": "own numerical verification on synthetic ground, not event validation",
+  "incline_transient": [
+    {
+      "dt_s": 0.01,
+      "time_s": 5.0,
+      "analytic_speed_m_s": 8.846548566074803,
+      "speed_m_s": 8.830559492770142,
+      "absolute_error_m_s": 0.01598907330466126
+    },
+    {
+      "dt_s": 0.005,
+      "time_s": 5.0,
+      "analytic_speed_m_s": 8.846548566074803,
+      "speed_m_s": 8.838552624235769,
+      "absolute_error_m_s": 0.007995941839034515
+    }
+  ],
+  "resolution_study": [
+    {
+      "cell_m": 20.0,
+      "initial_volume_m3": 9600.0,
+      "relative_mass_error": 9.473903143468002e-16,
+      "center_of_mass_x_m": 182.71953663073768,
+      "area_reached_m2": 17600.0,
+      "eastmost_reached_center_m": 210.0,
+      "max_speed_m_s": 7.079820156097412,
+      "boundary_reached": false
+    },
+    {
+      "cell_m": 10.0,
+      "initial_volume_m3": 9600.0,
+      "relative_mass_error": 3.789561257387201e-16,
+      "center_of_mass_x_m": 180.78686075657006,
+      "area_reached_m2": 17000.0,
+      "eastmost_reached_center_m": 205.0,
+      "max_speed_m_s": 7.342452049255371,
+      "boundary_reached": false
+    },
+    {
+      "cell_m": 5.0,
+      "initial_volume_m3": 9600.0,
+      "relative_mass_error": 3.789561257387201e-16,
+      "center_of_mass_x_m": 180.51464692123386,
+      "area_reached_m2": 16500.0,
+      "eastmost_reached_center_m": 207.5,
+      "max_speed_m_s": 7.6312103271484375,
+      "boundary_reached": false
+    }
+  ]
+}

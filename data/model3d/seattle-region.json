@@ -1,0 +1,34 @@
+{
+  "credit": "Contains modified Copernicus Sentinel data (2025)",
+  "date": "2025-06-08",
+  "gapFillDate": "2025-06-30",
+  "product": "Sentinel-2 L2A true colour",
+  "crs": "EPSG:32610",
+  "bounds": [
+    499920,
+    5171840,
+    614720,
+    5317440
+  ],
+  "pixelMetres": 40,
+  "emptyShare": 0.0,
+  "sources": [
+    "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/10/T/DS/2025/6/S2C_10TDS_20250630_0_L2A/TCI.tif",
+    "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/10/T/DT/2025/6/S2C_10TDT_20250630_0_L2A/TCI.tif",
+    "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/10/T/ES/2025/6/S2C_10TES_20250630_0_L2A/TCI.tif",
+    "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/10/T/ET/2025/6/S2C_10TET_20250630_0_L2A/TCI.tif",
+    "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/10/T/FS/2025/6/S2C_10TFS_20250630_0_L2A/TCI.tif",
+    "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/10/T/FT/2025/6/S2C_10TFT_20250630_0_L2A/TCI.tif",
+    "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/10/U/EU/2025/6/S2C_10UEU_20250630_0_L2A/TCI.tif",
+    "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/10/U/FU/2025/6/S2C_10UFU_20250630_0_L2A/TCI.tif",
+    "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/10/T/DS/2025/6/S2B_10TDS_20250608_0_L2A/TCI.tif",
+    "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/10/T/DT/2025/6/S2B_10TDT_20250608_0_L2A/TCI.tif",
+    "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/10/T/ES/2025/6/S2B_10TES_20250608_0_L2A/TCI.tif",
+    "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/10/T/ET/2025/6/S2B_10TET_20250608_0_L2A/TCI.tif",
+    "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/10/T/FS/2025/6/S2B_10TFS_20250608_0_L2A/TCI.tif",
+    "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/10/T/FT/2025/6/S2B_10TFT_20250608_0_L2A/TCI.tif",
+    "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/10/U/DU/2025/6/S2B_10UDU_20250608_0_L2A/TCI.tif",
+    "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/10/U/EU/2025/6/S2B_10UEU_20250608_0_L2A/TCI.tif",
+    "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/10/U/FU/2025/6/S2B_10UFU_20250608_0_L2A/TCI.tif"
+  ]
+}

@@ -1,0 +1,1954 @@
+{
+ "city": "seattle",
+ "label": "Own wildfire spread scenario · assumed dry east wind and fuel transfer · not a forecast or safety claim",
+ "kind": "own model: stochastic cellular-automaton wildfire spread",
+ "use": "Explanatory stress scenario, never the scored WUI exposure, a forecast, or proof of safety",
+ "affected_definition": "Residents in reached cells; fractional retained equivalents of today's building centroids in those cells. Vegetation burns in the model; structural ignition and new/rebuilt buildings are not estimated",
+ "clock_note": "20-minute steps transferred from a Portugal calibration; Seattle clock unvalidated. Dry-east stress case is not maximum burned area across tested wind settings; the no-wind baseline spreads more broadly",
+ "bounds": [
+  -122.46013616174142,
+  47.480454342137314,
+  -122.22387924201799,
+  47.73467756754314
+ ],
+ "crs": "EPSG:4326",
+ "grid": {
+  "rows": 283,
+  "cols": 263,
+  "nominal_resolution_m": 100,
+  "cell_north_south_m": 99.327,
+  "cell_east_west_m": 67.421,
+  "row_0": "north"
+ },
+ "model": {
+  "name": "Freire & DaCamara 2019 baseline N1, after Alexandridis 2008",
+  "url": "https://nhess.copernicus.org/articles/19/169/2019/",
+  "equations": "1-4; states/rules in section 2.3; parameters and time in 2.5",
+  "p0": 0.58,
+  "a_s": 0.078,
+  "c1": 0.045,
+  "c2": 0.131,
+  "slope_angle_unit": "radians (literal atan; source does not explicitly specify; degree sensitivity included)",
+  "wind_speed_unit": "m/s",
+  "step_minutes": 20,
+  "spotting": false,
+  "seed": 138,
+  "neighbours": 8,
+  "burning_duration_steps": 1
+ },
+ "wind": {
+  "speed_m_s": 20.0,
+  "from_compass_degrees": 90,
+  "toward": "west",
+  "status": "assumed uniform dry east wind for Seattle stress case, not a measured Seattle event",
+  "source": "https://journals.ametsoc.org/view/journals/wefo/36/5/WAF-D-21-0028.1.xml",
+  "basis": "Mass et al. 2021 document dry east/northeast flow and regional 30-40 kt east winds across the Cascade crest in September 2020; local uniformity and duration are assumed"
+ },
+ "inputs": {
+  "files": [
+   "data/rehousing/seattle-plan-compact_sponge.tif",
+   "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+   "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+   "data/toolkit/20261206T024759Z-export_features-6f56dd/railways_e69b56d7.geojson",
+   "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+   "data/toolkit/20261206T024832Z-export_features-a93409/buildings_fcd05e8e.geojson",
+   "data/toolkit/20261206T024833Z-export_features-4e7b80/buildings_fbaa13a0.geojson",
+   "data/toolkit/20261206T024833Z-export_features-7e30f9/buildings_45212d2b.geojson",
+   "data/toolkit/20261206T024834Z-export_features-48cd2b/buildings_25d49a9b.geojson",
+   "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+   "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+   "data/toolkit/20261206T025014Z-export_grid-09d59c/grid_100m_c3784d3e.tif",
+   "tools/buildings_after.py",
+   "tools/designer.py",
+   "tools/rehousing.py",
+   "tools/scorecard_constants.json",
+   "tools/styles.json"
+  ],
+  "sha256": {
+   "data/rehousing/seattle-plan-compact_sponge.tif": "d3461518a1c6ff99e71cd8ccb37fd061092981692f673f227e4ee3b1e790622d",
+   "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif": "53b88e3520e482cfa50c0eb98a316011a7aa2fd35a17687139f6c66b1847bcf1",
+   "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif": "3040dc4dc5e13a989b45c3f509decaa4c77c3c34d442c805960bea1badc1374d",
+   "data/toolkit/20261206T024759Z-export_features-6f56dd/railways_e69b56d7.geojson": "e69b56d771da8073217f573885bd796d6cbe42d1d877f90355120a6869cffe70",
+   "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson": "451870225d71c5cecbfd0e2f52e8825977ed2397d2d069c583a4947ed704d5f2",
+   "data/toolkit/20261206T024832Z-export_features-a93409/buildings_fcd05e8e.geojson": "fcd05e8e2cd475fe89d9740eed4f98960672602374a7d2cb7ad50ef74e9b44be",
+   "data/toolkit/20261206T024833Z-export_features-4e7b80/buildings_fbaa13a0.geojson": "fbaa13a0731e9a871bec12350259a28b4a88d4bd7079ab2a72b3b84cb21459c5",
+   "data/toolkit/20261206T024833Z-export_features-7e30f9/buildings_45212d2b.geojson": "45212d2b8c8257ba4801ff15ec44948b2fbbece2dbca2e21e21148f0cd258177",
+   "data/toolkit/20261206T024834Z-export_features-48cd2b/buildings_25d49a9b.geojson": "25d49a9bebfee33952c544860fefc15fee43230eba8f1953a43ea4141e99afdc",
+   "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif": "072491dc4340cd1618e49ed9daef813c0a7cc67931beef5b3b3bfebb07605245",
+   "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif": "2428dfe45d2b036b7a4f7bc0ee4a1ba8b339cbaf8cca44620268ed138d07e058",
+   "data/toolkit/20261206T025014Z-export_grid-09d59c/grid_100m_c3784d3e.tif": "c3784d3e46338f0b3045e7311da63d27bf19d0334c4a6bd4fc7d9046d57a5f3b",
+   "tools/buildings_after.py": "75bb658027f2cadaf6ec3a7716d02c0af2d24b6d487f9ef1cc6944c862e6a58f",
+   "tools/designer.py": "e82b7ee1318dca93a6f0279fd7fbaa35de4de42ba7173d140cdd18f79394d6ea",
+   "tools/rehousing.py": "a9846c186bc1f9220ae791a39142651788211f76d3bb130a2162d5c06893f83d",
+   "tools/scorecard_constants.json": "504786cca345a45803549ca24f85658b9e07c6ef644fb19b8c98137ffc191590",
+   "tools/styles.json": "81b4fe2c1f9e2780c4117eaa5d6290ed437fefcb0926aac40dafb9926960b2d5"
+  },
+  "plan": "data/rehousing/seattle-plan-compact_sponge.tif",
+  "plan_sha256": "d3461518a1c6ff99e71cd8ccb37fd061092981692f673f227e4ee3b1e790622d",
+  "canopy_call": "9ea99f75ea2cd102",
+  "toolkit_classes": "WUI classes, not ordered severity classes"
+ },
+ "ignitions": [
+  {
+   "row": 1,
+   "col": 105,
+   "lon": -122.36536389926681,
+   "lat": 47.73333009461696,
+   "woody_wui_share": 1.0
+  },
+  {
+   "row": 237,
+   "col": 131,
+   "lon": -122.3420077018797,
+   "lat": 47.52132768756475,
+   "woody_wui_share": 1.0
+  },
+  {
+   "row": 225,
+   "col": 70,
+   "lon": -122.39680493421099,
+   "lat": 47.53210747097418,
+   "woody_wui_share": 1.0
+  },
+  {
+   "row": 25,
+   "col": 98,
+   "lon": -122.37165210625564,
+   "lat": 47.71177052779809,
+   "woody_wui_share": 1.0
+  }
+ ],
+ "frames": [
+  {
+   "minute": 0,
+   "overlay": "wildfire_spread/fire_000.png",
+   "overlay_plan": "wildfire_spread/fire_plan_000.png",
+   "burned_km2": 0.027,
+   "burned_km2_plan": 0.027,
+   "reached_cell_footprint_km2": 0.027,
+   "reached_cell_footprint_km2_plan": 0.027,
+   "residents_affected_today": 0.05,
+   "residents_affected_plan": 0.0,
+   "buildings_affected_today": 0.0,
+   "buildings_affected_plan": 0.0,
+   "plan_without_firebreak": {
+    "burned_km2": 0.027,
+    "residents_affected": 0.0,
+    "buildings_affected": 0.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 0.027,
+    "residents_affected": 0.0,
+    "buildings_affected": 0.0
+   }
+  },
+  {
+   "minute": 20,
+   "overlay": "wildfire_spread/fire_001.png",
+   "overlay_plan": "wildfire_spread/fire_plan_001.png",
+   "burned_km2": 0.0986,
+   "burned_km2_plan": 0.0986,
+   "reached_cell_footprint_km2": 0.1011,
+   "reached_cell_footprint_km2_plan": 0.1011,
+   "residents_affected_today": 9.16,
+   "residents_affected_plan": 0.0,
+   "buildings_affected_today": 10.0,
+   "buildings_affected_plan": 2.0,
+   "plan_without_firebreak": {
+    "burned_km2": 0.0986,
+    "residents_affected": 0.0,
+    "buildings_affected": 2.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 0.0986,
+    "residents_affected": 0.0,
+    "buildings_affected": 2.0
+   }
+  },
+  {
+   "minute": 40,
+   "overlay": "wildfire_spread/fire_002.png",
+   "overlay_plan": "wildfire_spread/fire_plan_002.png",
+   "burned_km2": 0.1941,
+   "burned_km2_plan": 0.1941,
+   "reached_cell_footprint_km2": 0.2022,
+   "reached_cell_footprint_km2_plan": 0.2022,
+   "residents_affected_today": 48.04,
+   "residents_affected_plan": 28.31,
+   "buildings_affected_today": 40.0,
+   "buildings_affected_plan": 12.0,
+   "plan_without_firebreak": {
+    "burned_km2": 0.1941,
+    "residents_affected": 28.31,
+    "buildings_affected": 12.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 0.1941,
+    "residents_affected": 89.62,
+    "buildings_affected": 12.0
+   }
+  },
+  {
+   "minute": 60,
+   "overlay": "wildfire_spread/fire_003.png",
+   "overlay_plan": "wildfire_spread/fire_plan_003.png",
+   "burned_km2": 0.3099,
+   "burned_km2_plan": 0.3099,
+   "reached_cell_footprint_km2": 0.3302,
+   "reached_cell_footprint_km2_plan": 0.3302,
+   "residents_affected_today": 112.54,
+   "residents_affected_plan": 245.23,
+   "buildings_affected_today": 87.0,
+   "buildings_affected_plan": 41.0,
+   "plan_without_firebreak": {
+    "burned_km2": 0.3099,
+    "residents_affected": 245.23,
+    "buildings_affected": 41.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 0.3099,
+    "residents_affected": 306.54,
+    "buildings_affected": 41.0
+   }
+  },
+  {
+   "minute": 80,
+   "overlay": "wildfire_spread/fire_004.png",
+   "overlay_plan": "wildfire_spread/fire_plan_004.png",
+   "burned_km2": 0.4424,
+   "burned_km2_plan": 0.4424,
+   "reached_cell_footprint_km2": 0.4852,
+   "reached_cell_footprint_km2_plan": 0.4852,
+   "residents_affected_today": 342.56,
+   "residents_affected_plan": 668.96,
+   "buildings_affected_today": 138.0,
+   "buildings_affected_plan": 84.0,
+   "plan_without_firebreak": {
+    "burned_km2": 0.4424,
+    "residents_affected": 668.96,
+    "buildings_affected": 84.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 0.4424,
+    "residents_affected": 730.27,
+    "buildings_affected": 84.0
+   }
+  },
+  {
+   "minute": 100,
+   "overlay": "wildfire_spread/fire_005.png",
+   "overlay_plan": "wildfire_spread/fire_plan_005.png",
+   "burned_km2": 0.5682,
+   "burned_km2_plan": 0.5682,
+   "reached_cell_footprint_km2": 0.6401,
+   "reached_cell_footprint_km2_plan": 0.6401,
+   "residents_affected_today": 612.18,
+   "residents_affected_plan": 1387.26,
+   "buildings_affected_today": 228.0,
+   "buildings_affected_plan": 144.0,
+   "plan_without_firebreak": {
+    "burned_km2": 0.5682,
+    "residents_affected": 1387.26,
+    "buildings_affected": 144.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 0.5682,
+    "residents_affected": 1448.57,
+    "buildings_affected": 144.0
+   }
+  },
+  {
+   "minute": 120,
+   "overlay": "wildfire_spread/fire_006.png",
+   "overlay_plan": "wildfire_spread/fire_plan_006.png",
+   "burned_km2": 0.7172,
+   "burned_km2_plan": 0.7172,
+   "reached_cell_footprint_km2": 0.8219,
+   "reached_cell_footprint_km2_plan": 0.8219,
+   "residents_affected_today": 969.94,
+   "residents_affected_plan": 2055.0,
+   "buildings_affected_today": 421.0,
+   "buildings_affected_plan": 294.0,
+   "plan_without_firebreak": {
+    "burned_km2": 0.7172,
+    "residents_affected": 2055.0,
+    "buildings_affected": 294.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 0.7172,
+    "residents_affected": 2116.31,
+    "buildings_affected": 294.0
+   }
+  },
+  {
+   "minute": 140,
+   "overlay": "wildfire_spread/fire_007.png",
+   "overlay_plan": "wildfire_spread/fire_plan_007.png",
+   "burned_km2": 0.8697,
+   "burned_km2_plan": 0.8697,
+   "reached_cell_footprint_km2": 1.0173,
+   "reached_cell_footprint_km2_plan": 1.0173,
+   "residents_affected_today": 1380.59,
+   "residents_affected_plan": 2891.75,
+   "buildings_affected_today": 653.0,
+   "buildings_affected_plan": 452.0,
+   "plan_without_firebreak": {
+    "burned_km2": 0.8697,
+    "residents_affected": 2891.75,
+    "buildings_affected": 452.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 0.8697,
+    "residents_affected": 2953.06,
+    "buildings_affected": 452.0
+   }
+  },
+  {
+   "minute": 160,
+   "overlay": "wildfire_spread/fire_008.png",
+   "overlay_plan": "wildfire_spread/fire_plan_008.png",
+   "burned_km2": 1.0341,
+   "burned_km2_plan": 1.0341,
+   "reached_cell_footprint_km2": 1.226,
+   "reached_cell_footprint_km2_plan": 1.226,
+   "residents_affected_today": 1712.11,
+   "residents_affected_plan": 3699.3,
+   "buildings_affected_today": 843.0,
+   "buildings_affected_plan": 565.0,
+   "plan_without_firebreak": {
+    "burned_km2": 1.0341,
+    "residents_affected": 3699.3,
+    "buildings_affected": 565.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 1.0341,
+    "residents_affected": 3760.61,
+    "buildings_affected": 565.0
+   }
+  },
+  {
+   "minute": 180,
+   "overlay": "wildfire_spread/fire_009.png",
+   "overlay_plan": "wildfire_spread/fire_plan_009.png",
+   "burned_km2": 1.1621,
+   "burned_km2_plan": 1.1621,
+   "reached_cell_footprint_km2": 1.3945,
+   "reached_cell_footprint_km2_plan": 1.3945,
+   "residents_affected_today": 2025.62,
+   "residents_affected_plan": 4266.11,
+   "buildings_affected_today": 1055.0,
+   "buildings_affected_plan": 734.0,
+   "plan_without_firebreak": {
+    "burned_km2": 1.1621,
+    "residents_affected": 4266.11,
+    "buildings_affected": 734.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 1.1621,
+    "residents_affected": 4327.42,
+    "buildings_affected": 734.0
+   }
+  },
+  {
+   "minute": 200,
+   "overlay": "wildfire_spread/fire_010.png",
+   "overlay_plan": "wildfire_spread/fire_plan_010.png",
+   "burned_km2": 1.2621,
+   "burned_km2_plan": 1.2621,
+   "reached_cell_footprint_km2": 1.5293,
+   "reached_cell_footprint_km2_plan": 1.5293,
+   "residents_affected_today": 2358.5,
+   "residents_affected_plan": 4859.48,
+   "buildings_affected_today": 1311.0,
+   "buildings_affected_plan": 956.0,
+   "plan_without_firebreak": {
+    "burned_km2": 1.2621,
+    "residents_affected": 4859.48,
+    "buildings_affected": 956.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 1.2621,
+    "residents_affected": 4920.79,
+    "buildings_affected": 956.0
+   }
+  },
+  {
+   "minute": 220,
+   "overlay": "wildfire_spread/fire_011.png",
+   "overlay_plan": "wildfire_spread/fire_plan_011.png",
+   "burned_km2": 1.3647,
+   "burned_km2_plan": 1.3647,
+   "reached_cell_footprint_km2": 1.6708,
+   "reached_cell_footprint_km2_plan": 1.6708,
+   "residents_affected_today": 2722.35,
+   "residents_affected_plan": 5551.49,
+   "buildings_affected_today": 1505.0,
+   "buildings_affected_plan": 1096.0,
+   "plan_without_firebreak": {
+    "burned_km2": 1.3647,
+    "residents_affected": 5551.49,
+    "buildings_affected": 1096.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 1.3647,
+    "residents_affected": 5510.42,
+    "buildings_affected": 1096.0
+   }
+  },
+  {
+   "minute": 240,
+   "overlay": "wildfire_spread/fire_012.png",
+   "overlay_plan": "wildfire_spread/fire_plan_012.png",
+   "burned_km2": 1.4663,
+   "burned_km2_plan": 1.4663,
+   "reached_cell_footprint_km2": 1.8124,
+   "reached_cell_footprint_km2_plan": 1.8124,
+   "residents_affected_today": 3105.46,
+   "residents_affected_plan": 5892.41,
+   "buildings_affected_today": 1722.0,
+   "buildings_affected_plan": 1250.0,
+   "plan_without_firebreak": {
+    "burned_km2": 1.4663,
+    "residents_affected": 5892.41,
+    "buildings_affected": 1250.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 1.4663,
+    "residents_affected": 5851.34,
+    "buildings_affected": 1250.0
+   }
+  },
+  {
+   "minute": 260,
+   "overlay": "wildfire_spread/fire_013.png",
+   "overlay_plan": "wildfire_spread/fire_plan_013.png",
+   "burned_km2": 1.5667,
+   "burned_km2_plan": 1.5667,
+   "reached_cell_footprint_km2": 1.9607,
+   "reached_cell_footprint_km2_plan": 1.9607,
+   "residents_affected_today": 3501.74,
+   "residents_affected_plan": 6309.6,
+   "buildings_affected_today": 1984.0,
+   "buildings_affected_plan": 1453.0,
+   "plan_without_firebreak": {
+    "burned_km2": 1.5667,
+    "residents_affected": 6309.6,
+    "buildings_affected": 1453.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 1.5667,
+    "residents_affected": 6268.52,
+    "buildings_affected": 1453.0
+   }
+  },
+  {
+   "minute": 280,
+   "overlay": "wildfire_spread/fire_014.png",
+   "overlay_plan": "wildfire_spread/fire_plan_014.png",
+   "burned_km2": 1.6363,
+   "burned_km2_plan": 1.6363,
+   "reached_cell_footprint_km2": 2.0888,
+   "reached_cell_footprint_km2_plan": 2.0888,
+   "residents_affected_today": 3823.31,
+   "residents_affected_plan": 6702.7,
+   "buildings_affected_today": 2207.0,
+   "buildings_affected_plan": 1627.0,
+   "plan_without_firebreak": {
+    "burned_km2": 1.6363,
+    "residents_affected": 6702.7,
+    "buildings_affected": 1627.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 1.6363,
+    "residents_affected": 6661.62,
+    "buildings_affected": 1627.0
+   }
+  },
+  {
+   "minute": 300,
+   "overlay": "wildfire_spread/fire_015.png",
+   "overlay_plan": "wildfire_spread/fire_plan_015.png",
+   "burned_km2": 1.7051,
+   "burned_km2_plan": 1.7051,
+   "reached_cell_footprint_km2": 2.2169,
+   "reached_cell_footprint_km2_plan": 2.2169,
+   "residents_affected_today": 4169.04,
+   "residents_affected_plan": 6993.72,
+   "buildings_affected_today": 2451.0,
+   "buildings_affected_plan": 1805.0,
+   "plan_without_firebreak": {
+    "burned_km2": 1.7051,
+    "residents_affected": 6993.72,
+    "buildings_affected": 1805.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 1.7051,
+    "residents_affected": 6952.64,
+    "buildings_affected": 1805.0
+   }
+  },
+  {
+   "minute": 320,
+   "overlay": "wildfire_spread/fire_016.png",
+   "overlay_plan": "wildfire_spread/fire_plan_016.png",
+   "burned_km2": 1.7684,
+   "burned_km2_plan": 1.7684,
+   "reached_cell_footprint_km2": 2.345,
+   "reached_cell_footprint_km2_plan": 2.345,
+   "residents_affected_today": 4674.91,
+   "residents_affected_plan": 7554.9,
+   "buildings_affected_today": 2702.0,
+   "buildings_affected_plan": 2000.0,
+   "plan_without_firebreak": {
+    "burned_km2": 1.7684,
+    "residents_affected": 7554.9,
+    "buildings_affected": 2000.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 1.7684,
+    "residents_affected": 7513.82,
+    "buildings_affected": 2000.0
+   }
+  },
+  {
+   "minute": 340,
+   "overlay": "wildfire_spread/fire_017.png",
+   "overlay_plan": "wildfire_spread/fire_plan_017.png",
+   "burned_km2": 1.8322,
+   "burned_km2_plan": 1.8322,
+   "reached_cell_footprint_km2": 2.4731,
+   "reached_cell_footprint_km2_plan": 2.4731,
+   "residents_affected_today": 5081.77,
+   "residents_affected_plan": 7992.8,
+   "buildings_affected_today": 3004.0,
+   "buildings_affected_plan": 2226.0,
+   "plan_without_firebreak": {
+    "burned_km2": 1.8322,
+    "residents_affected": 7992.8,
+    "buildings_affected": 2226.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 1.8322,
+    "residents_affected": 7951.72,
+    "buildings_affected": 2226.0
+   }
+  },
+  {
+   "minute": 360,
+   "overlay": "wildfire_spread/fire_018.png",
+   "overlay_plan": "wildfire_spread/fire_plan_018.png",
+   "burned_km2": 1.8961,
+   "burned_km2_plan": 1.8961,
+   "reached_cell_footprint_km2": 2.6148,
+   "reached_cell_footprint_km2_plan": 2.6148,
+   "residents_affected_today": 5631.38,
+   "residents_affected_plan": 8576.38,
+   "buildings_affected_today": 3322.0,
+   "buildings_affected_plan": 2507.0,
+   "plan_without_firebreak": {
+    "burned_km2": 1.8961,
+    "residents_affected": 8576.38,
+    "buildings_affected": 2507.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 1.8961,
+    "residents_affected": 8535.3,
+    "buildings_affected": 2507.0
+   }
+  },
+  {
+   "minute": 380,
+   "overlay": "wildfire_spread/fire_019.png",
+   "overlay_plan": "wildfire_spread/fire_plan_019.png",
+   "burned_km2": 1.9621,
+   "burned_km2_plan": 1.9621,
+   "reached_cell_footprint_km2": 2.7632,
+   "reached_cell_footprint_km2_plan": 2.7632,
+   "residents_affected_today": 6129.9,
+   "residents_affected_plan": 9027.45,
+   "buildings_affected_today": 3631.0,
+   "buildings_affected_plan": 2776.0,
+   "plan_without_firebreak": {
+    "burned_km2": 1.9621,
+    "residents_affected": 9027.45,
+    "buildings_affected": 2776.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 1.9621,
+    "residents_affected": 8986.38,
+    "buildings_affected": 2776.0
+   }
+  },
+  {
+   "minute": 400,
+   "overlay": "wildfire_spread/fire_020.png",
+   "overlay_plan": "wildfire_spread/fire_plan_020.png",
+   "burned_km2": 2.0428,
+   "burned_km2_plan": 2.0428,
+   "reached_cell_footprint_km2": 2.9183,
+   "reached_cell_footprint_km2_plan": 2.9183,
+   "residents_affected_today": 6821.49,
+   "residents_affected_plan": 9645.12,
+   "buildings_affected_today": 3920.0,
+   "buildings_affected_plan": 2996.0,
+   "plan_without_firebreak": {
+    "burned_km2": 2.0428,
+    "residents_affected": 9645.12,
+    "buildings_affected": 2996.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 2.0428,
+    "residents_affected": 9615.67,
+    "buildings_affected": 2996.0
+   }
+  },
+  {
+   "minute": 420,
+   "overlay": "wildfire_spread/fire_021.png",
+   "overlay_plan": "wildfire_spread/fire_plan_021.png",
+   "burned_km2": 2.131,
+   "burned_km2_plan": 2.131,
+   "reached_cell_footprint_km2": 3.0666,
+   "reached_cell_footprint_km2_plan": 3.0666,
+   "residents_affected_today": 7477.08,
+   "residents_affected_plan": 10175.6,
+   "buildings_affected_today": 4179.0,
+   "buildings_affected_plan": 3185.0,
+   "plan_without_firebreak": {
+    "burned_km2": 2.131,
+    "residents_affected": 10175.6,
+    "buildings_affected": 3185.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 2.131,
+    "residents_affected": 10228.54,
+    "buildings_affected": 3185.0
+   }
+  },
+  {
+   "minute": 440,
+   "overlay": "wildfire_spread/fire_022.png",
+   "overlay_plan": "wildfire_spread/fire_plan_022.png",
+   "burned_km2": 2.2419,
+   "burned_km2_plan": 2.2419,
+   "reached_cell_footprint_km2": 3.2352,
+   "reached_cell_footprint_km2_plan": 3.2352,
+   "residents_affected_today": 8309.01,
+   "residents_affected_plan": 10756.97,
+   "buildings_affected_today": 4474.0,
+   "buildings_affected_plan": 3344.0,
+   "plan_without_firebreak": {
+    "burned_km2": 2.2419,
+    "residents_affected": 10756.97,
+    "buildings_affected": 3344.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 2.2419,
+    "residents_affected": 10837.75,
+    "buildings_affected": 3344.0
+   }
+  },
+  {
+   "minute": 460,
+   "overlay": "wildfire_spread/fire_023.png",
+   "overlay_plan": "wildfire_spread/fire_plan_023.png",
+   "burned_km2": 2.4008,
+   "burned_km2_plan": 2.4008,
+   "reached_cell_footprint_km2": 3.4443,
+   "reached_cell_footprint_km2_plan": 3.4443,
+   "residents_affected_today": 9132.48,
+   "residents_affected_plan": 11201.96,
+   "buildings_affected_today": 4788.0,
+   "buildings_affected_plan": 3526.0,
+   "plan_without_firebreak": {
+    "burned_km2": 2.4008,
+    "residents_affected": 11201.96,
+    "buildings_affected": 3526.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 2.4008,
+    "residents_affected": 11239.75,
+    "buildings_affected": 3526.0
+   }
+  },
+  {
+   "minute": 480,
+   "overlay": "wildfire_spread/fire_024.png",
+   "overlay_plan": "wildfire_spread/fire_plan_024.png",
+   "burned_km2": 2.5414,
+   "burned_km2_plan": 2.5414,
+   "reached_cell_footprint_km2": 3.6534,
+   "reached_cell_footprint_km2_plan": 3.6534,
+   "residents_affected_today": 9925.09,
+   "residents_affected_plan": 11523.15,
+   "buildings_affected_today": 4996.0,
+   "buildings_affected_plan": 3619.0,
+   "plan_without_firebreak": {
+    "burned_km2": 2.5414,
+    "residents_affected": 11523.15,
+    "buildings_affected": 3619.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 2.5414,
+    "residents_affected": 11560.94,
+    "buildings_affected": 3619.0
+   }
+  },
+  {
+   "minute": 500,
+   "overlay": "wildfire_spread/fire_025.png",
+   "overlay_plan": "wildfire_spread/fire_plan_025.png",
+   "burned_km2": 2.6477,
+   "burned_km2_plan": 2.6477,
+   "reached_cell_footprint_km2": 3.8287,
+   "reached_cell_footprint_km2_plan": 3.8287,
+   "residents_affected_today": 10473.68,
+   "residents_affected_plan": 11743.41,
+   "buildings_affected_today": 5210.0,
+   "buildings_affected_plan": 3672.0,
+   "plan_without_firebreak": {
+    "burned_km2": 2.6477,
+    "residents_affected": 11743.41,
+    "buildings_affected": 3672.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 2.6477,
+    "residents_affected": 11781.2,
+    "buildings_affected": 3672.0
+   }
+  },
+  {
+   "minute": 520,
+   "overlay": "wildfire_spread/fire_026.png",
+   "overlay_plan": "wildfire_spread/fire_plan_026.png",
+   "burned_km2": 2.7618,
+   "burned_km2_plan": 2.7618,
+   "reached_cell_footprint_km2": 4.004,
+   "reached_cell_footprint_km2_plan": 4.004,
+   "residents_affected_today": 10927.05,
+   "residents_affected_plan": 11921.99,
+   "buildings_affected_today": 5478.0,
+   "buildings_affected_plan": 3727.0,
+   "plan_without_firebreak": {
+    "burned_km2": 2.7618,
+    "residents_affected": 11921.99,
+    "buildings_affected": 3727.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 2.7618,
+    "residents_affected": 11959.78,
+    "buildings_affected": 3727.0
+   }
+  },
+  {
+   "minute": 540,
+   "overlay": "wildfire_spread/fire_027.png",
+   "overlay_plan": "wildfire_spread/fire_plan_027.png",
+   "burned_km2": 2.8872,
+   "burned_km2_plan": 2.8872,
+   "reached_cell_footprint_km2": 4.1927,
+   "reached_cell_footprint_km2_plan": 4.1927,
+   "residents_affected_today": 11425.88,
+   "residents_affected_plan": 11989.2,
+   "buildings_affected_today": 5691.0,
+   "buildings_affected_plan": 3739.0,
+   "plan_without_firebreak": {
+    "burned_km2": 2.8872,
+    "residents_affected": 11989.2,
+    "buildings_affected": 3739.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 2.8872,
+    "residents_affected": 12026.99,
+    "buildings_affected": 3739.0
+   }
+  },
+  {
+   "minute": 560,
+   "overlay": "wildfire_spread/fire_028.png",
+   "overlay_plan": "wildfire_spread/fire_plan_028.png",
+   "burned_km2": 3.0187,
+   "burned_km2_plan": 3.0187,
+   "reached_cell_footprint_km2": 4.395,
+   "reached_cell_footprint_km2_plan": 4.395,
+   "residents_affected_today": 12037.41,
+   "residents_affected_plan": 12256.14,
+   "buildings_affected_today": 5947.0,
+   "buildings_affected_plan": 3810.0,
+   "plan_without_firebreak": {
+    "burned_km2": 3.0187,
+    "residents_affected": 12256.14,
+    "buildings_affected": 3810.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 3.0187,
+    "residents_affected": 12293.93,
+    "buildings_affected": 3810.0
+   }
+  },
+  {
+   "minute": 580,
+   "overlay": "wildfire_spread/fire_029.png",
+   "overlay_plan": "wildfire_spread/fire_plan_029.png",
+   "burned_km2": 3.1675,
+   "burned_km2_plan": 3.1675,
+   "reached_cell_footprint_km2": 4.6243,
+   "reached_cell_footprint_km2_plan": 4.6243,
+   "residents_affected_today": 12675.52,
+   "residents_affected_plan": 12525.33,
+   "buildings_affected_today": 6389.0,
+   "buildings_affected_plan": 3998.0,
+   "plan_without_firebreak": {
+    "burned_km2": 3.1675,
+    "residents_affected": 12525.33,
+    "buildings_affected": 3998.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 3.1675,
+    "residents_affected": 12563.12,
+    "buildings_affected": 3998.0
+   }
+  },
+  {
+   "minute": 600,
+   "overlay": "wildfire_spread/fire_030.png",
+   "overlay_plan": "wildfire_spread/fire_plan_030.png",
+   "burned_km2": 3.3395,
+   "burned_km2_plan": 3.3395,
+   "reached_cell_footprint_km2": 4.8535,
+   "reached_cell_footprint_km2_plan": 4.8535,
+   "residents_affected_today": 13278.28,
+   "residents_affected_plan": 12904.28,
+   "buildings_affected_today": 6757.0,
+   "buildings_affected_plan": 4208.0,
+   "plan_without_firebreak": {
+    "burned_km2": 3.3395,
+    "residents_affected": 12904.28,
+    "buildings_affected": 4208.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 3.3395,
+    "residents_affected": 12942.07,
+    "buildings_affected": 4208.0
+   }
+  },
+  {
+   "minute": 620,
+   "overlay": "wildfire_spread/fire_031.png",
+   "overlay_plan": "wildfire_spread/fire_plan_031.png",
+   "burned_km2": 3.4975,
+   "burned_km2_plan": 3.4975,
+   "reached_cell_footprint_km2": 5.0963,
+   "reached_cell_footprint_km2_plan": 5.0963,
+   "residents_affected_today": 13843.21,
+   "residents_affected_plan": 13527.73,
+   "buildings_affected_today": 7117.0,
+   "buildings_affected_plan": 4401.0,
+   "plan_without_firebreak": {
+    "burned_km2": 3.4975,
+    "residents_affected": 13527.73,
+    "buildings_affected": 4401.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 3.4975,
+    "residents_affected": 13577.28,
+    "buildings_affected": 4401.0
+   }
+  },
+  {
+   "minute": 640,
+   "overlay": "wildfire_spread/fire_032.png",
+   "overlay_plan": "wildfire_spread/fire_plan_032.png",
+   "burned_km2": 3.6974,
+   "burned_km2_plan": 3.6974,
+   "reached_cell_footprint_km2": 5.3728,
+   "reached_cell_footprint_km2_plan": 5.3728,
+   "residents_affected_today": 14454.25,
+   "residents_affected_plan": 14224.67,
+   "buildings_affected_today": 7570.0,
+   "buildings_affected_plan": 4687.0,
+   "plan_without_firebreak": {
+    "burned_km2": 3.6974,
+    "residents_affected": 14224.67,
+    "buildings_affected": 4687.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 3.6974,
+    "residents_affected": 14274.22,
+    "buildings_affected": 4687.0
+   }
+  },
+  {
+   "minute": 660,
+   "overlay": "wildfire_spread/fire_033.png",
+   "overlay_plan": "wildfire_spread/fire_plan_033.png",
+   "burned_km2": 3.9323,
+   "burned_km2_plan": 3.9323,
+   "reached_cell_footprint_km2": 5.683,
+   "reached_cell_footprint_km2_plan": 5.683,
+   "residents_affected_today": 15054.84,
+   "residents_affected_plan": 15001.8,
+   "buildings_affected_today": 8077.0,
+   "buildings_affected_plan": 5105.0,
+   "plan_without_firebreak": {
+    "burned_km2": 3.9323,
+    "residents_affected": 15001.8,
+    "buildings_affected": 5105.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 3.9323,
+    "residents_affected": 15051.35,
+    "buildings_affected": 5105.0
+   }
+  },
+  {
+   "minute": 680,
+   "overlay": "wildfire_spread/fire_034.png",
+   "overlay_plan": "wildfire_spread/fire_plan_034.png",
+   "burned_km2": 4.1619,
+   "burned_km2_plan": 4.1619,
+   "reached_cell_footprint_km2": 5.9933,
+   "reached_cell_footprint_km2_plan": 5.9933,
+   "residents_affected_today": 15569.47,
+   "residents_affected_plan": 15515.34,
+   "buildings_affected_today": 8472.0,
+   "buildings_affected_plan": 5443.0,
+   "plan_without_firebreak": {
+    "burned_km2": 4.1619,
+    "residents_affected": 15515.34,
+    "buildings_affected": 5443.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 4.1619,
+    "residents_affected": 15564.89,
+    "buildings_affected": 5443.0
+   }
+  },
+  {
+   "minute": 700,
+   "overlay": "wildfire_spread/fire_035.png",
+   "overlay_plan": "wildfire_spread/fire_plan_035.png",
+   "burned_km2": 4.3588,
+   "burned_km2_plan": 4.3588,
+   "reached_cell_footprint_km2": 6.317,
+   "reached_cell_footprint_km2_plan": 6.317,
+   "residents_affected_today": 16311.96,
+   "residents_affected_plan": 16306.54,
+   "buildings_affected_today": 9083.0,
+   "buildings_affected_plan": 5885.0,
+   "plan_without_firebreak": {
+    "burned_km2": 4.3588,
+    "residents_affected": 16306.54,
+    "buildings_affected": 5885.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 4.3588,
+    "residents_affected": 16356.08,
+    "buildings_affected": 5885.0
+   }
+  },
+  {
+   "minute": 720,
+   "overlay": "wildfire_spread/fire_036.png",
+   "overlay_plan": "wildfire_spread/fire_plan_036.png",
+   "burned_km2": 4.5201,
+   "burned_km2_plan": 4.5201,
+   "reached_cell_footprint_km2": 6.6004,
+   "reached_cell_footprint_km2_plan": 6.6004,
+   "residents_affected_today": 17182.41,
+   "residents_affected_plan": 17224.67,
+   "buildings_affected_today": 9649.0,
+   "buildings_affected_plan": 6221.0,
+   "plan_without_firebreak": {
+    "burned_km2": 4.5201,
+    "residents_affected": 17224.67,
+    "buildings_affected": 6221.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 4.5201,
+    "residents_affected": 17274.21,
+    "buildings_affected": 6221.0
+   }
+  },
+  {
+   "minute": 740,
+   "overlay": "wildfire_spread/fire_037.png",
+   "overlay_plan": "wildfire_spread/fire_plan_037.png",
+   "burned_km2": 4.6621,
+   "burned_km2_plan": 4.6621,
+   "reached_cell_footprint_km2": 6.8703,
+   "reached_cell_footprint_km2_plan": 6.8703,
+   "residents_affected_today": 17953.4,
+   "residents_affected_plan": 18042.31,
+   "buildings_affected_today": 10138.0,
+   "buildings_affected_plan": 6516.0,
+   "plan_without_firebreak": {
+    "burned_km2": 4.6621,
+    "residents_affected": 18042.31,
+    "buildings_affected": 6516.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 4.6621,
+    "residents_affected": 18091.86,
+    "buildings_affected": 6516.0
+   }
+  },
+  {
+   "minute": 760,
+   "overlay": "wildfire_spread/fire_038.png",
+   "overlay_plan": "wildfire_spread/fire_plan_038.png",
+   "burned_km2": 4.8057,
+   "burned_km2_plan": 4.8057,
+   "reached_cell_footprint_km2": 7.1335,
+   "reached_cell_footprint_km2_plan": 7.1335,
+   "residents_affected_today": 18932.71,
+   "residents_affected_plan": 19066.18,
+   "buildings_affected_today": 10729.0,
+   "buildings_affected_plan": 6865.0,
+   "plan_without_firebreak": {
+    "burned_km2": 4.8057,
+    "residents_affected": 19066.18,
+    "buildings_affected": 6865.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 4.8057,
+    "residents_affected": 19115.72,
+    "buildings_affected": 6865.0
+   }
+  },
+  {
+   "minute": 780,
+   "overlay": "wildfire_spread/fire_039.png",
+   "overlay_plan": "wildfire_spread/fire_plan_039.png",
+   "burned_km2": 4.9384,
+   "burned_km2_plan": 4.9384,
+   "reached_cell_footprint_km2": 7.3833,
+   "reached_cell_footprint_km2_plan": 7.3833,
+   "residents_affected_today": 19935.17,
+   "residents_affected_plan": 20114.07,
+   "buildings_affected_today": 11146.0,
+   "buildings_affected_plan": 7102.0,
+   "plan_without_firebreak": {
+    "burned_km2": 4.9384,
+    "residents_affected": 20114.07,
+    "buildings_affected": 7102.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 4.9384,
+    "residents_affected": 20163.62,
+    "buildings_affected": 7102.0
+   }
+  },
+  {
+   "minute": 800,
+   "overlay": "wildfire_spread/fire_040.png",
+   "overlay_plan": "wildfire_spread/fire_plan_040.png",
+   "burned_km2": 5.0701,
+   "burned_km2_plan": 5.0701,
+   "reached_cell_footprint_km2": 7.6668,
+   "reached_cell_footprint_km2_plan": 7.6668,
+   "residents_affected_today": 21126.02,
+   "residents_affected_plan": 21371.48,
+   "buildings_affected_today": 11751.0,
+   "buildings_affected_plan": 7498.0,
+   "plan_without_firebreak": {
+    "burned_km2": 5.0701,
+    "residents_affected": 21371.48,
+    "buildings_affected": 7498.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 5.0701,
+    "residents_affected": 21421.03,
+    "buildings_affected": 7498.0
+   }
+  },
+  {
+   "minute": 820,
+   "overlay": "wildfire_spread/fire_041.png",
+   "overlay_plan": "wildfire_spread/fire_plan_041.png",
+   "burned_km2": 5.2193,
+   "burned_km2_plan": 5.2193,
+   "reached_cell_footprint_km2": 7.9503,
+   "reached_cell_footprint_km2_plan": 7.9503,
+   "residents_affected_today": 22204.39,
+   "residents_affected_plan": 22754.04,
+   "buildings_affected_today": 12430.0,
+   "buildings_affected_plan": 8002.0,
+   "plan_without_firebreak": {
+    "burned_km2": 5.2193,
+    "residents_affected": 22754.04,
+    "buildings_affected": 8002.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 5.2193,
+    "residents_affected": 22721.97,
+    "buildings_affected": 8002.0
+   }
+  },
+  {
+   "minute": 840,
+   "overlay": "wildfire_spread/fire_042.png",
+   "overlay_plan": "wildfire_spread/fire_plan_042.png",
+   "burned_km2": 5.366,
+   "burned_km2_plan": 5.366,
+   "reached_cell_footprint_km2": 8.2069,
+   "reached_cell_footprint_km2_plan": 8.2069,
+   "residents_affected_today": 23132.57,
+   "residents_affected_plan": 24096.09,
+   "buildings_affected_today": 13002.0,
+   "buildings_affected_plan": 8533.0,
+   "plan_without_firebreak": {
+    "burned_km2": 5.366,
+    "residents_affected": 24096.09,
+    "buildings_affected": 8533.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 5.366,
+    "residents_affected": 24053.05,
+    "buildings_affected": 8533.0
+   }
+  },
+  {
+   "minute": 860,
+   "overlay": "wildfire_spread/fire_043.png",
+   "overlay_plan": "wildfire_spread/fire_plan_043.png",
+   "burned_km2": 5.514,
+   "burned_km2_plan": 5.514,
+   "reached_cell_footprint_km2": 8.4769,
+   "reached_cell_footprint_km2_plan": 8.4769,
+   "residents_affected_today": 24001.41,
+   "residents_affected_plan": 25221.76,
+   "buildings_affected_today": 13643.0,
+   "buildings_affected_plan": 9125.0,
+   "plan_without_firebreak": {
+    "burned_km2": 5.514,
+    "residents_affected": 25221.76,
+    "buildings_affected": 9125.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 5.514,
+    "residents_affected": 25178.72,
+    "buildings_affected": 9125.0
+   }
+  },
+  {
+   "minute": 880,
+   "overlay": "wildfire_spread/fire_044.png",
+   "overlay_plan": "wildfire_spread/fire_plan_044.png",
+   "burned_km2": 5.6547,
+   "burned_km2_plan": 5.6547,
+   "reached_cell_footprint_km2": 8.7605,
+   "reached_cell_footprint_km2_plan": 8.7605,
+   "residents_affected_today": 24834.68,
+   "residents_affected_plan": 26475.49,
+   "buildings_affected_today": 14185.0,
+   "buildings_affected_plan": 9645.0,
+   "plan_without_firebreak": {
+    "burned_km2": 5.6547,
+    "residents_affected": 26475.49,
+    "buildings_affected": 9645.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 5.6547,
+    "residents_affected": 26403.17,
+    "buildings_affected": 9645.0
+   }
+  },
+  {
+   "minute": 900,
+   "overlay": "wildfire_spread/fire_045.png",
+   "overlay_plan": "wildfire_spread/fire_plan_045.png",
+   "burned_km2": 5.8503,
+   "burned_km2_plan": 5.8503,
+   "reached_cell_footprint_km2": 9.0778,
+   "reached_cell_footprint_km2_plan": 9.0778,
+   "residents_affected_today": 25690.53,
+   "residents_affected_plan": 27767.21,
+   "buildings_affected_today": 14867.0,
+   "buildings_affected_plan": 10316.0,
+   "plan_without_firebreak": {
+    "burned_km2": 5.8503,
+    "residents_affected": 27767.21,
+    "buildings_affected": 10316.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 5.8503,
+    "residents_affected": 27575.22,
+    "buildings_affected": 10316.0
+   }
+  },
+  {
+   "minute": 920,
+   "overlay": "wildfire_spread/fire_046.png",
+   "overlay_plan": "wildfire_spread/fire_plan_046.png",
+   "burned_km2": 6.0682,
+   "burned_km2_plan": 6.0682,
+   "reached_cell_footprint_km2": 9.4356,
+   "reached_cell_footprint_km2_plan": 9.4356,
+   "residents_affected_today": 26692.0,
+   "residents_affected_plan": 28365.94,
+   "buildings_affected_today": 15615.0,
+   "buildings_affected_plan": 10699.0,
+   "plan_without_firebreak": {
+    "burned_km2": 6.0682,
+    "residents_affected": 28365.94,
+    "buildings_affected": 10699.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 6.0682,
+    "residents_affected": 28079.5,
+    "buildings_affected": 10699.0
+   }
+  },
+  {
+   "minute": 940,
+   "overlay": "wildfire_spread/fire_047.png",
+   "overlay_plan": "wildfire_spread/fire_plan_047.png",
+   "burned_km2": 6.3071,
+   "burned_km2_plan": 6.3071,
+   "reached_cell_footprint_km2": 9.8339,
+   "reached_cell_footprint_km2_plan": 9.8339,
+   "residents_affected_today": 27800.28,
+   "residents_affected_plan": 29162.71,
+   "buildings_affected_today": 16269.0,
+   "buildings_affected_plan": 11029.0,
+   "plan_without_firebreak": {
+    "burned_km2": 6.3071,
+    "residents_affected": 29162.71,
+    "buildings_affected": 11029.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 6.3071,
+    "residents_affected": 28738.49,
+    "buildings_affected": 11029.0
+   }
+  },
+  {
+   "minute": 960,
+   "overlay": "wildfire_spread/fire_048.png",
+   "overlay_plan": "wildfire_spread/fire_plan_048.png",
+   "burned_km2": 6.5505,
+   "burned_km2_plan": 6.5505,
+   "reached_cell_footprint_km2": 10.2524,
+   "reached_cell_footprint_km2_plan": 10.2524,
+   "residents_affected_today": 29231.62,
+   "residents_affected_plan": 30300.25,
+   "buildings_affected_today": 17171.0,
+   "buildings_affected_plan": 11546.0,
+   "plan_without_firebreak": {
+    "burned_km2": 6.5505,
+    "residents_affected": 30300.25,
+    "buildings_affected": 11546.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 6.5505,
+    "residents_affected": 29881.84,
+    "buildings_affected": 11546.0
+   }
+  },
+  {
+   "minute": 980,
+   "overlay": "wildfire_spread/fire_049.png",
+   "overlay_plan": "wildfire_spread/fire_plan_049.png",
+   "burned_km2": 6.7595,
+   "burned_km2_plan": 6.7595,
+   "reached_cell_footprint_km2": 10.6305,
+   "reached_cell_footprint_km2_plan": 10.6305,
+   "residents_affected_today": 30764.08,
+   "residents_affected_plan": 31597.69,
+   "buildings_affected_today": 17927.0,
+   "buildings_affected_plan": 11945.0,
+   "plan_without_firebreak": {
+    "burned_km2": 6.7595,
+    "residents_affected": 31597.69,
+    "buildings_affected": 11945.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 6.7595,
+    "residents_affected": 31071.48,
+    "buildings_affected": 11945.0
+   }
+  },
+  {
+   "minute": 1000,
+   "overlay": "wildfire_spread/fire_050.png",
+   "overlay_plan": "wildfire_spread/fire_plan_050.png",
+   "burned_km2": 6.9469,
+   "burned_km2_plan": 6.9469,
+   "reached_cell_footprint_km2": 10.9748,
+   "reached_cell_footprint_km2_plan": 10.9748,
+   "residents_affected_today": 31790.72,
+   "residents_affected_plan": 32874.06,
+   "buildings_affected_today": 18538.0,
+   "buildings_affected_plan": 12298.0,
+   "plan_without_firebreak": {
+    "burned_km2": 6.9469,
+    "residents_affected": 32874.06,
+    "buildings_affected": 12298.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 6.9469,
+    "residents_affected": 32455.62,
+    "buildings_affected": 12298.0
+   }
+  },
+  {
+   "minute": 1020,
+   "overlay": "wildfire_spread/fire_051.png",
+   "overlay_plan": "wildfire_spread/fire_plan_051.png",
+   "burned_km2": 7.1464,
+   "burned_km2_plan": 7.1464,
+   "reached_cell_footprint_km2": 11.3461,
+   "reached_cell_footprint_km2_plan": 11.3461,
+   "residents_affected_today": 33053.83,
+   "residents_affected_plan": 34644.17,
+   "buildings_affected_today": 19373.0,
+   "buildings_affected_plan": 12785.0,
+   "plan_without_firebreak": {
+    "burned_km2": 7.1464,
+    "residents_affected": 34644.17,
+    "buildings_affected": 12785.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 7.1464,
+    "residents_affected": 34281.54,
+    "buildings_affected": 12785.0
+   }
+  },
+  {
+   "minute": 1040,
+   "overlay": "wildfire_spread/fire_052.png",
+   "overlay_plan": "wildfire_spread/fire_plan_052.png",
+   "burned_km2": 7.3877,
+   "burned_km2_plan": 7.3877,
+   "reached_cell_footprint_km2": 11.7241,
+   "reached_cell_footprint_km2_plan": 11.7241,
+   "residents_affected_today": 34262.38,
+   "residents_affected_plan": 37016.64,
+   "buildings_affected_today": 20194.0,
+   "buildings_affected_plan": 13307.0,
+   "plan_without_firebreak": {
+    "burned_km2": 7.3877,
+    "residents_affected": 37016.64,
+    "buildings_affected": 13307.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 7.3877,
+    "residents_affected": 36654.0,
+    "buildings_affected": 13307.0
+   }
+  },
+  {
+   "minute": 1060,
+   "overlay": "wildfire_spread/fire_053.png",
+   "overlay_plan": "wildfire_spread/fire_plan_053.png",
+   "burned_km2": 7.6035,
+   "burned_km2_plan": 7.6035,
+   "reached_cell_footprint_km2": 12.1089,
+   "reached_cell_footprint_km2_plan": 12.1089,
+   "residents_affected_today": 35636.03,
+   "residents_affected_plan": 39860.33,
+   "buildings_affected_today": 20910.0,
+   "buildings_affected_plan": 13769.0,
+   "plan_without_firebreak": {
+    "burned_km2": 7.6035,
+    "residents_affected": 39860.33,
+    "buildings_affected": 13769.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 7.6035,
+    "residents_affected": 39547.56,
+    "buildings_affected": 13769.0
+   }
+  },
+  {
+   "minute": 1080,
+   "overlay": "wildfire_spread/fire_054.png",
+   "overlay_plan": "wildfire_spread/fire_plan_054.png",
+   "burned_km2": 7.8041,
+   "burned_km2_plan": 7.8041,
+   "reached_cell_footprint_km2": 12.4465,
+   "reached_cell_footprint_km2_plan": 12.4465,
+   "residents_affected_today": 36559.65,
+   "residents_affected_plan": 41571.74,
+   "buildings_affected_today": 21578.0,
+   "buildings_affected_plan": 14140.0,
+   "plan_without_firebreak": {
+    "burned_km2": 7.8041,
+    "residents_affected": 41571.74,
+    "buildings_affected": 14140.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 7.8041,
+    "residents_affected": 41258.97,
+    "buildings_affected": 14140.0
+   }
+  },
+  {
+   "minute": 1100,
+   "overlay": "wildfire_spread/fire_055.png",
+   "overlay_plan": "wildfire_spread/fire_plan_055.png",
+   "burned_km2": 8.0135,
+   "burned_km2_plan": 8.0135,
+   "reached_cell_footprint_km2": 12.7773,
+   "reached_cell_footprint_km2_plan": 12.7773,
+   "residents_affected_today": 37559.26,
+   "residents_affected_plan": 42405.82,
+   "buildings_affected_today": 22196.0,
+   "buildings_affected_plan": 14342.0,
+   "plan_without_firebreak": {
+    "burned_km2": 8.0135,
+    "residents_affected": 42405.82,
+    "buildings_affected": 14342.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 8.0135,
+    "residents_affected": 42093.04,
+    "buildings_affected": 14342.0
+   }
+  },
+  {
+   "minute": 1120,
+   "overlay": "wildfire_spread/fire_056.png",
+   "overlay_plan": "wildfire_spread/fire_plan_056.png",
+   "burned_km2": 8.2343,
+   "burned_km2_plan": 8.2343,
+   "reached_cell_footprint_km2": 13.1352,
+   "reached_cell_footprint_km2_plan": 13.1352,
+   "residents_affected_today": 38617.15,
+   "residents_affected_plan": 43599.54,
+   "buildings_affected_today": 22878.0,
+   "buildings_affected_plan": 14602.0,
+   "plan_without_firebreak": {
+    "burned_km2": 8.2343,
+    "residents_affected": 43599.54,
+    "buildings_affected": 14602.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 8.2343,
+    "residents_affected": 43286.77,
+    "buildings_affected": 14602.0
+   }
+  },
+  {
+   "minute": 1140,
+   "overlay": "wildfire_spread/fire_057.png",
+   "overlay_plan": "wildfire_spread/fire_plan_057.png",
+   "burned_km2": 8.498,
+   "burned_km2_plan": 8.498,
+   "reached_cell_footprint_km2": 13.52,
+   "reached_cell_footprint_km2_plan": 13.52,
+   "residents_affected_today": 39584.95,
+   "residents_affected_plan": 44396.14,
+   "buildings_affected_today": 23489.0,
+   "buildings_affected_plan": 14823.0,
+   "plan_without_firebreak": {
+    "burned_km2": 8.498,
+    "residents_affected": 44396.14,
+    "buildings_affected": 14823.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 8.498,
+    "residents_affected": 44129.49,
+    "buildings_affected": 14823.0
+   }
+  },
+  {
+   "minute": 1160,
+   "overlay": "wildfire_spread/fire_058.png",
+   "overlay_plan": "wildfire_spread/fire_plan_058.png",
+   "burned_km2": 8.7549,
+   "burned_km2_plan": 8.7549,
+   "reached_cell_footprint_km2": 13.8846,
+   "reached_cell_footprint_km2_plan": 13.8846,
+   "residents_affected_today": 40455.62,
+   "residents_affected_plan": 45399.31,
+   "buildings_affected_today": 24021.0,
+   "buildings_affected_plan": 14995.0,
+   "plan_without_firebreak": {
+    "burned_km2": 8.7549,
+    "residents_affected": 45399.31,
+    "buildings_affected": 14995.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 8.7549,
+    "residents_affected": 45132.66,
+    "buildings_affected": 14995.0
+   }
+  },
+  {
+   "minute": 1180,
+   "overlay": "wildfire_spread/fire_059.png",
+   "overlay_plan": "wildfire_spread/fire_plan_059.png",
+   "burned_km2": 8.9827,
+   "burned_km2_plan": 8.9827,
+   "reached_cell_footprint_km2": 14.2086,
+   "reached_cell_footprint_km2_plan": 14.2086,
+   "residents_affected_today": 41162.33,
+   "residents_affected_plan": 45413.74,
+   "buildings_affected_today": 24496.0,
+   "buildings_affected_plan": 15016.0,
+   "plan_without_firebreak": {
+    "burned_km2": 8.9827,
+    "residents_affected": 45413.74,
+    "buildings_affected": 15016.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 8.9827,
+    "residents_affected": 45147.09,
+    "buildings_affected": 15016.0
+   }
+  },
+  {
+   "minute": 1200,
+   "overlay": "wildfire_spread/fire_060.png",
+   "overlay_plan": "wildfire_spread/fire_plan_060.png",
+   "burned_km2": 9.2066,
+   "burned_km2_plan": 9.2066,
+   "reached_cell_footprint_km2": 14.4922,
+   "reached_cell_footprint_km2_plan": 14.4922,
+   "residents_affected_today": 41665.99,
+   "residents_affected_plan": 45425.85,
+   "buildings_affected_today": 24887.0,
+   "buildings_affected_plan": 15029.0,
+   "plan_without_firebreak": {
+    "burned_km2": 9.2066,
+    "residents_affected": 45425.85,
+    "buildings_affected": 15029.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 9.2066,
+    "residents_affected": 45159.2,
+    "buildings_affected": 15029.0
+   }
+  },
+  {
+   "minute": 1220,
+   "overlay": "wildfire_spread/fire_061.png",
+   "overlay_plan": "wildfire_spread/fire_plan_061.png",
+   "burned_km2": 9.3894,
+   "burned_km2_plan": 9.3894,
+   "reached_cell_footprint_km2": 14.7352,
+   "reached_cell_footprint_km2_plan": 14.7352,
+   "residents_affected_today": 42130.51,
+   "residents_affected_plan": 45425.85,
+   "buildings_affected_today": 25212.0,
+   "buildings_affected_plan": 15030.0,
+   "plan_without_firebreak": {
+    "burned_km2": 9.3894,
+    "residents_affected": 45425.85,
+    "buildings_affected": 15030.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 9.3894,
+    "residents_affected": 45159.2,
+    "buildings_affected": 15030.0
+   }
+  },
+  {
+   "minute": 1240,
+   "overlay": "wildfire_spread/fire_062.png",
+   "overlay_plan": "wildfire_spread/fire_plan_062.png",
+   "burned_km2": 9.5336,
+   "burned_km2_plan": 9.5336,
+   "reached_cell_footprint_km2": 14.9309,
+   "reached_cell_footprint_km2_plan": 14.9309,
+   "residents_affected_today": 42596.2,
+   "residents_affected_plan": 45425.85,
+   "buildings_affected_today": 25531.0,
+   "buildings_affected_plan": 15030.0,
+   "plan_without_firebreak": {
+    "burned_km2": 9.5336,
+    "residents_affected": 45425.85,
+    "buildings_affected": 15030.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 9.5336,
+    "residents_affected": 45159.2,
+    "buildings_affected": 15030.0
+   }
+  },
+  {
+   "minute": 1260,
+   "overlay": "wildfire_spread/fire_063.png",
+   "overlay_plan": "wildfire_spread/fire_plan_063.png",
+   "burned_km2": 9.6245,
+   "burned_km2_plan": 9.6245,
+   "reached_cell_footprint_km2": 15.0727,
+   "reached_cell_footprint_km2_plan": 15.0727,
+   "residents_affected_today": 42946.01,
+   "residents_affected_plan": 45425.85,
+   "buildings_affected_today": 25845.0,
+   "buildings_affected_plan": 15030.0,
+   "plan_without_firebreak": {
+    "burned_km2": 9.6245,
+    "residents_affected": 45425.85,
+    "buildings_affected": 15030.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 9.6245,
+    "residents_affected": 45159.2,
+    "buildings_affected": 15030.0
+   }
+  },
+  {
+   "minute": 1280,
+   "overlay": "wildfire_spread/fire_064.png",
+   "overlay_plan": "wildfire_spread/fire_plan_064.png",
+   "burned_km2": 9.6886,
+   "burned_km2_plan": 9.6886,
+   "reached_cell_footprint_km2": 15.1739,
+   "reached_cell_footprint_km2_plan": 15.1739,
+   "residents_affected_today": 43216.72,
+   "residents_affected_plan": 45425.85,
+   "buildings_affected_today": 26081.0,
+   "buildings_affected_plan": 15030.0,
+   "plan_without_firebreak": {
+    "burned_km2": 9.6886,
+    "residents_affected": 45425.85,
+    "buildings_affected": 15030.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 9.6886,
+    "residents_affected": 45159.2,
+    "buildings_affected": 15030.0
+   }
+  },
+  {
+   "minute": 1300,
+   "overlay": "wildfire_spread/fire_065.png",
+   "overlay_plan": "wildfire_spread/fire_plan_065.png",
+   "burned_km2": 9.7308,
+   "burned_km2_plan": 9.7308,
+   "reached_cell_footprint_km2": 15.2481,
+   "reached_cell_footprint_km2_plan": 15.2481,
+   "residents_affected_today": 43450.33,
+   "residents_affected_plan": 45425.85,
+   "buildings_affected_today": 26255.0,
+   "buildings_affected_plan": 15030.0,
+   "plan_without_firebreak": {
+    "burned_km2": 9.7308,
+    "residents_affected": 45425.85,
+    "buildings_affected": 15030.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 9.7308,
+    "residents_affected": 45159.2,
+    "buildings_affected": 15030.0
+   }
+  },
+  {
+   "minute": 1320,
+   "overlay": "wildfire_spread/fire_066.png",
+   "overlay_plan": "wildfire_spread/fire_plan_066.png",
+   "burned_km2": 9.7761,
+   "burned_km2_plan": 9.7761,
+   "reached_cell_footprint_km2": 15.3156,
+   "reached_cell_footprint_km2_plan": 15.3156,
+   "residents_affected_today": 43635.41,
+   "residents_affected_plan": 45425.85,
+   "buildings_affected_today": 26423.0,
+   "buildings_affected_plan": 15030.0,
+   "plan_without_firebreak": {
+    "burned_km2": 9.7761,
+    "residents_affected": 45425.85,
+    "buildings_affected": 15030.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 9.7761,
+    "residents_affected": 45159.2,
+    "buildings_affected": 15030.0
+   }
+  },
+  {
+   "minute": 1340,
+   "overlay": "wildfire_spread/fire_067.png",
+   "overlay_plan": "wildfire_spread/fire_plan_067.png",
+   "burned_km2": 9.8241,
+   "burned_km2_plan": 9.8241,
+   "reached_cell_footprint_km2": 15.3831,
+   "reached_cell_footprint_km2_plan": 15.3831,
+   "residents_affected_today": 43756.79,
+   "residents_affected_plan": 45425.85,
+   "buildings_affected_today": 26511.0,
+   "buildings_affected_plan": 15030.0,
+   "plan_without_firebreak": {
+    "burned_km2": 9.8241,
+    "residents_affected": 45425.85,
+    "buildings_affected": 15030.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 9.8241,
+    "residents_affected": 45159.2,
+    "buildings_affected": 15030.0
+   }
+  },
+  {
+   "minute": 1360,
+   "overlay": "wildfire_spread/fire_068.png",
+   "overlay_plan": "wildfire_spread/fire_plan_068.png",
+   "burned_km2": 9.8843,
+   "burned_km2_plan": 9.8843,
+   "reached_cell_footprint_km2": 15.4573,
+   "reached_cell_footprint_km2_plan": 15.4573,
+   "residents_affected_today": 43904.28,
+   "residents_affected_plan": 45425.85,
+   "buildings_affected_today": 26584.0,
+   "buildings_affected_plan": 15030.0,
+   "plan_without_firebreak": {
+    "burned_km2": 9.8843,
+    "residents_affected": 45425.85,
+    "buildings_affected": 15030.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 9.8843,
+    "residents_affected": 45159.2,
+    "buildings_affected": 15030.0
+   }
+  },
+  {
+   "minute": 1380,
+   "overlay": "wildfire_spread/fire_069.png",
+   "overlay_plan": "wildfire_spread/fire_plan_069.png",
+   "burned_km2": 9.9408,
+   "burned_km2_plan": 9.9408,
+   "reached_cell_footprint_km2": 15.5248,
+   "reached_cell_footprint_km2_plan": 15.5248,
+   "residents_affected_today": 44039.6,
+   "residents_affected_plan": 45425.85,
+   "buildings_affected_today": 26674.0,
+   "buildings_affected_plan": 15030.0,
+   "plan_without_firebreak": {
+    "burned_km2": 9.9408,
+    "residents_affected": 45425.85,
+    "buildings_affected": 15030.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 9.9408,
+    "residents_affected": 45159.2,
+    "buildings_affected": 15030.0
+   }
+  },
+  {
+   "minute": 1400,
+   "overlay": "wildfire_spread/fire_070.png",
+   "overlay_plan": "wildfire_spread/fire_plan_070.png",
+   "burned_km2": 9.9843,
+   "burned_km2_plan": 9.9843,
+   "reached_cell_footprint_km2": 15.5855,
+   "reached_cell_footprint_km2_plan": 15.5855,
+   "residents_affected_today": 44202.05,
+   "residents_affected_plan": 45425.85,
+   "buildings_affected_today": 26741.0,
+   "buildings_affected_plan": 15030.0,
+   "plan_without_firebreak": {
+    "burned_km2": 9.9843,
+    "residents_affected": 45425.85,
+    "buildings_affected": 15030.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 9.9843,
+    "residents_affected": 45159.2,
+    "buildings_affected": 15030.0
+   }
+  },
+  {
+   "minute": 1420,
+   "overlay": "wildfire_spread/fire_071.png",
+   "overlay_plan": "wildfire_spread/fire_plan_071.png",
+   "burned_km2": 10.0252,
+   "burned_km2_plan": 10.0252,
+   "reached_cell_footprint_km2": 15.6462,
+   "reached_cell_footprint_km2_plan": 15.6462,
+   "residents_affected_today": 44317.67,
+   "residents_affected_plan": 45425.85,
+   "buildings_affected_today": 26834.0,
+   "buildings_affected_plan": 15030.0,
+   "plan_without_firebreak": {
+    "burned_km2": 10.0252,
+    "residents_affected": 45425.85,
+    "buildings_affected": 15030.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 10.0252,
+    "residents_affected": 45159.2,
+    "buildings_affected": 15030.0
+   }
+  },
+  {
+   "minute": 1440,
+   "overlay": "wildfire_spread/fire_072.png",
+   "overlay_plan": "wildfire_spread/fire_plan_072.png",
+   "burned_km2": 10.0626,
+   "burned_km2_plan": 10.0626,
+   "reached_cell_footprint_km2": 15.7002,
+   "reached_cell_footprint_km2_plan": 15.7002,
+   "residents_affected_today": 44418.98,
+   "residents_affected_plan": 45425.85,
+   "buildings_affected_today": 26921.0,
+   "buildings_affected_plan": 15030.0,
+   "plan_without_firebreak": {
+    "burned_km2": 10.0626,
+    "residents_affected": 45425.85,
+    "buildings_affected": 15030.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 10.0626,
+    "residents_affected": 45159.2,
+    "buildings_affected": 15030.0
+   }
+  }
+ ],
+ "state_stack": {
+  "file": "wildfire_spread.npz",
+  "arrays": [
+   "state",
+   "state_plan",
+   "elevation_m",
+   "canopy_height_m",
+   "vegetation_fraction",
+   "firebreak_mask",
+   "planted_fraction",
+   "ignition_mask",
+   "minutes",
+   "bounds"
+  ],
+  "states": {
+   "0": "no modelled vegetation fuel",
+   "1": "unburned fuel",
+   "2": "burning",
+   "3": "consumed vegetation"
+  }
+ },
+ "area_definition": "burned_km2 sums modelled vegetation fraction times cell area where burning or consumed; reached_cell_footprint_km2 is the full reached-cell envelope. Subcell burn extent is not resolved",
+ "comparisons": {
+  "firebreak_cells": 505,
+  "firebreak_km2": 3.4026,
+  "firebreak_planted_footprint_km2": 0.3963,
+  "treatment_probability_multiplier": "1 - 0.8 * freed_built_footprint_fraction; 80% local effectiveness is assumed, existing forest not cleared",
+  "current_plan": {
+   "minute": 1440,
+   "overlay": "wildfire_spread/fire_072.png",
+   "overlay_plan": "wildfire_spread/fire_plan_072.png",
+   "burned_km2": 10.0626,
+   "burned_km2_plan": 10.0626,
+   "reached_cell_footprint_km2": 15.7002,
+   "reached_cell_footprint_km2_plan": 15.7002,
+   "residents_affected_today": 44418.98,
+   "residents_affected_plan": 45425.85,
+   "buildings_affected_today": 26921.0,
+   "buildings_affected_plan": 15030.0,
+   "plan_without_firebreak": {
+    "burned_km2": 10.0626,
+    "residents_affected": 45425.85,
+    "buildings_affected": 15030.0
+   },
+   "plan_without_fire_margin": {
+    "burned_km2": 10.0626,
+    "residents_affected": 45159.2,
+    "buildings_affected": 15030.0
+   }
+  },
+  "margin_only_counterfactual": "Remove only wildfire component of one-cell receiving margin; keep flood margins, wildfire zone exclusion and other current constraints; solve current design. Spread and accepted planting held fixed",
+  "no_fire_margin_residents_total": 709946.106,
+  "sensitivity": [
+   {
+    "case": "no_wind",
+    "burned_km2": 52.6957,
+    "residents_affected": 261045.49,
+    "buildings_affected": 107878.0
+   },
+   {
+    "case": "half_wind",
+    "burned_km2": 28.9447,
+    "residents_affected": 118265.67,
+    "buildings_affected": 46589.0
+   },
+   {
+    "case": "slope_angle_degrees",
+    "burned_km2": 8.7795,
+    "residents_affected": 37189.98,
+    "buildings_affected": 13035.0
+   },
+   {
+    "case": "planting_reduction_50pct",
+    "burned_km2": 10.0626,
+    "residents_affected": 45425.85,
+    "buildings_affected": 15030.0
+   },
+   {
+    "case": "planting_reduction_100pct",
+    "burned_km2": 10.0626,
+    "residents_affected": 45425.85,
+    "buildings_affected": 15030.0
+   },
+   {
+    "case": "whole_designated_cell_reduction_80pct_upper_bound",
+    "burned_km2": 9.7206,
+    "residents_affected": 44301.04,
+    "buildings_affected": 14769.0
+   },
+   {
+    "case": "time_step_10min",
+    "assumed_step_minutes": 10,
+    "burned_km2": 10.4798,
+    "residents_affected": 46201.76,
+    "buildings_affected": 28142.0
+   },
+   {
+    "case": "time_step_40min",
+    "assumed_step_minutes": 40,
+    "burned_km2": 4.5201,
+    "residents_affected": 17182.41,
+    "buildings_affected": 9649.0
+   }
+  ]
+ },
+ "check": {
+  "states_valid": true,
+  "reached_cells_never_unburn": true,
+  "no_nonfuel_ignition": true,
+  "treatment_reached_subset_at_every_frame": true,
+  "toolkit_zone_residents": 15836.355,
+  "zone_population_sum": 15836.355,
+  "zone_sum_error_residents": 8e-06,
+  "ignitions_all_at_highest_available_woody_wui_share": true,
+  "burned_area_share_in_toolkit_wui": 0.1831,
+  "burned_cell_vegetation_area_weighted_by_toolkit_class_km2": {
+   "water": 0.082,
+   "WUI intermix, forest/shrubland/wetland": 1.8427,
+   "WUI interface, forest/shrubland/wetland": 0.0,
+   "WUI intermix, grassland": 0.0,
+   "WUI interface, grassland": 0.0,
+   "non-WUI wildland, forest/shrubland/wetland": 0.0,
+   "non-WUI wildland, grassland": 0.0,
+   "non-WUI dense built-up": 7.5048,
+   "non-WUI other land cover": 0.6332
+  },
+  "class_overlap_note": "Fractional class shares multiplied by reached-cell vegetation area; mixed cells/resolution differences may overlap the water class. This does not mean water burns. Majority-water land-cover cells are excluded from fuel",
+  "flammable_area_share_in_toolkit_wui": 0.1519,
+  "wui_enrichment": 1.205,
+  "interpretation": "INCONCLUSIVE as a perimeter validation: WUI is categorical homes-meet-vegetation context, not an observed scar or ordered burn-risk map. Enrichment is weak and does not establish calibrated timing or a correct fire perimeter",
+  "accepted_raster_vs_current_solver_max_residents_cell": 8e-06,
+  "today_population_total": 709946.106,
+  "plan_population_total": 709946.106,
+  "conservation": "No mass or energy conservation is claimed. Finite cell-state accounting, monotone reached area, majority-water-cell exclusion, probability bounds and mapped WUI consistency are checked"
+ },
+ "assumptions": [
+  "Four simultaneous ignitions, 1.5 km apart, prioritise highest woody-WUI share then canopy height. WUI intermix forest is a categorical ignition priority, not a published high-risk probability rank",
+  "The Portugal 20-minute/100-m time transfer is uncalibrated for Seattle; actual degree-grid cells are rectangular and neighbour lengths use their real dimensions. 10/40-minute and wind sensitivities are included",
+  "Vegetation fraction at least 10%, water less than 50%; mixed fuel uses published forest/shrub +0.4 and agriculture -0.4 loadings, with grass treated like agriculture. Sparse below 25% cover; dense at 75% cover and woody canopy at least 10m. These Seattle mappings are assumptions",
+  "Mapped firebreak orchard/meadow is the shown plan's emptied-cell treatment assigned by designer.measures_for, limited to freed built footprint. Watering/maintenance is assumed to reduce local ignition transmission 80%; each cell's incoming probability is multiplied by 1-0.8*planted_fraction. Subcell arrangement is unknown, so this area-weighted continuity proxy is an assumption. Existing forest is not cleared. 50/100% effectiveness and whole-cell-treatment upper bounds are tested; direct ignitions are unchanged",
+  "The one-cell margin is a siting constraint, never a vegetation-clearing firebreak. Its separate counterfactual resolves population without that margin; no claimed change to the toolkit's fixed scored WUI map",
+  "Buildings reached means building centroid in a cell with burning/consumed vegetation, not structural ignition or loss. Plan counts fractional retained equivalents of today's buildings; new/rebuilt building geometry is unavailable to this model and excluded",
+  "Residents are resident-grid exposure, not people present, injuries or evacuation. No fuel moisture measurement, suppression, ember spotting, crown fire, atmospheric coupling or building-to-building spread is modelled",
+  "Dry-east wind is the requested stress narrative, not the model's maximising wind. The baseline one-step-burnout CA suppresses transverse/upwind transmission under strong wind; no wind burns a larger area in this sensitivity. This limitation is not hidden by choosing the most dramatic result"
+ ],
+ "runtime_seconds": 38.174,
+ "library_docs": {
+  "context7": "monthly quota exceeded; official NumPy random and SciPy binary_dilation docs consulted instead",
+  "numpy": "https://numpy.org/doc/stable/reference/random/generated/numpy.random.Generator.random.html",
+  "scipy": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.binary_dilation.html"
+ },
+ "receipt_record": "20261206T111811Z-own-9bf52e"
+}

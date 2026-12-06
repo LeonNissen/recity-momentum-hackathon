@@ -1,0 +1,396 @@
+{
+  "city": "Miami",
+  "boundary_ref": "01cd067a22105cd7",
+  "centre": [
+    -80.1918,
+    25.7743
+  ],
+  "layers": {
+    "flood_coast": {
+      "state": "null",
+      "stat": null,
+      "call_id": "a4d6ed114492a273",
+      "note": "values dict all null (no depth stats); exposure only",
+      "residents_in_zone": 42272.9209204713,
+      "built_m2_in_zone": 2934475.5068831993,
+      "zone_share": 0.4103775298180046
+    },
+    "flood_river": {
+      "state": "data",
+      "stat": {
+        "min": 0,
+        "mean": 0.014214308825164907,
+        "max": 1.3229999542236328,
+        "p90": 0
+      },
+      "call_id": "a4d6ed114492a273",
+      "note": "",
+      "residents_in_zone": 2798.6340761277925,
+      "built_m2_in_zone": 217178.62805000704,
+      "zone_share": 0.010296495484245898
+    },
+    "flood_river_rp10": {
+      "state": "data",
+      "stat": {
+        "min": 0,
+        "mean": 0.015177646833172971,
+        "max": 1,
+        "p90": 0
+      },
+      "call_id": "a4d6ed114492a273",
+      "note": ""
+    },
+    "flood_river_rp100": {
+      "state": "data",
+      "stat": {
+        "min": 0,
+        "mean": 0.014858020244780654,
+        "max": 1.11899995803833,
+        "p90": 0
+      },
+      "call_id": "a4d6ed114492a273",
+      "note": ""
+    },
+    "landslide": {
+      "state": "data",
+      "stat": {
+        "very low": 1
+      },
+      "call_id": "a4d6ed114492a273",
+      "note": "not modelled for 12.13% of this footprint: no data for this hazard inside the boundary",
+      "residents_in_zone": 0,
+      "built_m2_in_zone": 0,
+      "zone_share": 0
+    },
+    "liquefaction": {
+      "state": "data",
+      "stat": {
+        "high": 0.0993015680482055,
+        "moderate": 0.1073296227097986,
+        "very high": 0.7519382953956314,
+        "very low": 0.041430513846364536
+      },
+      "call_id": "a4d6ed114492a273",
+      "note": "not modelled for 35.98% of this footprint: no data for this hazard inside the boundary",
+      "residents_in_zone": 0,
+      "built_m2_in_zone": 0,
+      "zone_share": 0
+    },
+    "quake_pga": {
+      "state": "zero",
+      "stat": {
+        "min": 0,
+        "mean": 0,
+        "max": 0,
+        "p90": 0
+      },
+      "call_id": "a4d6ed114492a273",
+      "note": "",
+      "residents_in_zone": 0,
+      "built_m2_in_zone": 0,
+      "zone_share": 0
+    },
+    "sea_level_2100": {
+      "state": "data",
+      "stat": {
+        "value": 1.226,
+        "station_km": 9.979128601765376
+      },
+      "call_id": "a4d6ed114492a273",
+      "note": ""
+    },
+    "storm_tide_rp1000": {
+      "state": "data",
+      "stat": {
+        "value": 1.225,
+        "station_km": 9.71450267992117
+      },
+      "call_id": "a4d6ed114492a273",
+      "note": ""
+    },
+    "wildfire": {
+      "state": "data",
+      "stat": {
+        "WUI intermix, forest/shrubland/wetland": 0.010270819999824656,
+        "WUI intermix, grassland": 0.004424950559036706,
+        "non-WUI dense built-up": 0.6058030352179974,
+        "non-WUI other land cover": 0.03159023930803943,
+        "non-WUI wildland, forest/shrubland/wetland": 0.0017283984634788151,
+        "non-WUI wildland, grassland": 5.385589415187613e-05,
+        "water": 0.34612870055747114
+      },
+      "call_id": "a4d6ed114492a273",
+      "note": "",
+      "residents_in_zone": 114.07199613257681,
+      "built_m2_in_zone": 90019.32010279318,
+      "zone_share": 0.01469577055886136
+    },
+    "hot_days": {
+      "state": "data",
+      "stat": {
+        "min": 54.98066711425781,
+        "mean": 56.26219026094024,
+        "max": 59.153072357177734,
+        "p90": 59.153072357177734
+      },
+      "call_id": "a6de65e11fcd2795",
+      "note": "",
+      "residents_in_zone": 458584.9773034032,
+      "built_m2_in_zone": 29940168.980991393,
+      "zone_share": 1
+    },
+    "cooling_degree_days": {
+      "state": "data",
+      "stat": {
+        "min": 3606.69140625,
+        "mean": 3615.9939992819945,
+        "max": 3635.940673828125,
+        "p90": 3625.0419921875
+      },
+      "call_id": "a6de65e11fcd2795",
+      "note": ""
+    },
+    "population": {
+      "state": "data",
+      "stat": {
+        "min": 0,
+        "mean": 458584.9773034032,
+        "max": 1520.8890380859375,
+        "p90": 86.4413833618164
+      },
+      "call_id": "a6de65e11fcd2795",
+      "note": ""
+    },
+    "built_surface": {
+      "state": "data",
+      "stat": {
+        "min": 0,
+        "mean": 29940168.980991393,
+        "max": 9671,
+        "p90": 4225
+      },
+      "call_id": "a6de65e11fcd2795",
+      "note": ""
+    },
+    "land_cover": {
+      "state": "data",
+      "stat": {
+        "tree cover": 0.13017220109039399,
+        "grassland": 0.03186515486074494,
+        "cropland": 7.577399060903502e-05,
+        "built-up": 0.4751260916777614,
+        "bare": 0.0024197578488703415,
+        "water": 0.34144762138554935,
+        "wetland": 0.00889373731098773,
+        "mangroves": 0.009999661835083232
+      },
+      "call_id": "a6de65e11fcd2795",
+      "note": ""
+    },
+    "tree_height": {
+      "state": "data",
+      "stat": {
+        "min": 0,
+        "mean": 11.910722100609465,
+        "max": 30,
+        "p90": 15
+      },
+      "call_id": "a6de65e11fcd2795",
+      "note": ""
+    },
+    "greenness": {
+      "state": "data",
+      "stat": {
+        "min": -0.17520000040531158,
+        "mean": 0.31305105366660163,
+        "max": 0.8805999755859375,
+        "p90": 0.5115000009536743
+      },
+      "call_id": "a6de65e11fcd2795",
+      "note": ""
+    },
+    "water_occurrence": {
+      "state": "data",
+      "stat": {
+        "min": 0,
+        "mean": 32.60304327560862,
+        "max": 100,
+        "p90": 99
+      },
+      "call_id": "a6de65e11fcd2795",
+      "note": ""
+    },
+    "elevation": {
+      "state": "data",
+      "stat": {
+        "min": -11,
+        "mean": 3.0178303190282834,
+        "max": 33,
+        "p90": 7
+      },
+      "call_id": "a6de65e11fcd2795",
+      "note": ""
+    },
+    "slope": {
+      "state": "data",
+      "stat": {
+        "min": 0,
+        "mean": 1.6697053917956945,
+        "max": 28.508424758911133,
+        "p90": 4.233670711517334
+      },
+      "call_id": "a6de65e11fcd2795",
+      "note": ""
+    },
+    "biomass": {
+      "state": "data",
+      "stat": {
+        "min": 0,
+        "mean": 44253.7098309822,
+        "max": 56.70249938964844,
+        "p90": 14.460000038146973
+      },
+      "call_id": "79a76855fdfdf264",
+      "note": ""
+    },
+    "solar_pvout": {
+      "state": "data",
+      "stat": {
+        "min": 4.361000061035156,
+        "mean": 4.508760281743488,
+        "max": 4.579999923706055,
+        "p90": 4.543000221252441
+      },
+      "call_id": "79a76855fdfdf264",
+      "note": ""
+    },
+    "solar_ghi": {
+      "state": "data",
+      "stat": {
+        "min": 5.072000026702881,
+        "mean": 5.231233859799771,
+        "max": 5.313000202178955,
+        "p90": 5.2729997634887695
+      },
+      "call_id": "79a76855fdfdf264",
+      "note": ""
+    },
+    "wind_speed_100m": {
+      "state": "data",
+      "stat": {
+        "min": 4.897636890411377,
+        "mean": 5.570101533870695,
+        "max": 6.195263385772705,
+        "p90": 6.08327579498291
+      },
+      "call_id": "79a76855fdfdf264",
+      "note": ""
+    },
+    "wind_power_100m": {
+      "state": "data",
+      "stat": {
+        "min": 104.66168212890625,
+        "mean": 158.6444574868774,
+        "max": 218.74691772460938,
+        "p90": 205.0950469970703
+      },
+      "call_id": "79a76855fdfdf264",
+      "note": ""
+    },
+    "night_lights": {
+      "state": "not_available",
+      "stat": null,
+      "call_id": "79a76855fdfdf264",
+      "note": "not available yet: unit not yet confirmed (the file carries none)"
+    },
+    "travel_time": {
+      "state": "not_available",
+      "stat": null,
+      "call_id": "79a76855fdfdf264",
+      "note": "not available yet: pending: a PangeAI dataset or an Earth Engine read"
+    },
+    "soil_carbon": {
+      "state": "not_available",
+      "stat": null,
+      "call_id": "79a76855fdfdf264",
+      "note": "not available yet: pending: raw values in 6 depth bands with no unit; a confirmed unit or an Earth Engine read"
+    },
+    "street_heat": {
+      "state": "not_available",
+      "stat": null,
+      "call_id": "79a76855fdfdf264",
+      "note": "not available yet: pending: a PangeAI dataset or an Earth Engine read; becomes heat's zone when it lands"
+    },
+    "building_height_100m": {
+      "state": "did_not_finish",
+      "stat": null,
+      "call_id": null,
+      "note": "waiting on an Earth Engine export; called 10 times at about 60 s intervals, every answer pending (call_id null); then called once without the layer"
+    }
+  },
+  "features": {
+    "substations": {
+      "count": 23,
+      "call_id": "c0ecb0b30c02e7c4",
+      "note": ""
+    },
+    "power_plants": {
+      "count": 1,
+      "call_id": "a717f6b364603cb3",
+      "note": "caveat: source is WRI database, sparse; 0/low does not mean none"
+    },
+    "power_lines": {
+      "count": 97,
+      "call_id": "885f354309acf40b",
+      "note": "OSM lines with voltages"
+    },
+    "railways": {
+      "count": 113,
+      "call_id": "f2805b22e707ca5f",
+      "note": ""
+    },
+    "protected_areas": {
+      "count": 1,
+      "call_id": "ac3b9bd3e919d3e2",
+      "note": ""
+    },
+    "waterways": {
+      "count": 56,
+      "call_id": "851a64d15e118e6d",
+      "note": ""
+    },
+    "roads": {
+      "count": 44899,
+      "call_id": "a7d2e87e15f04824",
+      "note": "Overture 2026-11-18.0"
+    },
+    "buildings": {
+      "count": 72976,
+      "call_id": "17155dd71b25c5d9",
+      "note": "Overture 2026-11-18.0"
+    }
+  },
+  "buildings_sample": {
+    "count": 3210,
+    "with_height": 2747,
+    "with_floors": 237,
+    "height_property": "height_m (also height_source, num_floors, id)",
+    "call_id": "8c42e22c121506c4"
+  },
+  "scene": {
+    "date": "2025-01-04",
+    "call_id": "d19c8b5aea3757a9"
+  },
+  "surprises": [
+    "building_height_100m did not finish: still pending after 10 calls over about 10 minutes (Earth Engine export)",
+    "night_lights, travel_time, soil_carbon, street_heat: not available yet (null with reason)",
+    "flood_coast: values dict all null (no depth stats), but exposure is modelled: 42272.9 residents in zone, zone_share 0.41",
+    "biomass: mean field 44253.7 is a total (Mg C) while max is 56.7 per hectare, same quirk as population",
+    "quake_pga is 0 g everywhere (min=mean=max=0); exposure 0 residents",
+    "liquefaction not modelled for 35.98% of footprint, landslide not modelled for 12.13%; landslide shares 100% 'very low'; liquefaction 75.2% 'very high'",
+    "flood_river max depth 1.32 m but only 1.03% of zone share (2798.6 residents); river layers are tiny next to coastal",
+    "power_plants: 1 in the city; source caveat says a sparse list (0 does not mean none)",
+    "buildings_sample: 2747 of 3210 with height_m > 0, 237 with num_floors",
+    "the protocol's 'busy: you already have 2 slow calls running' refusal came up several times, even when only one call of mine was open"
+  ]
+}

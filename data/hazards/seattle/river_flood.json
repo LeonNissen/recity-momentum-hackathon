@@ -1,0 +1,180 @@
+{
+ "city": "seattle",
+ "hazard": "flood_river",
+ "kind": "toolkit maps in sequence, no model of ours",
+ "inputs": {
+  "export_grid_20m": [
+   "d3c7c9c89492eacb",
+   "ce4ba5659c43fecf"
+  ],
+  "boundary_grid_100m": "8057e9fd01d762ba",
+  "check_city": "91365d9e4bb2bf67",
+  "buildings": [
+   "9a3189f8c2b1a511",
+   "f7f7bae6c1351f45",
+   "c8da7baf8f53693d",
+   "2b08578da35d5e94"
+  ],
+  "files": [
+   "data/toolkit/20261206T024843Z-export_grid-bece5c/grid_20m_4cc9ee4f.tif",
+   "data/toolkit/20261206T024852Z-export_grid-97377c/grid_20m_13a290d2.tif"
+  ]
+ },
+ "bounds": [
+  -122.46031582479824,
+  47.480274679080495,
+  -122.22369957896116,
+  47.734857230599964
+ ],
+ "cell_m": 20,
+ "source_grain_m": 90,
+ "steps": [
+  {
+   "key": "rp10",
+   "return_period_years": 10,
+   "toolkit_layer": "flood_river_rp10",
+   "overlay": "img/river_rp10.png",
+   "wet_km2": 17.18,
+   "residents_in_water": 5494,
+   "max_depth_m": 6.41,
+   "median_depth_m": 1.68,
+   "by_depth": [
+    {
+     "from_m": 0.0,
+     "to_m": 0.5,
+     "residents": 1806,
+     "km2": 3.0
+    },
+    {
+     "from_m": 0.5,
+     "to_m": 1.5,
+     "residents": 1940,
+     "km2": 4.9
+    },
+    {
+     "from_m": 1.5,
+     "to_m": null,
+     "residents": 1747,
+     "km2": 9.28
+    }
+   ],
+   "buildings_in_water": 5193
+  },
+  {
+   "key": "rp100",
+   "return_period_years": 100,
+   "toolkit_layer": "flood_river_rp100",
+   "overlay": "img/river_rp100.png",
+   "wet_km2": 23.35,
+   "residents_in_water": 9303,
+   "max_depth_m": 8.4,
+   "median_depth_m": 2.49,
+   "by_depth": [
+    {
+     "from_m": 0.0,
+     "to_m": 0.5,
+     "residents": 1113,
+     "km2": 1.74
+    },
+    {
+     "from_m": 0.5,
+     "to_m": 1.5,
+     "residents": 3830,
+     "km2": 5.47
+    },
+    {
+     "from_m": 1.5,
+     "to_m": null,
+     "residents": 4360,
+     "km2": 16.14
+    }
+   ],
+   "buildings_in_water": 7635
+  },
+  {
+   "key": "rp500",
+   "return_period_years": 500,
+   "toolkit_layer": "flood_river",
+   "overlay": "img/river_rp500.png",
+   "wet_km2": 25.62,
+   "residents_in_water": 11872,
+   "max_depth_m": 9.27,
+   "median_depth_m": 3.14,
+   "by_depth": [
+    {
+     "from_m": 0.0,
+     "to_m": 0.5,
+     "residents": 1139,
+     "km2": 1.21
+    },
+    {
+     "from_m": 0.5,
+     "to_m": 1.5,
+     "residents": 3875,
+     "km2": 4.39
+    },
+    {
+     "from_m": 1.5,
+     "to_m": null,
+     "residents": 6858,
+     "km2": 20.02
+    }
+   ],
+   "buildings_in_water": 8883
+  }
+ ],
+ "check": {
+  "check_city_residents_in_zone": 11079.3,
+  "sum_100m_population_x_in_zone": 11079.3,
+  "sum_20m_population_x_in_zone": 11141.6,
+  "step_rp500_residents_in_water": 11872,
+  "deviation_20m_from_check_city": 0.0056,
+  "deviation_rp500_step_from_check_city": 0.0716,
+  "note": "The 100 m sum is the toolkit's own counting rule. The 20 m sums cut the boundary by the nearest 100 m cell and the people band is the same 100 m source spread over 20 m cells, so they differ slightly."
+ },
+ "buildings": {
+  "total": 300581,
+  "file": "river_flood_buildings.json",
+  "rows": 8883,
+  "note": "depth at the building's centre; the depth map's source cells are 90 m, so a building takes the depth of its cell, not of its plot"
+ },
+ "assumptions": [
+  "The three return periods shown one after the other are not a time series: the toolkit gives no hydrograph.",
+  "A viewer that fades between the steps interpolates; the in-between frames are not data.",
+  "Depth classes 0 to 0.5 m, 0.5 to 1.5 m and above are ours."
+ ],
+ "limits": [
+  "JRC GloFAS: catchments under 500 km2 are not modelled, defences are not modelled, depths over 10 m are suspect.",
+  "Zone rule (toolkit): depth over 0 and water in fewer than 75% of months."
+ ],
+ "design": {
+  "plan": "data/rehousing/seattle-plan-compact_sponge.tif",
+  "residents_plan_total_20m": 709946,
+  "steps": [
+   {
+    "key": "rp10",
+    "residents_in_water_today": 5494,
+    "residents_in_water_plan": 1,
+    "buildings_in_water_today": 5193,
+    "buildings_in_water_plan": 2397
+   },
+   {
+    "key": "rp100",
+    "residents_in_water_today": 9303,
+    "residents_in_water_plan": 1,
+    "buildings_in_water_today": 7635,
+    "buildings_in_water_plan": 3267
+   },
+   {
+    "key": "rp500",
+    "residents_in_water_today": 11872,
+    "residents_in_water_plan": 1,
+    "buildings_in_water_today": 8883,
+    "buildings_in_water_plan": 3464
+   }
+  ],
+  "zone_residents_plan_100m": 0,
+  "note": "The plan is our own model on the 100 m grid (the file named in `plan`); on 20 m cells it is spread by plan/today per 100 m cell. The 100 m zone number is the one comparable to check_city. buildings_in_water_plan: today's buildings that still stand after the plan (a cell that loses a share of its residents loses the same share of its buildings; cells without residents and historic districts keep all), our rule; new buildings are not placed and not counted."
+ },
+ "receipt_record": "20261206T105642Z-own-1b6bc6"
+}

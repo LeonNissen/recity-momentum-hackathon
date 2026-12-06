@@ -1,0 +1,160 @@
+{
+ "city": "seattle",
+ "hazard": "cloudburst (pluvial flood; not a toolkit hazard layer)",
+ "kind": "own model (landlab OverlandFlow) on toolkit elevation",
+ "inputs": {
+  "export_grid_20m": [
+   "d3c7c9c89492eacb",
+   "ce4ba5659c43fecf"
+  ],
+  "files": [
+   "data/toolkit/20261206T024843Z-export_grid-bece5c/grid_20m_4cc9ee4f.tif",
+   "data/toolkit/20261206T024852Z-export_grid-97377c/grid_20m_13a290d2.tif"
+  ]
+ },
+ "box": [
+  -122.37479620975006,
+  47.522675160490934,
+  -122.3081412156684,
+  47.567770587753735
+ ],
+ "overlay": "img/cloudburst_overlay.png",
+ "overlay_note": "the overlay is in UTM cells of the box; corners are the box, so it is off by a few metres when placed by its corners",
+ "rain": {
+  "mm": 22.6,
+  "hours": 1.0,
+  "source": "City of Seattle Stormwater Manual, July 2021, Appendix F, Table F.18 (page F-66): 100-year, 60-minute intensity 0.89 in/hr = 22.6 mm in one hour. https://www.seattle.gov/documents/Departments/SDCI/Codes/StormwaterCode/2021SWManualApxFHydrologicAnalysisClean.pdf"
+ },
+ "grid": {
+  "cells": 64262,
+  "cell_m": 20.0,
+  "crs": "EPSG:32610"
+ },
+ "timestep": {
+  "rule": "adaptive (de Almeida stability), capped at 30 s",
+  "min_s": 0.57,
+  "max_s": 30.0,
+  "steps": 2151
+ },
+ "simulated_hours": 2.0,
+ "wall_seconds": 9.3,
+ "series": [
+  {
+   "minute": 0,
+   "km2_over_30cm": 0.0,
+   "residents_in_cells_over_30cm_model": 0,
+   "p99_depth_m": 0.0,
+   "residents_in_cells_over_30cm_plan": 0
+  },
+  {
+   "minute": 10,
+   "km2_over_30cm": 0.0,
+   "residents_in_cells_over_30cm_model": 0,
+   "p99_depth_m": 0.03,
+   "residents_in_cells_over_30cm_plan": 0
+  },
+  {
+   "minute": 20,
+   "km2_over_30cm": 0.012,
+   "residents_in_cells_over_30cm_model": 36,
+   "p99_depth_m": 0.1,
+   "residents_in_cells_over_30cm_plan": 3
+  },
+  {
+   "minute": 30,
+   "km2_over_30cm": 0.085,
+   "residents_in_cells_over_30cm_model": 158,
+   "p99_depth_m": 0.18,
+   "residents_in_cells_over_30cm_plan": 115
+  },
+  {
+   "minute": 40,
+   "km2_over_30cm": 0.192,
+   "residents_in_cells_over_30cm_model": 320,
+   "p99_depth_m": 0.26,
+   "residents_in_cells_over_30cm_plan": 260
+  },
+  {
+   "minute": 50,
+   "km2_over_30cm": 0.313,
+   "residents_in_cells_over_30cm_model": 569,
+   "p99_depth_m": 0.34,
+   "residents_in_cells_over_30cm_plan": 422
+  },
+  {
+   "minute": 60,
+   "km2_over_30cm": 0.432,
+   "residents_in_cells_over_30cm_model": 758,
+   "p99_depth_m": 0.42,
+   "residents_in_cells_over_30cm_plan": 548
+  },
+  {
+   "minute": 70,
+   "km2_over_30cm": 0.501,
+   "residents_in_cells_over_30cm_model": 862,
+   "p99_depth_m": 0.46,
+   "residents_in_cells_over_30cm_plan": 594
+  },
+  {
+   "minute": 80,
+   "km2_over_30cm": 0.531,
+   "residents_in_cells_over_30cm_model": 929,
+   "p99_depth_m": 0.48,
+   "residents_in_cells_over_30cm_plan": 618
+  },
+  {
+   "minute": 90,
+   "km2_over_30cm": 0.55,
+   "residents_in_cells_over_30cm_model": 956,
+   "p99_depth_m": 0.5,
+   "residents_in_cells_over_30cm_plan": 609
+  },
+  {
+   "minute": 100,
+   "km2_over_30cm": 0.558,
+   "residents_in_cells_over_30cm_model": 969,
+   "p99_depth_m": 0.51,
+   "residents_in_cells_over_30cm_plan": 618
+  },
+  {
+   "minute": 110,
+   "km2_over_30cm": 0.564,
+   "residents_in_cells_over_30cm_model": 976,
+   "p99_depth_m": 0.51,
+   "residents_in_cells_over_30cm_plan": 620
+  },
+  {
+   "minute": 120,
+   "km2_over_30cm": 0.567,
+   "residents_in_cells_over_30cm_model": 975,
+   "p99_depth_m": 0.51,
+   "residents_in_cells_over_30cm_plan": 619
+  }
+ ],
+ "design": {
+  "plan": "data/rehousing/seattle-plan-compact_sponge.tif",
+  "at_minute": 120,
+  "residents_in_box_today": 37547,
+  "residents_in_box_plan": 24316,
+  "residents_in_cells_over_30cm_today": 975,
+  "residents_in_cells_over_30cm_plan": 619,
+  "buildings_in_box": 21636,
+  "buildings_in_cells_over_30cm_today": 389,
+  "buildings_in_cells_over_30cm_plan": 171,
+  "note": "The same water (the ground is not changed by the plan: no sponge measure is modelled here) over the residents after the plan and over today's buildings that still stand after it. The plan moves homes out of the five hazard zones, not out of hollows where rain ponds, so residents in the box can rise."
+ },
+ "check": {
+  "rain_m3": 571798,
+  "water_on_the_grid_at_the_end_m3": 571817,
+  "balance_error": 0.0,
+  "overlap_of_water_over_30cm_with_river_zone": 0.025,
+  "note": "Closed edges, no drains: all rain must still be on the grid. The overlap with the river zone is low by design: a cloudburst ponds in hollows of the surface, a river flood spreads from the channel."
+ },
+ "assumptions": [
+  "Uniform rain on every cell; no storm drains, no infiltration, no evaporation, no inflow from outside the box.",
+  "Manning's n 0.05 everywhere.",
+  "The elevation is a surface model: roofs and tree crowns act as walls and hollows between them fill. Depths in such pits are artefacts."
+ ],
+ "use": "Picture for one scene: where water collects. No exposure count comes from it; the cells-over-30-cm series is shown to describe the run, not to score.",
+ "receipt_record": "20261206T105831Z-own-005ccb"
+}

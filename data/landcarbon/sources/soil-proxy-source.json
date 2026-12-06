@@ -1,0 +1,31 @@
+{
+  "status": "our assumption, using published class averages; not Seattle measurements",
+  "source": "UNCCD, ICCD/CRIC(21)/2*, 2023, paragraph 32 and Figure 6 Global panel (printed pages 8 and 39)",
+  "url": "https://www.unccd.int/sites/default/files/2024-01/cric2-SO1-amended.pdf#page=39",
+  "retrieved": "2026-12-06",
+  "depth_cm": [0, 30],
+  "unit": "t C/ha",
+  "reported_class_t_c_ha": {
+    "artificial": 77.7,
+    "grassland": 81.9,
+    "tree cover": 98.7,
+    "wetland": 108.6,
+    "cropland": 77.9,
+    "other": 59.7
+  },
+  "worldcover_to_reported_class": {
+    "built-up": "artificial",
+    "grassland": "grassland",
+    "tree cover": "tree cover",
+    "wetland": "wetland",
+    "cropland": "cropland",
+    "bare": "other",
+    "shrubland": "grassland",
+    "moss and lichen": "other",
+    "mangroves": "wetland",
+    "water": null,
+    "snow and ice": null
+  },
+  "planned_use_to_reported_class": {"park": "grassland", "wetland": "wetland", "forest": "tree cover"},
+  "limits": "Global reported class averages are transferred to Seattle as our proxy. Artificial is used for built-up/sealed, not a measured sealing effect. Park uses grassland; shrubs use grassland; bare/moss use other. Water and ice are excluded, not assumed carbon-free. After is a class-stock scenario with no attainment date or sequestration rate. No construction stripping, imported soil, peat depth, methane, reserve-soil or future canopy-soil credit is modelled. Future canopy remains separate."
+}

@@ -1,0 +1,105 @@
+{
+ "decision": "Felix, 6 December 01:20 PT",
+ "before_variant": "data/variants/seattle-before-zero-built-up",
+ "hazards": [
+  {
+   "hazard": "flood_river",
+   "residents_today_before": 11079.263685180005,
+   "residents_today_after": 11079.263685180005,
+   "residents_after_before": 3.1,
+   "residents_after_after": 0.0,
+   "buildings_today_before": 8356.7,
+   "buildings_today_after": 8356.7,
+   "buildings_after_before": 3280.8,
+   "buildings_after_after": 3279.0,
+   "built_m2_after_before": 4807057.8,
+   "built_m2_after_after": 4806645.0
+  },
+  {
+   "hazard": "flood_coast",
+   "residents_today_before": 2871.886704864644,
+   "residents_today_after": 2871.886704864644,
+   "residents_after_before": 0.0,
+   "residents_after_after": 0.0,
+   "buildings_today_before": 2021.6,
+   "buildings_today_after": 2021.6,
+   "buildings_after_before": 1108.4,
+   "buildings_after_after": 1108.4,
+   "built_m2_after_before": 1472256.5,
+   "built_m2_after_after": 1472256.5
+  },
+  {
+   "hazard": "landslide",
+   "residents_today_before": 149575.2203088627,
+   "residents_today_after": 149575.2203088627,
+   "residents_after_before": 6052.2,
+   "residents_after_after": 0.0,
+   "buildings_today_before": 70240.7,
+   "buildings_today_after": 70240.7,
+   "buildings_after_before": 5494.1,
+   "buildings_after_after": 2638.3,
+   "built_m2_after_before": 2297624.6,
+   "built_m2_after_after": 1910315.8
+  },
+  {
+   "hazard": "liquefaction",
+   "residents_today_before": 81020.40165786896,
+   "residents_today_after": 81020.40165786896,
+   "residents_after_before": 653.7,
+   "residents_after_after": 0.0,
+   "buildings_today_before": 30330.0,
+   "buildings_today_after": 30330.0,
+   "buildings_after_before": 3514.0,
+   "buildings_after_after": 3250.0,
+   "built_m2_after_before": 4629965.3,
+   "built_m2_after_after": 4585901.1
+  },
+  {
+   "hazard": "wildfire",
+   "residents_today_before": 15836.355390386485,
+   "residents_today_after": 15836.355390386485,
+   "residents_after_before": 18.8,
+   "residents_after_after": 0.0,
+   "buildings_today_before": 9104.1,
+   "buildings_today_after": 9104.1,
+   "buildings_after_before": 665.3,
+   "buildings_after_after": 653.7,
+   "built_m2_after_before": 180569.2,
+   "built_m2_after_after": 178317.5
+  }
+ ],
+ "costs": {
+  "movers": [
+   220858.37737005777,
+   240211.59569634937
+  ],
+  "receiving_ground_ha": [
+   921.5783210838969,
+   1011.7927910824876
+  ],
+  "receiving_cells": [
+   2523,
+   2859
+  ],
+  "floors_median": [
+   8.0,
+   8.0
+  ],
+  "floors_max": [
+   8.0,
+   8.0
+  ],
+  "mean_move_km": [
+   0.4638808676398507,
+   0.5070081210334099
+  ],
+  "biomass_t_c": [
+   821010.2504991872,
+   823117.6916286983
+  ],
+  "grass_crop_built_ha": [
+   38.67839898374012,
+   0.0
+  ]
+ }
+}

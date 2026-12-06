@@ -1,0 +1,107 @@
+{
+ "city": "seattle",
+ "style": "compact_sponge",
+ "sites": 86,
+ "reach_m": 800.0,
+ "candidate_cells": 15478,
+ "extra_site": {
+  "lon": -122.32583802676555,
+  "lat": 47.70727895137749,
+  "closed_by": []
+ },
+ "residents": 709946.10634958,
+ "sources": [
+  "data/siting/seattle.json",
+  "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+  "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+  "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+  "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+  "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+  "data/toolkit/20261206T024800Z-export_features-ea847c/substations_fc315b3e.geojson",
+  "data/toolkit/20261206T024759Z-export_features-6f56dd/railways_e69b56d7.geojson",
+  "tools/styles.json",
+  "data/variants/seattle-before-zero-built-up/plan.tar.gz",
+  "tools/scorecard_constants.json",
+  "tools/energy_constants.json",
+  "data/heritage/seattle-districts.geojson"
+ ],
+ "call_ids": [
+  "8057e9fd01d762ba",
+  "708d7abb87db6deb",
+  "9ea99f75ea2cd102",
+  "965543ae744133ee",
+  "e5c185c075cb8d35",
+  "dc92b3a3510442c8",
+  "534d8e077a8321ab"
+ ],
+ "covered": 660842.3706361265,
+ "already_outside": 49103.735713453534,
+ "single_losses": {
+  "flood_margin": 10521.856248147169,
+  "wildfire_margin": 27.80181121826172,
+  "liquefaction_lower": 555503.1782483896,
+  "landslide_lower": 586178.2349736574
+ },
+ "pairs": [
+  {
+   "hazards": [
+    "landslide_lower",
+    "liquefaction_lower"
+   ],
+   "closed": 85,
+   "lost": 650857.273815772,
+   "remaining": 643056.6596321822,
+   "restored": 7800.614183589816
+  },
+  {
+   "hazards": [
+    "flood_margin",
+    "landslide_lower"
+   ],
+   "closed": 79,
+   "lost": 586178.2349736574,
+   "remaining": 578377.6207900676,
+   "restored": 7800.614183589816
+  },
+  {
+   "hazards": [
+    "landslide_lower",
+    "wildfire_margin"
+   ],
+   "closed": 79,
+   "lost": 586178.2349736574,
+   "remaining": 578377.6207900676,
+   "restored": 7800.614183589816
+  },
+  {
+   "hazards": [
+    "flood_margin",
+    "liquefaction_lower"
+   ],
+   "closed": 74,
+   "lost": 557402.3962744758,
+   "remaining": 552085.2557224319,
+   "restored": 5317.140552043915
+  },
+  {
+   "hazards": [
+    "liquefaction_lower",
+    "wildfire_margin"
+   ],
+   "closed": 73,
+   "lost": 555503.1782483896,
+   "remaining": 550186.0376963457,
+   "restored": 5317.140552043915
+  },
+  {
+   "hazards": [
+    "flood_margin",
+    "wildfire_margin"
+   ],
+   "closed": 5,
+   "lost": 10549.65805936543,
+   "remaining": 10549.65805936543,
+   "restored": 0.0
+  }
+ ]
+}

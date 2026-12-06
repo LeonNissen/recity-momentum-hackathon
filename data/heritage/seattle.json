@@ -1,0 +1,947 @@
+{
+ "city": "seattle",
+ "source": {
+  "name": "City of Seattle, Historic and Special Review Districts (Seattle GeoData, layer 23 of Zoning_Overlays-Historic-Special_Review_Districts)",
+  "url": "https://services.arcgis.com/ZOyb2t4B0UYuYNYH/arcgis/rest/services/Zoning_Overlays-Historic-Special_Review_Districts/FeatureServer/23",
+  "licence": "Public Domain Dedication and License (PDDL), as listed on catalog.data.gov/dataset/historic-and-special-review-districts",
+  "fetched": "2026-12-05",
+  "note": "The city states this is not an official zoning map. Properties cut to name, code, type and code chapter; geometry unchanged."
+ },
+ "keep_share": 0.2,
+ "measures": {
+  "BD": {
+   "measure": "raise",
+   "why": "19% of it lies in a flood zone: raise ground floors and entrances above the flood level, keep the fronts"
+  },
+  "CC": {
+   "measure": "keep",
+   "why": "outside every worst-case zone: stays as it is"
+  },
+  "FL": {
+   "measure": "keep and retrofit",
+   "why": "on a landslide slope and the wildfire edge: drainage and retaining of the slope, cleared fuel next to the houses; the buildings stay"
+  },
+  "HB": {
+   "measure": "keep and retrofit",
+   "why": "on a landslide slope: drainage and retaining of the slope; the buildings stay"
+  },
+  "ID": {
+   "measure": "keep and retrofit",
+   "why": "on liquefiable ground and a landslide slope: seismic retrofit and ground improvement, drainage and retaining of the slope; the buildings stay"
+  },
+  "PP": {
+   "measure": "keep and retrofit",
+   "why": "on liquefiable ground: seismic retrofit and ground improvement; the buildings stay"
+  },
+  "PS": {
+   "measure": "raise",
+   "why": "26% of it lies in a flood zone: raise ground floors and entrances above the flood level, keep the fronts; also on liquefiable ground: seismic retrofit and ground improvement"
+  },
+  "SL": {
+   "measure": "keep",
+   "why": "outside every worst-case zone: stays as it is"
+  }
+ },
+ "styles": {
+  "garden": {
+   "districts": [
+    {
+     "name": "Ballard Avenue Landmark District",
+     "code": "BD",
+     "cells": 14,
+     "ha": 5.351607282745867,
+     "residents_today": 209.61918139457703,
+     "residents_plan": 176.90912687778473,
+     "built_m2_today": 34489.82482910156,
+     "built_m2_plan": 34489.82482910156,
+     "cells_emptied": 0,
+     "built_m2_removed_on_emptied_cells": 0.0,
+     "zone_share": {
+      "flood_river": 0.19035774218263887,
+      "flood_coast": 0.0,
+      "landslide": 0.0,
+      "liquefaction": 0.0,
+      "wildfire": 0.0
+     },
+     "cells_emptied_without_rule": 5,
+     "residents_plan_without_rule": 176.90912687778473,
+     "built_m2_plan_without_rule": 23081.305908203125
+    },
+    {
+     "name": "Columbia City Landmark District",
+     "code": "CC",
+     "cells": 21,
+     "ha": 9.431828184442978,
+     "residents_today": 401.4572468996048,
+     "residents_plan": 401.4572468996048,
+     "built_m2_today": 45346.587646484375,
+     "built_m2_plan": 45346.587646484375,
+     "cells_emptied": 0,
+     "built_m2_removed_on_emptied_cells": 0.0,
+     "zone_share": {
+      "flood_river": 0.0,
+      "flood_coast": 0.0,
+      "landslide": 0.0,
+      "liquefaction": 0.0,
+      "wildfire": 0.0
+     },
+     "cells_emptied_without_rule": 0,
+     "residents_plan_without_rule": 888.5231645163001,
+     "built_m2_plan_without_rule": 54733.750536856714
+    },
+    {
+     "name": "Fort Lawton Landmark District",
+     "code": "FL",
+     "cells": 43,
+     "ha": 23.96493942348849,
+     "residents_today": 24.019432602915913,
+     "residents_plan": 0.0,
+     "built_m2_today": 11452.186203956604,
+     "built_m2_plan": 11452.186203956604,
+     "cells_emptied": 0,
+     "built_m2_removed_on_emptied_cells": 0.0,
+     "zone_share": {
+      "flood_river": 0.0,
+      "flood_coast": 0.0,
+      "landslide": 0.5580814564326443,
+      "liquefaction": 0.0,
+      "wildfire": 1.0000000000000002
+     },
+     "cells_emptied_without_rule": 8,
+     "residents_plan_without_rule": 0.0,
+     "built_m2_plan_without_rule": 7034.586494445801
+    },
+    {
+     "name": "Harvard-Belmont Landmark District",
+     "code": "HB",
+     "cells": 26,
+     "ha": 13.160132889972484,
+     "residents_today": 1194.3076436519623,
+     "residents_plan": 1194.3076436519623,
+     "built_m2_today": 48256.028076171875,
+     "built_m2_plan": 48256.028076171875,
+     "cells_emptied": 0,
+     "built_m2_removed_on_emptied_cells": 0.0,
+     "zone_share": {
+      "flood_river": 0.0,
+      "flood_coast": 0.0,
+      "landslide": 0.9959097510639866,
+      "liquefaction": 0.0,
+      "wildfire": 0.0
+     },
+     "cells_emptied_without_rule": 0,
+     "residents_plan_without_rule": 1194.3076436519623,
+     "built_m2_plan_without_rule": 48256.028076171875
+    },
+    {
+     "name": "International Special Review District",
+     "code": "ID",
+     "cells": 113,
+     "ha": 67.53511030788832,
+     "residents_today": 3932.5124738812447,
+     "residents_plan": 468.2152741551399,
+     "built_m2_today": 205821.75022792816,
+     "built_m2_plan": 205821.75022792816,
+     "cells_emptied": 0,
+     "built_m2_removed_on_emptied_cells": 0.0,
+     "zone_share": {
+      "flood_river": 0.010765716523437122,
+      "flood_coast": 0.0,
+      "landslide": 0.6397568757306953,
+      "liquefaction": 0.5324533801066301,
+      "wildfire": 0.0
+     },
+     "cells_emptied_without_rule": 45,
+     "residents_plan_without_rule": 468.2152741551399,
+     "built_m2_plan_without_rule": 117704.5615682602
+    },
+    {
+     "name": "Pike Place Market Historical District",
+     "code": "PP",
+     "cells": 12,
+     "ha": 5.24976597750215,
+     "residents_today": 650.8325710296631,
+     "residents_plan": 201.80137634277344,
+     "built_m2_today": 31773.420654296875,
+     "built_m2_plan": 31773.420654296875,
+     "cells_emptied": 0,
+     "built_m2_removed_on_emptied_cells": 0.0,
+     "zone_share": {
+      "flood_river": 0.0,
+      "flood_coast": 0.00020513244652079334,
+      "landslide": 0.0,
+      "liquefaction": 1.0,
+      "wildfire": 0.0
+     },
+     "cells_emptied_without_rule": 9,
+     "residents_plan_without_rule": 201.80137634277344,
+     "built_m2_plan_without_rule": 7598.158447265625
+    },
+    {
+     "name": "Pioneer Square Preservation District",
+     "code": "PS",
+     "cells": 78,
+     "ha": 43.97209886254882,
+     "residents_today": 2654.800180912018,
+     "residents_plan": 609.3550034761429,
+     "built_m2_today": 158687.53845214844,
+     "built_m2_plan": 158687.53845214844,
+     "cells_emptied": 0,
+     "built_m2_removed_on_emptied_cells": 0.0,
+     "zone_share": {
+      "flood_river": 0.2555283993957944,
+      "flood_coast": 0.017384510883963873,
+      "landslide": 0.0,
+      "liquefaction": 0.5507678300365684,
+      "wildfire": 0.0
+     },
+     "cells_emptied_without_rule": 27,
+     "residents_plan_without_rule": 731.2117996306997,
+     "built_m2_plan_without_rule": 104905.02432249577
+    },
+    {
+     "name": "Sand Point Naval Air Station Landmark District",
+     "code": "SL",
+     "cells": 75,
+     "ha": 37.42302983882242,
+     "residents_today": 832.6743563115597,
+     "residents_plan": 831.9407710507512,
+     "built_m2_today": 148975.5656208992,
+     "built_m2_plan": 148975.5656208992,
+     "cells_emptied": 0,
+     "built_m2_removed_on_emptied_cells": 0.0,
+     "zone_share": {
+      "flood_river": 0.04414742442213937,
+      "flood_coast": 0.0,
+      "landslide": 0.0005746363497571262,
+      "liquefaction": 0.045260121121330585,
+      "wildfire": 0.011056353442873115
+     },
+     "cells_emptied_without_rule": 9,
+     "residents_plan_without_rule": 1899.9118903022952,
+     "built_m2_plan_without_rule": 143143.7970983156
+    }
+   ],
+   "cells_emptied_without_rule": 103,
+   "cells_emptied": 0,
+   "residents_held": 9650.885823576245,
+   "residents_moved_out": 5766.899381122086,
+   "built_m2_kept": 679032.7492451668,
+   "built_m2_kept_without_rule": 505062.71733482723,
+   "zones": {
+    "flood_river": {
+     "residents": 36.972300965820374,
+     "residents_without_rule": 35.032797480099845,
+     "built_m2": 4810868.567655092,
+     "built_m2_without_rule": 4784686.226413246,
+     "built_m2_today": 6632921.548200963
+    },
+    "flood_coast": {
+     "residents": 2.4089367947965075,
+     "residents_without_rule": 2.4089367947965075,
+     "built_m2": 1472394.9591637815,
+     "built_m2_without_rule": 1471653.8631803999,
+     "built_m2_today": 1944458.4720357207
+    },
+    "landslide": {
+     "residents": 105588.21638369688,
+     "residents_without_rule": 105538.5796345095,
+     "built_m2": 8994226.543809904,
+     "built_m2_without_rule": 8953245.162153523,
+     "built_m2_today": 12553120.159986539
+    },
+    "liquefaction": {
+     "residents": 14335.087701917153,
+     "residents_without_rule": 12919.212162133197,
+     "built_m2": 5287607.520299637,
+     "built_m2_without_rule": 5075786.396285981,
+     "built_m2_today": 9613132.89396527
+    },
+    "wildfire": {
+     "residents": 88.08683745280462,
+     "residents_without_rule": 80.98060430500115,
+     "built_m2": 187976.00057126913,
+     "built_m2_without_rule": 183193.70914232824,
+     "built_m2_today": 1650794.3671105674
+    }
+   },
+   "moved": 100833.38988609189,
+   "moved_without_rule": 102341.62458272013
+  },
+  "sponge": {
+   "districts": [
+    {
+     "name": "Ballard Avenue Landmark District",
+     "code": "BD",
+     "cells": 14,
+     "ha": 5.351607282745867,
+     "residents_today": 209.61918139457703,
+     "residents_plan": 154.83792746067047,
+     "built_m2_today": 34489.82482910156,
+     "built_m2_plan": 34489.82482910156,
+     "cells_emptied": 0,
+     "built_m2_removed_on_emptied_cells": 0.0,
+     "zone_share": {
+      "flood_river": 0.19035774218263887,
+      "flood_coast": 0.0,
+      "landslide": 0.0,
+      "liquefaction": 0.0,
+      "wildfire": 0.0
+     },
+     "cells_emptied_without_rule": 7,
+     "residents_plan_without_rule": 154.83792746067047,
+     "built_m2_plan_without_rule": 18093.148193359375
+    },
+    {
+     "name": "Columbia City Landmark District",
+     "code": "CC",
+     "cells": 21,
+     "ha": 9.431828184442978,
+     "residents_today": 401.4572468996048,
+     "residents_plan": 401.4572468996048,
+     "built_m2_today": 45346.587646484375,
+     "built_m2_plan": 45346.587646484375,
+     "cells_emptied": 0,
+     "built_m2_removed_on_emptied_cells": 0.0,
+     "zone_share": {
+      "flood_river": 0.0,
+      "flood_coast": 0.0,
+      "landslide": 0.0,
+      "liquefaction": 0.0,
+      "wildfire": 0.0
+     },
+     "cells_emptied_without_rule": 0,
+     "residents_plan_without_rule": 1603.4801270301361,
+     "built_m2_plan_without_rule": 63588.74189995663
+    },
+    {
+     "name": "Fort Lawton Landmark District",
+     "code": "FL",
+     "cells": 43,
+     "ha": 23.96493942348849,
+     "residents_today": 24.019432602915913,
+     "residents_plan": 0.0,
+     "built_m2_today": 11452.186203956604,
+     "built_m2_plan": 11452.186203956604,
+     "cells_emptied": 0,
+     "built_m2_removed_on_emptied_cells": 0.0,
+     "zone_share": {
+      "flood_river": 0.0,
+      "flood_coast": 0.0,
+      "landslide": 0.5580814564326443,
+      "liquefaction": 0.0,
+      "wildfire": 1.0000000000000002
+     },
+     "cells_emptied_without_rule": 8,
+     "residents_plan_without_rule": 0.0,
+     "built_m2_plan_without_rule": 7034.586494445801
+    },
+    {
+     "name": "Harvard-Belmont Landmark District",
+     "code": "HB",
+     "cells": 26,
+     "ha": 13.160132889972484,
+     "residents_today": 1194.3076436519623,
+     "residents_plan": 0.0,
+     "built_m2_today": 48256.028076171875,
+     "built_m2_plan": 48256.028076171875,
+     "cells_emptied": 0,
+     "built_m2_removed_on_emptied_cells": 0.0,
+     "zone_share": {
+      "flood_river": 0.0,
+      "flood_coast": 0.0,
+      "landslide": 0.9959097510639866,
+      "liquefaction": 0.0,
+      "wildfire": 0.0
+     },
+     "cells_emptied_without_rule": 26,
+     "residents_plan_without_rule": 0.0,
+     "built_m2_plan_without_rule": 0.0
+    },
+    {
+     "name": "International Special Review District",
+     "code": "ID",
+     "cells": 113,
+     "ha": 67.53511030788832,
+     "residents_today": 3932.5124738812447,
+     "residents_plan": 0.0,
+     "built_m2_today": 205821.75022792816,
+     "built_m2_plan": 205821.75022792816,
+     "cells_emptied": 0,
+     "built_m2_removed_on_emptied_cells": 0.0,
+     "zone_share": {
+      "flood_river": 0.010765716523437122,
+      "flood_coast": 0.0,
+      "landslide": 0.6397568757306953,
+      "liquefaction": 0.5324533801066301,
+      "wildfire": 0.0
+     },
+     "cells_emptied_without_rule": 78,
+     "residents_plan_without_rule": 0.0,
+     "built_m2_plan_without_rule": 60828.35019874573
+    },
+    {
+     "name": "Pike Place Market Historical District",
+     "code": "PP",
+     "cells": 12,
+     "ha": 5.24976597750215,
+     "residents_today": 650.8325710296631,
+     "residents_plan": 0.0,
+     "built_m2_today": 31773.420654296875,
+     "built_m2_plan": 31773.420654296875,
+     "cells_emptied": 0,
+     "built_m2_removed_on_emptied_cells": 0.0,
+     "zone_share": {
+      "flood_river": 0.0,
+      "flood_coast": 0.00020513244652079334,
+      "landslide": 0.0,
+      "liquefaction": 1.0,
+      "wildfire": 0.0
+     },
+     "cells_emptied_without_rule": 12,
+     "residents_plan_without_rule": 0.0,
+     "built_m2_plan_without_rule": 0.0
+    },
+    {
+     "name": "Pioneer Square Preservation District",
+     "code": "PS",
+     "cells": 78,
+     "ha": 43.97209886254882,
+     "residents_today": 2654.800180912018,
+     "residents_plan": 480.94854122400284,
+     "built_m2_today": 158687.53845214844,
+     "built_m2_plan": 158687.53845214844,
+     "cells_emptied": 0,
+     "built_m2_removed_on_emptied_cells": 0.0,
+     "zone_share": {
+      "flood_river": 0.2555283993957944,
+      "flood_coast": 0.017384510883963873,
+      "landslide": 0.0,
+      "liquefaction": 0.5507678300365684,
+      "wildfire": 0.0
+     },
+     "cells_emptied_without_rule": 33,
+     "residents_plan_without_rule": 832.8584048151788,
+     "built_m2_plan_without_rule": 92415.49913129187
+    },
+    {
+     "name": "Sand Point Naval Air Station Landmark District",
+     "code": "SL",
+     "cells": 75,
+     "ha": 37.42302983882242,
+     "residents_today": 832.6743563115597,
+     "residents_plan": 831.8575918897986,
+     "built_m2_today": 148975.5656208992,
+     "built_m2_plan": 148975.5656208992,
+     "cells_emptied": 0,
+     "built_m2_removed_on_emptied_cells": 0.0,
+     "zone_share": {
+      "flood_river": 0.04414742442213937,
+      "flood_coast": 0.0,
+      "landslide": 0.0005746363497571262,
+      "liquefaction": 0.045260121121330585,
+      "wildfire": 0.011056353442873115
+     },
+     "cells_emptied_without_rule": 10,
+     "residents_plan_without_rule": 1032.0473510670938,
+     "built_m2_plan_without_rule": 128154.33826836452
+    }
+   ],
+   "cells_emptied_without_rule": 174,
+   "cells_emptied": 0,
+   "residents_held": 9650.885823576245,
+   "residents_moved_out": 7781.784516102169,
+   "built_m2_kept": 679032.7492451668,
+   "built_m2_kept_without_rule": 368720.1690689764,
+   "zones": {
+    "flood_river": {
+     "residents": 2.026369599706613,
+     "residents_without_rule": 2.026369599706613,
+     "built_m2": 4806971.762204269,
+     "built_m2_without_rule": 4780762.916711986,
+     "built_m2_today": 6632921.548200963
+    },
+    "flood_coast": {
+     "residents": 0.0,
+     "residents_without_rule": 0.0,
+     "built_m2": 1472256.5252795466,
+     "built_m2_without_rule": 1471515.4292961652,
+     "built_m2_today": 1944458.4720357207
+    },
+    "landslide": {
+     "residents": 6162.896336965528,
+     "residents_without_rule": 6162.896336965554,
+     "built_m2": 2332698.8308622604,
+     "built_m2_without_rule": 2188407.3293013107,
+     "built_m2_today": 12553120.159986539
+    },
+    "liquefaction": {
+     "residents": 627.800579293116,
+     "residents_without_rule": 627.800579293116,
+     "built_m2": 4625736.507522904,
+     "built_m2_without_rule": 4462706.771719761,
+     "built_m2_today": 9613132.89396527
+    },
+    "wildfire": {
+     "residents": 13.710702724808947,
+     "residents_without_rule": 13.710702724808947,
+     "built_m2": 179824.92165252002,
+     "built_m2_without_rule": 175376.24236118433,
+     "built_m2_today": 1650794.3671105674
+    }
+   },
+   "moved": 220858.37737005777,
+   "moved_without_rule": 220858.37737005777
+  },
+  "compact": {
+   "districts": [
+    {
+     "name": "Ballard Avenue Landmark District",
+     "code": "BD",
+     "cells": 14,
+     "ha": 5.351607282745867,
+     "residents_today": 209.61918139457703,
+     "residents_plan": 154.83792746067047,
+     "built_m2_today": 34489.82482910156,
+     "built_m2_plan": 34489.82482910156,
+     "cells_emptied": 0,
+     "built_m2_removed_on_emptied_cells": 0.0,
+     "zone_share": {
+      "flood_river": 0.19035774218263887,
+      "flood_coast": 0.0,
+      "landslide": 0.0,
+      "liquefaction": 0.0,
+      "wildfire": 0.0
+     },
+     "cells_emptied_without_rule": 7,
+     "residents_plan_without_rule": 154.83792746067047,
+     "built_m2_plan_without_rule": 18093.148193359375
+    },
+    {
+     "name": "Columbia City Landmark District",
+     "code": "CC",
+     "cells": 21,
+     "ha": 9.431828184442978,
+     "residents_today": 401.4572468996048,
+     "residents_plan": 401.4572468996048,
+     "built_m2_today": 45346.587646484375,
+     "built_m2_plan": 45346.587646484375,
+     "cells_emptied": 0,
+     "built_m2_removed_on_emptied_cells": 0.0,
+     "zone_share": {
+      "flood_river": 0.0,
+      "flood_coast": 0.0,
+      "landslide": 0.0,
+      "liquefaction": 0.0,
+      "wildfire": 0.0
+     },
+     "cells_emptied_without_rule": 0,
+     "residents_plan_without_rule": 1476.7224288615043,
+     "built_m2_plan_without_rule": 55368.25082854763
+    },
+    {
+     "name": "Fort Lawton Landmark District",
+     "code": "FL",
+     "cells": 43,
+     "ha": 23.96493942348849,
+     "residents_today": 24.019432602915913,
+     "residents_plan": 0.0,
+     "built_m2_today": 11452.186203956604,
+     "built_m2_plan": 11452.186203956604,
+     "cells_emptied": 0,
+     "built_m2_removed_on_emptied_cells": 0.0,
+     "zone_share": {
+      "flood_river": 0.0,
+      "flood_coast": 0.0,
+      "landslide": 0.5580814564326443,
+      "liquefaction": 0.0,
+      "wildfire": 1.0000000000000002
+     },
+     "cells_emptied_without_rule": 8,
+     "residents_plan_without_rule": 0.0,
+     "built_m2_plan_without_rule": 7034.586494445801
+    },
+    {
+     "name": "Harvard-Belmont Landmark District",
+     "code": "HB",
+     "cells": 26,
+     "ha": 13.160132889972484,
+     "residents_today": 1194.3076436519623,
+     "residents_plan": 0.0,
+     "built_m2_today": 48256.028076171875,
+     "built_m2_plan": 48256.028076171875,
+     "cells_emptied": 0,
+     "built_m2_removed_on_emptied_cells": 0.0,
+     "zone_share": {
+      "flood_river": 0.0,
+      "flood_coast": 0.0,
+      "landslide": 0.9959097510639866,
+      "liquefaction": 0.0,
+      "wildfire": 0.0
+     },
+     "cells_emptied_without_rule": 26,
+     "residents_plan_without_rule": 0.0,
+     "built_m2_plan_without_rule": 0.0
+    },
+    {
+     "name": "International Special Review District",
+     "code": "ID",
+     "cells": 113,
+     "ha": 67.53511030788832,
+     "residents_today": 3932.5124738812447,
+     "residents_plan": 0.0,
+     "built_m2_today": 205821.75022792816,
+     "built_m2_plan": 205821.75022792816,
+     "cells_emptied": 0,
+     "built_m2_removed_on_emptied_cells": 0.0,
+     "zone_share": {
+      "flood_river": 0.010765716523437122,
+      "flood_coast": 0.0,
+      "landslide": 0.6397568757306953,
+      "liquefaction": 0.5324533801066301,
+      "wildfire": 0.0
+     },
+     "cells_emptied_without_rule": 78,
+     "residents_plan_without_rule": 0.0,
+     "built_m2_plan_without_rule": 60828.35019874573
+    },
+    {
+     "name": "Pike Place Market Historical District",
+     "code": "PP",
+     "cells": 12,
+     "ha": 5.24976597750215,
+     "residents_today": 650.8325710296631,
+     "residents_plan": 0.0,
+     "built_m2_today": 31773.420654296875,
+     "built_m2_plan": 31773.420654296875,
+     "cells_emptied": 0,
+     "built_m2_removed_on_emptied_cells": 0.0,
+     "zone_share": {
+      "flood_river": 0.0,
+      "flood_coast": 0.00020513244652079334,
+      "landslide": 0.0,
+      "liquefaction": 1.0,
+      "wildfire": 0.0
+     },
+     "cells_emptied_without_rule": 12,
+     "residents_plan_without_rule": 0.0,
+     "built_m2_plan_without_rule": 0.0
+    },
+    {
+     "name": "Pioneer Square Preservation District",
+     "code": "PS",
+     "cells": 78,
+     "ha": 43.97209886254882,
+     "residents_today": 2654.800180912018,
+     "residents_plan": 480.94854122400284,
+     "built_m2_today": 158687.53845214844,
+     "built_m2_plan": 158687.53845214844,
+     "cells_emptied": 0,
+     "built_m2_removed_on_emptied_cells": 0.0,
+     "zone_share": {
+      "flood_river": 0.2555283993957944,
+      "flood_coast": 0.017384510883963873,
+      "landslide": 0.0,
+      "liquefaction": 0.5507678300365684,
+      "wildfire": 0.0
+     },
+     "cells_emptied_without_rule": 33,
+     "residents_plan_without_rule": 1370.7273346317734,
+     "built_m2_plan_without_rule": 94554.75055669878
+    },
+    {
+     "name": "Sand Point Naval Air Station Landmark District",
+     "code": "SL",
+     "cells": 75,
+     "ha": 37.42302983882242,
+     "residents_today": 832.6743563115597,
+     "residents_plan": 831.8575918897986,
+     "built_m2_today": 148975.5656208992,
+     "built_m2_plan": 148975.5656208992,
+     "cells_emptied": 0,
+     "built_m2_removed_on_emptied_cells": 0.0,
+     "zone_share": {
+      "flood_river": 0.04414742442213937,
+      "flood_coast": 0.0,
+      "landslide": 0.0005746363497571262,
+      "liquefaction": 0.045260121121330585,
+      "wildfire": 0.011056353442873115
+     },
+     "cells_emptied_without_rule": 10,
+     "residents_plan_without_rule": 1153.8055819455908,
+     "built_m2_plan_without_rule": 126979.5012471003
+    }
+   ],
+   "cells_emptied_without_rule": 174,
+   "cells_emptied": 0,
+   "residents_held": 9650.885823576245,
+   "residents_moved_out": 7781.784516102169,
+   "built_m2_kept": 679032.7492451668,
+   "built_m2_kept_without_rule": 361464.0924017101,
+   "zones": {
+    "flood_river": {
+     "residents": 3.09738216808329,
+     "residents_without_rule": 3.09738216808329,
+     "built_m2": 4807057.794721877,
+     "built_m2_without_rule": 4780848.949229594,
+     "built_m2_today": 6632921.548200963
+    },
+    "flood_coast": {
+     "residents": 0.0,
+     "residents_without_rule": 0.0,
+     "built_m2": 1472256.5252795466,
+     "built_m2_without_rule": 1471515.4292961652,
+     "built_m2_today": 1944458.4720357207
+    },
+    "landslide": {
+     "residents": 6060.279170749105,
+     "residents_without_rule": 6060.279170749086,
+     "built_m2": 2297592.309592583,
+     "built_m2_without_rule": 2160770.700696151,
+     "built_m2_today": 12553120.159986539
+    },
+    "liquefaction": {
+     "residents": 653.7076199854414,
+     "residents_without_rule": 653.7076199854414,
+     "built_m2": 4629965.311601331,
+     "built_m2_without_rule": 4466935.575798188,
+     "built_m2_today": 9613132.89396527
+    },
+    "wildfire": {
+     "residents": 17.98065266144279,
+     "residents_without_rule": 17.98065266144279,
+     "built_m2": 180437.7358715664,
+     "built_m2_without_rule": 175989.0565802307,
+     "built_m2_today": 1650794.3671105674
+    }
+   },
+   "moved": 220858.37737005777,
+   "moved_without_rule": 220858.37737005777
+  },
+  "compact_sponge": {
+   "districts": [
+    {
+     "name": "Ballard Avenue Landmark District",
+     "code": "BD",
+     "cells": 14,
+     "ha": 5.351607282745867,
+     "residents_today": 209.61918139457703,
+     "residents_plan": 154.83792746067047,
+     "built_m2_today": 34489.82482910156,
+     "built_m2_plan": 34489.82482910156,
+     "cells_emptied": 0,
+     "built_m2_removed_on_emptied_cells": 0.0,
+     "zone_share": {
+      "flood_river": 0.19035774218263887,
+      "flood_coast": 0.0,
+      "landslide": 0.0,
+      "liquefaction": 0.0,
+      "wildfire": 0.0
+     },
+     "cells_emptied_without_rule": 7,
+     "residents_plan_without_rule": 154.83792746067047,
+     "built_m2_plan_without_rule": 18093.148193359375
+    },
+    {
+     "name": "Columbia City Landmark District",
+     "code": "CC",
+     "cells": 21,
+     "ha": 9.431828184442978,
+     "residents_today": 401.4572468996048,
+     "residents_plan": 401.4572468996048,
+     "built_m2_today": 45346.587646484375,
+     "built_m2_plan": 45346.587646484375,
+     "cells_emptied": 0,
+     "built_m2_removed_on_emptied_cells": 0.0,
+     "zone_share": {
+      "flood_river": 0.0,
+      "flood_coast": 0.0,
+      "landslide": 0.0,
+      "liquefaction": 0.0,
+      "wildfire": 0.0
+     },
+     "cells_emptied_without_rule": 0,
+     "residents_plan_without_rule": 1491.199412245753,
+     "built_m2_plan_without_rule": 54366.0845103413
+    },
+    {
+     "name": "Fort Lawton Landmark District",
+     "code": "FL",
+     "cells": 43,
+     "ha": 23.96493942348849,
+     "residents_today": 24.019432602915913,
+     "residents_plan": 0.0,
+     "built_m2_today": 11452.186203956604,
+     "built_m2_plan": 11452.186203956604,
+     "cells_emptied": 0,
+     "built_m2_removed_on_emptied_cells": 0.0,
+     "zone_share": {
+      "flood_river": 0.0,
+      "flood_coast": 0.0,
+      "landslide": 0.5580814564326443,
+      "liquefaction": 0.0,
+      "wildfire": 1.0000000000000002
+     },
+     "cells_emptied_without_rule": 8,
+     "residents_plan_without_rule": 0.0,
+     "built_m2_plan_without_rule": 7034.586494445801
+    },
+    {
+     "name": "Harvard-Belmont Landmark District",
+     "code": "HB",
+     "cells": 26,
+     "ha": 13.160132889972484,
+     "residents_today": 1194.3076436519623,
+     "residents_plan": 0.0,
+     "built_m2_today": 48256.028076171875,
+     "built_m2_plan": 48256.028076171875,
+     "cells_emptied": 0,
+     "built_m2_removed_on_emptied_cells": 0.0,
+     "zone_share": {
+      "flood_river": 0.0,
+      "flood_coast": 0.0,
+      "landslide": 0.9959097510639866,
+      "liquefaction": 0.0,
+      "wildfire": 0.0
+     },
+     "cells_emptied_without_rule": 26,
+     "residents_plan_without_rule": 0.0,
+     "built_m2_plan_without_rule": 0.0
+    },
+    {
+     "name": "International Special Review District",
+     "code": "ID",
+     "cells": 113,
+     "ha": 67.53511030788832,
+     "residents_today": 3932.5124738812447,
+     "residents_plan": 0.0,
+     "built_m2_today": 205821.75022792816,
+     "built_m2_plan": 205821.75022792816,
+     "cells_emptied": 0,
+     "built_m2_removed_on_emptied_cells": 0.0,
+     "zone_share": {
+      "flood_river": 0.010765716523437122,
+      "flood_coast": 0.0,
+      "landslide": 0.6397568757306953,
+      "liquefaction": 0.5324533801066301,
+      "wildfire": 0.0
+     },
+     "cells_emptied_without_rule": 78,
+     "residents_plan_without_rule": 0.0,
+     "built_m2_plan_without_rule": 60828.35019874573
+    },
+    {
+     "name": "Pike Place Market Historical District",
+     "code": "PP",
+     "cells": 12,
+     "ha": 5.24976597750215,
+     "residents_today": 650.8325710296631,
+     "residents_plan": 0.0,
+     "built_m2_today": 31773.420654296875,
+     "built_m2_plan": 31773.420654296875,
+     "cells_emptied": 0,
+     "built_m2_removed_on_emptied_cells": 0.0,
+     "zone_share": {
+      "flood_river": 0.0,
+      "flood_coast": 0.00020513244652079334,
+      "landslide": 0.0,
+      "liquefaction": 1.0,
+      "wildfire": 0.0
+     },
+     "cells_emptied_without_rule": 12,
+     "residents_plan_without_rule": 0.0,
+     "built_m2_plan_without_rule": 0.0
+    },
+    {
+     "name": "Pioneer Square Preservation District",
+     "code": "PS",
+     "cells": 78,
+     "ha": 43.97209886254882,
+     "residents_today": 2654.800180912018,
+     "residents_plan": 480.94854122400284,
+     "built_m2_today": 158687.53845214844,
+     "built_m2_plan": 158687.53845214844,
+     "cells_emptied": 0,
+     "built_m2_removed_on_emptied_cells": 0.0,
+     "zone_share": {
+      "flood_river": 0.2555283993957944,
+      "flood_coast": 0.017384510883963873,
+      "landslide": 0.0,
+      "liquefaction": 0.5507678300365684,
+      "wildfire": 0.0
+     },
+     "cells_emptied_without_rule": 33,
+     "residents_plan_without_rule": 1272.932983756029,
+     "built_m2_plan_without_rule": 93790.73219048203
+    },
+    {
+     "name": "Sand Point Naval Air Station Landmark District",
+     "code": "SL",
+     "cells": 75,
+     "ha": 37.42302983882242,
+     "residents_today": 832.6743563115597,
+     "residents_plan": 831.3442998751998,
+     "built_m2_today": 148975.5656208992,
+     "built_m2_plan": 148975.5656208992,
+     "cells_emptied": 0,
+     "built_m2_removed_on_emptied_cells": 0.0,
+     "zone_share": {
+      "flood_river": 0.04414742442213937,
+      "flood_coast": 0.0,
+      "landslide": 0.0005746363497571262,
+      "liquefaction": 0.045260121121330585,
+      "wildfire": 0.011056353442873115
+     },
+     "cells_emptied_without_rule": 11,
+     "residents_plan_without_rule": 1112.4999287163123,
+     "built_m2_plan_without_rule": 123532.27847889625
+    }
+   ],
+   "cells_emptied_without_rule": 175,
+   "cells_emptied": 0,
+   "residents_held": 9650.885823576245,
+   "residents_moved_out": 7782.297808116768,
+   "built_m2_kept": 679032.7492451668,
+   "built_m2_kept_without_rule": 356250.684949083,
+   "zones": {
+    "flood_river": {
+     "residents": 0.0,
+     "residents_without_rule": 0.0,
+     "built_m2": 4806644.9501205105,
+     "built_m2_without_rule": 4780436.104628226,
+     "built_m2_today": 6632921.548200963
+    },
+    "flood_coast": {
+     "residents": 0.0,
+     "residents_without_rule": 0.0,
+     "built_m2": 1472256.5252795466,
+     "built_m2_without_rule": 1471515.4292961652,
+     "built_m2_today": 1944458.4720357207
+    },
+    "landslide": {
+     "residents": 0.0,
+     "residents_without_rule": 0.0,
+     "built_m2": 1910315.8307908615,
+     "built_m2_without_rule": 1768790.5300435312,
+     "built_m2_today": 12553120.159986539
+    },
+    "liquefaction": {
+     "residents": 0.0,
+     "residents_without_rule": 0.0,
+     "built_m2": 4585901.071832284,
+     "built_m2_without_rule": 4422871.33602914,
+     "built_m2_today": 9613132.89396527
+    },
+    "wildfire": {
+     "residents": 0.0,
+     "residents_without_rule": 0.0,
+     "built_m2": 178317.52903221114,
+     "built_m2_without_rule": 173743.29156008817,
+     "built_m2_today": 1650794.3671105674
+    }
+   },
+   "moved": 240211.59569634937,
+   "moved_without_rule": 240211.59569634937
+  }
+ }
+}

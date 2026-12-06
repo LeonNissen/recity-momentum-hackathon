@@ -1,0 +1,605 @@
+{
+ "city": "seattle",
+ "style": "compact_sponge",
+ "layers": [
+  "flood_river",
+  "flood_coast",
+  "landslide",
+  "liquefaction",
+  "wildfire"
+ ],
+ "rule": {
+  "largest": 10,
+  "drawn": 10,
+  "seed": 63,
+  "note": "largest by residents, ties by order in the style file; the draw is from the other new-home cells"
+ },
+ "cells_checked": 20,
+ "cells_in_any_zone": 0,
+ "limits": [],
+ "cells": [
+  {
+   "id": "L01",
+   "picked": "largest",
+   "cell_index": 2424,
+   "lon": -122.35638,
+   "lat": 47.51953,
+   "residents_plan": 194.2,
+   "outside_boundary": false,
+   "zone_share": {
+    "flood_river": 0,
+    "flood_coast": 0,
+    "landslide": 0,
+    "liquefaction": 0,
+    "wildfire": 0
+   },
+   "flood_river_max_m": 0,
+   "landslide_classes": {
+    "low": 1
+   },
+   "liquefaction_classes": {
+    "moderate": 1
+   },
+   "wildfire_classes": {
+    "non-WUI dense built-up": 1
+   },
+   "call_id": "cf46bebdcc4e9bb6",
+   "record": "20261206T052623Z-read_sites-8078d9",
+   "data_version": "2026-12-02b"
+  },
+  {
+   "id": "L02",
+   "picked": "largest",
+   "cell_index": 1999,
+   "lon": -122.30428,
+   "lat": 47.55097,
+   "residents_plan": 194.1,
+   "outside_boundary": false,
+   "zone_share": {
+    "flood_river": 0,
+    "flood_coast": 0,
+    "landslide": 0,
+    "liquefaction": 0,
+    "wildfire": 0
+   },
+   "flood_river_max_m": 0,
+   "landslide_classes": {
+    "low": 1
+   },
+   "liquefaction_classes": {
+    "very low": 1
+   },
+   "wildfire_classes": {
+    "non-WUI dense built-up": 1
+   },
+   "call_id": "cf46bebdcc4e9bb6",
+   "record": "20261206T052623Z-read_sites-8078d9",
+   "data_version": "2026-12-02b"
+  },
+  {
+   "id": "L03",
+   "picked": "largest",
+   "cell_index": 2092,
+   "lon": -122.37345,
+   "lat": 47.54019,
+   "residents_plan": 194.1,
+   "outside_boundary": false,
+   "zone_share": {
+    "flood_river": 0,
+    "flood_coast": 0,
+    "landslide": 0,
+    "liquefaction": 0,
+    "wildfire": 0
+   },
+   "flood_river_max_m": 0,
+   "landslide_classes": {
+    "low": 1
+   },
+   "liquefaction_classes": {
+    "moderate": 1
+   },
+   "wildfire_classes": {
+    "non-WUI dense built-up": 1
+   },
+   "call_id": "cf46bebdcc4e9bb6",
+   "record": "20261206T052623Z-read_sites-8078d9",
+   "data_version": "2026-12-02b"
+  },
+  {
+   "id": "L04",
+   "picked": "largest",
+   "cell_index": 2093,
+   "lon": -122.37255,
+   "lat": 47.54019,
+   "residents_plan": 194.1,
+   "outside_boundary": false,
+   "zone_share": {
+    "flood_river": 0,
+    "flood_coast": 0,
+    "landslide": 0,
+    "liquefaction": 0,
+    "wildfire": 0
+   },
+   "flood_river_max_m": 0,
+   "landslide_classes": {
+    "low": 1
+   },
+   "liquefaction_classes": {
+    "moderate": 1
+   },
+   "wildfire_classes": {
+    "non-WUI dense built-up": 1
+   },
+   "call_id": "cf46bebdcc4e9bb6",
+   "record": "20261206T052623Z-read_sites-8078d9",
+   "data_version": "2026-12-02b"
+  },
+  {
+   "id": "L05",
+   "picked": "largest",
+   "cell_index": 2146,
+   "lon": -122.28092,
+   "lat": 47.5384,
+   "residents_plan": 194.1,
+   "outside_boundary": false,
+   "zone_share": {
+    "flood_river": 0,
+    "flood_coast": 0,
+    "landslide": 0,
+    "liquefaction": 0,
+    "wildfire": 0
+   },
+   "flood_river_max_m": 0,
+   "landslide_classes": {
+    "low": 1
+   },
+   "liquefaction_classes": {
+    "low": 1
+   },
+   "wildfire_classes": {
+    "non-WUI dense built-up": 1
+   },
+   "call_id": "cf46bebdcc4e9bb6",
+   "record": "20261206T052623Z-read_sites-8078d9",
+   "data_version": "2026-12-02b"
+  },
+  {
+   "id": "L06",
+   "picked": "largest",
+   "cell_index": 2174,
+   "lon": -122.28362,
+   "lat": 47.5375,
+   "residents_plan": 194.1,
+   "outside_boundary": false,
+   "zone_share": {
+    "flood_river": 0,
+    "flood_coast": 0,
+    "landslide": 0,
+    "liquefaction": 0,
+    "wildfire": 0
+   },
+   "flood_river_max_m": 0,
+   "landslide_classes": {
+    "low": 1
+   },
+   "liquefaction_classes": {
+    "low": 1
+   },
+   "wildfire_classes": {
+    "non-WUI dense built-up": 1
+   },
+   "call_id": "cf46bebdcc4e9bb6",
+   "record": "20261206T052623Z-read_sites-8078d9",
+   "data_version": "2026-12-02b"
+  },
+  {
+   "id": "L07",
+   "picked": "largest",
+   "cell_index": 2175,
+   "lon": -122.28272,
+   "lat": 47.5375,
+   "residents_plan": 194.1,
+   "outside_boundary": false,
+   "zone_share": {
+    "flood_river": 0,
+    "flood_coast": 0,
+    "landslide": 0,
+    "liquefaction": 0,
+    "wildfire": 0
+   },
+   "flood_river_max_m": 0,
+   "landslide_classes": {
+    "low": 1
+   },
+   "liquefaction_classes": {
+    "low": 1
+   },
+   "wildfire_classes": {
+    "non-WUI dense built-up": 1
+   },
+   "call_id": "cf46bebdcc4e9bb6",
+   "record": "20261206T052623Z-read_sites-8078d9",
+   "data_version": "2026-12-02b"
+  },
+  {
+   "id": "L08",
+   "picked": "largest",
+   "cell_index": 2176,
+   "lon": -122.28182,
+   "lat": 47.5375,
+   "residents_plan": 194.1,
+   "outside_boundary": false,
+   "zone_share": {
+    "flood_river": 0,
+    "flood_coast": 0,
+    "landslide": 0,
+    "liquefaction": 0,
+    "wildfire": 0
+   },
+   "flood_river_max_m": 0,
+   "landslide_classes": {
+    "low": 1
+   },
+   "liquefaction_classes": {
+    "low": 1
+   },
+   "wildfire_classes": {
+    "non-WUI dense built-up": 1
+   },
+   "call_id": "cf46bebdcc4e9bb6",
+   "record": "20261206T052623Z-read_sites-8078d9",
+   "data_version": "2026-12-02b"
+  },
+  {
+   "id": "L09",
+   "picked": "largest",
+   "cell_index": 2180,
+   "lon": -122.27014,
+   "lat": 47.5375,
+   "residents_plan": 194.1,
+   "outside_boundary": false,
+   "zone_share": {
+    "flood_river": 0,
+    "flood_coast": 0,
+    "landslide": 0,
+    "liquefaction": 0,
+    "wildfire": 0
+   },
+   "flood_river_max_m": 0,
+   "landslide_classes": {
+    "low": 1
+   },
+   "liquefaction_classes": {
+    "very low": 1
+   },
+   "wildfire_classes": {
+    "non-WUI dense built-up": 1
+   },
+   "call_id": "a6f793231680e4c5",
+   "record": "20261206T052646Z-read_sites-a9f07d",
+   "data_version": "2026-12-02b"
+  },
+  {
+   "id": "L10",
+   "picked": "largest",
+   "cell_index": 2186,
+   "lon": -122.28182,
+   "lat": 47.5366,
+   "residents_plan": 194.1,
+   "outside_boundary": false,
+   "zone_share": {
+    "flood_river": 0,
+    "flood_coast": 0,
+    "landslide": 0,
+    "liquefaction": 0,
+    "wildfire": 0
+   },
+   "flood_river_max_m": 0,
+   "landslide_classes": {
+    "low": 1
+   },
+   "liquefaction_classes": {
+    "low": 1
+   },
+   "wildfire_classes": {
+    "non-WUI dense built-up": 1
+   },
+   "call_id": "a6f793231680e4c5",
+   "record": "20261206T052646Z-read_sites-a9f07d",
+   "data_version": "2026-12-02b"
+  },
+  {
+   "id": "R01",
+   "picked": "random draw, seed 63",
+   "cell_index": 1823,
+   "lon": -122.38063,
+   "lat": 47.55816,
+   "residents_plan": 153.3,
+   "outside_boundary": false,
+   "zone_share": {
+    "flood_river": 0,
+    "flood_coast": 0,
+    "landslide": 0,
+    "liquefaction": 0,
+    "wildfire": 0
+   },
+   "flood_river_max_m": 0,
+   "landslide_classes": {
+    "low": 1
+   },
+   "liquefaction_classes": {
+    "moderate": 1
+   },
+   "wildfire_classes": {
+    "non-WUI dense built-up": 1
+   },
+   "call_id": "a6f793231680e4c5",
+   "record": "20261206T052646Z-read_sites-a9f07d",
+   "data_version": "2026-12-02b"
+  },
+  {
+   "id": "R02",
+   "picked": "random draw, seed 63",
+   "cell_index": 1819,
+   "lon": -122.38423,
+   "lat": 47.55816,
+   "residents_plan": 69.9,
+   "outside_boundary": false,
+   "zone_share": {
+    "flood_river": 0,
+    "flood_coast": 0,
+    "landslide": 0,
+    "liquefaction": 0,
+    "wildfire": 0
+   },
+   "flood_river_max_m": 0,
+   "landslide_classes": {
+    "low": 1
+   },
+   "liquefaction_classes": {
+    "moderate": 1
+   },
+   "wildfire_classes": {
+    "non-WUI dense built-up": 1
+   },
+   "call_id": "a6f793231680e4c5",
+   "record": "20261206T052646Z-read_sites-a9f07d",
+   "data_version": "2026-12-02b"
+  },
+  {
+   "id": "R03",
+   "picked": "random draw, seed 63",
+   "cell_index": 1204,
+   "lon": -122.31506,
+   "lat": 47.62014,
+   "residents_plan": 193.8,
+   "outside_boundary": false,
+   "zone_share": {
+    "flood_river": 0,
+    "flood_coast": 0,
+    "landslide": 0,
+    "liquefaction": 0,
+    "wildfire": 0
+   },
+   "flood_river_max_m": 0,
+   "landslide_classes": {
+    "low": 1
+   },
+   "liquefaction_classes": {
+    "moderate": 1
+   },
+   "wildfire_classes": {
+    "non-WUI dense built-up": 1
+   },
+   "call_id": "a6f793231680e4c5",
+   "record": "20261206T052646Z-read_sites-a9f07d",
+   "data_version": "2026-12-02b"
+  },
+  {
+   "id": "R04",
+   "picked": "random draw, seed 63",
+   "cell_index": 1036,
+   "lon": -122.28272,
+   "lat": 47.63452,
+   "residents_plan": 77.5,
+   "outside_boundary": false,
+   "zone_share": {
+    "flood_river": 0,
+    "flood_coast": 0,
+    "landslide": 0,
+    "liquefaction": 0,
+    "wildfire": 0
+   },
+   "flood_river_max_m": 0,
+   "landslide_classes": {
+    "low": 1
+   },
+   "liquefaction_classes": {
+    "moderate": 1
+   },
+   "wildfire_classes": {
+    "non-WUI dense built-up": 1
+   },
+   "call_id": "a6f793231680e4c5",
+   "record": "20261206T052646Z-read_sites-a9f07d",
+   "data_version": "2026-12-02b"
+  },
+  {
+   "id": "R05",
+   "picked": "random draw, seed 63",
+   "cell_index": 1983,
+   "lon": -122.30607,
+   "lat": 47.55187,
+   "residents_plan": 159.1,
+   "outside_boundary": false,
+   "zone_share": {
+    "flood_river": 0,
+    "flood_coast": 0,
+    "landslide": 0,
+    "liquefaction": 0,
+    "wildfire": 0
+   },
+   "flood_river_max_m": 0,
+   "landslide_classes": {
+    "low": 1
+   },
+   "liquefaction_classes": {
+    "very low": 1
+   },
+   "wildfire_classes": {
+    "non-WUI dense built-up": 1
+   },
+   "call_id": "a6f793231680e4c5",
+   "record": "20261206T052646Z-read_sites-a9f07d",
+   "data_version": "2026-12-02b"
+  },
+  {
+   "id": "R06",
+   "picked": "random draw, seed 63",
+   "cell_index": 356,
+   "lon": -122.26475,
+   "lat": 47.68123,
+   "residents_plan": 120.0,
+   "outside_boundary": false,
+   "zone_share": {
+    "flood_river": 0,
+    "flood_coast": 0,
+    "landslide": 0,
+    "liquefaction": 0,
+    "wildfire": 0
+   },
+   "flood_river_max_m": 0,
+   "landslide_classes": {
+    "low": 1
+   },
+   "liquefaction_classes": {
+    "moderate": 1
+   },
+   "wildfire_classes": {
+    "non-WUI dense built-up": 1
+   },
+   "call_id": "a6f793231680e4c5",
+   "record": "20261206T052646Z-read_sites-a9f07d",
+   "data_version": "2026-12-02b"
+  },
+  {
+   "id": "R07",
+   "picked": "random draw, seed 63",
+   "cell_index": 1583,
+   "lon": -122.31057,
+   "lat": 47.57972,
+   "residents_plan": 168.7,
+   "outside_boundary": false,
+   "zone_share": {
+    "flood_river": 0,
+    "flood_coast": 0,
+    "landslide": 0,
+    "liquefaction": 0,
+    "wildfire": 0
+   },
+   "flood_river_max_m": 0,
+   "landslide_classes": {
+    "low": 1
+   },
+   "liquefaction_classes": {
+    "moderate": 1
+   },
+   "wildfire_classes": {
+    "non-WUI dense built-up": 1
+   },
+   "call_id": "e07d51160be37124",
+   "record": "20261206T052653Z-read_sites-c5a4e8",
+   "data_version": "2026-12-02b"
+  },
+  {
+   "id": "R08",
+   "picked": "random draw, seed 63",
+   "cell_index": 321,
+   "lon": -122.39591,
+   "lat": 47.68213,
+   "residents_plan": 135.5,
+   "outside_boundary": false,
+   "zone_share": {
+    "flood_river": 0,
+    "flood_coast": 0,
+    "landslide": 0,
+    "liquefaction": 0,
+    "wildfire": 0
+   },
+   "flood_river_max_m": 0,
+   "landslide_classes": {
+    "very low": 1
+   },
+   "liquefaction_classes": {
+    "moderate": 1
+   },
+   "wildfire_classes": {
+    "non-WUI dense built-up": 1
+   },
+   "call_id": "e07d51160be37124",
+   "record": "20261206T052653Z-read_sites-c5a4e8",
+   "data_version": "2026-12-02b"
+  },
+  {
+   "id": "R09",
+   "picked": "random draw, seed 63",
+   "cell_index": 308,
+   "lon": -122.39052,
+   "lat": 47.68482,
+   "residents_plan": 92.9,
+   "outside_boundary": false,
+   "zone_share": {
+    "flood_river": 0,
+    "flood_coast": 0,
+    "landslide": 0,
+    "liquefaction": 0,
+    "wildfire": 0
+   },
+   "flood_river_max_m": 0,
+   "landslide_classes": {
+    "very low": 1
+   },
+   "liquefaction_classes": {
+    "moderate": 1
+   },
+   "wildfire_classes": {
+    "non-WUI dense built-up": 1
+   },
+   "call_id": "e07d51160be37124",
+   "record": "20261206T052653Z-read_sites-c5a4e8",
+   "data_version": "2026-12-02b"
+  },
+  {
+   "id": "R10",
+   "picked": "random draw, seed 63",
+   "cell_index": 829,
+   "lon": -122.35369,
+   "lat": 47.64619,
+   "residents_plan": 71.7,
+   "outside_boundary": false,
+   "zone_share": {
+    "flood_river": 0,
+    "flood_coast": 0,
+    "landslide": 0,
+    "liquefaction": 0,
+    "wildfire": 0
+   },
+   "flood_river_max_m": 0,
+   "landslide_classes": {
+    "low": 1
+   },
+   "liquefaction_classes": {
+    "moderate": 1
+   },
+   "wildfire_classes": {
+    "non-WUI dense built-up": 1
+   },
+   "call_id": "e07d51160be37124",
+   "record": "20261206T052653Z-read_sites-c5a4e8",
+   "data_version": "2026-12-02b"
+  }
+ ],
+ "scope": "historical before #i134",
+ "new_plan_check_pending": true,
+ "style_source": "data/variants/seattle-before-zero-built-up/frozen-inputs/data/styles/seattle-compact_sponge.geojson"
+}

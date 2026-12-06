@@ -1,0 +1,779 @@
+{
+  "scouted_on": "2026-12-05",
+  "data_version": "2026-12-02b",
+  "note": "Numbers copied from the check_city and find_place answers (call_ids below, logged in data/calls/). Logged copies omit the sources list and the preview polygon. meets_threshold is the toolkit's own flag. share_of_residents = residents_in_zone / population_2025, computed here (not a toolkit field). Hazard layers listed: all six hazard layers check_city returns, plus hot_days; quake_pga comparison is 'via liquefaction' and hot_days 'no, city-wide'.",
+  "cities": {
+    "Sacramento": {
+      "boundary_ref": "78d82593a6f13e4e",
+      "display_name": "Sacramento, Sacramento County, California, USA",
+      "area_km2": 256.7753702312862,
+      "admin_level": 8,
+      "population_2025": 574813.3753612376,
+      "hazards": {
+        "flood_river": {
+          "residents_in_zone": 433553.1712118105,
+          "built_m2_in_zone": 44365788.12110822,
+          "share_of_residents": 0.7542503180955853,
+          "meets_threshold": true,
+          "comparison": "yes",
+          "unmodelled_resident_share": 0,
+          "reason": null
+        },
+        "flood_coast": {
+          "residents_in_zone": null,
+          "built_m2_in_zone": null,
+          "share_of_residents": null,
+          "meets_threshold": false,
+          "comparison": "yes",
+          "unmodelled_resident_share": 1,
+          "reason": "not modelled: nearest storm-tide station 63.5 km away (limit 25 km) (and 1 other reason)"
+        },
+        "quake_pga": {
+          "residents_in_zone": 574813.3753612376,
+          "built_m2_in_zone": 60146689.38348701,
+          "share_of_residents": 1.0,
+          "meets_threshold": true,
+          "comparison": "via liquefaction",
+          "unmodelled_resident_share": 0,
+          "reason": null
+        },
+        "liquefaction": {
+          "residents_in_zone": 154923.22185394517,
+          "built_m2_in_zone": 16361157.694697686,
+          "share_of_residents": 0.26951916655833685,
+          "meets_threshold": true,
+          "comparison": "yes",
+          "unmodelled_resident_share": 0,
+          "reason": null
+        },
+        "landslide": {
+          "residents_in_zone": 0,
+          "built_m2_in_zone": 0,
+          "share_of_residents": 0.0,
+          "meets_threshold": false,
+          "comparison": "yes",
+          "unmodelled_resident_share": 0,
+          "reason": null
+        },
+        "wildfire": {
+          "residents_in_zone": 1923.0466271071837,
+          "built_m2_in_zone": 464228.7925176501,
+          "share_of_residents": 0.0033455147523292375,
+          "meets_threshold": false,
+          "comparison": "yes",
+          "unmodelled_resident_share": 0,
+          "reason": null
+        },
+        "hot_days": {
+          "residents_in_zone": 574813.3753612376,
+          "built_m2_in_zone": 60146689.38348701,
+          "share_of_residents": 1.0,
+          "meets_threshold": true,
+          "comparison": "no, city-wide",
+          "unmodelled_resident_share": 0,
+          "reason": null
+        }
+      },
+      "hazard_check": {
+        "minimum": 2,
+        "count": 3,
+        "unknown": 1,
+        "passes": true
+      },
+      "call_ids": {
+        "find_place": "f5debe3897fb5c0f",
+        "check_city": "1954376c367432ce"
+      },
+      "hazards_meeting_threshold_comparison_yes": [
+        "flood_river",
+        "liquefaction"
+      ],
+      "floods_meeting_threshold": [
+        "flood_river"
+      ]
+    },
+    "Charleston SC": {
+      "boundary_ref": "f15d4421aa619797",
+      "display_name": "Charleston, Charleston County, South Carolina, USA",
+      "area_km2": 330.28957522137586,
+      "admin_level": 8,
+      "population_2025": 145401.64646603516,
+      "hazards": {
+        "flood_river": {
+          "residents_in_zone": 9038.786614788636,
+          "built_m2_in_zone": 2137315.36333928,
+          "share_of_residents": 0.06216426591084053,
+          "meets_threshold": true,
+          "comparison": "yes",
+          "unmodelled_resident_share": 0,
+          "reason": null
+        },
+        "flood_coast": {
+          "residents_in_zone": 45510.412940198155,
+          "built_m2_in_zone": 7764806.7643324835,
+          "share_of_residents": 0.3129979202183868,
+          "meets_threshold": true,
+          "comparison": "yes",
+          "unmodelled_resident_share": 0,
+          "reason": null
+        },
+        "quake_pga": {
+          "residents_in_zone": 145401.64646603516,
+          "built_m2_in_zone": 20499121.69328937,
+          "share_of_residents": 1.0,
+          "meets_threshold": true,
+          "comparison": "via liquefaction",
+          "unmodelled_resident_share": 0,
+          "reason": null
+        },
+        "liquefaction": {
+          "residents_in_zone": 119919.53894206985,
+          "built_m2_in_zone": 16602096.592980493,
+          "share_of_residents": 0.8247467745840295,
+          "meets_threshold": true,
+          "comparison": "yes",
+          "unmodelled_resident_share": 0.019611134226994564,
+          "reason": "not modelled for 1.96% of residents: no data for this hazard inside the boundary"
+        },
+        "landslide": {
+          "residents_in_zone": 0,
+          "built_m2_in_zone": 0,
+          "share_of_residents": 0.0,
+          "meets_threshold": false,
+          "comparison": "yes",
+          "unmodelled_resident_share": 0,
+          "reason": null
+        },
+        "wildfire": {
+          "residents_in_zone": 126014.4104931826,
+          "built_m2_in_zone": 18502124.762665845,
+          "share_of_residents": 0.866664261072303,
+          "meets_threshold": true,
+          "comparison": "yes",
+          "unmodelled_resident_share": 0,
+          "reason": null
+        },
+        "hot_days": {
+          "residents_in_zone": 145401.64646603516,
+          "built_m2_in_zone": 20499121.69328937,
+          "share_of_residents": 1.0,
+          "meets_threshold": true,
+          "comparison": "no, city-wide",
+          "unmodelled_resident_share": 0,
+          "reason": null
+        }
+      },
+      "hazard_check": {
+        "minimum": 2,
+        "count": 5,
+        "unknown": 0,
+        "passes": true
+      },
+      "call_ids": {
+        "find_place": "21c99d9e8df0720b",
+        "check_city": "09d365f4d7450b29"
+      },
+      "hazards_meeting_threshold_comparison_yes": [
+        "flood_river",
+        "flood_coast",
+        "liquefaction",
+        "wildfire"
+      ],
+      "floods_meeting_threshold": [
+        "flood_river",
+        "flood_coast"
+      ]
+    },
+    "Norfolk VA": {
+      "boundary_ref": "a0257a542b1a7c12",
+      "display_name": "Norfolk, Virginia, USA",
+      "area_km2": 171.9414011296548,
+      "admin_level": 6,
+      "population_2025": 251383.0251560649,
+      "hazards": {
+        "flood_river": {
+          "residents_in_zone": 18196.8212583928,
+          "built_m2_in_zone": 2453203.9420932573,
+          "share_of_residents": 0.07238683378519992,
+          "meets_threshold": true,
+          "comparison": "yes",
+          "unmodelled_resident_share": 0,
+          "reason": null
+        },
+        "flood_coast": {
+          "residents_in_zone": 67231.76263797206,
+          "built_m2_in_zone": 9381568.190580916,
+          "share_of_residents": 0.26744750404778883,
+          "meets_threshold": true,
+          "comparison": "yes",
+          "unmodelled_resident_share": 0,
+          "reason": null
+        },
+        "quake_pga": {
+          "residents_in_zone": 0,
+          "built_m2_in_zone": 0,
+          "share_of_residents": 0.0,
+          "meets_threshold": false,
+          "comparison": "via liquefaction",
+          "unmodelled_resident_share": 0,
+          "reason": null
+        },
+        "liquefaction": {
+          "residents_in_zone": 0,
+          "built_m2_in_zone": 0,
+          "share_of_residents": 0.0,
+          "meets_threshold": false,
+          "comparison": "yes",
+          "unmodelled_resident_share": 0.03639678520509515,
+          "reason": "not modelled for 3.64% of residents: no data for this hazard inside the boundary"
+        },
+        "landslide": {
+          "residents_in_zone": 0,
+          "built_m2_in_zone": 0,
+          "share_of_residents": 0.0,
+          "meets_threshold": false,
+          "comparison": "yes",
+          "unmodelled_resident_share": 0,
+          "reason": null
+        },
+        "wildfire": {
+          "residents_in_zone": 13686.079824910923,
+          "built_m2_in_zone": 1984452.4015026412,
+          "share_of_residents": 0.05444313440183267,
+          "meets_threshold": true,
+          "comparison": "yes",
+          "unmodelled_resident_share": 0,
+          "reason": null
+        },
+        "hot_days": {
+          "residents_in_zone": 251383.0251560649,
+          "built_m2_in_zone": 29149300.99473781,
+          "share_of_residents": 1.0,
+          "meets_threshold": true,
+          "comparison": "no, city-wide",
+          "unmodelled_resident_share": 0,
+          "reason": null
+        }
+      },
+      "hazard_check": {
+        "minimum": 2,
+        "count": 4,
+        "unknown": 0,
+        "passes": true
+      },
+      "call_ids": {
+        "find_place": "f946546e106fcde8",
+        "check_city": "902b5a54056a6027"
+      },
+      "hazards_meeting_threshold_comparison_yes": [
+        "flood_river",
+        "flood_coast",
+        "wildfire"
+      ],
+      "floods_meeting_threshold": [
+        "flood_river",
+        "flood_coast"
+      ]
+    },
+    "Tampa": {
+      "boundary_ref": "99a28441068ca495",
+      "display_name": "Tampa, Hillsborough County, Florida, USA",
+      "area_km2": 459.6146588579096,
+      "admin_level": 8,
+      "population_2025": 412514.2198940176,
+      "hazards": {
+        "flood_river": {
+          "residents_in_zone": 13181.108173454848,
+          "built_m2_in_zone": 2133665.2502047406,
+          "share_of_residents": 0.03195310013032111,
+          "meets_threshold": true,
+          "comparison": "yes",
+          "unmodelled_resident_share": 0,
+          "reason": null
+        },
+        "flood_coast": {
+          "residents_in_zone": 23163.948988930242,
+          "built_m2_in_zone": 5850513.078865064,
+          "share_of_residents": 0.05615309211614931,
+          "meets_threshold": true,
+          "comparison": "yes",
+          "unmodelled_resident_share": 0.7000138316315939,
+          "reason": "not modelled for 70% of residents: nearest storm-tide station 26.3 km away (limit 25 km) (and 1 other reason)"
+        },
+        "quake_pga": {
+          "residents_in_zone": 0,
+          "built_m2_in_zone": 0,
+          "share_of_residents": 0.0,
+          "meets_threshold": false,
+          "comparison": "via liquefaction",
+          "unmodelled_resident_share": 0,
+          "reason": null
+        },
+        "liquefaction": {
+          "residents_in_zone": 0,
+          "built_m2_in_zone": 0,
+          "share_of_residents": 0.0,
+          "meets_threshold": false,
+          "comparison": "yes",
+          "unmodelled_resident_share": 0.028210631786447893,
+          "reason": "not modelled for 2.82% of residents: no data for this hazard inside the boundary"
+        },
+        "landslide": {
+          "residents_in_zone": 0,
+          "built_m2_in_zone": 0,
+          "share_of_residents": 0.0,
+          "meets_threshold": false,
+          "comparison": "yes",
+          "unmodelled_resident_share": 0,
+          "reason": null
+        },
+        "wildfire": {
+          "residents_in_zone": 94514.02190405459,
+          "built_m2_in_zone": 14261200.128075063,
+          "share_of_residents": 0.22911700335648297,
+          "meets_threshold": true,
+          "comparison": "yes",
+          "unmodelled_resident_share": 0,
+          "reason": null
+        },
+        "hot_days": {
+          "residents_in_zone": 412514.2198940176,
+          "built_m2_in_zone": 61709975.104749516,
+          "share_of_residents": 1.0,
+          "meets_threshold": true,
+          "comparison": "no, city-wide",
+          "unmodelled_resident_share": 0,
+          "reason": null
+        }
+      },
+      "hazard_check": {
+        "minimum": 2,
+        "count": 4,
+        "unknown": 0,
+        "passes": true
+      },
+      "call_ids": {
+        "find_place": "e0b88e1432ab0c2c",
+        "check_city": "e85ddf8c5c4397e3"
+      },
+      "hazards_meeting_threshold_comparison_yes": [
+        "flood_river",
+        "flood_coast",
+        "wildfire"
+      ],
+      "floods_meeting_threshold": [
+        "flood_river",
+        "flood_coast"
+      ]
+    },
+    "Houston": {
+      "boundary_ref": "3e903fb122ee9acc",
+      "display_name": "Houston, Harris County, Texas, USA",
+      "area_km2": 1588.647895918983,
+      "admin_level": 8,
+      "population_2025": 2682235.3062100536,
+      "hazards": {
+        "flood_river": {
+          "residents_in_zone": 487801.0945001701,
+          "built_m2_in_zone": 39232032.31682792,
+          "share_of_residents": 0.18186364685111223,
+          "meets_threshold": true,
+          "comparison": "yes",
+          "unmodelled_resident_share": 0,
+          "reason": null
+        },
+        "flood_coast": {
+          "residents_in_zone": 254.57470519218344,
+          "built_m2_in_zone": 340899.3026210063,
+          "share_of_residents": 9.491139893758708e-05,
+          "meets_threshold": false,
+          "comparison": "yes",
+          "unmodelled_resident_share": 0.9999050886010624,
+          "reason": "not modelled for 99.99% of residents: nearest storm-tide station 30.0 km away (limit 25 km) (and 7 other reasons)"
+        },
+        "quake_pga": {
+          "residents_in_zone": 0,
+          "built_m2_in_zone": 0,
+          "share_of_residents": 0.0,
+          "meets_threshold": false,
+          "comparison": "via liquefaction",
+          "unmodelled_resident_share": 0,
+          "reason": null
+        },
+        "liquefaction": {
+          "residents_in_zone": 0,
+          "built_m2_in_zone": 0,
+          "share_of_residents": 0.0,
+          "meets_threshold": false,
+          "comparison": "yes",
+          "unmodelled_resident_share": 0,
+          "reason": null
+        },
+        "landslide": {
+          "residents_in_zone": 0,
+          "built_m2_in_zone": 0,
+          "share_of_residents": 0.0,
+          "meets_threshold": false,
+          "comparison": "yes",
+          "unmodelled_resident_share": 0,
+          "reason": null
+        },
+        "wildfire": {
+          "residents_in_zone": 484897.79421524407,
+          "built_m2_in_zone": 61078003.543749094,
+          "share_of_residents": 0.1807812286612524,
+          "meets_threshold": true,
+          "comparison": "yes",
+          "unmodelled_resident_share": 0,
+          "reason": null
+        },
+        "hot_days": {
+          "residents_in_zone": 2682235.3062100536,
+          "built_m2_in_zone": 262588224.3053822,
+          "share_of_residents": 1.0,
+          "meets_threshold": true,
+          "comparison": "no, city-wide",
+          "unmodelled_resident_share": 0,
+          "reason": null
+        }
+      },
+      "hazard_check": {
+        "minimum": 2,
+        "count": 3,
+        "unknown": 0,
+        "passes": true
+      },
+      "call_ids": {
+        "find_place": "535e79d7eb9aa169",
+        "check_city": "cd0c816a14df662c"
+      },
+      "hazards_meeting_threshold_comparison_yes": [
+        "flood_river",
+        "wildfire"
+      ],
+      "floods_meeting_threshold": [
+        "flood_river"
+      ]
+    },
+    "Honolulu": {
+      "boundary_ref": "d531a190d071786b",
+      "display_name": "Honolulu, Honolulu County, Hawaii, USA",
+      "area_km2": 227.32829864548336,
+      "admin_level": null,
+      "population_2025": 438881.6573481659,
+      "hazards": {
+        "flood_river": {
+          "residents_in_zone": 0,
+          "built_m2_in_zone": 0,
+          "share_of_residents": 0.0,
+          "meets_threshold": false,
+          "comparison": "yes",
+          "unmodelled_resident_share": 0,
+          "reason": null
+        },
+        "flood_coast": {
+          "residents_in_zone": 59520.656327630626,
+          "built_m2_in_zone": 5358476.380394957,
+          "share_of_residents": 0.1356189198866717,
+          "meets_threshold": true,
+          "comparison": "yes",
+          "unmodelled_resident_share": 0,
+          "reason": null
+        },
+        "quake_pga": {
+          "residents_in_zone": 438881.6573481659,
+          "built_m2_in_zone": 28962474.70828333,
+          "share_of_residents": 1.0,
+          "meets_threshold": true,
+          "comparison": "via liquefaction",
+          "unmodelled_resident_share": 0,
+          "reason": null
+        },
+        "liquefaction": {
+          "residents_in_zone": 61115.671129121685,
+          "built_m2_in_zone": 4417605.429880282,
+          "share_of_residents": 0.13925319070839742,
+          "meets_threshold": true,
+          "comparison": "yes",
+          "unmodelled_resident_share": 0.006272714034508575,
+          "reason": "not modelled for 0.63% of residents: no data for this hazard inside the boundary"
+        },
+        "landslide": {
+          "residents_in_zone": 165304.30802468344,
+          "built_m2_in_zone": 13493504.90290061,
+          "share_of_residents": 0.3766489331622878,
+          "meets_threshold": true,
+          "comparison": "yes",
+          "unmodelled_resident_share": 1.2407386229540407e-10,
+          "reason": "not modelled for 0.01% of residents: no data for this hazard inside the boundary"
+        },
+        "wildfire": {
+          "residents_in_zone": 333306.375172075,
+          "built_m2_in_zone": 20296088.88136574,
+          "share_of_residents": 0.7594447605443264,
+          "meets_threshold": true,
+          "comparison": "yes",
+          "unmodelled_resident_share": 0,
+          "reason": null
+        },
+        "hot_days": {
+          "residents_in_zone": 0,
+          "built_m2_in_zone": 0,
+          "share_of_residents": 0.0,
+          "meets_threshold": false,
+          "comparison": "no, city-wide",
+          "unmodelled_resident_share": 0,
+          "reason": null
+        }
+      },
+      "hazard_check": {
+        "minimum": 2,
+        "count": 4,
+        "unknown": 0,
+        "passes": true
+      },
+      "call_ids": {
+        "find_place": "e30ec1b088ae698c",
+        "check_city": "1aaf7b267d6b8c23"
+      },
+      "hazards_meeting_threshold_comparison_yes": [
+        "flood_coast",
+        "liquefaction",
+        "landslide",
+        "wildfire"
+      ],
+      "floods_meeting_threshold": [
+        "flood_coast"
+      ]
+    },
+    "Portland OR": {
+      "boundary_ref": "1bc0e2f1c427fe82",
+      "display_name": "Portland, Multnomah County, Oregon, USA",
+      "area_km2": 374.56754841042454,
+      "admin_level": 8,
+      "population_2025": 694210.0826944214,
+      "hazards": {
+        "flood_river": {
+          "residents_in_zone": 56698.649160535104,
+          "built_m2_in_zone": 20458444.56081308,
+          "share_of_residents": 0.08167361807894227,
+          "meets_threshold": true,
+          "comparison": "yes",
+          "unmodelled_resident_share": 0,
+          "reason": null
+        },
+        "flood_coast": {
+          "residents_in_zone": null,
+          "built_m2_in_zone": null,
+          "share_of_residents": null,
+          "meets_threshold": false,
+          "comparison": "yes",
+          "unmodelled_resident_share": 1,
+          "reason": "not modelled: nearest storm-tide station 105.5 km away (limit 25 km) (and 4 other reasons)"
+        },
+        "quake_pga": {
+          "residents_in_zone": 694210.0826944214,
+          "built_m2_in_zone": 74546643.95971814,
+          "share_of_residents": 1.0,
+          "meets_threshold": true,
+          "comparison": "via liquefaction",
+          "unmodelled_resident_share": 0,
+          "reason": null
+        },
+        "liquefaction": {
+          "residents_in_zone": 108669.97442495433,
+          "built_m2_in_zone": 20865126.182047203,
+          "share_of_residents": 0.15653759162237474,
+          "meets_threshold": true,
+          "comparison": "yes",
+          "unmodelled_resident_share": 0,
+          "reason": null
+        },
+        "landslide": {
+          "residents_in_zone": 77828.38232380638,
+          "built_m2_in_zone": 7667345.281824376,
+          "share_of_residents": 0.11211070577041016,
+          "meets_threshold": true,
+          "comparison": "yes",
+          "unmodelled_resident_share": 0,
+          "reason": null
+        },
+        "wildfire": {
+          "residents_in_zone": 262656.2912978081,
+          "built_m2_in_zone": 29970327.486081704,
+          "share_of_residents": 0.3783527463017627,
+          "meets_threshold": true,
+          "comparison": "yes",
+          "unmodelled_resident_share": 0,
+          "reason": null
+        },
+        "hot_days": {
+          "residents_in_zone": 0,
+          "built_m2_in_zone": 0,
+          "share_of_residents": 0.0,
+          "meets_threshold": false,
+          "comparison": "no, city-wide",
+          "unmodelled_resident_share": 0,
+          "reason": null
+        }
+      },
+      "hazard_check": {
+        "minimum": 2,
+        "count": 4,
+        "unknown": 1,
+        "passes": true
+      },
+      "call_ids": {
+        "find_place": "ff5bc61a4d835981",
+        "check_city": "f0126a48804d4e6c"
+      },
+      "hazards_meeting_threshold_comparison_yes": [
+        "flood_river",
+        "liquefaction",
+        "landslide",
+        "wildfire"
+      ],
+      "floods_meeting_threshold": [
+        "flood_river"
+      ]
+    },
+    "Seattle": {
+      "boundary_ref": "c5eb1ec14f218590",
+      "display_name": "Seattle, King County, Washington, USA",
+      "area_km2": 373.39561289047117,
+      "admin_level": 8,
+      "population_2025": 709946.1059659275,
+      "hazards": {
+        "flood_river": {
+          "residents_in_zone": 11079.263685180005,
+          "built_m2_in_zone": 6632921.537123787,
+          "share_of_residents": 0.015605781329141812,
+          "meets_threshold": true,
+          "comparison": "yes",
+          "unmodelled_resident_share": 0,
+          "reason": null
+        },
+        "flood_coast": {
+          "residents_in_zone": 2871.886704864644,
+          "built_m2_in_zone": 1944458.4647028635,
+          "share_of_residents": 0.004045217912643181,
+          "meets_threshold": false,
+          "comparison": "yes",
+          "unmodelled_resident_share": 0,
+          "reason": null
+        },
+        "quake_pga": {
+          "residents_in_zone": 709946.1059659275,
+          "built_m2_in_zone": 54088637.73932706,
+          "share_of_residents": 1.0,
+          "meets_threshold": true,
+          "comparison": "via liquefaction",
+          "unmodelled_resident_share": 0,
+          "reason": null
+        },
+        "liquefaction": {
+          "residents_in_zone": 81020.40165786896,
+          "built_m2_in_zone": 9613132.885209339,
+          "share_of_residents": 0.11412190443334495,
+          "meets_threshold": true,
+          "comparison": "yes",
+          "unmodelled_resident_share": 0.03203901952457733,
+          "reason": "not modelled for 3.2% of residents: no data for this hazard inside the boundary"
+        },
+        "landslide": {
+          "residents_in_zone": 149575.2203088627,
+          "built_m2_in_zone": 12553120.152831024,
+          "share_of_residents": 0.21068531688804176,
+          "meets_threshold": true,
+          "comparison": "yes",
+          "unmodelled_resident_share": 1.0037332676127164e-07,
+          "reason": "not modelled for 0.01% of residents: no data for this hazard inside the boundary"
+        },
+        "wildfire": {
+          "residents_in_zone": 15836.355390386485,
+          "built_m2_in_zone": 1650794.3663595945,
+          "share_of_residents": 0.022306419117321733,
+          "meets_threshold": true,
+          "comparison": "yes",
+          "unmodelled_resident_share": 0,
+          "reason": null
+        },
+        "hot_days": {
+          "residents_in_zone": 0,
+          "built_m2_in_zone": 0,
+          "share_of_residents": 0.0,
+          "meets_threshold": false,
+          "comparison": "no, city-wide",
+          "unmodelled_resident_share": 0,
+          "reason": null
+        }
+      },
+      "hazard_check": {
+        "minimum": 2,
+        "count": 4,
+        "unknown": 0,
+        "passes": true
+      },
+      "call_ids": {
+        "find_place": "3b9055663fa916ab",
+        "check_city": "91365d9e4bb2bf67"
+      },
+      "hazards_meeting_threshold_comparison_yes": [
+        "flood_river",
+        "liquefaction",
+        "landslide",
+        "wildfire"
+      ],
+      "floods_meeting_threshold": [
+        "flood_river"
+      ]
+    }
+  },
+  "ranking_floods_first_then_hazard_count": [
+    {
+      "city": "Charleston SC",
+      "floods": 2,
+      "hazards_yes_meeting": 4
+    },
+    {
+      "city": "Norfolk VA",
+      "floods": 2,
+      "hazards_yes_meeting": 3
+    },
+    {
+      "city": "Tampa",
+      "floods": 2,
+      "hazards_yes_meeting": 3
+    },
+    {
+      "city": "Honolulu",
+      "floods": 1,
+      "hazards_yes_meeting": 4
+    },
+    {
+      "city": "Portland OR",
+      "floods": 1,
+      "hazards_yes_meeting": 4
+    },
+    {
+      "city": "Seattle",
+      "floods": 1,
+      "hazards_yes_meeting": 4
+    },
+    {
+      "city": "Sacramento",
+      "floods": 1,
+      "hazards_yes_meeting": 2
+    },
+    {
+      "city": "Houston",
+      "floods": 1,
+      "hazards_yes_meeting": 2
+    }
+  ],
+  "picked_for_protocol": {
+    "Charleston SC": "Both floods meet the threshold (river 9039 residents = 6.2%, coast 45510 = 31.3%) of 145402 residents, plus liquefaction 82.5% and wildfire 86.7% (4 hazards with comparison yes), and at most 37.5% of residents sit in a flood zone so safe ground exists; 82% of 5895 sample buildings carry height_m.",
+    "Norfolk VA": "Both floods meet the threshold (river 18197 residents = 7.2%, coast 67232 = 26.7%) of 251383 residents, plus wildfire 5.4% (3 hazards with comparison yes), fully modelled for coast (0% unmodelled), and at most 33.9% of residents are in a flood zone.",
+    "not_picked_note": "Tampa also has both floods but 70% of its residents are unmodelled for flood_coast (storm-tide station 26.3 km away, limit 25 km), so its coastal number is partial; Sacramento, Houston, Portland and Seattle have one river flood only (coast not modelled or below the threshold); Honolulu has coast only."
+  }
+}

@@ -1,0 +1,1372 @@
+{
+  "kind": "own planning model, unchanged compact_sponge end state",
+  "shown_plan": "data/styles/seattle-compact_sponge.geojson",
+  "shown_plan_sha256": "0287c9ea82e50ef9c5dbb66a6598958c146211b3bcfe113b2b82891c5e61adde",
+  "rule": "Receiving capacity built by 2030, then solver districts ordered by mean sum of hazard shares divided by today's city hazard totals per moving resident; ties by district ID. Partial district at phase boundary. Arrivals proportional to final capacity.",
+  "phases": [
+    {
+      "year": 2026,
+      "phase": "today",
+      "moved_cumulative": 0.0,
+      "residents_city": 709946.1,
+      "flood_river": 11079.3,
+      "flood_coast": 2871.9,
+      "landslide": 149575.2,
+      "liquefaction": 81020.4,
+      "wildfire": 15836.4
+    },
+    {
+      "year": 2030,
+      "phase": "receivers built",
+      "moved_cumulative": 0.0,
+      "residents_city": 709946.1,
+      "flood_river": 11079.3,
+      "flood_coast": 2871.9,
+      "landslide": 149575.2,
+      "liquefaction": 81020.4,
+      "wildfire": 15836.4
+    },
+    {
+      "year": 2036,
+      "phase": "move",
+      "moved_cumulative": 60052.9,
+      "residents_city": 709946.1,
+      "flood_river": 2391.7,
+      "flood_coast": 266.7,
+      "landslide": 108851.4,
+      "liquefaction": 69489.0,
+      "wildfire": 5668.6
+    },
+    {
+      "year": 2050,
+      "phase": "move",
+      "moved_cumulative": 120105.8,
+      "residents_city": 709946.1,
+      "flood_river": 1098.0,
+      "flood_coast": 138.4,
+      "landslide": 72430.4,
+      "liquefaction": 38027.0,
+      "wildfire": 1896.3
+    },
+    {
+      "year": 2065,
+      "phase": "move",
+      "moved_cumulative": 180158.7,
+      "residents_city": 709946.1,
+      "flood_river": 167.4,
+      "flood_coast": 80.9,
+      "landslide": 48376.4,
+      "liquefaction": 4669.8,
+      "wildfire": 840.4
+    },
+    {
+      "year": 2080,
+      "phase": "move",
+      "moved_cumulative": 240211.6,
+      "residents_city": 709946.1,
+      "flood_river": 0.0,
+      "flood_coast": 0.0,
+      "landslide": 0.0,
+      "liquefaction": 0.0,
+      "wildfire": 0.0
+    }
+  ],
+  "districts": [
+    {
+      "district": 30,
+      "rank": 1,
+      "residents_moving": 18.854456670582294,
+      "risk_per_mover": 0.00035461035573253083,
+      "start_moved": 0.0,
+      "end_moved": 18.854456670582294,
+      "centre_lon_lat": [
+        -122.41522,
+        47.689762
+      ]
+    },
+    {
+      "district": 88,
+      "rank": 2,
+      "residents_moving": 1.6120568171900231,
+      "risk_per_mover": 0.0003188168067316624,
+      "start_moved": 18.854456670582294,
+      "end_moved": 20.466513487772318,
+      "centre_lon_lat": [
+        -122.379288,
+        47.617897
+      ]
+    },
+    {
+      "district": 118,
+      "rank": 3,
+      "residents_moving": 63.042316768318415,
+      "risk_per_mover": 0.0002143956211807921,
+      "start_moved": 20.466513487772318,
+      "end_moved": 83.50883025609073,
+      "centre_lon_lat": [
+        -122.343355,
+        47.581964
+      ]
+    },
+    {
+      "district": 44,
+      "rank": 4,
+      "residents_moving": 868.5653927255189,
+      "risk_per_mover": 0.000186537085553459,
+      "start_moved": 83.50883025609073,
+      "end_moved": 952.0742229816096,
+      "centre_lon_lat": [
+        -122.41522,
+        47.671795
+      ]
+    },
+    {
+      "district": 132,
+      "rank": 5,
+      "residents_moving": 48.213791482150555,
+      "risk_per_mover": 0.00013545444618007002,
+      "start_moved": 952.0742229816096,
+      "end_moved": 1000.2880144637602,
+      "centre_lon_lat": [
+        -122.343355,
+        47.563998
+      ]
+    },
+    {
+      "district": 128,
+      "rank": 6,
+      "residents_moving": 1028.630985355936,
+      "risk_per_mover": 9.846780740650852e-05,
+      "start_moved": 1000.2880144637602,
+      "end_moved": 2028.9189998196962,
+      "centre_lon_lat": [
+        -122.41522,
+        47.563998
+      ]
+    },
+    {
+      "district": 161,
+      "rank": 7,
+      "residents_moving": 3683.3381209783256,
+      "risk_per_mover": 9.386525478233384e-05,
+      "start_moved": 2028.9189998196962,
+      "end_moved": 5712.257120798022,
+      "centre_lon_lat": [
+        -122.325528,
+        47.528261
+      ]
+    },
+    {
+      "district": 147,
+      "rank": 8,
+      "residents_moving": 1419.6336922356859,
+      "risk_per_mover": 8.790694382507798e-05,
+      "start_moved": 5712.257120798022,
+      "end_moved": 7131.890813033708,
+      "centre_lon_lat": [
+        -122.325389,
+        47.546031
+      ]
+    },
+    {
+      "district": 34,
+      "rank": 9,
+      "residents_moving": 11.480745315551758,
+      "risk_per_mover": 8.39405967924072e-05,
+      "start_moved": 7131.890813033708,
+      "end_moved": 7143.371558349259,
+      "centre_lon_lat": [
+        -122.343355,
+        47.689762
+      ]
+    },
+    {
+      "district": 162,
+      "rank": 10,
+      "residents_moving": 694.3220817856491,
+      "risk_per_mover": 8.257768599982402e-05,
+      "start_moved": 7143.371558349259,
+      "end_moved": 7837.6936401349085,
+      "centre_lon_lat": [
+        -122.307628,
+        47.531076
+      ]
+    },
+    {
+      "district": 43,
+      "rank": 11,
+      "residents_moving": 9.985864657210186,
+      "risk_per_mover": 8.149332786573352e-05,
+      "start_moved": 7837.6936401349085,
+      "end_moved": 7847.679504792119,
+      "centre_lon_lat": [
+        -122.433187,
+        47.671795
+      ]
+    },
+    {
+      "district": 57,
+      "rank": 12,
+      "residents_moving": 30.976643204689026,
+      "risk_per_mover": 7.698650933288579e-05,
+      "start_moved": 7847.679504792119,
+      "end_moved": 7878.656147996808,
+      "centre_lon_lat": [
+        -122.433187,
+        47.653829
+      ]
+    },
+    {
+      "district": 114,
+      "rank": 13,
+      "residents_moving": 2381.5174919888377,
+      "risk_per_mover": 6.785095461008962e-05,
+      "start_moved": 7878.656147996808,
+      "end_moved": 10260.173639985645,
+      "centre_lon_lat": [
+        -122.41522,
+        47.581964
+      ]
+    },
+    {
+      "district": 102,
+      "rank": 14,
+      "residents_moving": 448.8859768435359,
+      "risk_per_mover": 6.565655676495511e-05,
+      "start_moved": 10260.173639985645,
+      "end_moved": 10709.059616829181,
+      "centre_lon_lat": [
+        -122.379288,
+        47.59993
+      ]
+    },
+    {
+      "district": 74,
+      "rank": 15,
+      "residents_moving": 5428.274868870081,
+      "risk_per_mover": 6.121118707384598e-05,
+      "start_moved": 10709.059616829181,
+      "end_moved": 16137.334485699263,
+      "centre_lon_lat": [
+        -122.379288,
+        47.635863
+      ]
+    },
+    {
+      "district": 175,
+      "rank": 16,
+      "residents_moving": 19.845454566413537,
+      "risk_per_mover": 6.115568018640203e-05,
+      "start_moved": 16137.334485699263,
+      "end_moved": 16157.179940265676,
+      "centre_lon_lat": [
+        -122.329211,
+        47.516836
+      ]
+    },
+    {
+      "district": 137,
+      "rank": 17,
+      "residents_moving": 37.45284175872803,
+      "risk_per_mover": 6.115065702845422e-05,
+      "start_moved": 16157.179940265676,
+      "end_moved": 16194.632782024404,
+      "centre_lon_lat": [
+        -122.25433,
+        47.562968
+      ]
+    },
+    {
+      "district": 45,
+      "rank": 18,
+      "residents_moving": 1488.717303636542,
+      "risk_per_mover": 5.6348672432571034e-05,
+      "start_moved": 16194.632782024404,
+      "end_moved": 17683.350085660946,
+      "centre_lon_lat": [
+        -122.397254,
+        47.671795
+      ]
+    },
+    {
+      "district": 186,
+      "rank": 19,
+      "residents_moving": 198.43590931594372,
+      "risk_per_mover": 5.6200705391554105e-05,
+      "start_moved": 17683.350085660946,
+      "end_moved": 17881.78599497689,
+      "centre_lon_lat": [
+        -122.382174,
+        47.496409
+      ]
+    },
+    {
+      "district": 20,
+      "rank": 20,
+      "residents_moving": 654.3029153598472,
+      "risk_per_mover": 5.579956513684526e-05,
+      "start_moved": 17881.78599497689,
+      "end_moved": 18536.088910336737,
+      "centre_lon_lat": [
+        -122.343355,
+        47.707728
+      ]
+    },
+    {
+      "district": 157,
+      "rank": 21,
+      "residents_moving": 1379.1202931590378,
+      "risk_per_mover": 5.287917245647866e-05,
+      "start_moved": 18536.088910336737,
+      "end_moved": 19915.209203495775,
+      "centre_lon_lat": [
+        -122.397254,
+        47.528065
+      ]
+    },
+    {
+      "district": 101,
+      "rank": 22,
+      "residents_moving": 223.0753972530365,
+      "risk_per_mover": 5.23327287188188e-05,
+      "start_moved": 19915.209203495775,
+      "end_moved": 20138.28460074881,
+      "centre_lon_lat": [
+        -122.397254,
+        47.59993
+      ]
+    },
+    {
+      "district": 177,
+      "rank": 23,
+      "residents_moving": 717.4159865528345,
+      "risk_per_mover": 5.22485655226749e-05,
+      "start_moved": 20138.28460074881,
+      "end_moved": 20855.700587301646,
+      "centre_lon_lat": [
+        -122.285978,
+        47.51435
+      ]
+    },
+    {
+      "district": 146,
+      "rank": 24,
+      "residents_moving": 448.2732683636714,
+      "risk_per_mover": 5.076161709621711e-05,
+      "start_moved": 20855.700587301646,
+      "end_moved": 21303.973855665317,
+      "centre_lon_lat": [
+        -122.343355,
+        47.546031
+      ]
+    },
+    {
+      "district": 171,
+      "rank": 25,
+      "residents_moving": 1097.530560418032,
+      "risk_per_mover": 4.728780849456095e-05,
+      "start_moved": 21303.973855665317,
+      "end_moved": 22401.50441608335,
+      "centre_lon_lat": [
+        -122.397254,
+        47.510099
+      ]
+    },
+    {
+      "district": 10,
+      "rank": 26,
+      "residents_moving": 183.00358247756958,
+      "risk_per_mover": 4.691725960338139e-05,
+      "start_moved": 22401.50441608335,
+      "end_moved": 22584.50799856092,
+      "centre_lon_lat": [
+        -122.274027,
+        47.724884
+      ]
+    },
+    {
+      "district": 46,
+      "rank": 27,
+      "residents_moving": 283.5713469386101,
+      "risk_per_mover": 4.217066065796965e-05,
+      "start_moved": 22584.50799856092,
+      "end_moved": 22868.07934549953,
+      "centre_lon_lat": [
+        -122.379288,
+        47.671795
+      ]
+    },
+    {
+      "district": 4,
+      "rank": 28,
+      "residents_moving": 560.751207923051,
+      "risk_per_mover": 4.1168240735569726e-05,
+      "start_moved": 22868.07934549953,
+      "end_moved": 23428.83055342258,
+      "centre_lon_lat": [
+        -122.379288,
+        47.725694
+      ]
+    },
+    {
+      "district": 63,
+      "rank": 29,
+      "residents_moving": 12.634737014770508,
+      "risk_per_mover": 4.0616419104351415e-05,
+      "start_moved": 23428.83055342258,
+      "end_moved": 23441.46529043735,
+      "centre_lon_lat": [
+        -122.325389,
+        47.653829
+      ]
+    },
+    {
+      "district": 48,
+      "rank": 30,
+      "residents_moving": 407.50076711177826,
+      "risk_per_mover": 4.043860967953616e-05,
+      "start_moved": 23441.46529043735,
+      "end_moved": 23848.96605754913,
+      "centre_lon_lat": [
+        -122.343355,
+        47.671795
+      ]
+    },
+    {
+      "district": 47,
+      "rank": 31,
+      "residents_moving": 34.312115997076035,
+      "risk_per_mover": 3.699087985771994e-05,
+      "start_moved": 23848.96605754913,
+      "end_moved": 23883.278173546205,
+      "centre_lon_lat": [
+        -122.361321,
+        47.671795
+      ]
+    },
+    {
+      "district": 7,
+      "rank": 32,
+      "residents_moving": 1234.3383134733886,
+      "risk_per_mover": 3.4949721084153177e-05,
+      "start_moved": 23883.278173546205,
+      "end_moved": 25117.616487019593,
+      "centre_lon_lat": [
+        -122.325389,
+        47.725694
+      ]
+    },
+    {
+      "district": 160,
+      "rank": 33,
+      "residents_moving": 1630.8131081644678,
+      "risk_per_mover": 3.447533203547887e-05,
+      "start_moved": 25117.616487019593,
+      "end_moved": 26748.42959518406,
+      "centre_lon_lat": [
+        -122.343355,
+        47.528065
+      ]
+    },
+    {
+      "district": 53,
+      "rank": 34,
+      "residents_moving": 214.89582873250765,
+      "risk_per_mover": 3.2752190441036294e-05,
+      "start_moved": 26748.42959518406,
+      "end_moved": 26963.32542391657,
+      "centre_lon_lat": [
+        -122.253524,
+        47.671795
+      ]
+    },
+    {
+      "district": 39,
+      "rank": 35,
+      "residents_moving": 1.7629319545521867,
+      "risk_per_mover": 3.242403076987695e-05,
+      "start_moved": 26963.32542391657,
+      "end_moved": 26965.08835587112,
+      "centre_lon_lat": [
+        -122.254059,
+        47.689079
+      ]
+    },
+    {
+      "district": 80,
+      "rank": 36,
+      "residents_moving": 127.73491477966309,
+      "risk_per_mover": 3.158183023816162e-05,
+      "start_moved": 26965.08835587112,
+      "end_moved": 27092.823270650784,
+      "centre_lon_lat": [
+        -122.27149,
+        47.635863
+      ]
+    },
+    {
+      "district": 131,
+      "rank": 37,
+      "residents_moving": 3003.020925113815,
+      "risk_per_mover": 3.0997796674631865e-05,
+      "start_moved": 27092.823270650784,
+      "end_moved": 30095.8441957646,
+      "centre_lon_lat": [
+        -122.361321,
+        47.563998
+      ]
+    },
+    {
+      "district": 134,
+      "rank": 38,
+      "residents_moving": 3067.661284155445,
+      "risk_per_mover": 3.096743638505396e-05,
+      "start_moved": 30095.8441957646,
+      "end_moved": 33163.505479920044,
+      "centre_lon_lat": [
+        -122.307423,
+        47.563998
+      ]
+    },
+    {
+      "district": 17,
+      "rank": 39,
+      "residents_moving": 360.6056538745761,
+      "risk_per_mover": 2.9869052193943003e-05,
+      "start_moved": 33163.505479920044,
+      "end_moved": 33524.11113379462,
+      "centre_lon_lat": [
+        -122.397254,
+        47.707728
+      ]
+    },
+    {
+      "district": 143,
+      "rank": 40,
+      "residents_moving": 3841.768250280991,
+      "risk_per_mover": 2.9587947756274936e-05,
+      "start_moved": 33524.11113379462,
+      "end_moved": 37365.87938407561,
+      "centre_lon_lat": [
+        -122.397254,
+        47.546031
+      ]
+    },
+    {
+      "district": 5,
+      "rank": 41,
+      "residents_moving": 1192.7206310643815,
+      "risk_per_mover": 2.9495003135621474e-05,
+      "start_moved": 37365.87938407561,
+      "end_moved": 38558.60001513999,
+      "centre_lon_lat": [
+        -122.361321,
+        47.725694
+      ]
+    },
+    {
+      "district": 115,
+      "rank": 42,
+      "residents_moving": 5686.154634285718,
+      "risk_per_mover": 2.856374753240679e-05,
+      "start_moved": 38558.60001513999,
+      "end_moved": 44244.75464942571,
+      "centre_lon_lat": [
+        -122.397254,
+        47.581964
+      ]
+    },
+    {
+      "district": 6,
+      "rank": 43,
+      "residents_moving": 10.049742698669434,
+      "risk_per_mover": 2.7077612736234267e-05,
+      "start_moved": 44244.75464942571,
+      "end_moved": 44254.80439212438,
+      "centre_lon_lat": [
+        -122.343355,
+        47.725694
+      ]
+    },
+    {
+      "district": 38,
+      "rank": 44,
+      "residents_moving": 1191.0970344878733,
+      "risk_per_mover": 2.568737066010211e-05,
+      "start_moved": 44254.80439212438,
+      "end_moved": 45445.901426612254,
+      "centre_lon_lat": [
+        -122.27149,
+        47.689762
+      ]
+    },
+    {
+      "district": 31,
+      "rank": 45,
+      "residents_moving": 4303.184110520408,
+      "risk_per_mover": 2.478952345737231e-05,
+      "start_moved": 45445.901426612254,
+      "end_moved": 49749.08553713266,
+      "centre_lon_lat": [
+        -122.397254,
+        47.689762
+      ]
+    },
+    {
+      "district": 174,
+      "rank": 46,
+      "residents_moving": 271.3339073675452,
+      "risk_per_mover": 2.4757632195357798e-05,
+      "start_moved": 49749.08553713266,
+      "end_moved": 50020.41944450021,
+      "centre_lon_lat": [
+        -122.341371,
+        47.517473
+      ]
+    },
+    {
+      "district": 145,
+      "rank": 47,
+      "residents_moving": 5181.317490822636,
+      "risk_per_mover": 2.460096425105264e-05,
+      "start_moved": 50020.41944450021,
+      "end_moved": 55201.73693532284,
+      "centre_lon_lat": [
+        -122.361321,
+        47.546031
+      ]
+    },
+    {
+      "district": 62,
+      "rank": 48,
+      "residents_moving": 288.4570959098637,
+      "risk_per_mover": 2.4181566879270258e-05,
+      "start_moved": 55201.73693532284,
+      "end_moved": 55490.194031232706,
+      "centre_lon_lat": [
+        -122.343355,
+        47.653829
+      ]
+    },
+    {
+      "district": 58,
+      "rank": 49,
+      "residents_moving": 2018.028042214457,
+      "risk_per_mover": 2.4115797719146556e-05,
+      "start_moved": 55490.194031232706,
+      "end_moved": 57508.22207344716,
+      "centre_lon_lat": [
+        -122.41522,
+        47.653829
+      ]
+    },
+    {
+      "district": 24,
+      "rank": 50,
+      "residents_moving": 1029.81543135643,
+      "risk_per_mover": 2.3933785926675945e-05,
+      "start_moved": 57508.22207344716,
+      "end_moved": 58538.03750480359,
+      "centre_lon_lat": [
+        -122.271675,
+        47.707562
+      ]
+    },
+    {
+      "district": 163,
+      "rank": 51,
+      "residents_moving": 3796.4674783148803,
+      "risk_per_mover": 2.3546511711617057e-05,
+      "start_moved": 58538.03750480359,
+      "end_moved": 62334.50498311847,
+      "centre_lon_lat": [
+        -122.28877,
+        47.528867
+      ]
+    },
+    {
+      "district": 119,
+      "rank": 52,
+      "residents_moving": 1775.0841801082715,
+      "risk_per_mover": 2.3532657964140322e-05,
+      "start_moved": 62334.50498311847,
+      "end_moved": 64109.589163226745,
+      "centre_lon_lat": [
+        -122.325389,
+        47.581964
+      ]
+    },
+    {
+      "district": 136,
+      "rank": 53,
+      "residents_moving": 893.783874635119,
+      "risk_per_mover": 2.331945593528803e-05,
+      "start_moved": 64109.589163226745,
+      "end_moved": 65003.373037861864,
+      "centre_lon_lat": [
+        -122.27149,
+        47.563998
+      ]
+    },
+    {
+      "district": 79,
+      "rank": 54,
+      "residents_moving": 1642.3686483909842,
+      "risk_per_mover": 2.2896320569156614e-05,
+      "start_moved": 65003.373037861864,
+      "end_moved": 66645.74168625285,
+      "centre_lon_lat": [
+        -122.289456,
+        47.635863
+      ]
+    },
+    {
+      "district": 18,
+      "rank": 55,
+      "residents_moving": 1900.9424909711815,
+      "risk_per_mover": 2.2847070762276565e-05,
+      "start_moved": 66645.74168625285,
+      "end_moved": 68546.68417722403,
+      "centre_lon_lat": [
+        -122.379288,
+        47.707728
+      ]
+    },
+    {
+      "district": 133,
+      "rank": 56,
+      "residents_moving": 1080.7830980112776,
+      "risk_per_mover": 2.183731817784772e-05,
+      "start_moved": 68546.68417722403,
+      "end_moved": 69627.4672752353,
+      "centre_lon_lat": [
+        -122.325389,
+        47.563998
+      ]
+    },
+    {
+      "district": 165,
+      "rank": 57,
+      "residents_moving": 116.94214820861816,
+      "risk_per_mover": 2.114506330157524e-05,
+      "start_moved": 69627.4672752353,
+      "end_moved": 69744.40942344393,
+      "centre_lon_lat": [
+        -122.254297,
+        47.527479
+      ]
+    },
+    {
+      "district": 151,
+      "rank": 58,
+      "residents_moving": 417.4786899089813,
+      "risk_per_mover": 2.0558167077292636e-05,
+      "start_moved": 69744.40942344393,
+      "end_moved": 70161.8881133529,
+      "centre_lon_lat": [
+        -122.254087,
+        47.546502
+      ]
+    },
+    {
+      "district": 89,
+      "rank": 59,
+      "residents_moving": 2971.8687653541565,
+      "risk_per_mover": 2.053151181270314e-05,
+      "start_moved": 70161.8881133529,
+      "end_moved": 73133.75687870706,
+      "centre_lon_lat": [
+        -122.361321,
+        47.617897
+      ]
+    },
+    {
+      "district": 178,
+      "rank": 60,
+      "residents_moving": 4435.055086039007,
+      "risk_per_mover": 2.02764925815792e-05,
+      "start_moved": 73133.75687870706,
+      "end_moved": 77568.81196474607,
+      "centre_lon_lat": [
+        -122.270373,
+        47.511573
+      ]
+    },
+    {
+      "district": 60,
+      "rank": 61,
+      "residents_moving": 2132.624526509084,
+      "risk_per_mover": 1.9872355440333144e-05,
+      "start_moved": 77568.81196474607,
+      "end_moved": 79701.43649125515,
+      "centre_lon_lat": [
+        -122.379288,
+        47.653829
+      ]
+    },
+    {
+      "district": 72,
+      "rank": 62,
+      "residents_moving": 1023.4851788301021,
+      "risk_per_mover": 1.9678561553352162e-05,
+      "start_moved": 79701.43649125515,
+      "end_moved": 80724.92167008526,
+      "centre_lon_lat": [
+        -122.41522,
+        47.635863
+      ]
+    },
+    {
+      "district": 192,
+      "rank": 63,
+      "residents_moving": 905.5448381602764,
+      "risk_per_mover": 1.962384178843455e-05,
+      "start_moved": 80724.92167008526,
+      "end_moved": 81630.46650824553,
+      "centre_lon_lat": [
+        -122.266619,
+        47.498014
+      ]
+    },
+    {
+      "district": 193,
+      "rank": 64,
+      "residents_moving": 642.4665992856026,
+      "risk_per_mover": 1.684924832625963e-05,
+      "start_moved": 81630.46650824553,
+      "end_moved": 82272.93310753113,
+      "centre_lon_lat": [
+        -122.256514,
+        47.498695
+      ]
+    },
+    {
+      "district": 104,
+      "rank": 65,
+      "residents_moving": 2527.7872895002365,
+      "risk_per_mover": 1.6114829161433586e-05,
+      "start_moved": 82272.93310753113,
+      "end_moved": 84800.72039703137,
+      "centre_lon_lat": [
+        -122.343355,
+        47.59993
+      ]
+    },
+    {
+      "district": 121,
+      "rank": 66,
+      "residents_moving": 2866.356254518032,
+      "risk_per_mover": 1.602962553203758e-05,
+      "start_moved": 84800.72039703137,
+      "end_moved": 87667.0766515494,
+      "centre_lon_lat": [
+        -122.289456,
+        47.581964
+      ]
+    },
+    {
+      "district": 116,
+      "rank": 67,
+      "residents_moving": 4513.005990443751,
+      "risk_per_mover": 1.5066757850852365e-05,
+      "start_moved": 87667.0766515494,
+      "end_moved": 92180.08264199315,
+      "centre_lon_lat": [
+        -122.379288,
+        47.581964
+      ]
+    },
+    {
+      "district": 9,
+      "rank": 68,
+      "residents_moving": 4174.2518360740505,
+      "risk_per_mover": 1.4883925261656426e-05,
+      "start_moved": 92180.08264199315,
+      "end_moved": 96354.3344780672,
+      "centre_lon_lat": [
+        -122.289456,
+        47.725245
+      ]
+    },
+    {
+      "district": 75,
+      "rank": 69,
+      "residents_moving": 12815.529319051653,
+      "risk_per_mover": 1.4757709126823997e-05,
+      "start_moved": 96354.3344780672,
+      "end_moved": 109169.86379711886,
+      "centre_lon_lat": [
+        -122.361321,
+        47.635863
+      ]
+    },
+    {
+      "district": 179,
+      "rank": 70,
+      "residents_moving": 4760.486916158348,
+      "risk_per_mover": 1.4624075276185617e-05,
+      "start_moved": 109169.86379711886,
+      "end_moved": 113930.3507132772,
+      "centre_lon_lat": [
+        -122.253668,
+        47.510377
+      ]
+    },
+    {
+      "district": 129,
+      "rank": 71,
+      "residents_moving": 6300.90305333212,
+      "risk_per_mover": 1.3248221667853013e-05,
+      "start_moved": 113930.3507132772,
+      "end_moved": 120231.25376660933,
+      "centre_lon_lat": [
+        -122.397254,
+        47.563998
+      ]
+    },
+    {
+      "district": 105,
+      "rank": 72,
+      "residents_moving": 11323.94066119194,
+      "risk_per_mover": 1.31876626740006e-05,
+      "start_moved": 120231.25376660933,
+      "end_moved": 131555.19442780127,
+      "centre_lon_lat": [
+        -122.325389,
+        47.59993
+      ]
+    },
+    {
+      "district": 120,
+      "rank": 73,
+      "residents_moving": 6260.938034534454,
+      "risk_per_mover": 1.2944797361864778e-05,
+      "start_moved": 131555.19442780127,
+      "end_moved": 137816.13246233572,
+      "centre_lon_lat": [
+        -122.307423,
+        47.581964
+      ]
+    },
+    {
+      "district": 65,
+      "rank": 74,
+      "residents_moving": 1138.5989411771297,
+      "risk_per_mover": 1.2810645917052006e-05,
+      "start_moved": 137816.13246233572,
+      "end_moved": 138954.73140351285,
+      "centre_lon_lat": [
+        -122.289456,
+        47.653829
+      ]
+    },
+    {
+      "district": 8,
+      "rank": 75,
+      "residents_moving": 4701.3336544036865,
+      "risk_per_mover": 1.273009511513999e-05,
+      "start_moved": 138954.73140351285,
+      "end_moved": 143656.06505791654,
+      "centre_lon_lat": [
+        -122.307463,
+        47.725652
+      ]
+    },
+    {
+      "district": 52,
+      "rank": 76,
+      "residents_moving": 743.3546878742054,
+      "risk_per_mover": 1.2709081136963416e-05,
+      "start_moved": 143656.06505791654,
+      "end_moved": 144399.41974579074,
+      "centre_lon_lat": [
+        -122.27149,
+        47.671795
+      ]
+    },
+    {
+      "district": 61,
+      "rank": 77,
+      "residents_moving": 2883.5708450777456,
+      "risk_per_mover": 1.2558059158468076e-05,
+      "start_moved": 144399.41974579074,
+      "end_moved": 147282.9905908685,
+      "centre_lon_lat": [
+        -122.361321,
+        47.653829
+      ]
+    },
+    {
+      "district": 93,
+      "rank": 78,
+      "residents_moving": 6895.484129430726,
+      "risk_per_mover": 1.2524970542910476e-05,
+      "start_moved": 147282.9905908685,
+      "end_moved": 154178.47472029921,
+      "centre_lon_lat": [
+        -122.289456,
+        47.617897
+      ]
+    },
+    {
+      "district": 90,
+      "rank": 79,
+      "residents_moving": 8293.604936764576,
+      "risk_per_mover": 1.2471473787980761e-05,
+      "start_moved": 154178.47472029921,
+      "end_moved": 162472.0796570638,
+      "centre_lon_lat": [
+        -122.343355,
+        47.617897
+      ]
+    },
+    {
+      "district": 59,
+      "rank": 80,
+      "residents_moving": 1896.1204054653645,
+      "risk_per_mover": 1.187899077989984e-05,
+      "start_moved": 162472.0796570638,
+      "end_moved": 164368.20006252915,
+      "centre_lon_lat": [
+        -122.397254,
+        47.653829
+      ]
+    },
+    {
+      "district": 78,
+      "rank": 81,
+      "residents_moving": 1538.7294985204935,
+      "risk_per_mover": 1.1756328790645159e-05,
+      "start_moved": 164368.20006252915,
+      "end_moved": 165906.92956104965,
+      "centre_lon_lat": [
+        -122.307423,
+        47.635863
+      ]
+    },
+    {
+      "district": 164,
+      "rank": 82,
+      "residents_moving": 1035.7866397500038,
+      "risk_per_mover": 1.1745223865851502e-05,
+      "start_moved": 165906.92956104965,
+      "end_moved": 166942.71620079965,
+      "centre_lon_lat": [
+        -122.27149,
+        47.528065
+      ]
+    },
+    {
+      "district": 51,
+      "rank": 83,
+      "residents_moving": 4413.251746573951,
+      "risk_per_mover": 1.1651668925169575e-05,
+      "start_moved": 166942.71620079965,
+      "end_moved": 171355.9679473736,
+      "centre_lon_lat": [
+        -122.289456,
+        47.671795
+      ]
+    },
+    {
+      "district": 107,
+      "rank": 84,
+      "residents_moving": 5520.7492289443035,
+      "risk_per_mover": 1.1404613369627063e-05,
+      "start_moved": 171355.9679473736,
+      "end_moved": 176876.7171763179,
+      "centre_lon_lat": [
+        -122.289456,
+        47.59993
+      ]
+    },
+    {
+      "district": 35,
+      "rank": 85,
+      "residents_moving": 62.234519958496094,
+      "risk_per_mover": 1.105954777631642e-05,
+      "start_moved": 176876.7171763179,
+      "end_moved": 176938.9516962764,
+      "centre_lon_lat": [
+        -122.325389,
+        47.689762
+      ]
+    },
+    {
+      "district": 73,
+      "rank": 86,
+      "residents_moving": 2564.349384196452,
+      "risk_per_mover": 1.051929172950489e-05,
+      "start_moved": 176938.9516962764,
+      "end_moved": 179503.30108047285,
+      "centre_lon_lat": [
+        -122.397254,
+        47.635863
+      ]
+    },
+    {
+      "district": 172,
+      "rank": 87,
+      "residents_moving": 2895.809217343107,
+      "risk_per_mover": 9.885153620437319e-06,
+      "start_moved": 179503.30108047285,
+      "end_moved": 182399.11029781596,
+      "centre_lon_lat": [
+        -122.379415,
+        47.510117
+      ]
+    },
+    {
+      "district": 135,
+      "rank": 88,
+      "residents_moving": 4264.954927265644,
+      "risk_per_mover": 9.703134738151504e-06,
+      "start_moved": 182399.11029781596,
+      "end_moved": 186664.0652250816,
+      "centre_lon_lat": [
+        -122.289456,
+        47.563998
+      ]
+    },
+    {
+      "district": 130,
+      "rank": 89,
+      "residents_moving": 2158.88621569518,
+      "risk_per_mover": 9.553209269783887e-06,
+      "start_moved": 186664.0652250816,
+      "end_moved": 188822.9514407768,
+      "centre_lon_lat": [
+        -122.379288,
+        47.563998
+      ]
+    },
+    {
+      "district": 92,
+      "rank": 90,
+      "residents_moving": 1466.5360822677612,
+      "risk_per_mover": 9.250729842798391e-06,
+      "start_moved": 188822.9514407768,
+      "end_moved": 190289.48752304455,
+      "centre_lon_lat": [
+        -122.307423,
+        47.617897
+      ]
+    },
+    {
+      "district": 149,
+      "rank": 91,
+      "residents_moving": 1902.1949348449707,
+      "risk_per_mover": 9.034744326312587e-06,
+      "start_moved": 190289.48752304455,
+      "end_moved": 192191.68245788952,
+      "centre_lon_lat": [
+        -122.289456,
+        47.546031
+      ]
+    },
+    {
+      "district": 19,
+      "rank": 92,
+      "residents_moving": 3219.3149654464796,
+      "risk_per_mover": 8.798444066412605e-06,
+      "start_moved": 192191.68245788952,
+      "end_moved": 195410.997423336,
+      "centre_lon_lat": [
+        -122.361321,
+        47.707728
+      ]
+    },
+    {
+      "district": 76,
+      "rank": 93,
+      "residents_moving": 8570.186941206455,
+      "risk_per_mover": 8.729176709746473e-06,
+      "start_moved": 195410.997423336,
+      "end_moved": 203981.18436454245,
+      "centre_lon_lat": [
+        -122.343355,
+        47.635863
+      ]
+    },
+    {
+      "district": 148,
+      "rank": 94,
+      "residents_moving": 3592.975743636489,
+      "risk_per_mover": 8.161080940577125e-06,
+      "start_moved": 203981.18436454245,
+      "end_moved": 207574.16010817894,
+      "centre_lon_lat": [
+        -122.307423,
+        47.546031
+      ]
+    },
+    {
+      "district": 36,
+      "rank": 95,
+      "residents_moving": 93.5968014895916,
+      "risk_per_mover": 8.155482147611162e-06,
+      "start_moved": 207574.16010817894,
+      "end_moved": 207667.75690966853,
+      "centre_lon_lat": [
+        -122.307423,
+        47.689762
+      ]
+    },
+    {
+      "district": 144,
+      "rank": 96,
+      "residents_moving": 4042.9350945949554,
+      "risk_per_mover": 8.085479253841192e-06,
+      "start_moved": 207667.75690966853,
+      "end_moved": 211710.6920042635,
+      "centre_lon_lat": [
+        -122.379288,
+        47.546031
+      ]
+    },
+    {
+      "district": 66,
+      "rank": 97,
+      "residents_moving": 2494.786574720056,
+      "risk_per_mover": 7.848335150302832e-06,
+      "start_moved": 211710.6920042635,
+      "end_moved": 214205.47857898354,
+      "centre_lon_lat": [
+        -122.27149,
+        47.653829
+      ]
+    },
+    {
+      "district": 64,
+      "rank": 98,
+      "residents_moving": 4838.302951751277,
+      "risk_per_mover": 7.501538287706483e-06,
+      "start_moved": 214205.47857898354,
+      "end_moved": 219043.78153073482,
+      "centre_lon_lat": [
+        -122.307423,
+        47.653829
+      ]
+    },
+    {
+      "district": 50,
+      "rank": 99,
+      "residents_moving": 5839.538842201233,
+      "risk_per_mover": 7.362823568630268e-06,
+      "start_moved": 219043.78153073482,
+      "end_moved": 224883.32037293605,
+      "centre_lon_lat": [
+        -122.307423,
+        47.671795
+      ]
+    },
+    {
+      "district": 77,
+      "rank": 100,
+      "residents_moving": 4845.378227323294,
+      "risk_per_mover": 7.2444232707205645e-06,
+      "start_moved": 224883.32037293605,
+      "end_moved": 229728.69860025935,
+      "centre_lon_lat": [
+        -122.325389,
+        47.635863
+      ]
+    },
+    {
+      "district": 91,
+      "rank": 101,
+      "residents_moving": 3102.4155893325806,
+      "risk_per_mover": 6.764047472686471e-06,
+      "start_moved": 229728.69860025935,
+      "end_moved": 232831.11418959193,
+      "centre_lon_lat": [
+        -122.325389,
+        47.617897
+      ]
+    },
+    {
+      "district": 150,
+      "rank": 102,
+      "residents_moving": 656.9632849693298,
+      "risk_per_mover": 6.467821660992202e-06,
+      "start_moved": 232831.11418959193,
+      "end_moved": 233488.07747456126,
+      "centre_lon_lat": [
+        -122.27149,
+        47.546031
+      ]
+    },
+    {
+      "district": 106,
+      "rank": 103,
+      "residents_moving": 2419.631428055465,
+      "risk_per_mover": 6.294589739290878e-06,
+      "start_moved": 233488.07747456126,
+      "end_moved": 235907.70890261672,
+      "centre_lon_lat": [
+        -122.307423,
+        47.59993
+      ]
+    },
+    {
+      "district": 180,
+      "rank": 104,
+      "residents_moving": 371.7642388343811,
+      "risk_per_mover": 5.881619093864354e-06,
+      "start_moved": 235907.70890261672,
+      "end_moved": 236279.4731414511,
+      "centre_lon_lat": [
+        -122.236631,
+        47.513212
+      ]
+    },
+    {
+      "district": 158,
+      "rank": 105,
+      "residents_moving": 1701.371822834015,
+      "risk_per_mover": 5.747961793232099e-06,
+      "start_moved": 236279.4731414511,
+      "end_moved": 237980.84496428512,
+      "centre_lon_lat": [
+        -122.379288,
+        47.528065
+      ]
+    },
+    {
+      "district": 23,
+      "rank": 106,
+      "residents_moving": 703.4084539413452,
+      "risk_per_mover": 5.028410635608482e-06,
+      "start_moved": 237980.84496428512,
+      "end_moved": 238684.25341822646,
+      "centre_lon_lat": [
+        -122.289456,
+        47.707728
+      ]
+    },
+    {
+      "district": 194,
+      "rank": 107,
+      "residents_moving": 115.35505104064941,
+      "risk_per_mover": 4.792265161821202e-06,
+      "start_moved": 238684.25341822646,
+      "end_moved": 238799.6084692671,
+      "centre_lon_lat": [
+        -122.242166,
+        47.499832
+      ]
+    },
+    {
+      "district": 159,
+      "rank": 108,
+      "residents_moving": 1411.9872270822525,
+      "risk_per_mover": 4.3131519047564805e-06,
+      "start_moved": 238799.6084692671,
+      "end_moved": 240211.59569634937,
+      "centre_lon_lat": [
+        -122.361321,
+        47.528065
+      ]
+    }
+  ]
+}

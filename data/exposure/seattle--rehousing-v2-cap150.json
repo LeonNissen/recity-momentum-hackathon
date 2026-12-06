@@ -1,0 +1,499 @@
+{
+ "city": "seattle",
+ "design": {
+  "kind": "grid",
+  "file": "data/rehousing/seattle-plan-v2.tif",
+  "band": "population_plan",
+  "residents_per_new_building": 2.3794608499056733,
+  "moved": 220858.37736969834,
+  "source_step": "tools/exposure.py on seattle-plan-v2.tif: residents per cell after the design times the zone's share; a cell that loses residents loses the same share of its buildings and built m2; new residents bring the city's average built m2 per resident and one building per 2.4 residents",
+  "after": {
+   "total": {
+    "residents": 709946.1066900182,
+    "built_m2": 55135249.833102606,
+    "buildings": 300648.0426933712,
+    "footprint_m2": 43695990.88307762
+   },
+   "hazards": {
+    "flood_river": {
+     "residents": 3.5841322640151008,
+     "built_m2": 4780925.408690775,
+     "buildings": 3253.8238028045744,
+     "footprint_m2": 2905356.860620768,
+     "not_modelled": {
+      "residents": 0.0,
+      "built_m2": 0.0,
+      "buildings": 0.0,
+      "footprint_m2": 0.0
+     }
+    },
+    "flood_coast": {
+     "residents": 0.0,
+     "built_m2": 1471515.4292961652,
+     "buildings": 1106.6042887028307,
+     "footprint_m2": 516282.5622608295,
+     "not_modelled": {
+      "residents": 0.0,
+      "built_m2": 0.0,
+      "buildings": 0.0,
+      "footprint_m2": 0.0
+     }
+    },
+    "liquefaction": {
+     "residents": 717.6008977688763,
+     "built_m2": 4468901.952019505,
+     "buildings": 3274.8751313139455,
+     "footprint_m2": 3094728.4813237726,
+     "not_modelled": {
+      "residents": 12128.391774110496,
+      "built_m2": 923115.805690825,
+      "buildings": 3535.0,
+      "footprint_m2": 768312.4953554033
+     }
+    },
+    "landslide": {
+     "residents": 5905.732769655746,
+     "built_m2": 2194939.6623108364,
+     "buildings": 5241.094884223519,
+     "footprint_m2": 1478004.918738904,
+     "not_modelled": {
+      "residents": 0.0,
+      "built_m2": 0.0,
+      "buildings": 0.0,
+      "footprint_m2": 0.0
+     }
+    },
+    "wildfire": {
+     "residents": 21.15892376432909,
+     "built_m2": 176108.26173247062,
+     "buildings": 654.0893109021243,
+     "footprint_m2": 102053.79282777419,
+     "not_modelled": {
+      "residents": 0.0,
+      "built_m2": 0.0,
+      "buildings": 0.0,
+      "footprint_m2": 0.0
+     }
+    },
+    "hot_days": {
+     "residents": 0.0,
+     "built_m2": 0.0,
+     "buildings": 0.0,
+     "footprint_m2": 0.0,
+     "not_modelled": {
+      "residents": 0.0,
+      "built_m2": 0.0,
+      "buildings": 0.0,
+      "footprint_m2": 0.0
+     }
+    },
+    "quake_pga": {
+     "residents": 709946.1066900182,
+     "built_m2": 55135249.833102606,
+     "buildings": 300648.0426933712,
+     "footprint_m2": 43695990.88307762,
+     "not_modelled": {
+      "residents": 0.0,
+      "built_m2": 0.0,
+      "buildings": 0.0,
+      "footprint_m2": 0.0
+     }
+    }
+   },
+   "any_zone_low": {
+    "residents": 6640.501791537621,
+    "built_m2": 6820940.628114929,
+    "buildings": 9028.905994478107,
+    "footprint_m2": 4530834.382576444
+   }
+  },
+  "lines": [
+   {
+    "hazard": "flood_river",
+    "label": "River flood, 1 in 500 years",
+    "scored": true,
+    "residents_today": 11079.26370183587,
+    "residents_after": 3.5841322640151008,
+    "buildings_today": 8356.679318236187,
+    "buildings_after": 3253.8238028045744,
+    "built_m2_today": 6632921.548200962,
+    "built_m2_after": 4780925.408690775,
+    "footprint_m2_today": 4337748.106849639,
+    "footprint_m2_after": 2905356.860620768,
+    "residents_not_modelled": 0.0,
+    "verdict": "down"
+   },
+   {
+    "hazard": "flood_coast",
+    "label": "Storm tide 1 in 1000 years plus sea level 2100",
+    "scored": true,
+    "residents_today": 2871.8867222022786,
+    "residents_after": 0.0,
+    "buildings_today": 2021.6494164578617,
+    "buildings_after": 1106.6042887028307,
+    "built_m2_today": 1944458.4720357207,
+    "built_m2_after": 1471515.4292961652,
+    "footprint_m2_today": 703760.1942730981,
+    "footprint_m2_after": 516282.5622608295,
+    "residents_not_modelled": 0.0,
+    "verdict": "down"
+   },
+   {
+    "hazard": "liquefaction",
+    "label": "Quake: liquefaction",
+    "scored": true,
+    "residents_today": 81020.4018939476,
+    "residents_after": 717.6008977688763,
+    "buildings_today": 30329.960022956133,
+    "buildings_after": 3274.8751313139455,
+    "built_m2_today": 9613132.893965269,
+    "built_m2_after": 4468901.952019505,
+    "footprint_m2_today": 7263886.856824573,
+    "footprint_m2_after": 3094728.4813237726,
+    "residents_not_modelled": 20818.441197041655,
+    "verdict": "down"
+   },
+   {
+    "hazard": "landslide",
+    "label": "Landslide",
+    "scored": true,
+    "residents_today": 149575.22041171236,
+    "residents_after": 5905.732769655746,
+    "buildings_today": 70240.68917709216,
+    "buildings_after": 5241.094884223519,
+    "built_m2_today": 12553120.15998654,
+    "built_m2_after": 2194939.6623108364,
+    "footprint_m2_today": 9457981.431862243,
+    "footprint_m2_after": 1478004.918738904,
+    "residents_not_modelled": 0.01176772452890873,
+    "verdict": "down"
+   },
+   {
+    "hazard": "wildfire",
+    "label": "Wildfire",
+    "scored": true,
+    "residents_today": 15836.355398649404,
+    "residents_after": 21.15892376432909,
+    "buildings_today": 9104.140883091837,
+    "buildings_after": 654.0893109021243,
+    "built_m2_today": 1650794.3671105674,
+    "built_m2_after": 176108.26173247062,
+    "footprint_m2_today": 1223757.993912969,
+    "footprint_m2_after": 102053.79282777419,
+    "residents_not_modelled": 0.0,
+    "verdict": "down"
+   },
+   {
+    "hazard": "hot_days",
+    "label": "Heat 2041 to 2060, high emissions",
+    "scored": false,
+    "residents_today": 0.0,
+    "residents_after": 0.0,
+    "buildings_today": 0.0,
+    "buildings_after": 0.0,
+    "built_m2_today": 0.0,
+    "built_m2_after": 0.0,
+    "footprint_m2_today": 0.0,
+    "footprint_m2_after": 0.0,
+    "residents_not_modelled": 0.0,
+    "verdict": "empty today"
+   },
+   {
+    "hazard": "quake_pga",
+    "label": "Quake: shaking (compared via liquefaction)",
+    "scored": false,
+    "residents_today": 709946.10634958,
+    "residents_after": 709946.1066900182,
+    "buildings_today": 300577.0,
+    "buildings_after": 300648.0426933712,
+    "built_m2_today": 54088637.76405248,
+    "built_m2_after": 55135249.833102606,
+    "footprint_m2_today": 42909944.15959136,
+    "footprint_m2_after": 43695990.88307762,
+    "residents_not_modelled": 0.0,
+    "verdict": "up"
+   }
+  ],
+  "everyone_stays": {
+   "residents_today": 709946.10634958,
+   "residents_after": 709946.1066900182,
+   "difference": 0.0003404382150620222,
+   "holds": true
+  },
+  "rows_up": [],
+  "city_wide_rows_up": [
+   "quake_pga"
+  ]
+ },
+ "check_city_call_id": "91365d9e4bb2bf67",
+ "settings": {
+  "tolerance": 0.001,
+  "floor_height_m": 3.0
+ },
+ "sources": [
+  "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+  "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+  "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+  "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+  "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+  "data/toolkit/20261206T024832Z-export_features-a93409/buildings_fcd05e8e.geojson",
+  "data/toolkit/20261206T024833Z-export_features-7e30f9/buildings_45212d2b.geojson",
+  "data/toolkit/20261206T024833Z-export_features-4e7b80/buildings_fbaa13a0.geojson",
+  "data/toolkit/20261206T024834Z-export_features-48cd2b/buildings_25d49a9b.geojson"
+ ],
+ "buildings_call_ids": [
+  "9a3189f8c2b1a511",
+  "f7f7bae6c1351f45",
+  "c8da7baf8f53693d",
+  "2b08578da35d5e94"
+ ],
+ "today": {
+  "total": {
+   "residents": 709946.10634958,
+   "built_m2": 54088637.76405248,
+   "buildings": 300577.0,
+   "footprint_m2": 42909944.15959136
+  },
+  "hazards": {
+   "flood_river": {
+    "residents": 11079.26370183587,
+    "built_m2": 6632921.548200962,
+    "buildings": 8356.679318236187,
+    "footprint_m2": 4337748.106849639,
+    "not_modelled": {
+     "residents": 0.0,
+     "built_m2": 0.0,
+     "buildings": 0.0,
+     "footprint_m2": 0.0
+    }
+   },
+   "flood_coast": {
+    "residents": 2871.8867222022786,
+    "built_m2": 1944458.4720357207,
+    "buildings": 2021.6494164578617,
+    "footprint_m2": 703760.1942730981,
+    "not_modelled": {
+     "residents": 0.0,
+     "built_m2": 0.0,
+     "buildings": 0.0,
+     "footprint_m2": 0.0
+    }
+   },
+   "liquefaction": {
+    "residents": 81020.4018939476,
+    "built_m2": 9613132.893965269,
+    "buildings": 30329.960022956133,
+    "footprint_m2": 7263886.856824573,
+    "not_modelled": {
+     "residents": 20818.441197041655,
+     "built_m2": 1575080.9799864292,
+     "buildings": 6678.0,
+     "footprint_m2": 1256658.0104844393
+    }
+   },
+   "landslide": {
+    "residents": 149575.22041171236,
+    "built_m2": 12553120.15998654,
+    "buildings": 70240.68917709216,
+    "footprint_m2": 9457981.431862243,
+    "not_modelled": {
+     "residents": 0.01176772452890873,
+     "built_m2": 1.3499605655670166,
+     "buildings": 0.0,
+     "footprint_m2": 0.0
+    }
+   },
+   "wildfire": {
+    "residents": 15836.355398649404,
+    "built_m2": 1650794.3671105674,
+    "buildings": 9104.140883091837,
+    "footprint_m2": 1223757.993912969,
+    "not_modelled": {
+     "residents": 0.0,
+     "built_m2": 0.0,
+     "buildings": 0.0,
+     "footprint_m2": 0.0
+    }
+   },
+   "hot_days": {
+    "residents": 0.0,
+    "built_m2": 0.0,
+    "buildings": 0.0,
+    "footprint_m2": 0.0,
+    "not_modelled": {
+     "residents": 0.0,
+     "built_m2": 0.0,
+     "buildings": 0.0,
+     "footprint_m2": 0.0
+    }
+   },
+   "quake_pga": {
+    "residents": 709946.10634958,
+    "built_m2": 54088637.76405248,
+    "buildings": 300577.0,
+    "footprint_m2": 42909944.15959136,
+    "not_modelled": {
+     "residents": 0.0,
+     "built_m2": 0.0,
+     "buildings": 0.0,
+     "footprint_m2": 0.0
+    }
+   }
+  },
+  "any_zone_low": {
+   "residents": 216101.15658341296,
+   "built_m2": 21743473.12324577,
+   "buildings": 97267.91466386244,
+   "footprint_m2": 16262595.104018359
+  }
+ },
+ "check": [
+  {
+   "hazard": "flood_river",
+   "what": "residents",
+   "ours": 11079.26370183587,
+   "check_city": 11079.263685180005,
+   "difference": 1.6655863873893395e-05,
+   "relative": 1.5033367150718541e-09,
+   "within": true,
+   "explained": null
+  },
+  {
+   "hazard": "flood_river",
+   "what": "built_m2",
+   "ours": 6632921.548200962,
+   "check_city": 6632921.537123787,
+   "difference": 0.011077174916863441,
+   "relative": 1.6700295420148754e-09,
+   "within": true,
+   "explained": null
+  },
+  {
+   "hazard": "flood_coast",
+   "what": "residents",
+   "ours": 2871.8867222022786,
+   "check_city": 2871.886704864644,
+   "difference": 1.733763474476291e-05,
+   "relative": 6.037019049322162e-09,
+   "within": true,
+   "explained": null
+  },
+  {
+   "hazard": "flood_coast",
+   "what": "built_m2",
+   "ours": 1944458.4720357207,
+   "check_city": 1944458.4647028635,
+   "difference": 0.007332857232540846,
+   "relative": 3.771156527975203e-09,
+   "within": true,
+   "explained": null
+  },
+  {
+   "hazard": "liquefaction",
+   "what": "residents",
+   "ours": 81020.4018939476,
+   "check_city": 81020.40165786896,
+   "difference": 0.0002360786311328411,
+   "relative": 2.9138170917708897e-09,
+   "within": true,
+   "explained": null
+  },
+  {
+   "hazard": "liquefaction",
+   "what": "built_m2",
+   "ours": 9613132.893965269,
+   "check_city": 9613132.885209339,
+   "difference": 0.00875592976808548,
+   "relative": 9.1082999399262e-10,
+   "within": true,
+   "explained": null
+  },
+  {
+   "hazard": "landslide",
+   "what": "residents",
+   "ours": 149575.22041171236,
+   "check_city": 149575.2203088627,
+   "difference": 0.0001028496481012553,
+   "relative": 6.876115434687492e-10,
+   "within": true,
+   "explained": null
+  },
+  {
+   "hazard": "landslide",
+   "what": "built_m2",
+   "ours": 12553120.15998654,
+   "check_city": 12553120.152831024,
+   "difference": 0.007155517116189003,
+   "relative": 5.700190095428399e-10,
+   "within": true,
+   "explained": null
+  },
+  {
+   "hazard": "wildfire",
+   "what": "residents",
+   "ours": 15836.355398649404,
+   "check_city": 15836.355390386485,
+   "difference": 8.262919436674565e-06,
+   "relative": 5.217690076398891e-10,
+   "within": true,
+   "explained": null
+  },
+  {
+   "hazard": "wildfire",
+   "what": "built_m2",
+   "ours": 1650794.3671105674,
+   "check_city": 1650794.3663595945,
+   "difference": 0.0007509728893637657,
+   "relative": 4.549160723269517e-10,
+   "within": true,
+   "explained": null
+  },
+  {
+   "hazard": "hot_days",
+   "what": "residents",
+   "ours": 0.0,
+   "check_city": 0,
+   "difference": 0.0,
+   "relative": null,
+   "within": true,
+   "explained": null
+  },
+  {
+   "hazard": "hot_days",
+   "what": "built_m2",
+   "ours": 0.0,
+   "check_city": 0,
+   "difference": 0.0,
+   "relative": null,
+   "within": true,
+   "explained": null
+  },
+  {
+   "hazard": "quake_pga",
+   "what": "residents",
+   "ours": 709946.10634958,
+   "check_city": 709946.1059659275,
+   "difference": 0.00038365251384675503,
+   "relative": 5.403966732443318e-10,
+   "within": true,
+   "explained": null
+  },
+  {
+   "hazard": "quake_pga",
+   "what": "built_m2",
+   "ours": 54088637.76405248,
+   "check_city": 54088637.73932706,
+   "difference": 0.024725422263145447,
+   "relative": 4.571278423077746e-10,
+   "within": true,
+   "explained": null
+  }
+ ],
+ "buildings": {
+  "in_file": 300581,
+  "inside_boundary": 300577,
+  "with_residents": 289727,
+  "residents_on_cells_without_footprint": 20552.052688958895,
+  "mean_residents_per_building_with_residents": 2.3794608499056733
+ }
+}

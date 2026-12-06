@@ -1,0 +1,458 @@
+{
+ "city": "seattle",
+ "name": "Seattle",
+ "what": "our model on toolkit grids, see docs/research/energy-sizing.md",
+ "settings": {
+  "cut_hours": 72,
+  "max_biomass_mgc_per_ha": 0.0,
+  "avoid_rehousing_plan": false,
+  "field_hazards": [
+   "flood_river",
+   "flood_coast",
+   "liquefaction",
+   "landslide",
+   "wildfire"
+  ]
+ },
+ "numbers": {
+  "residents": {
+   "value": 709946,
+   "unit": "residents",
+   "receipt": "seattle.energy.residents"
+  },
+  "cdd_2041_2060": {
+   "value": 767.4,
+   "unit": "degree days per year",
+   "receipt": "seattle.energy.cdd_2041_2060"
+  },
+  "cooling_gwh": {
+   "value": 489.7,
+   "unit": "GWh per year",
+   "receipt": "seattle.energy.cooling_gwh"
+  },
+  "peak_cooling_mw": {
+   "value": 451.1,
+   "unit": "MW",
+   "receipt": "seattle.energy.peak_cooling_mw"
+  },
+  "design_day_cooling_mwh": {
+   "value": 8296,
+   "unit": "MWh",
+   "receipt": "seattle.energy.design_day_cooling_mwh"
+  },
+  "electricity_today_gwh": {
+   "value": 9273,
+   "unit": "GWh per year",
+   "receipt": "seattle.energy.electricity_today_gwh"
+  },
+  "built_surface_m2": {
+   "value": 54088638,
+   "unit": "m2",
+   "receipt": "seattle.energy.built_surface_m2"
+  },
+  "rooftop_mwp": {
+   "value": 3461.7,
+   "unit": "MWp",
+   "receipt": "seattle.energy.rooftop_mwp"
+  },
+  "rooftop_gwh": {
+   "value": 4331.8,
+   "unit": "GWh per year",
+   "receipt": "seattle.energy.rooftop_gwh"
+  },
+  "rooftop_pvout": {
+   "value": 3.428,
+   "unit": "kWh per kWp per day",
+   "receipt": "seattle.energy.rooftop_pvout"
+  },
+  "rooftop_mwp_outside_flood_zones": {
+   "value": 2997.4,
+   "unit": "MWp",
+   "receipt": "seattle.energy.rooftop_mwp_outside_flood_zones"
+  },
+  "rooftop_gwh_outside_flood_zones": {
+   "value": 3746.7,
+   "unit": "GWh per year",
+   "receipt": "seattle.energy.rooftop_gwh_outside_flood_zones"
+  },
+  "fields": {
+   "value": 0,
+   "unit": "fields",
+   "receipt": "seattle.energy.fields"
+  },
+  "field_ha": {
+   "value": 0.0,
+   "unit": "ha",
+   "receipt": "seattle.energy.field_ha"
+  },
+  "field_mwp": {
+   "value": 0.0,
+   "unit": "MWp",
+   "receipt": "seattle.energy.field_mwp"
+  },
+  "field_gwh": {
+   "value": 0.0,
+   "unit": "GWh per year",
+   "receipt": "seattle.energy.field_gwh"
+  },
+  "field_biomass_mgc": {
+   "value": 0.0,
+   "unit": "Mg C",
+   "receipt": "seattle.energy.field_biomass_mgc"
+  },
+  "field_tree_cover_ha": {
+   "value": 0.0,
+   "unit": "ha",
+   "receipt": "seattle.energy.field_tree_cover_ha"
+  },
+  "wind_median_ms": {
+   "value": 5.29,
+   "unit": "m/s",
+   "receipt": "seattle.energy.wind_median_ms"
+  },
+  "wind_max_ms": {
+   "value": 6.56,
+   "unit": "m/s",
+   "receipt": "seattle.energy.wind_max_ms"
+  },
+  "wind_city_ha_windy_enough": {
+   "value": 4659.1,
+   "unit": "ha",
+   "receipt": "seattle.energy.wind_city_ha_windy_enough"
+  },
+  "wind_open_ground_windy_enough_ha": {
+   "value": 59.0,
+   "unit": "ha",
+   "receipt": "seattle.energy.wind_open_ground_windy_enough_ha"
+  },
+  "wind_eligible_ha": {
+   "value": 0.0,
+   "unit": "ha",
+   "receipt": "seattle.energy.wind_eligible_ha"
+  },
+  "wind_eligible_windy_ha": {
+   "value": 0.0,
+   "unit": "ha",
+   "receipt": "seattle.energy.wind_eligible_windy_ha"
+  },
+  "wind_sited_ha": {
+   "value": 0.0,
+   "unit": "ha",
+   "receipt": "seattle.energy.wind_sited_ha"
+  },
+  "wind_mw": {
+   "value": 0.0,
+   "unit": "MW",
+   "receipt": "seattle.energy.wind_mw"
+  },
+  "wind_gwh": {
+   "value": 0.0,
+   "unit": "GWh per year",
+   "receipt": "seattle.energy.wind_gwh"
+  },
+  "substations": {
+   "value": 30,
+   "unit": "substations",
+   "receipt": "seattle.energy.substations"
+  },
+  "substations_on_a_flood_zone_cell": {
+   "value": 4,
+   "unit": "substations",
+   "receipt": "seattle.energy.substations_on_a_flood_zone_cell"
+  },
+  "battery_mwh": {
+   "value": 3267,
+   "unit": "MWh",
+   "receipt": "seattle.energy.battery_mwh"
+  },
+  "battery_mw": {
+   "value": 359.5,
+   "unit": "MW",
+   "receipt": "seattle.energy.battery_mw"
+  },
+  "cut_served_without_battery": {
+   "value": 0.637,
+   "unit": "share",
+   "receipt": "seattle.energy.cut_served_without_battery"
+  },
+  "biomass_today_mgc": {
+   "value": 823118,
+   "unit": "Mg C",
+   "receipt": "seattle.energy.biomass_today_mgc"
+  },
+  "biomass_after_mgc": {
+   "value": 823118,
+   "unit": "Mg C",
+   "receipt": "seattle.energy.biomass_after_mgc"
+  },
+  "tree_cover_today_ha": {
+   "value": 9735.2,
+   "unit": "ha",
+   "receipt": "seattle.energy.tree_cover_today_ha"
+  },
+  "tree_cover_after_ha": {
+   "value": 9735.2,
+   "unit": "ha",
+   "receipt": "seattle.energy.tree_cover_after_ha"
+  },
+  "clean_gwh": {
+   "value": 4331.8,
+   "unit": "GWh per year",
+   "receipt": "seattle.energy.clean_gwh"
+  },
+  "clean_over_cooling": {
+   "value": 8.85,
+   "unit": "ratio",
+   "receipt": "seattle.energy.clean_over_cooling"
+  },
+  "clean_share_of_electricity": {
+   "value": 0.467,
+   "unit": "share",
+   "receipt": "seattle.energy.clean_share_of_electricity"
+  }
+ },
+ "fields": [],
+ "detail": {
+  "latitude": 47.618851744731494,
+  "demand": {
+   "residents": 709946.10634958,
+   "cdd_where_people_live": 767.3739923008436,
+   "cdd_cells_filled_with_city_mean": 0,
+   "floor_area_m2": 44300637.03621379,
+   "cooling_thermal_gwh_per_year": 2056.706980588974,
+   "cooling_electricity_gwh_per_year": 489.69213823547,
+   "design_day_degree_days": 13.0,
+   "design_day_cooling_mwh": 8295.821673567176,
+   "peak_cooling_mw": 451.1060283105768,
+   "electricity_today_gwh_per_year": 9272.606095031864
+  },
+  "rooftop": {
+   "mwp_outside_flood_zones": 2997.427295053977,
+   "gwh_per_year_outside_flood_zones": 3746.6834662841993,
+   "mapped_footprint_m2": null,
+   "mwp_on_mapped_footprints": null,
+   "built_surface_m2": 54088637.76405248,
+   "usable_roof_m2": 17308364.084496792,
+   "mwp": 3461.672816899359,
+   "gwh_per_year": 4331.7885909889765,
+   "pvout_kwh_per_kwp_day": 3.428375405664468,
+   "pvout_cells_filled_with_city_mean": 0
+  },
+  "ground_solar": {
+   "funnel_ha": {
+    "open_ground_in_city_ha": 1121.5012357789665,
+    "after_has_open_ground_ha": 1121.5012357789665,
+    "after_clear_of_the_hazard_zones_ha": 341.3051097499147,
+    "after_not_protected_ha": 340.9351863705812,
+    "after_not_steep_ha": 14.133781714008704,
+    "after_no_trees_water_wetland_ha": 6.056035240993414,
+    "after_biomass_known_and_within_limit_ha": 0.0
+   },
+   "fields": 0,
+   "ha": 0.0,
+   "mwp": 0.0,
+   "gwh_per_year": 0.0,
+   "biomass_on_field_ground_mgc": 0.0,
+   "tree_cover_on_field_ground_ha": 0.0,
+   "max_biomass_mgc_per_ha": 0.0,
+   "looser_biomass_rule": [
+    {
+     "max_biomass_mgc_per_ha": 0.0,
+     "ha": 0.0,
+     "mwp": 0.0,
+     "biomass_on_that_ground_mgc": 0.0
+    },
+    {
+     "max_biomass_mgc_per_ha": 2.0,
+     "ha": 0.6066124742589714,
+     "mwp": 0.5216867278627153,
+     "biomass_on_that_ground_mgc": 2.393666923046112
+    },
+    {
+     "max_biomass_mgc_per_ha": 5.0,
+     "ha": 3.3460901779722168,
+     "mwp": 2.8776375530561062,
+     "biomass_on_that_ground_mgc": 17.10301035642624
+    }
+   ]
+  },
+  "wind": {
+   "speed_100m_city_median_ms": 5.294966220855713,
+   "speed_100m_city_max_ms": 6.561726093292236,
+   "speed_100m_max_on_eligible_ground_ms": null,
+   "city_ha_windy_enough": 4659.092667218505,
+   "open_ground_windy_enough_ha": 58.985842295117536,
+   "eligible_ground_ha": 0.0,
+   "of_it_windy_enough_ha": 0.0,
+   "of_it_outside_setback_ha": 0.0,
+   "mw": 0.0,
+   "gwh_per_year": 0.0,
+   "capacity_factor": null,
+   "speed_on_sites_ms": null
+  },
+  "storage": {
+   "cut_hours": 72,
+   "design_day_solar_mwh": 10264.886208997807,
+   "design_day_cooling_mwh": 8295.821673567176,
+   "energy_mwh": 3267.0662981531505,
+   "power_mw": 359.54156991641827,
+   "served_by_solar_directly": 0.6369152548599276,
+   "cut_starts_at_hour": 0
+  },
+  "green": {
+   "biomass_today_mgc": 823117.6916286983,
+   "biomass_after_mgc": 823117.6916286983,
+   "tree_cover_today_ha": 9735.186724328703,
+   "tree_cover_after_ha": 9735.186724328703,
+   "biomass_cells_without_value": 21966
+  },
+  "balance": {
+   "clean_gwh_per_year": 4331.7885909889765,
+   "clean_over_cooling": 8.84594269084635,
+   "clean_share_of_electricity_today": 0.4671597765066166,
+   "cooling_share_of_electricity_today": 0.052810626615298624,
+   "dry_rooftop_mwp_over_peak_cooling_mw": 6.644618131749534
+  },
+  "key": "seattle",
+  "name": "Seattle",
+  "country": "US",
+  "sources": [
+   "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+   "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+   "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+   "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+   "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+   "data/toolkit/20261206T024800Z-export_features-ea847c/substations_fc315b3e.geojson"
+  ],
+  "call_ids": [
+   "8057e9fd01d762ba",
+   "708d7abb87db6deb",
+   "9ea99f75ea2cd102",
+   "965543ae744133ee",
+   "e5c185c075cb8d35",
+   "dc92b3a3510442c8"
+  ],
+  "inputs": {
+   "substations": {
+    "count": 30,
+    "call_id": "dc92b3a3510442c8",
+    "on_a_flood_zone_cell": 4
+   }
+  },
+  "constants": {
+   "roof_usable_share": {
+    "value": 0.32,
+    "unit": "share of total roof area",
+    "status": "sourced"
+   },
+   "pv_kwp_per_m2": {
+    "value": 0.2,
+    "unit": "kWp per m2 of module",
+    "status": "sourced"
+   },
+   "ground_pv_mwp_per_km2": {
+    "value": 86.0,
+    "unit": "MWdc per km2",
+    "status": "derived"
+   },
+   "wind_mw_per_km2": {
+    "value": 3.0,
+    "unit": "MW per km2 of project area",
+    "status": "sourced"
+   },
+   "wind_min_speed_ms": {
+    "value": 6.0,
+    "unit": "m/s mean at hub height",
+    "status": "sourced"
+   },
+   "turbine_cut_in_ms": {
+    "value": 4.0,
+    "unit": "m/s",
+    "status": "sourced"
+   },
+   "turbine_rated_ms": {
+    "value": 9.8,
+    "unit": "m/s",
+    "status": "sourced"
+   },
+   "turbine_cut_out_ms": {
+    "value": 25.0,
+    "unit": "m/s",
+    "status": "sourced"
+   },
+   "pv_max_slope_deg": {
+    "value": 1.72,
+    "unit": "degrees",
+    "status": "derived"
+   },
+   "wind_max_slope_deg": {
+    "value": 11.31,
+    "unit": "degrees",
+    "status": "derived"
+   },
+   "battery_round_trip": {
+    "value": 0.85,
+    "unit": "share",
+    "status": "sourced"
+   },
+   "ac_seasonal_cop": {
+    "value": 4.2,
+    "unit": "kWh of cooling per kWh of electricity",
+    "status": "sourced"
+   },
+   "electricity_kwh_per_capita": {
+    "value": 13061,
+    "unit": "kWh per person per year",
+    "status": "sourced"
+   },
+   "floor_m2_per_person": {
+    "value": 62.4,
+    "unit": "m2 of residential floor per person",
+    "status": "assumption"
+   },
+   "cooling_kwh_th_per_m2_cdd": {
+    "value": 0.0605,
+    "unit": "kWh of cooling per m2 of floor per cooling degree day (base 18 C)",
+    "status": "derived"
+   },
+   "nonresidential_floor_m2_per_person": {
+    "value": 27.4,
+    "unit": "m2 of commercial floor per person",
+    "status": "derived"
+   },
+   "cdd_base_c": {
+    "value": 18.0,
+    "unit": "C",
+    "status": "toolkit"
+   },
+   "design_day_tmax_c": {
+    "value": 35.0,
+    "unit": "C",
+    "status": "toolkit"
+   },
+   "diurnal_range_k": {
+    "value": 8.0,
+    "unit": "K between the day's low and high",
+    "status": "assumption"
+   },
+   "wind_setback_m": {
+    "value": 500.0,
+    "unit": "m from any cell with residents",
+    "status": "assumption"
+   },
+   "field_min_ha": {
+    "value": 1.0,
+    "unit": "ha",
+    "status": "assumption"
+   }
+  },
+  "avoid_rehousing_plan": false,
+  "field_hazards": [
+   "flood_river",
+   "flood_coast",
+   "liquefaction",
+   "landslide",
+   "wildfire"
+  ]
+ }
+}

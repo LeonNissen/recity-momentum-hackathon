@@ -1,0 +1,116 @@
+{
+ "parameter": "single inlet hydrograph amplitude (assumption, not observed discharge)",
+ "objective": "1 - extent IoU + depth RMSE / 5 m, on valid non-permanent city land",
+ "acceptance": {
+  "minimum_iou": 0.5,
+  "maximum_depth_rmse_m": 3.0
+ },
+ "search": [
+  {
+   "peak_discharge_m3_s": 500.0,
+   "objective": 1.541165811627033,
+   "extent_iou": 0.134,
+   "depth_rmse_m_on_union": 3.3758290581351655,
+   "depth_bias_m_on_union": -2.8169686538523604,
+   "target_volume_m3": 70415960.92050414,
+   "model_volume_on_land_m3": 4122734.0042896587,
+   "target_wet_cells": 3485,
+   "model_wet_cells": 494,
+   "false_wet_cells": 25,
+   "missed_wet_cells": 3016
+  },
+  {
+   "peak_discharge_m3_s": 1500.0,
+   "objective": 1.3006124841166078,
+   "extent_iou": 0.321,
+   "depth_rmse_m_on_union": 3.108062420583038,
+   "depth_bias_m_on_union": -2.3205214276753714,
+   "target_volume_m3": 70415960.92050414,
+   "model_volume_on_land_m3": 15510282.080284134,
+   "target_wet_cells": 3485,
+   "model_wet_cells": 1178,
+   "false_wet_cells": 44,
+   "missed_wet_cells": 2351
+  },
+  {
+   "peak_discharge_m3_s": 3000.0,
+   "objective": 1.030624352285202,
+   "extent_iou": 0.532,
+   "depth_rmse_m_on_union": 2.813121761426011,
+   "depth_bias_m_on_union": -1.6797301853577746,
+   "target_volume_m3": 70415960.92050414,
+   "model_volume_on_land_m3": 30514443.637669813,
+   "target_wet_cells": 3485,
+   "model_wet_cells": 1944,
+   "false_wet_cells": 58,
+   "missed_wet_cells": 1599
+  },
+  {
+   "peak_discharge_m3_s": 6000.0,
+   "objective": 0.8452982758931052,
+   "extent_iou": 0.679,
+   "depth_rmse_m_on_union": 2.6214913794655264,
+   "depth_bias_m_on_union": -0.9004839793001872,
+   "target_volume_m3": 70415960.92050414,
+   "model_volume_on_land_m3": 48916978.3860291,
+   "target_wet_cells": 3485,
+   "model_wet_cells": 2495,
+   "false_wet_cells": 76,
+   "missed_wet_cells": 1066
+  },
+  {
+   "peak_discharge_m3_s": 12000.0,
+   "objective": 0.788346613565563,
+   "extent_iou": 0.757,
+   "depth_rmse_m_on_union": 2.726733067827815,
+   "depth_bias_m_on_union": 0.03277589937435545,
+   "target_volume_m3": 70415960.92050414,
+   "model_volume_on_land_m3": 71205655.6497255,
+   "target_wet_cells": 3485,
+   "model_wet_cells": 2824,
+   "false_wet_cells": 106,
+   "missed_wet_cells": 767
+  },
+  {
+   "peak_discharge_m3_s": 9000.0,
+   "objective": 0.8001610950727612,
+   "extent_iou": 0.727,
+   "depth_rmse_m_on_union": 2.635805475363806,
+   "depth_bias_m_on_union": -0.3905161275918235,
+   "target_volume_m3": 70415960.92050414,
+   "model_volume_on_land_m3": 61050409.13407993,
+   "target_wet_cells": 3485,
+   "model_wet_cells": 2693,
+   "false_wet_cells": 92,
+   "missed_wet_cells": 884
+  },
+  {
+   "peak_discharge_m3_s": 15000.0,
+   "objective": 0.8016362634854834,
+   "extent_iou": 0.771,
+   "depth_rmse_m_on_union": 2.863181317427417,
+   "depth_bias_m_on_union": 0.40841171950379723,
+   "target_volume_m3": 70415960.92050414,
+   "model_volume_on_land_m3": 80265821.278752,
+   "target_wet_cells": 3485,
+   "model_wet_cells": 2887,
+   "false_wet_cells": 112,
+   "missed_wet_cells": 710
+  }
+ ],
+ "selected": {
+  "peak_discharge_m3_s": 12000.0,
+  "objective": 0.788346613565563,
+  "extent_iou": 0.757,
+  "depth_rmse_m_on_union": 2.726733067827815,
+  "depth_bias_m_on_union": 0.03277589937435545,
+  "target_volume_m3": 70415960.92050414,
+  "model_volume_on_land_m3": 71205655.6497255,
+  "target_wet_cells": 3485,
+  "model_wet_cells": 2824,
+  "false_wet_cells": 106,
+  "missed_wet_cells": 767
+ },
+ "within_declared_tolerance": true,
+ "note": "A numerical balance is not field validation. If fit fails, the own scenario is explicitly uncalibrated; scored map remains toolkit RP500."
+}

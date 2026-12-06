@@ -1,0 +1,363 @@
+{
+ "city": "Kōchi",
+ "key": "kochi",
+ "margin_cells_in_styles_json": 0,
+ "sources": [
+  "data/toolkit/20261205T233555Z-export_grid-d9524d/grid_100m_887c6bed.tif",
+  "data/toolkit/20261205T232920Z-export_grid-533b13/grid_100m_8c102908.tif",
+  "data/toolkit/20261206T000232Z-export_grid-49f460/grid_100m_07702885.tif",
+  "data/toolkit/20261205T235536Z-export_features-2fd164/protected_areas_ad37fe62.geojson",
+  "data/toolkit/20261205T235527Z-export_features-d08a88/substations_1ab55758.geojson",
+  "data/toolkit/20261205T235529Z-export_features-c9b39a/railways_6ea22897.geojson"
+ ],
+ "homes_ha": 8064.625581141132,
+ "homes_ha_outside_tier": {
+  "flood_margin": 1205.5899518997371,
+  "flood_whole_cell": 1704.537812783659,
+  "wildfire_margin": 1646.3741111083393,
+  "liquefaction_lower": 958.7348698433395,
+  "landslide_lower": 1928.9159300967883
+ },
+ "styles": {
+  "garden": {
+   "title": "Garden city",
+   "cap": 130,
+   "plan": {
+    "moved": 47291.29154037872,
+    "mean_move_km": 2.481143229944891,
+    "any_zone": 290153.5310882386,
+    "tiers": {
+     "flood_margin": {
+      "residents_today": 241347.24230937692,
+      "residents_plan": 212152.71323711943,
+      "arriving": 15760.473310292891,
+      "holds": false
+     },
+     "flood_whole_cell": {
+      "residents_today": 216352.75637942384,
+      "residents_plan": 173123.0804844881,
+      "arriving": 0.0,
+      "holds": true
+     },
+     "wildfire_margin": {
+      "residents_today": 242419.04558513968,
+      "residents_plan": 241246.271953055,
+      "arriving": 41481.362620104235,
+      "holds": false
+     },
+     "liquefaction_lower": {
+      "residents_today": 241705.52672689952,
+      "residents_plan": 227547.4784121739,
+      "arriving": 31116.21179083981,
+      "holds": false
+     },
+     "landslide_lower": {
+      "residents_today": 210619.65465426986,
+      "residents_plan": 221663.64734320177,
+      "arriving": 46250.86762285503,
+      "holds": false
+     }
+    }
+   },
+   "strict": {
+    "moved": 1299.7571206375924,
+    "mean_move_km": 3.582528868120739,
+    "any_zone": 291267.52679542254,
+    "hazards": {
+     "flood_river": 188924.7878193188,
+     "flood_coast": 34218.12686275736,
+     "liquefaction": 190726.3333320233,
+     "landslide": 126738.78969684087,
+     "wildfire": 227540.18846539548
+    },
+    "tiers": {
+     "flood_margin": {
+      "residents_today": 241347.24230937692,
+      "residents_plan": 240047.48518873932,
+      "arriving": 0.0,
+      "holds": true
+     },
+     "flood_whole_cell": {
+      "residents_today": 216352.75637942384,
+      "residents_plan": 215115.59889284804,
+      "arriving": 0.0,
+      "holds": true
+     },
+     "wildfire_margin": {
+      "residents_today": 242419.04558513968,
+      "residents_plan": 241741.7344305726,
+      "arriving": 0.0,
+      "holds": true
+     },
+     "liquefaction_lower": {
+      "residents_today": 241705.52672689952,
+      "residents_plan": 241685.56328243026,
+      "arriving": 1277.6091090530374,
+      "holds": false
+     },
+     "landslide_lower": {
+      "residents_today": 210619.65465426986,
+      "residents_plan": 210649.595442919,
+      "arriving": 1299.7571206375924,
+      "holds": false
+     }
+    }
+   }
+  },
+  "sponge": {
+   "title": "Sponge city",
+   "cap": 200,
+   "plan": {
+    "moved": 106106.84438525859,
+    "mean_move_km": 2.1061798346041734,
+    "any_zone": 288515.90584471385,
+    "tiers": {
+     "flood_margin": {
+      "residents_today": 241347.24230937692,
+      "residents_plan": 185947.16403745423,
+      "arriving": 43736.73798960827,
+      "holds": false
+     },
+     "flood_whole_cell": {
+      "residents_today": 216352.75637942384,
+      "residents_plan": 121638.74174425958,
+      "arriving": 0.0,
+      "holds": true
+     },
+     "wildfire_margin": {
+      "residents_today": 242419.04558513968,
+      "residents_plan": 240818.83650641254,
+      "arriving": 91680.3259041595,
+      "holds": false
+     },
+     "liquefaction_lower": {
+      "residents_today": 241705.52672689952,
+      "residents_plan": 218439.22388189385,
+      "arriving": 72608.23109059723,
+      "holds": false
+     },
+     "landslide_lower": {
+      "residents_today": 210619.65465426986,
+      "residents_plan": 237294.7419861209,
+      "arriving": 103274.86713654068,
+      "holds": false
+     }
+    }
+   },
+   "strict": {
+    "moved": 3247.789254411343,
+    "mean_move_km": 3.4810823375093025,
+    "any_zone": 291171.2222677849,
+    "hazards": {
+     "flood_river": 187155.8751866342,
+     "flood_coast": 32507.83931990756,
+     "liquefaction": 190744.53631620883,
+     "landslide": 126423.04145335502,
+     "wildfire": 226864.8140450538
+    },
+    "tiers": {
+     "flood_margin": {
+      "residents_today": 241347.24230937692,
+      "residents_plan": 238099.45305496556,
+      "arriving": 0.0,
+      "holds": true
+     },
+     "flood_whole_cell": {
+      "residents_today": 216352.75637942384,
+      "residents_plan": 213224.2756945639,
+      "arriving": 0.0,
+      "holds": true
+     },
+     "wildfire_margin": {
+      "residents_today": 242419.04558513968,
+      "residents_plan": 240690.36407475037,
+      "arriving": 0.0,
+      "holds": true
+     },
+     "liquefaction_lower": {
+      "residents_today": 241705.52672689952,
+      "residents_plan": 241677.24277519173,
+      "arriving": 3203.416764674062,
+      "holds": false
+     },
+     "landslide_lower": {
+      "residents_today": 210619.65465426986,
+      "residents_plan": 210898.8649014388,
+      "arriving": 3247.789254411344,
+      "holds": false
+     }
+    }
+   }
+  },
+  "compact": {
+   "title": "Compact city",
+   "cap": 350,
+   "plan": {
+    "moved": 156290.04687072523,
+    "mean_move_km": 2.7378744324400643,
+    "any_zone": 285342.9246378032,
+    "tiers": {
+     "flood_margin": {
+      "residents_today": 241347.24230937692,
+      "residents_plan": 181411.48950607504,
+      "arriving": 74492.855695157,
+      "holds": false
+     },
+     "flood_whole_cell": {
+      "residents_today": 216352.75637942384,
+      "residents_plan": 88556.56154191168,
+      "arriving": 0.0,
+      "holds": true
+     },
+     "wildfire_margin": {
+      "residents_today": 242419.04558513968,
+      "residents_plan": 240120.98202163476,
+      "arriving": 125551.76635395203,
+      "holds": false
+     },
+     "liquefaction_lower": {
+      "residents_today": 241705.52672689952,
+      "residents_plan": 235074.01319900033,
+      "arriving": 128283.09011163452,
+      "holds": false
+     },
+     "landslide_lower": {
+      "residents_today": 210619.65465426986,
+      "residents_plan": 245103.08456623845,
+      "arriving": 150009.02174144494,
+      "holds": false
+     }
+    }
+   },
+   "strict": {
+    "moved": 6779.074955722875,
+    "mean_move_km": 3.5541669399625873,
+    "any_zone": 291068.5420507132,
+    "hazards": {
+     "flood_river": 183832.47245058787,
+     "flood_coast": 29592.857761746287,
+     "liquefaction": 190797.7443269058,
+     "landslide": 127252.48490301592,
+     "wildfire": 225334.2172245364
+    },
+    "tiers": {
+     "flood_margin": {
+      "residents_today": 241347.24230937692,
+      "residents_plan": 234574.71749813366,
+      "arriving": 0.0,
+      "holds": true
+     },
+     "flood_whole_cell": {
+      "residents_today": 216352.75637942384,
+      "residents_plan": 209787.36547489025,
+      "arriving": 0.0,
+      "holds": true
+     },
+     "wildfire_margin": {
+      "residents_today": 242419.04558513968,
+      "residents_plan": 238715.46607377497,
+      "arriving": 0.0,
+      "holds": true
+     },
+     "liquefaction_lower": {
+      "residents_today": 241705.52672689952,
+      "residents_plan": 241724.77936000153,
+      "arriving": 6773.5234670313,
+      "holds": false
+     },
+     "landslide_lower": {
+      "residents_today": 210619.65465426986,
+      "residents_plan": 212551.9860977172,
+      "arriving": 6779.074955722874,
+      "holds": false
+     }
+    }
+   }
+  },
+  "compact_sponge": {
+   "title": "Compact sponge city",
+   "cap": 350,
+   "plan": {
+    "moved": 140573.43523569911,
+    "mean_move_km": 2.804798366344302,
+    "any_zone": 285992.5981007733,
+    "tiers": {
+     "flood_margin": {
+      "residents_today": 241347.24230937692,
+      "residents_plan": 182667.3169015203,
+      "arriving": 67883.89557703672,
+      "holds": false
+     },
+     "flood_whole_cell": {
+      "residents_today": 216352.75637942384,
+      "residents_plan": 95531.44344428483,
+      "arriving": 0.0,
+      "holds": true
+     },
+     "wildfire_margin": {
+      "residents_today": 242419.04558513968,
+      "residents_plan": 241305.3359182654,
+      "arriving": 113001.2199133801,
+      "holds": false
+     },
+     "liquefaction_lower": {
+      "residents_today": 241705.52672689952,
+      "residents_plan": 232290.15230478114,
+      "arriving": 115789.6518575981,
+      "holds": false
+     },
+     "landslide_lower": {
+      "residents_today": 210619.65465426986,
+      "residents_plan": 244202.01626170072,
+      "arriving": 135002.50820067845,
+      "holds": false
+     }
+    }
+   },
+   "strict": {
+    "moved": 6077.613253803666,
+    "mean_move_km": 3.568694499392691,
+    "any_zone": 291081.14035648556,
+    "hazards": {
+     "flood_river": 184506.08850933495,
+     "flood_coast": 30159.265036305682,
+     "liquefaction": 190738.6188108899,
+     "landslide": 127010.78527840185,
+     "wildfire": 225662.71684288973
+    },
+    "tiers": {
+     "flood_margin": {
+      "residents_today": 241347.24230937692,
+      "residents_plan": 235276.17920005287,
+      "arriving": 0.0,
+      "holds": true
+     },
+     "flood_whole_cell": {
+      "residents_today": 216352.75637942384,
+      "residents_plan": 210465.30229890175,
+      "arriving": 0.0,
+      "holds": true
+     },
+     "wildfire_margin": {
+      "residents_today": 242419.04558513968,
+      "residents_plan": 239138.57358305843,
+      "arriving": 0.0,
+      "holds": true
+     },
+     "liquefaction_lower": {
+      "residents_today": 241705.52672689952,
+      "residents_plan": 241708.24506167386,
+      "arriving": 6055.527467154333,
+      "holds": false
+     },
+     "landslide_lower": {
+      "residents_today": 210619.65465426986,
+      "residents_plan": 212151.69304659124,
+      "arriving": 6077.613253803665,
+      "holds": false
+     }
+    }
+   }
+  }
+ }
+}

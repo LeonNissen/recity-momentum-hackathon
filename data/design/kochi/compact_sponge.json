@@ -1,0 +1,781 @@
+{
+ "city": "Kōchi",
+ "style": "compact_sponge",
+ "title": "Compact sponge city",
+ "idea": "The designer loop's combination: Eixample-like blocks on dry ground (compact's hazard reduction) and the emptied flood plain as wetland and water squares (sponge's flood scene). Density and what emptied land becomes are independent settings.",
+ "doc": "docs/design/kochi/compact_sponge.md",
+ "decisions": [
+  {
+   "id": "leave_floods",
+   "title": "Homes leave the flood zones",
+   "criterion": "Hazard-proof",
+   "what": "140,573 residents move out of the worst-case zones (the river flood, liquefiable ground, the landslide zone, the storm-tide flood) to dry, firm ground inside the city.",
+   "why": "The score counts people and buildings in each worst-case zone, hazard by hazard, against today. Moving homes is the only measure the toolkit's maps count: a wall does not change the flood map. Christchurch did the same after 2011.",
+   "sources": [
+    "docs/challenge-brief.md (Scoring)",
+    "docs/research/city-adaptation.md (Christchurch)",
+    "docs/research/rehousing-solver.md"
+   ],
+   "caption": "Nobody sleeps where the river comes",
+   "numbers": [
+    {
+     "metric": "flood_river",
+     "label": "Residents in the 1-in-500-year river flood",
+     "without_label": null,
+     "today": {
+      "value": 190122,
+      "unit": "residents",
+      "receipt": "kochi.why.compact_sponge.flood_river.today"
+     },
+     "plan": {
+      "value": 78507,
+      "unit": "residents",
+      "receipt": "kochi.why.compact_sponge.flood_river.plan"
+     },
+     "without": null
+    },
+    {
+     "metric": "flood_coast",
+     "label": "Residents in the 2100 storm-tide flood",
+     "without_label": null,
+     "today": {
+      "value": 35446,
+      "unit": "residents",
+      "receipt": "kochi.why.compact_sponge.flood_coast.today"
+     },
+     "plan": {
+      "value": 1562,
+      "unit": "residents",
+      "receipt": "kochi.why.compact_sponge.flood_coast.plan"
+     },
+     "without": null
+    },
+    {
+     "metric": "liquefaction",
+     "label": "Residents on liquefiable ground",
+     "without_label": null,
+     "today": {
+      "value": 190798,
+      "unit": "residents",
+      "receipt": "kochi.why.compact_sponge.liquefaction.today"
+     },
+     "plan": {
+      "value": 137364,
+      "unit": "residents",
+      "receipt": "kochi.why.compact_sponge.liquefaction.plan"
+     },
+     "without": null
+    },
+    {
+     "metric": "landslide",
+     "label": "Residents in the landslide zone",
+     "without_label": null,
+     "today": {
+      "value": 127374,
+      "unit": "residents",
+      "receipt": "kochi.why.compact_sponge.landslide.today"
+     },
+     "plan": {
+      "value": 77926,
+      "unit": "residents",
+      "receipt": "kochi.why.compact_sponge.landslide.plan"
+     },
+     "without": null
+    },
+    {
+     "metric": "moved",
+     "label": "Residents who move",
+     "without_label": null,
+     "today": null,
+     "plan": {
+      "value": 140573,
+      "unit": "residents",
+      "receipt": "kochi.why.compact_sponge.moved.plan"
+     },
+     "without": null
+    }
+   ],
+   "camera": {
+    "lon": 133.55259,
+    "lat": 33.55834,
+    "cells": 3597,
+    "weight": 86456.0,
+    "look_at": "the largest emptied flood district"
+   },
+   "honest": null
+  },
+  {
+   "id": "emptied_land",
+   "title": "Where the water came, now wetland",
+   "criterion": "Sustainable, Flair",
+   "what": "1,476 ha of built land are given back, 1,132 ha of it in a flood zone; flood land becomes wetland, dry land park.",
+   "why": "Land the water will reach is better as wetland or park that can flood than as homes: Rotterdam's water squares, Copenhagen's cloudburst parks, Nijmegen's room for the river, Christchurch's river corridor. It brings green within reach of most residents, and in the worst case the water fills it while the homes stay dry.",
+   "sources": [
+    "docs/research/city-adaptation.md (precedents)",
+    "docs/research/city-design-principles.md (S7, 3-30-300)"
+   ],
+   "caption": "Where water came, now wetland",
+   "numbers": [
+    {
+     "metric": "freed_ha",
+     "label": "Built land given back",
+     "without_label": null,
+     "today": null,
+     "plan": {
+      "value": 1476.5,
+      "unit": "ha",
+      "receipt": "kochi.why.compact_sponge.freed_ha.plan"
+     },
+     "without": null
+    },
+    {
+     "metric": "freed_in_flood_ha",
+     "label": "Of it in a flood zone",
+     "without_label": null,
+     "today": null,
+     "plan": {
+      "value": 1132.3,
+      "unit": "ha",
+      "receipt": "kochi.why.compact_sponge.freed_in_flood_ha.plan"
+     },
+     "without": null
+    },
+    {
+     "metric": "green_300m",
+     "label": "Residents within 300 m of green",
+     "without_label": null,
+     "today": {
+      "value": 0.6163,
+      "unit": "share",
+      "receipt": "kochi.why.compact_sponge.green_300m.today"
+     },
+     "plan": {
+      "value": 0.9322,
+      "unit": "share",
+      "receipt": "kochi.why.compact_sponge.green_300m.plan"
+     },
+     "without": null
+    }
+   ],
+   "camera": {
+    "lon": 133.55259,
+    "lat": 33.55834,
+    "cells": 3597,
+    "weight": 86456.0,
+    "look_at": "the same district as wetland, with the worst-case flood zone switched on"
+   },
+   "honest": "New parks count as green by our own rule (a cell that loses half its buildings); trees kept inside new blocks do not count."
+  },
+  {
+   "id": "measures",
+   "title": "Each emptied zone gets its own cure: wetland and pond chain first",
+   "criterion": "Sustainable, Flair",
+   "what": "Emptied land is not one park. Each cell gets the measure of the hazard it was emptied for: 872 ha wetland and pond chain; 230 ha root forest with terraces; 212 ha groundwater canals and ponds; 81 ha tidal marsh; 75 ha salt marsh; 7 ha firebreak orchard and meadow.",
+   "why": "A measure that fits the ground does work a lawn does not: a marsh takes the storm tide and its waves, a pond chain holds the river's flood, open canals keep groundwater down in old fill, roots hold a slope, low watered planting stops a fire short of the homes. The placement follows Anna Hinge's Marina thesis and the lessons of 24 cities.",
+   "sources": [
+    "docs/research/city-lessons.md (Athens, Mati 2018)",
+    "docs/research/city-lessons.md (rule 5, tidal marsh)",
+    "docs/research/city-lessons.md (rule 5: Spiegelwaal, Enghave Park)",
+    "docs/research/city-lessons.md (rule 6: landslide zones become forest)",
+    "docs/research/sea-the-change-thesis.md (living shoreline, RQ3)",
+    "docs/research/sea-the-change-thesis.md (placement rules: groundwater canal, artificial pond",
+    "docs/research/sea-the-change-thesis.md (pond chain)",
+    "docs/research/sea-the-change-thesis.md (salt-marsh barrier, RQ3)",
+    "impact claim on soil stability)",
+    "tools/protect.py (wildfire edge ring, #i65)"
+   ],
+   "caption": "872 ha become wetland and pond chain",
+   "numbers": [
+    {
+     "metric": "measure_wetland_and_pond_chain_ha",
+     "label": "Built land that becomes wetland and pond chain",
+     "without_label": null,
+     "today": null,
+     "plan": {
+      "value": 871.6,
+      "unit": "ha",
+      "receipt": "kochi.why.compact_sponge.measure_wetland_and_pond_chain_ha.plan"
+     },
+     "without": null
+    },
+    {
+     "metric": "measure_root_forest_with_terraces_ha",
+     "label": "Built land that becomes root forest with terraces",
+     "without_label": null,
+     "today": null,
+     "plan": {
+      "value": 229.7,
+      "unit": "ha",
+      "receipt": "kochi.why.compact_sponge.measure_root_forest_with_terraces_ha.plan"
+     },
+     "without": null
+    },
+    {
+     "metric": "measure_groundwater_canals_and_ponds_ha",
+     "label": "Built land that becomes groundwater canals and ponds",
+     "without_label": null,
+     "today": null,
+     "plan": {
+      "value": 212.2,
+      "unit": "ha",
+      "receipt": "kochi.why.compact_sponge.measure_groundwater_canals_and_ponds_ha.plan"
+     },
+     "without": null
+    },
+    {
+     "metric": "measure_tidal_marsh_ha",
+     "label": "Built land that becomes tidal marsh",
+     "without_label": null,
+     "today": null,
+     "plan": {
+      "value": 81.0,
+      "unit": "ha",
+      "receipt": "kochi.why.compact_sponge.measure_tidal_marsh_ha.plan"
+     },
+     "without": null
+    },
+    {
+     "metric": "measure_salt_marsh_ha",
+     "label": "Built land that becomes salt marsh",
+     "without_label": null,
+     "today": null,
+     "plan": {
+      "value": 74.5,
+      "unit": "ha",
+      "receipt": "kochi.why.compact_sponge.measure_salt_marsh_ha.plan"
+     },
+     "without": null
+    },
+    {
+     "metric": "measure_firebreak_orchard_and_meadow_ha",
+     "label": "Built land that becomes firebreak orchard and meadow",
+     "without_label": null,
+     "today": null,
+     "plan": {
+      "value": 7.4,
+      "unit": "ha",
+      "receipt": "kochi.why.compact_sponge.measure_firebreak_orchard_and_meadow_ha.plan"
+     },
+     "without": null
+    }
+   ],
+   "camera": {
+    "lon": 133.55259,
+    "lat": 33.55834,
+    "cells": 3597,
+    "weight": 86456.0,
+    "look_at": "the emptied flood district, drawn as its measure"
+   },
+   "honest": "The measure follows the hazard with the largest share in the 100 m cell, a rule of ours. The thesis places canals and ponds by groundwater depth; the toolkit has no groundwater layer, so liquefiable ground stands in for it. No hazard row changes with the measure: the toolkit's maps do not count a marsh or a forest."
+  },
+  {
+   "id": "grow_from_town",
+   "title": "New homes grow from the old town",
+   "criterion": "Flair (quality of life)",
+   "what": "Every new block lies within 300 m of today's town; residents move 2.8 km on average, 56% of them within 3 km.",
+   "why": "Relocation works when it is short and in groups: neighbours stay neighbours, schools and work stay in reach. A new district far from today's town would be a commute and a loss of community. The solver minimises resident-kilometres.",
+   "sources": [
+    "docs/research/rehousing-verification.md (rules 1 and 2: move short, relocate as groups)"
+   ],
+   "caption": "New homes grow from the old town",
+   "numbers": [
+    {
+     "metric": "far_cells",
+     "label": "New-home cells more than 300 m from today's town",
+     "without_label": "without the edge rule",
+     "today": null,
+     "plan": {
+      "value": 0,
+      "unit": "cells",
+      "receipt": "kochi.why.compact_sponge.far_cells.plan"
+     },
+     "without": {
+      "value": 105,
+      "unit": "cells",
+      "receipt": "kochi.why.compact_sponge.far_cells.without"
+     }
+    },
+    {
+     "metric": "mean_move_km",
+     "label": "Mean move",
+     "without_label": null,
+     "today": null,
+     "plan": {
+      "value": 2.8,
+      "unit": "km",
+      "receipt": "kochi.why.compact_sponge.mean_move_km.plan"
+     },
+     "without": null
+    },
+    {
+     "metric": "within_3km",
+     "label": "Movers who stay within 3 km",
+     "without_label": null,
+     "today": null,
+     "plan": {
+      "value": 0.5561,
+      "unit": "share",
+      "receipt": "kochi.why.compact_sponge.within_3km.plan"
+     },
+     "without": null
+    }
+   ],
+   "camera": {
+    "lon": 133.49963,
+    "lat": 33.56211,
+    "cells": 154,
+    "weight": 31877.7,
+    "look_at": "the largest new district, at the edge of the old town"
+   },
+   "honest": "Moves inside one 2 km block count 0 km, so the mean is a floor."
+  },
+  {
+   "id": "rail",
+   "title": "Rail access keeps its city-wide share",
+   "criterion": "Smart (transit where people live)",
+   "what": "The share of residents within 500 m of a railway line does not fall.",
+   "why": "The brief asks for transit where people actually live. Without this rule the solver is free to put new homes away from the lines, and fewer people could reach a train on foot.",
+   "sources": [
+    "docs/challenge-brief.md (Smart)",
+    "docs/research/scorecard.md"
+   ],
+   "caption": "Rail access keeps its city-wide share",
+   "numbers": [
+    {
+     "metric": "rail_500m",
+     "label": "Residents within 500 m of a railway line",
+     "without_label": "without the rail rule",
+     "today": {
+      "value": 0.3784,
+      "unit": "share",
+      "receipt": "kochi.why.compact_sponge.rail_500m.today"
+     },
+     "plan": {
+      "value": 0.3784,
+      "unit": "share",
+      "receipt": "kochi.why.compact_sponge.rail_500m.plan"
+     },
+     "without": {
+      "value": 0.2417,
+      "unit": "share",
+      "receipt": "kochi.why.compact_sponge.rail_500m.without"
+     }
+    }
+   ],
+   "camera": {
+    "lon": 133.50117,
+    "lat": 33.56065,
+    "cells": 98,
+    "weight": 20193.5,
+    "look_at": "new blocks along the railway"
+   },
+   "honest": "Railway lines, not stations: the toolkit has no stations."
+  },
+  {
+   "id": "blocks",
+   "title": "6 storeys, like Barcelona's Eixample",
+   "criterion": "Flair",
+   "what": "New blocks of 6 storeys (limit 8) at up to 350 residents per hectare on 474 ha.",
+   "why": "Admired cities house many people in mid-rise blocks, not towers: Barcelona's Eixample and Paris reach 20,000 to 40,000 people per km² with 6 to 8 storeys, Freiburg's Vauban about 130 per hectare in four. Dense enough to fit everyone on safe ground at the edge of today's town, low enough to stay a street.",
+   "sources": [
+    "docs/research/city-design-principles.md (R1, density benchmarks)",
+    "Compact and sponge entries above; the 10% green reserve as in the sponge city"
+   ],
+   "caption": "6 storeys, like Barcelona's Eixample",
+   "numbers": [
+    {
+     "metric": "floors",
+     "label": "Storeys of the new blocks (median)",
+     "without_label": null,
+     "today": null,
+     "plan": {
+      "value": 6,
+      "unit": "floors",
+      "receipt": "kochi.why.compact_sponge.floors.plan"
+     },
+     "without": null
+    },
+    {
+     "metric": "density_cap",
+     "label": "Residents per hectare of new homes ground, at most",
+     "without_label": null,
+     "today": null,
+     "plan": {
+      "value": 350,
+      "unit": "residents/ha",
+      "receipt": "kochi.why.compact_sponge.density_cap.plan"
+     },
+     "without": null
+    },
+    {
+     "metric": "new_ground_ha",
+     "label": "New homes ground",
+     "without_label": null,
+     "today": null,
+     "plan": {
+      "value": 474.1,
+      "unit": "ha",
+      "receipt": "kochi.why.compact_sponge.new_ground_ha.plan"
+     },
+     "without": null
+    }
+   ],
+   "camera": {
+    "lon": 133.49963,
+    "lat": 33.56211,
+    "cells": 154,
+    "weight": 31877.7,
+    "look_at": "the new blocks rising"
+   },
+   "honest": "Heights are per 100 m cell, from 40 m² of floor per person (an assumption) and the style's site coverage."
+  },
+  {
+   "id": "roofs",
+   "title": "Roofs that power and cool homes",
+   "criterion": "Smart (power), Sustainable",
+   "what": "Solar on the usable roofs; 478 MWp of it on roofs outside both flood zones, and a battery that keeps cooling on through a 72-hour grid cut.",
+   "why": "The grid must be sized for the hottest projected cooling demand. Roofs on dry ground keep producing when the flood comes. Battery size depends on the roofs retained and where cooling demand moves; a redesign can need more storage. Panels also shade the roofs they stand on, which cuts the heat coming in.",
+   "sources": [
+    "docs/research/energy-sizing.md",
+    "docs/research/scorecard.md (roof shading, Dominguez et al. 2011)"
+   ],
+   "caption": "Roofs that power and cool homes",
+   "numbers": [
+    {
+     "metric": "dry_rooftop_mwp",
+     "label": "Rooftop solar outside both flood zones",
+     "without_label": null,
+     "today": {
+      "value": 622.6,
+      "unit": "MWp",
+      "receipt": "kochi.why.compact_sponge.dry_rooftop_mwp.today"
+     },
+     "plan": {
+      "value": 478.2,
+      "unit": "MWp",
+      "receipt": "kochi.why.compact_sponge.dry_rooftop_mwp.plan"
+     },
+     "without": null
+    },
+    {
+     "metric": "battery_mwh",
+     "label": "Battery for a 72 h grid cut",
+     "without_label": null,
+     "today": {
+      "value": 991.2,
+      "unit": "MWh",
+      "receipt": "kochi.why.compact_sponge.battery_mwh.today"
+     },
+     "plan": {
+      "value": 1930.1,
+      "unit": "MWh",
+      "receipt": "kochi.why.compact_sponge.battery_mwh.plan"
+     },
+     "without": null
+    },
+    {
+     "metric": "shade_gwh",
+     "label": "Cooling saved because panels shade roofs, a year",
+     "without_label": null,
+     "today": {
+      "value": 12.24,
+      "unit": "GWh/a",
+      "receipt": "kochi.why.compact_sponge.shade_gwh.today"
+     },
+     "plan": {
+      "value": 6.12,
+      "unit": "GWh/a",
+      "receipt": "kochi.why.compact_sponge.shade_gwh.plan"
+     },
+     "without": null
+    }
+   ],
+   "camera": {
+    "lon": 133.49963,
+    "lat": 33.56211,
+    "cells": 154,
+    "weight": 31877.7,
+    "look_at": "roofs of the new blocks"
+   },
+   "honest": "The shading figure is one measured building in San Diego (5.91 kWh per m² of roof a year); the authors say it may not be generally applicable."
+  },
+  {
+   "id": "no_new_danger",
+   "title": "No one moved into new danger",
+   "criterion": "Hazard-proof",
+   "what": "No hazard row rises against today, for residents or for buildings, and no new home stands in a flood zone.",
+   "why": "Moving people out of one zone into another is not an improvement: the score compares each hazard on its own, and PangeAI's agent said a move into another zone \"should not count as full improvement\". The flood rule keeps new homes out of flood cells that are free of the other hazards.",
+   "sources": [
+    "docs/challenge-brief.md (hazard by hazard)",
+    "docs/research/pangeai-mcp-playground.md (no transfer)",
+    "docs/research/rehousing-solver.md (the 8 m flood found by read_sites)"
+   ],
+   "caption": "No one moved into new danger",
+   "numbers": [
+    {
+     "metric": "largest_rise",
+     "label": "Largest rise of any hazard row, residents or built m²",
+     "without_label": "built m² rise without the buildings rule",
+     "today": null,
+     "plan": {
+      "value": 0,
+      "unit": "m2",
+      "receipt": "kochi.why.compact_sponge.largest_rise.plan"
+     },
+     "without": {
+      "value": 1586942,
+      "unit": "m2",
+      "receipt": "kochi.why.compact_sponge.largest_rise.without"
+     }
+    },
+    {
+     "metric": "arrived_in_flood",
+     "label": "New residents arriving in a flood zone",
+     "without_label": "without the flood rule",
+     "today": null,
+     "plan": {
+      "value": 0,
+      "unit": "residents",
+      "receipt": "kochi.why.compact_sponge.arrived_in_flood.plan"
+     },
+     "without": {
+      "value": 75450,
+      "unit": "residents",
+      "receipt": "kochi.why.compact_sponge.arrived_in_flood.without"
+     }
+    }
+   ],
+   "camera": null,
+   "honest": null
+  },
+  {
+   "id": "stress",
+   "title": "One step beyond: where the plan is thin",
+   "criterion": "Hazard-proof (limits count toward proof)",
+   "what": "67,884 arriving residents live within 100 m of the flood edge and 113,001 within 100 m of the wildfire edge; a margin rule (`margin_cells` in tools/styles.json) takes both to 0. One class lower on the liquefaction and landslide maps, 115,790 and 135,003 of the arriving residents are on that ground.",
+   "why": "The worst case is a line on a 100 m grid, and the next flood can be larger than the map. A design that holds one tier beyond its worst case is robust; where it does not, saying so is part of the proof. The next class down of the liquefaction and landslide maps covers most of the city, so no plan inside the boundary avoids it.",
+   "sources": [
+    "docs/design/README.md (stress test, tools/stress.py)",
+    "docs/research/pangeai-mcp.md (how each zone is drawn)"
+   ],
+   "caption": "Next: a margin around the water",
+   "numbers": [
+    {
+     "metric": "stress_flood_margin",
+     "label": "Arriving residents within 100 m of the flood edge",
+     "without_label": null,
+     "today": null,
+     "plan": {
+      "value": 67884,
+      "unit": "residents",
+      "receipt": "kochi.why.compact_sponge.stress_flood_margin.plan"
+     },
+     "without": null
+    },
+    {
+     "metric": "stress_wildfire_margin",
+     "label": "Arriving residents within 100 m of the wildfire edge",
+     "without_label": null,
+     "today": null,
+     "plan": {
+      "value": 113001,
+      "unit": "residents",
+      "receipt": "kochi.why.compact_sponge.stress_wildfire_margin.plan"
+     },
+     "without": null
+    },
+    {
+     "metric": "stress_flood_margin_all",
+     "label": "All residents within 100 m of the flood edge",
+     "without_label": null,
+     "today": {
+      "value": 241347,
+      "unit": "residents",
+      "receipt": "kochi.why.compact_sponge.stress_flood_margin_all.today"
+     },
+     "plan": {
+      "value": 182667,
+      "unit": "residents",
+      "receipt": "kochi.why.compact_sponge.stress_flood_margin_all.plan"
+     },
+     "without": null
+    },
+    {
+     "metric": "stress_liquefaction_lower",
+     "label": "Residents on liquefiable ground, one class lower",
+     "without_label": null,
+     "today": {
+      "value": 241706,
+      "unit": "residents",
+      "receipt": "kochi.why.compact_sponge.stress_liquefaction_lower.today"
+     },
+     "plan": {
+      "value": 232290,
+      "unit": "residents",
+      "receipt": "kochi.why.compact_sponge.stress_liquefaction_lower.plan"
+     },
+     "without": null
+    },
+    {
+     "metric": "stress_landslide_lower",
+     "label": "Residents in the landslide zone, one class lower",
+     "without_label": null,
+     "today": {
+      "value": 210620,
+      "unit": "residents",
+      "receipt": "kochi.why.compact_sponge.stress_landslide_lower.today"
+     },
+     "plan": {
+      "value": 244202,
+      "unit": "residents",
+      "receipt": "kochi.why.compact_sponge.stress_landslide_lower.plan"
+     },
+     "without": null
+    }
+   ],
+   "camera": null,
+   "honest": "The tiers are our own widening of the toolkit's zones (one cell; one class), not a second hazard map."
+  },
+  {
+   "id": "trees_kept",
+   "title": "10% of new ground reserved for trees",
+   "criterion": "Sustainable, Flair (quality of life)",
+   "what": "53 ha of buildable ground inside the new districts are reserved for trees; this is an allocation, not measured existing canopy.",
+   "why": "Shade where the heat lands, and green on the doorstep: the 3-30-300 rule asks for 30% canopy in every district.",
+   "sources": [
+    "docs/research/city-design-principles.md (S7)"
+   ],
+   "caption": "10% of new ground reserved for trees",
+   "numbers": [
+    {
+     "metric": "trees_ha",
+     "label": "Ground reserved for trees inside new districts",
+     "without_label": null,
+     "today": null,
+     "plan": {
+      "value": 52.7,
+      "unit": "ha",
+      "receipt": "kochi.why.compact_sponge.trees_ha.plan"
+     },
+     "without": null
+    }
+   ],
+   "camera": null,
+   "honest": null
+  },
+  {
+   "id": "protect_stay",
+   "title": "Those who stay: safe ground in reach",
+   "criterion": "Hazard-proof (in place), Smart (shelter siting)",
+   "what": "209,696 residents still live in a flood, landslide or liquefaction zone (largest group: liquefiable ground). 23% of them are within 400 m of ground outside all four zones; the farthest settled cell in liquefiable ground is 6,717 m away. At the wildfire edge, a fuel break and defensible space along 1,691 ha of wild vegetation stand beside 40,832 of the 228,003 residents left in that zone.",
+   "why": "A plan that cannot move everyone owes the rest a way out: a marked route to firm, dry ground they can walk in minutes, and a refuge building where that ground is too far. In Tōhoku 2011 the mean evacuation walk was about 450 m. Wildfire is answered where houses meet vegetation, by clearing fuel next to them.",
+   "sources": [
+    "docs/research/city-design-principles.md (shelters: walk to safety in time, Tōhoku 450 m)",
+    "docs/research/city-safe-ground.md (wildfire answered in place)",
+    "tools/protect.py (the measure)"
+   ],
+   "caption": "77% still need a refuge nearby",
+   "numbers": [
+    {
+     "metric": "stay_ground",
+     "label": "Residents in a flood, landslide or liquefaction zone",
+     "without_label": null,
+     "today": {
+      "value": 275340,
+      "unit": "residents",
+      "receipt": "kochi.why.compact_sponge.stay_ground.today"
+     },
+     "plan": {
+      "value": 209696,
+      "unit": "residents",
+      "receipt": "kochi.why.compact_sponge.stay_ground.plan"
+     },
+     "without": null
+    },
+    {
+     "metric": "stay_in_reach",
+     "label": "Of them within 400 m of ground outside the four zones",
+     "without_label": null,
+     "today": {
+      "value": 0.1249,
+      "unit": "share",
+      "receipt": "kochi.why.compact_sponge.stay_in_reach.today"
+     },
+     "plan": {
+      "value": 0.2324,
+      "unit": "share",
+      "receipt": "kochi.why.compact_sponge.stay_in_reach.plan"
+     },
+     "without": null
+    },
+    {
+     "metric": "fire_ring_ha",
+     "label": "Wild vegetation touching settled wildfire-zone cells",
+     "without_label": null,
+     "today": {
+      "value": 3692.9,
+      "unit": "ha",
+      "receipt": "kochi.why.compact_sponge.fire_ring_ha.today"
+     },
+     "plan": {
+      "value": 1691.2,
+      "unit": "ha",
+      "receipt": "kochi.why.compact_sponge.fire_ring_ha.plan"
+     },
+     "without": null
+    },
+    {
+     "metric": "fire_beside_ring",
+     "label": "Wildfire-zone residents beside that ring",
+     "without_label": null,
+     "today": {
+      "value": 26473,
+      "unit": "residents",
+      "receipt": "kochi.why.compact_sponge.fire_beside_ring.today"
+     },
+     "plan": {
+      "value": 40832,
+      "unit": "residents",
+      "receipt": "kochi.why.compact_sponge.fire_beside_ring.plan"
+     },
+     "without": null
+    }
+   ],
+   "camera": null,
+   "honest": "The toolkit's maps do not count in-place measures: none of this changes a hazard row. Distances are straight lines between 100 m cell centres, a floor of the walk; a refuge here is any land cell outside the four zones, not a sited shelter (#i17). Residents are counted in the zone covering most of their cell, a floor of the union. The 400 m reach is the ticket's choice and the one-cell ring is ours; a real fuel break is narrower than 100 m."
+  },
+  {
+   "id": "not_solved",
+   "title": "What the plan does not solve",
+   "criterion": "Hazard-proof (limits count toward proof)",
+   "what": "Residents who stay in a zone: the river flood 78,507; the storm-tide flood 1,562; liquefiable ground 137,364; the landslide zone 77,926; the wildfire edge 228,003. Heat is one 28 km cell for the whole city.",
+   "why": "The ground outside the floods is almost all wildland edge, so no move leaves the wildfire zone; it has to be answered in place (fuel breaks, building rules), which the toolkit does not count. The brief says naming where the data ends counts toward proof.",
+   "sources": [
+    "docs/research/city-safe-ground.md",
+    "docs/research/rehousing-solver.md (Limits)",
+    "docs/challenge-brief.md (limits)"
+   ],
+   "caption": "Wildfire: still to answer in place",
+   "numbers": [
+    {
+     "metric": "wildfire",
+     "label": "Residents in the wildfire zone",
+     "without_label": null,
+     "today": {
+      "value": 228003,
+      "unit": "residents",
+      "receipt": "kochi.why.compact_sponge.wildfire.today"
+     },
+     "plan": {
+      "value": 228003,
+      "unit": "residents",
+      "receipt": "kochi.why.compact_sponge.wildfire.plan"
+     },
+     "without": null
+    }
+   ],
+   "camera": null,
+   "honest": null
+  }
+ ]
+}

@@ -1,0 +1,1744 @@
+{
+ "city": "seattle",
+ "style": "compact_sponge",
+ "rules": {
+  "status": "planning rule, not a measured property or completed conversion of any building",
+  "source_use_attributes": "The exported Seattle building features provide ID/height/floors, not use classes. Unknown remains unknown.",
+  "nonoccupied_heritage_preservation": "Keep the protected physical building; no residential or regular public/work occupancy in the scored zone. Preservation and event access require a site-specific assessment; no safety credit.",
+  "flood_tolerant_nonoccupied_storage": "On resident-free cells touched by floods but no scored ground/fire hazard: designate only flood-tolerant, nonhazardous, nonoccupied storage pending survey and retrofit. No school, care or sleeping use. This is a proposed conversion class, not an identified port/industrial building.",
+  "nonoccupied_restricted_asset": "On scored landslide/liquefaction/wildfire cells: closed, mothballed shells or noncritical monitoring/landscape equipment enclosures, with no regular occupancy. Decommission occupied functions and restrict access. Retained physical assets remain exposed; no structural adequacy is inferred.",
+  "school_care": "Relocate school, childcare, healthcare and residential-care functions outside all five scored zones. The footprint exports do not identify these uses. The separate #i150 OSM audit identifies school/hospital sites, not a complete care inventory or building-use join; those mapped sites receive a planning rule below, with no destination or completed-relocation credit.",
+  "port_industry": "Retain port/industrial functions only after identification and site-specific review, with flood-compatible equipment/storage, no hazardous releases and no vulnerable/sleeping use. No regular occupancy is authorised by this ledger. These exports do not identify which buildings are port or industry.",
+  "occupancy_limit": "Zero residents is a census-grid quantity, not measured zero workers or visitors. The nonoccupation rule is a future planning commitment; compliance is unmeasured.",
+  "scoring": "No building is removed or made safe in the scored account by assigning a use. All physical retained buildings stay in exposure.csv."
+ },
+ "rows": [
+  {
+   "hazard": "flood_river",
+   "planning_use_class": "nonoccupied_heritage_preservation",
+   "weighted_buildings": 53.50000037625432,
+   "touch_buildings": 68.0
+  },
+  {
+   "hazard": "flood_river",
+   "planning_use_class": "flood_tolerant_nonoccupied_storage",
+   "weighted_buildings": 574.1900026872754,
+   "touch_buildings": 691.0
+  },
+  {
+   "hazard": "flood_river",
+   "planning_use_class": "nonoccupied_restricted_asset",
+   "weighted_buildings": 2651.2637996990234,
+   "touch_buildings": 2797.0
+  },
+  {
+   "hazard": "flood_coast",
+   "planning_use_class": "nonoccupied_heritage_preservation",
+   "weighted_buildings": 3.1499999538064003,
+   "touch_buildings": 4.0
+  },
+  {
+   "hazard": "flood_coast",
+   "planning_use_class": "flood_tolerant_nonoccupied_storage",
+   "weighted_buildings": 258.74000130966306,
+   "touch_buildings": 268.0
+  },
+  {
+   "hazard": "flood_coast",
+   "planning_use_class": "nonoccupied_restricted_asset",
+   "weighted_buildings": 846.5342873837799,
+   "touch_buildings": 1053.0
+  },
+  {
+   "hazard": "liquefaction",
+   "planning_use_class": "nonoccupied_heritage_preservation",
+   "weighted_buildings": 310.10000044107437,
+   "touch_buildings": 306.0
+  },
+  {
+   "hazard": "liquefaction",
+   "planning_use_class": "flood_tolerant_nonoccupied_storage",
+   "weighted_buildings": 0.0,
+   "touch_buildings": 0.0
+  },
+  {
+   "hazard": "liquefaction",
+   "planning_use_class": "nonoccupied_restricted_asset",
+   "weighted_buildings": 2939.880002297461,
+   "touch_buildings": 2953.0
+  },
+  {
+   "hazard": "landslide",
+   "planning_use_class": "nonoccupied_heritage_preservation",
+   "weighted_buildings": 470.42000041902065,
+   "touch_buildings": 476.0
+  },
+  {
+   "hazard": "landslide",
+   "planning_use_class": "flood_tolerant_nonoccupied_storage",
+   "weighted_buildings": 0.0,
+   "touch_buildings": 0.0
+  },
+  {
+   "hazard": "landslide",
+   "planning_use_class": "nonoccupied_restricted_asset",
+   "weighted_buildings": 2167.8833352904767,
+   "touch_buildings": 2199.0
+  },
+  {
+   "hazard": "wildfire",
+   "planning_use_class": "nonoccupied_heritage_preservation",
+   "weighted_buildings": 57.15999999642372,
+   "touch_buildings": 57.0
+  },
+  {
+   "hazard": "wildfire",
+   "planning_use_class": "flood_tolerant_nonoccupied_storage",
+   "weighted_buildings": 0.0,
+   "touch_buildings": 0.0
+  },
+  {
+   "hazard": "wildfire",
+   "planning_use_class": "nonoccupied_restricted_asset",
+   "weighted_buildings": 596.5199987087399,
+   "touch_buildings": 639.0
+  }
+ ],
+ "unique_retained_footprints_in_scored_cells_without_residents": 7154,
+ "source_use_class_counts": {
+  "unknown": 7154
+ },
+ "planning_use_class_unique_counts": {
+  "nonoccupied_heritage_preservation": 837,
+  "flood_tolerant_nonoccupied_storage": 1136,
+  "nonoccupied_restricted_asset": 5181
+ },
+ "retained_touch_on_resident_cells_excluded": {
+  "flood_river": 21.0,
+  "flood_coast": 3.0,
+  "liquefaction": 0.0,
+  "landslide": 0.0,
+  "wildfire": 6.0
+ },
+ "footprints_identified_as_school_or_care": null,
+ "footprints_identified_as_port_or_industry": null,
+ "mapped_facility_rules": [
+  {
+   "source_id": "hazmat:way/1453005172",
+   "source_class": "hazmat",
+   "name": "",
+   "exposed_hazards": [
+    "flood_river",
+    "flood_coast"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate fuel/chemical function and remove hazardous storage from scored zones; destination and remediation unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/1453005172"
+   ]
+  },
+  {
+   "source_id": "hazmat:way/1453005173",
+   "source_class": "hazmat",
+   "name": "",
+   "exposed_hazards": [
+    "flood_river",
+    "flood_coast",
+    "liquefaction"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate fuel/chemical function and remove hazardous storage from scored zones; destination and remediation unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/1453005173"
+   ]
+  },
+  {
+   "source_id": "hazmat:way/1453005174",
+   "source_class": "hazmat",
+   "name": "",
+   "exposed_hazards": [
+    "flood_river",
+    "flood_coast",
+    "liquefaction"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate fuel/chemical function and remove hazardous storage from scored zones; destination and remediation unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/1453005174"
+   ]
+  },
+  {
+   "source_id": "hazmat:way/1453006665",
+   "source_class": "hazmat",
+   "name": "",
+   "exposed_hazards": [
+    "flood_river",
+    "flood_coast",
+    "liquefaction"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate fuel/chemical function and remove hazardous storage from scored zones; destination and remediation unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/1453006665"
+   ]
+  },
+  {
+   "source_id": "hazmat:way/608444238",
+   "source_class": "hazmat",
+   "name": "Kinder Morgan Oil, T-18",
+   "exposed_hazards": [
+    "flood_river",
+    "flood_coast",
+    "liquefaction"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate fuel/chemical function and remove hazardous storage from scored zones; destination and remediation unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/608444238"
+   ]
+  },
+  {
+   "source_id": "hospital:node/356551783",
+   "source_class": "hospital",
+   "name": "Navos West Seattle Campus",
+   "exposed_hazards": [
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/node/356551783"
+   ]
+  },
+  {
+   "source_id": "hospital:way/169511257",
+   "source_class": "hospital",
+   "name": "Harborview Medical Center",
+   "exposed_hazards": [
+    "liquefaction"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/169511257"
+   ]
+  },
+  {
+   "source_id": "hospital:way/38522975",
+   "source_class": "hospital",
+   "name": "University of Washington Medical Center - Northwest",
+   "exposed_hazards": [
+    "wildfire"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/38522975"
+   ]
+  },
+  {
+   "source_id": "hospital:way/53615315",
+   "source_class": "hospital",
+   "name": "VA Medical Center - Seattle",
+   "exposed_hazards": [
+    "wildfire"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/53615315"
+   ]
+  },
+  {
+   "source_id": "port:node/5764498093",
+   "source_class": "port",
+   "name": "Terminal 46",
+   "exposed_hazards": [
+    "flood_river",
+    "flood_coast",
+    "liquefaction"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Only flood-compatible nonoccupied port infrastructure pending site review; ground/fire exposure needs separate engineering; no occupied operating approval",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/307511442",
+    "https://www.openstreetmap.org/node/5764498093"
+   ]
+  },
+  {
+   "source_id": "port:node/5764498094",
+   "source_class": "port",
+   "name": "Terminal 42",
+   "exposed_hazards": [
+    "flood_coast"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Only flood-compatible nonoccupied port infrastructure pending site review; ground/fire exposure needs separate engineering; no occupied operating approval",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/node/5764498094"
+   ]
+  },
+  {
+   "source_id": "port:node/5764498095",
+   "source_class": "port",
+   "name": "Terminal 37",
+   "exposed_hazards": [
+    "flood_river",
+    "flood_coast",
+    "liquefaction"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Only flood-compatible nonoccupied port infrastructure pending site review; ground/fire exposure needs separate engineering; no occupied operating approval",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/node/5764498095"
+   ]
+  },
+  {
+   "source_id": "port:relation/5582276",
+   "source_class": "port",
+   "name": "Pier 91",
+   "exposed_hazards": [
+    "flood_river",
+    "flood_coast",
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Only flood-compatible nonoccupied port infrastructure pending site review; ground/fire exposure needs separate engineering; no occupied operating approval",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/relation/5582276"
+   ]
+  },
+  {
+   "source_id": "port:relation/5582277",
+   "source_class": "port",
+   "name": "Terminal 91",
+   "exposed_hazards": [
+    "flood_river",
+    "flood_coast",
+    "liquefaction",
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Only flood-compatible nonoccupied port infrastructure pending site review; ground/fire exposure needs separate engineering; no occupied operating approval",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/relation/5582277"
+   ]
+  },
+  {
+   "source_id": "port:relation/812611",
+   "source_class": "port",
+   "name": "Pier 66",
+   "exposed_hazards": [
+    "flood_river",
+    "flood_coast",
+    "liquefaction"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Only flood-compatible nonoccupied port infrastructure pending site review; ground/fire exposure needs separate engineering; no occupied operating approval",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/relation/812611"
+   ]
+  },
+  {
+   "source_id": "port:way/1208387139",
+   "source_class": "port",
+   "name": "Terminal 18",
+   "exposed_hazards": [
+    "flood_river",
+    "flood_coast",
+    "liquefaction",
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Only flood-compatible nonoccupied port infrastructure pending site review; ground/fire exposure needs separate engineering; no occupied operating approval",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/1208387139"
+   ]
+  },
+  {
+   "source_id": "port:way/307509764",
+   "source_class": "port",
+   "name": "Terminal 5",
+   "exposed_hazards": [
+    "flood_river",
+    "flood_coast",
+    "landslide"
+   ],
+   "unknown_hazards": [
+    "liquefaction"
+   ],
+   "planning_rule": "Only flood-compatible nonoccupied port infrastructure pending site review; ground/fire exposure needs separate engineering; no occupied operating approval",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/307509764"
+   ]
+  },
+  {
+   "source_id": "port:way/307511370",
+   "source_class": "port",
+   "name": "Terminal 30",
+   "exposed_hazards": [
+    "flood_river",
+    "flood_coast",
+    "liquefaction"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Only flood-compatible nonoccupied port infrastructure pending site review; ground/fire exposure needs separate engineering; no occupied operating approval",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/307511370"
+   ]
+  },
+  {
+   "source_id": "port:way/400019829",
+   "source_class": "port",
+   "name": "Terminal 115",
+   "exposed_hazards": [
+    "flood_river",
+    "flood_coast",
+    "liquefaction",
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Only flood-compatible nonoccupied port infrastructure pending site review; ground/fire exposure needs separate engineering; no occupied operating approval",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/400019829"
+   ]
+  },
+  {
+   "source_id": "port:way/463523683",
+   "source_class": "port",
+   "name": "Terminal 86 Grain Facility",
+   "exposed_hazards": [
+    "flood_river",
+    "flood_coast",
+    "liquefaction",
+    "landslide"
+   ],
+   "unknown_hazards": [
+    "liquefaction"
+   ],
+   "planning_rule": "Only flood-compatible nonoccupied port infrastructure pending site review; ground/fire exposure needs separate engineering; no occupied operating approval",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/463523683"
+   ]
+  },
+  {
+   "source_id": "school:node/10805854907",
+   "source_class": "school",
+   "name": "The Amistad School",
+   "exposed_hazards": [
+    "landslide",
+    "wildfire"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/node/10805854907"
+   ]
+  },
+  {
+   "source_id": "school:node/11923813626",
+   "source_class": "school",
+   "name": "St. George Parish School",
+   "exposed_hazards": [
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/node/11923813626"
+   ]
+  },
+  {
+   "source_id": "school:node/12750787938",
+   "source_class": "school",
+   "name": "Tilden School",
+   "exposed_hazards": [
+    "liquefaction"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/node/12750787938"
+   ]
+  },
+  {
+   "source_id": "school:node/2048590953",
+   "source_class": "school",
+   "name": "Sponge School",
+   "exposed_hazards": [
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/node/2048590953"
+   ]
+  },
+  {
+   "source_id": "school:node/2669551506",
+   "source_class": "school",
+   "name": "Blue Ribbon Cooking",
+   "exposed_hazards": [],
+   "unknown_hazards": [
+    "liquefaction"
+   ],
+   "planning_rule": "Survey unmapped hazard cells before deciding; no safety or relocation credit",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/node/2669551506"
+   ]
+  },
+  {
+   "source_id": "school:node/356541685",
+   "source_class": "school",
+   "name": "Assumption Saint Bridget School",
+   "exposed_hazards": [
+    "liquefaction"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/node/356541685"
+   ]
+  },
+  {
+   "source_id": "school:node/356543789",
+   "source_class": "school",
+   "name": "Northwest Childrens Academy",
+   "exposed_hazards": [
+    "landslide"
+   ],
+   "unknown_hazards": [
+    "liquefaction"
+   ],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/node/356543789"
+   ]
+  },
+  {
+   "source_id": "school:node/356548004",
+   "source_class": "school",
+   "name": "Saint Matthew School",
+   "exposed_hazards": [
+    "liquefaction"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/node/356548004"
+   ]
+  },
+  {
+   "source_id": "school:node/356551456",
+   "source_class": "school",
+   "name": "Career Link School",
+   "exposed_hazards": [
+    "flood_river",
+    "liquefaction"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/node/356551456"
+   ]
+  },
+  {
+   "source_id": "school:node/4004272642",
+   "source_class": "school",
+   "name": "United Indians of All Tribes",
+   "exposed_hazards": [
+    "landslide",
+    "wildfire"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/node/4004272642"
+   ]
+  },
+  {
+   "source_id": "school:node/4287062121",
+   "source_class": "school",
+   "name": "Diana's Market Kitchen",
+   "exposed_hazards": [
+    "liquefaction"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/node/4287062121"
+   ]
+  },
+  {
+   "source_id": "school:node/4539170352",
+   "source_class": "school",
+   "name": "Vuu's Beauty School",
+   "exposed_hazards": [
+    "liquefaction",
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/node/4539170352"
+   ]
+  },
+  {
+   "source_id": "school:node/5754589483",
+   "source_class": "school",
+   "name": "Coffee Tab",
+   "exposed_hazards": [
+    "liquefaction"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/node/5754589483"
+   ]
+  },
+  {
+   "source_id": "school:node/6737269588",
+   "source_class": "school",
+   "name": "Girls Rock Math",
+   "exposed_hazards": [
+    "liquefaction",
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/node/6737269588"
+   ]
+  },
+  {
+   "source_id": "school:node/6780355216",
+   "source_class": "school",
+   "name": "St. Nicholas School",
+   "exposed_hazards": [
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/node/6780355216"
+   ]
+  },
+  {
+   "source_id": "school:node/8433406352",
+   "source_class": "school",
+   "name": "Seattle Waldorf High School",
+   "exposed_hazards": [
+    "flood_river"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/node/8433406352"
+   ]
+  },
+  {
+   "source_id": "school:node/9797248018",
+   "source_class": "school",
+   "name": "The Music Factory",
+   "exposed_hazards": [
+    "liquefaction"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/node/9797248018"
+   ]
+  },
+  {
+   "source_id": "school:relation/4764405",
+   "source_class": "school",
+   "name": "Seattle Preparatory School",
+   "exposed_hazards": [
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/relation/4764405"
+   ]
+  },
+  {
+   "source_id": "school:relation/537423",
+   "source_class": "school",
+   "name": "Franklin High School",
+   "exposed_hazards": [
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/relation/537423"
+   ]
+  },
+  {
+   "source_id": "school:way/1153378803",
+   "source_class": "school",
+   "name": "Little Laurels",
+   "exposed_hazards": [
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/1153378803"
+   ]
+  },
+  {
+   "source_id": "school:way/1183851118",
+   "source_class": "school",
+   "name": "Cascade Parent Partnership Program",
+   "exposed_hazards": [
+    "liquefaction",
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/1183851118"
+   ]
+  },
+  {
+   "source_id": "school:way/158799678",
+   "source_class": "school",
+   "name": "Lakeside School",
+   "exposed_hazards": [
+    "wildfire"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/158799678"
+   ]
+  },
+  {
+   "source_id": "school:way/161502321",
+   "source_class": "school",
+   "name": "Bryant Elementary School",
+   "exposed_hazards": [
+    "liquefaction"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/161502321"
+   ]
+  },
+  {
+   "source_id": "school:way/185483740",
+   "source_class": "school",
+   "name": "Trillium Academy",
+   "exposed_hazards": [
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/185483740"
+   ]
+  },
+  {
+   "source_id": "school:way/224042576",
+   "source_class": "school",
+   "name": "McGilvra Elementary School",
+   "exposed_hazards": [
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/224042576"
+   ]
+  },
+  {
+   "source_id": "school:way/224065850",
+   "source_class": "school",
+   "name": "Bush School",
+   "exposed_hazards": [
+    "liquefaction",
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/224065850"
+   ]
+  },
+  {
+   "source_id": "school:way/224205594",
+   "source_class": "school",
+   "name": "Epiphany School",
+   "exposed_hazards": [
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/224205594"
+   ]
+  },
+  {
+   "source_id": "school:way/224436880",
+   "source_class": "school",
+   "name": "McClure Middle School",
+   "exposed_hazards": [
+    "liquefaction"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/224436880"
+   ]
+  },
+  {
+   "source_id": "school:way/235387607",
+   "source_class": "school",
+   "name": "Summit Public Schools - Sierra",
+   "exposed_hazards": [
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/235387607"
+   ]
+  },
+  {
+   "source_id": "school:way/25807509",
+   "source_class": "school",
+   "name": "Bailey Gatzert Elementary School",
+   "exposed_hazards": [
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/25807509"
+   ]
+  },
+  {
+   "source_id": "school:way/29308698",
+   "source_class": "school",
+   "name": "Arbor Heights Elementary School",
+   "exposed_hazards": [
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/29308698"
+   ]
+  },
+  {
+   "source_id": "school:way/293126595",
+   "source_class": "school",
+   "name": "Villa Academy",
+   "exposed_hazards": [
+    "flood_river",
+    "landslide",
+    "wildfire"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/293126595"
+   ]
+  },
+  {
+   "source_id": "school:way/296110181",
+   "source_class": "school",
+   "name": "Seattle Hebrew Academy",
+   "exposed_hazards": [
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/296110181"
+   ]
+  },
+  {
+   "source_id": "school:way/31697841",
+   "source_class": "school",
+   "name": "West Seattle Elementary School",
+   "exposed_hazards": [
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/31697841"
+   ]
+  },
+  {
+   "source_id": "school:way/334068533",
+   "source_class": "school",
+   "name": "Viewlands Elementary School",
+   "exposed_hazards": [
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/334068533"
+   ]
+  },
+  {
+   "source_id": "school:way/335690927",
+   "source_class": "school",
+   "name": "Coe Elementary School",
+   "exposed_hazards": [
+    "liquefaction",
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/335690927"
+   ]
+  },
+  {
+   "source_id": "school:way/336467959",
+   "source_class": "school",
+   "name": "Saint George Parish School",
+   "exposed_hazards": [
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/336467959"
+   ]
+  },
+  {
+   "source_id": "school:way/336553598",
+   "source_class": "school",
+   "name": "Thurgood Marshall Elementary School",
+   "exposed_hazards": [
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/336553598"
+   ]
+  },
+  {
+   "source_id": "school:way/336900036",
+   "source_class": "school",
+   "name": "Madrona Elementary School",
+   "exposed_hazards": [
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/336900036"
+   ]
+  },
+  {
+   "source_id": "school:way/336930533",
+   "source_class": "school",
+   "name": "John Muir Elementary School",
+   "exposed_hazards": [
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/336930533"
+   ]
+  },
+  {
+   "source_id": "school:way/337099387",
+   "source_class": "school",
+   "name": "Lowell Elementary School",
+   "exposed_hazards": [
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/337099387"
+   ]
+  },
+  {
+   "source_id": "school:way/337115098",
+   "source_class": "school",
+   "name": "Saint Therese Catholic Academy",
+   "exposed_hazards": [
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/337115098"
+   ]
+  },
+  {
+   "source_id": "school:way/337126240",
+   "source_class": "school",
+   "name": "Broadview-Thomson K-8 School",
+   "exposed_hazards": [
+    "flood_river"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/337126240"
+   ]
+  },
+  {
+   "source_id": "school:way/337217558",
+   "source_class": "school",
+   "name": "Kimball Elementary School",
+   "exposed_hazards": [
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/337217558"
+   ]
+  },
+  {
+   "source_id": "school:way/337222942",
+   "source_class": "school",
+   "name": "Pathfinder K-8 School",
+   "exposed_hazards": [
+    "landslide",
+    "wildfire"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/337222942"
+   ]
+  },
+  {
+   "source_id": "school:way/337230192",
+   "source_class": "school",
+   "name": "Gatewood Elementary School",
+   "exposed_hazards": [
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/337230192"
+   ]
+  },
+  {
+   "source_id": "school:way/337530622",
+   "source_class": "school",
+   "name": "Alki Elementary School",
+   "exposed_hazards": [
+    "flood_river",
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/337530622"
+   ]
+  },
+  {
+   "source_id": "school:way/351229517",
+   "source_class": "school",
+   "name": "Saint Anne School",
+   "exposed_hazards": [
+    "liquefaction",
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/351229517"
+   ]
+  },
+  {
+   "source_id": "school:way/351251271",
+   "source_class": "school",
+   "name": "Emerson Elementary School",
+   "exposed_hazards": [
+    "liquefaction",
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/351251271"
+   ]
+  },
+  {
+   "source_id": "school:way/351253583",
+   "source_class": "school",
+   "name": "Rainier View Elementary School",
+   "exposed_hazards": [
+    "liquefaction",
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/351253583"
+   ]
+  },
+  {
+   "source_id": "school:way/353701206",
+   "source_class": "school",
+   "name": "Madison Middle School",
+   "exposed_hazards": [
+    "liquefaction"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/353701206"
+   ]
+  },
+  {
+   "source_id": "school:way/356170862",
+   "source_class": "school",
+   "name": "Cleveland High School",
+   "exposed_hazards": [
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/356170862"
+   ]
+  },
+  {
+   "source_id": "school:way/382564454",
+   "source_class": "school",
+   "name": "The Valley School",
+   "exposed_hazards": [
+    "liquefaction",
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/382564454"
+   ]
+  },
+  {
+   "source_id": "school:way/385040566",
+   "source_class": "school",
+   "name": "Seattle Country Day School",
+   "exposed_hazards": [
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/385040566"
+   ]
+  },
+  {
+   "source_id": "school:way/385055185",
+   "source_class": "school",
+   "name": "Queen Anne Elementary School",
+   "exposed_hazards": [
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/385055185"
+   ]
+  },
+  {
+   "source_id": "school:way/38653784",
+   "source_class": "school",
+   "name": "Catharine Blaine K-8 School",
+   "exposed_hazards": [
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/38653784"
+   ]
+  },
+  {
+   "source_id": "school:way/38699601",
+   "source_class": "school",
+   "name": "Magnolia Elementary School",
+   "exposed_hazards": [
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/38699601"
+   ]
+  },
+  {
+   "source_id": "school:way/394250193",
+   "source_class": "school",
+   "name": "Schmitz Park Elementary School",
+   "exposed_hazards": [
+    "liquefaction"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/394250193"
+   ]
+  },
+  {
+   "source_id": "school:way/394478844",
+   "source_class": "school",
+   "name": "Beacon Hill International Elementary School",
+   "exposed_hazards": [
+    "liquefaction",
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/394478844"
+   ]
+  },
+  {
+   "source_id": "school:way/394478850",
+   "source_class": "school",
+   "name": "Bertschi School",
+   "exposed_hazards": [
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/394478850"
+   ]
+  },
+  {
+   "source_id": "school:way/394478862",
+   "source_class": "school",
+   "name": "Sanislo Elementary School",
+   "exposed_hazards": [
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/394478862"
+   ]
+  },
+  {
+   "source_id": "school:way/40819518",
+   "source_class": "school",
+   "name": "Tops K-8 School",
+   "exposed_hazards": [
+    "landslide"
+   ],
+   "unknown_hazards": [
+    "liquefaction"
+   ],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/40819518"
+   ]
+  },
+  {
+   "source_id": "school:way/445281926",
+   "source_class": "school",
+   "name": "Concord Elementary School",
+   "exposed_hazards": [
+    "flood_river",
+    "liquefaction",
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/445281926"
+   ]
+  },
+  {
+   "source_id": "school:way/460263060",
+   "source_class": "school",
+   "name": "Lakeridge Elementary School",
+   "exposed_hazards": [
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/460263060"
+   ]
+  },
+  {
+   "source_id": "school:way/519706094",
+   "source_class": "school",
+   "name": "Saint Paul School",
+   "exposed_hazards": [
+    "liquefaction"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/519706094"
+   ]
+  },
+  {
+   "source_id": "school:way/53608614",
+   "source_class": "school",
+   "name": "Maple Elementary School",
+   "exposed_hazards": [
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/53608614"
+   ]
+  },
+  {
+   "source_id": "school:way/53610785",
+   "source_class": "school",
+   "name": "West Seattle High School",
+   "exposed_hazards": [
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/53610785"
+   ]
+  },
+  {
+   "source_id": "school:way/55504181",
+   "source_class": "school",
+   "name": "Rising Star Elementary School",
+   "exposed_hazards": [
+    "liquefaction",
+    "landslide",
+    "wildfire"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/55504181"
+   ]
+  },
+  {
+   "source_id": "school:way/55504212",
+   "source_class": "school",
+   "name": "Wing Luke Elementary School",
+   "exposed_hazards": [
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/55504212"
+   ]
+  },
+  {
+   "source_id": "school:way/58363994",
+   "source_class": "school",
+   "name": "Leschi Elementary School",
+   "exposed_hazards": [
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/58363994"
+   ]
+  },
+  {
+   "source_id": "school:way/614662698",
+   "source_class": "school",
+   "name": "Original Van Asselt Interim Site",
+   "exposed_hazards": [
+    "liquefaction",
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/614662698"
+   ]
+  },
+  {
+   "source_id": "school:way/684899517",
+   "source_class": "school",
+   "name": "Genesee Hill Elementary School",
+   "exposed_hazards": [
+    "liquefaction",
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/684899517"
+   ]
+  },
+  {
+   "source_id": "school:way/684974406",
+   "source_class": "school",
+   "name": "Louisa Boren STEM K-8",
+   "exposed_hazards": [
+    "landslide",
+    "wildfire"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/684974406"
+   ]
+  },
+  {
+   "source_id": "school:way/84264405",
+   "source_class": "school",
+   "name": "Olympic Hills Elementary School",
+   "exposed_hazards": [
+    "liquefaction"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/84264405"
+   ]
+  },
+  {
+   "source_id": "school:way/88026059",
+   "source_class": "school",
+   "name": "Dunlap Elementary School",
+   "exposed_hazards": [
+    "landslide"
+   ],
+   "unknown_hazards": [],
+   "planning_rule": "Relocate occupied school/hospital function outside all five zones; destination unassigned",
+   "destination_assigned": false,
+   "measured_relocation": false,
+   "source_urls": [
+    "https://www.openstreetmap.org/way/88026059"
+   ]
+  }
+ ],
+ "mapped_facility_rows": [
+  {
+   "hazard": "flood_river",
+   "source_class": "school",
+   "mapped_exposed_sites_subject_to_rule": 6,
+   "mapped_sites_with_unknown_hazard_cells": 0
+  },
+  {
+   "hazard": "flood_river",
+   "source_class": "hospital",
+   "mapped_exposed_sites_subject_to_rule": 0,
+   "mapped_sites_with_unknown_hazard_cells": 0
+  },
+  {
+   "hazard": "flood_river",
+   "source_class": "port",
+   "mapped_exposed_sites_subject_to_rule": 10,
+   "mapped_sites_with_unknown_hazard_cells": 0
+  },
+  {
+   "hazard": "flood_river",
+   "source_class": "hazmat",
+   "mapped_exposed_sites_subject_to_rule": 5,
+   "mapped_sites_with_unknown_hazard_cells": 0
+  },
+  {
+   "hazard": "flood_coast",
+   "source_class": "school",
+   "mapped_exposed_sites_subject_to_rule": 0,
+   "mapped_sites_with_unknown_hazard_cells": 0
+  },
+  {
+   "hazard": "flood_coast",
+   "source_class": "hospital",
+   "mapped_exposed_sites_subject_to_rule": 0,
+   "mapped_sites_with_unknown_hazard_cells": 0
+  },
+  {
+   "hazard": "flood_coast",
+   "source_class": "port",
+   "mapped_exposed_sites_subject_to_rule": 11,
+   "mapped_sites_with_unknown_hazard_cells": 0
+  },
+  {
+   "hazard": "flood_coast",
+   "source_class": "hazmat",
+   "mapped_exposed_sites_subject_to_rule": 5,
+   "mapped_sites_with_unknown_hazard_cells": 0
+  },
+  {
+   "hazard": "landslide",
+   "source_class": "school",
+   "mapped_exposed_sites_subject_to_rule": 58,
+   "mapped_sites_with_unknown_hazard_cells": 0
+  },
+  {
+   "hazard": "landslide",
+   "source_class": "hospital",
+   "mapped_exposed_sites_subject_to_rule": 1,
+   "mapped_sites_with_unknown_hazard_cells": 0
+  },
+  {
+   "hazard": "landslide",
+   "source_class": "port",
+   "mapped_exposed_sites_subject_to_rule": 6,
+   "mapped_sites_with_unknown_hazard_cells": 0
+  },
+  {
+   "hazard": "landslide",
+   "source_class": "hazmat",
+   "mapped_exposed_sites_subject_to_rule": 0,
+   "mapped_sites_with_unknown_hazard_cells": 0
+  },
+  {
+   "hazard": "liquefaction",
+   "source_class": "school",
+   "mapped_exposed_sites_subject_to_rule": 27,
+   "mapped_sites_with_unknown_hazard_cells": 3
+  },
+  {
+   "hazard": "liquefaction",
+   "source_class": "hospital",
+   "mapped_exposed_sites_subject_to_rule": 1,
+   "mapped_sites_with_unknown_hazard_cells": 0
+  },
+  {
+   "hazard": "liquefaction",
+   "source_class": "port",
+   "mapped_exposed_sites_subject_to_rule": 8,
+   "mapped_sites_with_unknown_hazard_cells": 2
+  },
+  {
+   "hazard": "liquefaction",
+   "source_class": "hazmat",
+   "mapped_exposed_sites_subject_to_rule": 4,
+   "mapped_sites_with_unknown_hazard_cells": 0
+  },
+  {
+   "hazard": "wildfire",
+   "source_class": "school",
+   "mapped_exposed_sites_subject_to_rule": 7,
+   "mapped_sites_with_unknown_hazard_cells": 0
+  },
+  {
+   "hazard": "wildfire",
+   "source_class": "hospital",
+   "mapped_exposed_sites_subject_to_rule": 2,
+   "mapped_sites_with_unknown_hazard_cells": 0
+  },
+  {
+   "hazard": "wildfire",
+   "source_class": "port",
+   "mapped_exposed_sites_subject_to_rule": 0,
+   "mapped_sites_with_unknown_hazard_cells": 0
+  },
+  {
+   "hazard": "wildfire",
+   "source_class": "hazmat",
+   "mapped_exposed_sites_subject_to_rule": 0,
+   "mapped_sites_with_unknown_hazard_cells": 0
+  }
+ ],
+ "facility_scope": "#i150 OSM site/campus groups, not footprint-use assignments or complete care/industrial inventories. Existing-site exposure stays unchanged until sourced destinations exist. Function relocation costs and service continuity are outside the residential mover/floor budget.",
+ "ledger": "data/building-uses/seattle-compact_sponge.csv",
+ "ledger_sha256": "70ea7af740ced1f3a50ca7977c21420b1fa4403f42fdc2caac7f7e70ebfe732a",
+ "method": "Original footprint ID on its exported 100 m cell; keep share from population change, heritage retained; resident-free after <=1e-6. Weighted counts use scored cell shares, touch counts reuse original fine footprint flags. Hazards overlap; do not sum hazards into unique buildings. Planned use is assigned from heritage/hazard class only, not inferred existing use."
+}

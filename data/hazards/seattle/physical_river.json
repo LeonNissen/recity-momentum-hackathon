@@ -1,0 +1,2699 @@
+{
+ "city": "seattle",
+ "hazard": "flood_river",
+ "label": "Physical RP500 river scenario (own model, fit reported)",
+ "kind": "own model: conservative 2-D local-inertial shallow water, no momentum advection",
+ "source": "data/hazards/seattle/physical_river.json",
+ "return_period_years": 500,
+ "bounds": [
+  -122.38503700398903,
+  47.479735689910015,
+  -122.2233402528475,
+  47.60999140610735
+ ],
+ "grid": {
+  "rows": 145,
+  "cols": 180,
+  "crs": "EPSG:4326",
+  "row_0": "north",
+  "dx_m": 67.5015787852406,
+  "dy_m": 99.32672096509549,
+  "export_factor": 5,
+  "elevation_source_grain_m": 30,
+  "river_source_grain_m": 90
+ },
+ "model": {
+  "equations": "dh/dt + dqx/dx + dqy/dy = source - storage capture; dq/dt = -g h_face grad(z+h) - g n² |q| q/h_face^(7/3)",
+  "solver": "tools/hazards/shallow_water.py",
+  "positivity": "shared face outflow limiter, no discarded water",
+  "boundaries": "all outer faces impermeable; only designated stage cells exchange water with a reservoir, fully ledgered",
+  "omitted": [
+   "momentum advection",
+   "waves",
+   "levees and culverts below grid",
+   "groundwater",
+   "surveyed bathymetry",
+   "lake control operations",
+   "real hydrograph calibration"
+  ],
+  "sources": {
+   "local_inertial": "https://landlab.readthedocs.io/en/latest/user_guide/overland_flow_user_guide.html",
+   "gpu_evaluation": "https://anuga.readthedocs.io/en/latest/parallel/use_gpu_offloading.html",
+   "locks": "https://www.nws.usace.army.mil/Media/News-Releases/Article/3538221/corps-of-engineers-modernizing-small-lock-machinery-controls/"
+  }
+ },
+ "inputs": {
+  "files": [
+   "data/toolkit/20261206T024843Z-export_grid-bece5c/grid_20m_4cc9ee4f.tif",
+   "data/toolkit/20261206T024852Z-export_grid-97377c/grid_20m_13a290d2.tif"
+  ],
+  "grids_20m": [
+   "d3c7c9c89492eacb",
+   "ce4ba5659c43fecf"
+  ],
+  "check_city": "91365d9e4bb2bf67",
+  "boundary_grid_100m": "8057e9fd01d762ba",
+  "retention_slope_grid_100m": "708d7abb87db6deb",
+  "building_exports": [
+   "9a3189f8c2b1a511",
+   "f7f7bae6c1351f45",
+   "c8da7baf8f53693d",
+   "2b08578da35d5e94"
+  ],
+  "plan": "data/rehousing/seattle-plan-compact_sponge.tif",
+  "plan_sha256": "d3461518a1c6ff99e71cd8ccb37fd061092981692f673f227e4ee3b1e790622d",
+  "style_sha256": "0287c9ea82e50ef9c5dbb66a6598958c146211b3bcfe113b2b82891c5e61adde",
+  "plan_residents_total": 709946.1062354848,
+  "boundary": {
+   "inlet_cells": 2,
+   "outlet_cells": 133,
+   "inlet_bounds": [
+    -122.28128158867322,
+    47.490964630961514,
+    -122.27409506640026,
+    47.49276126152975
+   ],
+   "upstream_limit": "Green River is outside the city export; its assumed hydrograph enters at the southernmost mapped Duwamish water section",
+   "outlet_stage_m": 0.0,
+   "initial_condition": "dry surface including unresolved channel",
+   "hydrograph": "half-cosine rise for 3 hours, then held through 12 hours; no recession modelled",
+   "bathymetry": "none invented: unmodified averaged GLO-30 surface elevation"
+  }
+ },
+ "assumptions": [
+  "Own scenario clock and hydrograph, not a forecast",
+  "GLO-30 surface elevation averaged to computational grid; roofs/trees unresolved, no measured river bed",
+  "Outer computational faces are closed; designated interior stage cells approximate the open estuary/offshore boundary, so domain truncation can affect flow",
+  "Manning n=.04 today, .10 on restored parks/wetlands; storage from #i119 plus explicit wetland ponding assumption",
+  "Storage initially empty, local capture unlimited by inlets, no infiltration; sensitivity removes storage and varies roughness",
+  "Own wet rule: at least 5 cm on non-permanent land; scored toolkit zones keep their own rule",
+  "Buildings after plan are weighted surviving current footprints, not a count of unplaced new buildings",
+  "North/south angular-grid dimensions approximated in metres at domain centre; no vertically surveyed or field-validated flood prediction"
+ ],
+ "retention": {
+  "source": "tools/hazards/sponge.py (#i119)",
+  "dimensions": {
+   "street_share_of_receiving_cell": 0.2,
+   "street_reservoir_depth_m": 0.15,
+   "street_void_fraction": 0.3,
+   "court_share_of_receiving_cell": 0.1,
+   "court_ponding_depth_m": 0.3,
+   "basin_share_of_freed_footprint": 0.3,
+   "basin_ponding_depth_m": 0.5,
+   "basin_max_slope_degrees": 5.0,
+   "main_infiltration_mm_h": 0.0,
+   "sensitivity_infiltration_mm_h": 5.0
+  },
+  "wetland_effective_storage_m": 0.15,
+  "wetland_assumption": "0.30 m ponding over 50% of a restored wetland cell; max with basin, no double count",
+  "roughness_today_n": 0.04,
+  "restored_roughness_n": 0.1,
+  "infiltration_mm_h": 0,
+  "initial_storage": "empty; unavailable-capacity sensitivity below",
+  "inlet": "instant local capture, no transfer from distant streets, storage does not drain during event",
+  "style_sha256": "0287c9ea82e50ef9c5dbb66a6598958c146211b3bcfe113b2b82891c5e61adde",
+  "installed_in_domain_m3": 1006127.425251519
+ },
+ "frames": [
+  {
+   "minute": 0.0,
+   "overlay": "physical_river/today_000.png",
+   "residents_in_water_today": 0.0,
+   "buildings_in_water_today": 0,
+   "wet_km2": 0.0,
+   "max_depth_m": 0.0,
+   "overlay_plan": "physical_river/plan_000.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 0.0,
+   "wet_km2_plan": 0.0,
+   "max_depth_m_plan": 0.0
+  },
+  {
+   "minute": 10.0,
+   "overlay": "physical_river/today_001.png",
+   "residents_in_water_today": 0.0,
+   "buildings_in_water_today": 0,
+   "wet_km2": 0.0,
+   "max_depth_m": 1.0655770301818848,
+   "overlay_plan": "physical_river/plan_001.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 0.0,
+   "wet_km2_plan": 0.0,
+   "max_depth_m_plan": 1.0655770301818848
+  },
+  {
+   "minute": 20.0,
+   "overlay": "physical_river/today_002.png",
+   "residents_in_water_today": 0.0,
+   "buildings_in_water_today": 0,
+   "wet_km2": 0.0,
+   "max_depth_m": 3.016939640045166,
+   "overlay_plan": "physical_river/plan_002.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 0.0,
+   "wet_km2_plan": 0.0,
+   "max_depth_m_plan": 3.016939640045166
+  },
+  {
+   "minute": 30.0,
+   "overlay": "physical_river/today_003.png",
+   "residents_in_water_today": 0.0,
+   "buildings_in_water_today": 0,
+   "wet_km2": 0.0,
+   "max_depth_m": 3.932180166244507,
+   "overlay_plan": "physical_river/plan_003.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 0.0,
+   "wet_km2_plan": 0.0,
+   "max_depth_m_plan": 3.932180166244507
+  },
+  {
+   "minute": 40.0,
+   "overlay": "physical_river/today_004.png",
+   "residents_in_water_today": 0.0,
+   "buildings_in_water_today": 0,
+   "wet_km2": 0.0,
+   "max_depth_m": 5.347041606903076,
+   "overlay_plan": "physical_river/plan_004.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 0.0,
+   "wet_km2_plan": 0.0,
+   "max_depth_m_plan": 5.347041606903076
+  },
+  {
+   "minute": 50.0,
+   "overlay": "physical_river/today_005.png",
+   "residents_in_water_today": 0.0,
+   "buildings_in_water_today": 0,
+   "wet_km2": 0.0,
+   "max_depth_m": 5.773664474487305,
+   "overlay_plan": "physical_river/plan_005.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 0.0,
+   "wet_km2_plan": 0.0,
+   "max_depth_m_plan": 5.773664474487305
+  },
+  {
+   "minute": 60.0,
+   "overlay": "physical_river/today_006.png",
+   "residents_in_water_today": 0.0,
+   "buildings_in_water_today": 0,
+   "wet_km2": 0.0,
+   "max_depth_m": 6.7243170738220215,
+   "overlay_plan": "physical_river/plan_006.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 0.0,
+   "wet_km2_plan": 0.0,
+   "max_depth_m_plan": 6.7243170738220215
+  },
+  {
+   "minute": 70.0,
+   "overlay": "physical_river/today_007.png",
+   "residents_in_water_today": 0.0,
+   "buildings_in_water_today": 0,
+   "wet_km2": 0.0,
+   "max_depth_m": 7.530635833740234,
+   "overlay_plan": "physical_river/plan_007.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 0.0,
+   "wet_km2_plan": 0.0,
+   "max_depth_m_plan": 7.530635833740234
+  },
+  {
+   "minute": 80.0,
+   "overlay": "physical_river/today_008.png",
+   "residents_in_water_today": 0.0,
+   "buildings_in_water_today": 0,
+   "wet_km2": 0.0,
+   "max_depth_m": 8.118391990661621,
+   "overlay_plan": "physical_river/plan_008.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 0.0,
+   "wet_km2_plan": 0.0,
+   "max_depth_m_plan": 8.118391990661621
+  },
+  {
+   "minute": 90.0,
+   "overlay": "physical_river/today_009.png",
+   "residents_in_water_today": 0.0,
+   "buildings_in_water_today": 0,
+   "wet_km2": 0.0,
+   "max_depth_m": 8.650578498840332,
+   "overlay_plan": "physical_river/plan_009.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 0.0,
+   "wet_km2_plan": 0.0,
+   "max_depth_m_plan": 8.650578498840332
+  },
+  {
+   "minute": 100.0,
+   "overlay": "physical_river/today_010.png",
+   "residents_in_water_today": 0.0,
+   "buildings_in_water_today": 5,
+   "wet_km2": 0.1073,
+   "max_depth_m": 9.336331367492676,
+   "overlay_plan": "physical_river/plan_010.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 5.0,
+   "wet_km2_plan": 0.1073,
+   "max_depth_m_plan": 9.336331367492676
+  },
+  {
+   "minute": 110.0,
+   "overlay": "physical_river/today_011.png",
+   "residents_in_water_today": 22.939,
+   "buildings_in_water_today": 14,
+   "wet_km2": 0.2548,
+   "max_depth_m": 9.847823143005371,
+   "overlay_plan": "physical_river/plan_011.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 7.0,
+   "wet_km2_plan": 0.2347,
+   "max_depth_m_plan": 9.847843170166016
+  },
+  {
+   "minute": 120.0,
+   "overlay": "physical_river/today_012.png",
+   "residents_in_water_today": 50.682,
+   "buildings_in_water_today": 38,
+   "wet_km2": 0.4626,
+   "max_depth_m": 10.264638900756836,
+   "overlay_plan": "physical_river/plan_012.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 19.0,
+   "wet_km2_plan": 0.4291,
+   "max_depth_m_plan": 10.264795303344727
+  },
+  {
+   "minute": 130.0,
+   "overlay": "physical_river/today_013.png",
+   "residents_in_water_today": 119.777,
+   "buildings_in_water_today": 76,
+   "wet_km2": 0.9588,
+   "max_depth_m": 10.591014862060547,
+   "overlay_plan": "physical_river/plan_013.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 37.0,
+   "wet_km2_plan": 0.932,
+   "max_depth_m_plan": 10.59144115447998
+  },
+  {
+   "minute": 140.0,
+   "overlay": "physical_river/today_014.png",
+   "residents_in_water_today": 365.633,
+   "buildings_in_water_today": 370,
+   "wet_km2": 1.8907,
+   "max_depth_m": 10.854362487792969,
+   "overlay_plan": "physical_river/plan_014.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 148.0,
+   "wet_km2_plan": 1.8438,
+   "max_depth_m_plan": 10.85500717163086
+  },
+  {
+   "minute": 150.0,
+   "overlay": "physical_river/today_015.png",
+   "residents_in_water_today": 1075.348,
+   "buildings_in_water_today": 894,
+   "wet_km2": 3.225,
+   "max_depth_m": 11.04422664642334,
+   "overlay_plan": "physical_river/plan_015.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 342.0,
+   "wet_km2_plan": 3.0775,
+   "max_depth_m_plan": 11.045072555541992
+  },
+  {
+   "minute": 160.0,
+   "overlay": "physical_river/today_016.png",
+   "residents_in_water_today": 2238.878,
+   "buildings_in_water_today": 1838,
+   "wet_km2": 4.6464,
+   "max_depth_m": 11.207660675048828,
+   "overlay_plan": "physical_river/plan_016.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 606.0,
+   "wet_km2_plan": 4.3782,
+   "max_depth_m_plan": 11.209709167480469
+  },
+  {
+   "minute": 170.0,
+   "overlay": "physical_river/today_017.png",
+   "residents_in_water_today": 3482.473,
+   "buildings_in_water_today": 2736,
+   "wet_km2": 5.9001,
+   "max_depth_m": 11.356355667114258,
+   "overlay_plan": "physical_river/plan_017.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 797.0,
+   "wet_km2_plan": 5.6051,
+   "max_depth_m_plan": 11.358782768249512
+  },
+  {
+   "minute": 180.0,
+   "overlay": "physical_river/today_018.png",
+   "residents_in_water_today": 4022.818,
+   "buildings_in_water_today": 3177,
+   "wet_km2": 7.1942,
+   "max_depth_m": 11.424320220947266,
+   "overlay_plan": "physical_river/plan_018.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 1006.0,
+   "wet_km2_plan": 6.926,
+   "max_depth_m_plan": 11.431355476379395
+  },
+  {
+   "minute": 190.0,
+   "overlay": "physical_river/today_019.png",
+   "residents_in_water_today": 4370.794,
+   "buildings_in_water_today": 3558,
+   "wet_km2": 8.2602,
+   "max_depth_m": 11.478754043579102,
+   "overlay_plan": "physical_river/plan_019.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 1188.0,
+   "wet_km2_plan": 7.9451,
+   "max_depth_m_plan": 11.487203598022461
+  },
+  {
+   "minute": 200.0,
+   "overlay": "physical_river/today_020.png",
+   "residents_in_water_today": 4589.643,
+   "buildings_in_water_today": 3876,
+   "wet_km2": 9.172,
+   "max_depth_m": 11.506875991821289,
+   "overlay_plan": "physical_river/plan_020.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 1348.0,
+   "wet_km2_plan": 8.8703,
+   "max_depth_m_plan": 11.514460563659668
+  },
+  {
+   "minute": 210.0,
+   "overlay": "physical_river/today_021.png",
+   "residents_in_water_today": 4707.42,
+   "buildings_in_water_today": 4118,
+   "wet_km2": 10.58,
+   "max_depth_m": 11.52424144744873,
+   "overlay_plan": "physical_river/plan_021.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 1542.0,
+   "wet_km2_plan": 9.99,
+   "max_depth_m_plan": 11.542346000671387
+  },
+  {
+   "minute": 220.0,
+   "overlay": "physical_river/today_022.png",
+   "residents_in_water_today": 4831.915,
+   "buildings_in_water_today": 4307,
+   "wet_km2": 11.8539,
+   "max_depth_m": 11.570123672485352,
+   "overlay_plan": "physical_river/plan_022.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 1655.0,
+   "wet_km2_plan": 11.2974,
+   "max_depth_m_plan": 11.587624549865723
+  },
+  {
+   "minute": 230.0,
+   "overlay": "physical_river/today_023.png",
+   "residents_in_water_today": 4941.829,
+   "buildings_in_water_today": 4480,
+   "wet_km2": 13.1077,
+   "max_depth_m": 11.578958511352539,
+   "overlay_plan": "physical_river/plan_023.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 1741.0,
+   "wet_km2_plan": 12.5043,
+   "max_depth_m_plan": 11.582809448242188
+  },
+  {
+   "minute": 240.0,
+   "overlay": "physical_river/today_024.png",
+   "residents_in_water_today": 4997.552,
+   "buildings_in_water_today": 4685,
+   "wet_km2": 14.3213,
+   "max_depth_m": 11.575727462768555,
+   "overlay_plan": "physical_river/plan_024.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 1893.0,
+   "wet_km2_plan": 13.6374,
+   "max_depth_m_plan": 11.616541862487793
+  },
+  {
+   "minute": 250.0,
+   "overlay": "physical_river/today_025.png",
+   "residents_in_water_today": 5153.889,
+   "buildings_in_water_today": 4914,
+   "wet_km2": 15.5281,
+   "max_depth_m": 11.611660957336426,
+   "overlay_plan": "physical_river/plan_025.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 2028.0,
+   "wet_km2_plan": 14.8174,
+   "max_depth_m_plan": 11.656549453735352
+  },
+  {
+   "minute": 260.0,
+   "overlay": "physical_river/today_026.png",
+   "residents_in_water_today": 5167.666,
+   "buildings_in_water_today": 5055,
+   "wet_km2": 16.3059,
+   "max_depth_m": 11.628667831420898,
+   "overlay_plan": "physical_river/plan_026.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 2182.0,
+   "wet_km2_plan": 15.803,
+   "max_depth_m_plan": 11.692232131958008
+  },
+  {
+   "minute": 270.0,
+   "overlay": "physical_river/today_027.png",
+   "residents_in_water_today": 5220.528,
+   "buildings_in_water_today": 5168,
+   "wet_km2": 16.9562,
+   "max_depth_m": 11.67287826538086,
+   "overlay_plan": "physical_river/plan_027.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 2277.0,
+   "wet_km2_plan": 16.44,
+   "max_depth_m_plan": 11.709834098815918
+  },
+  {
+   "minute": 280.0,
+   "overlay": "physical_river/today_028.png",
+   "residents_in_water_today": 5242.289,
+   "buildings_in_water_today": 5266,
+   "wet_km2": 17.4993,
+   "max_depth_m": 11.674344062805176,
+   "overlay_plan": "physical_river/plan_028.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 2349.0,
+   "wet_km2_plan": 17.1104,
+   "max_depth_m_plan": 11.74754810333252
+  },
+  {
+   "minute": 290.0,
+   "overlay": "physical_river/today_029.png",
+   "residents_in_water_today": 5268.291,
+   "buildings_in_water_today": 5324,
+   "wet_km2": 17.8077,
+   "max_depth_m": 11.684074401855469,
+   "overlay_plan": "physical_river/plan_029.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 2406.0,
+   "wet_km2_plan": 17.573,
+   "max_depth_m_plan": 11.7838716506958
+  },
+  {
+   "minute": 300.0,
+   "overlay": "physical_river/today_030.png",
+   "residents_in_water_today": 5289.368,
+   "buildings_in_water_today": 5377,
+   "wet_km2": 18.0491,
+   "max_depth_m": 11.70700454711914,
+   "overlay_plan": "physical_river/plan_030.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 2451.0,
+   "wet_km2_plan": 17.9083,
+   "max_depth_m_plan": 11.796883583068848
+  },
+  {
+   "minute": 310.0,
+   "overlay": "physical_river/today_031.png",
+   "residents_in_water_today": 5315.508,
+   "buildings_in_water_today": 5405,
+   "wet_km2": 18.2569,
+   "max_depth_m": 11.72691822052002,
+   "overlay_plan": "physical_river/plan_031.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 2480.0,
+   "wet_km2_plan": 18.1161,
+   "max_depth_m_plan": 11.794631958007812
+  },
+  {
+   "minute": 320.0,
+   "overlay": "physical_river/today_032.png",
+   "residents_in_water_today": 5328.59,
+   "buildings_in_water_today": 5427,
+   "wet_km2": 18.3508,
+   "max_depth_m": 11.746475219726562,
+   "overlay_plan": "physical_river/plan_032.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 2498.0,
+   "wet_km2_plan": 18.2703,
+   "max_depth_m_plan": 11.816822052001953
+  },
+  {
+   "minute": 330.0,
+   "overlay": "physical_river/today_033.png",
+   "residents_in_water_today": 5349.038,
+   "buildings_in_water_today": 5466,
+   "wet_km2": 18.4983,
+   "max_depth_m": 11.750786781311035,
+   "overlay_plan": "physical_river/plan_033.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 2530.0,
+   "wet_km2_plan": 18.505,
+   "max_depth_m_plan": 11.829656600952148
+  },
+  {
+   "minute": 340.0,
+   "overlay": "physical_river/today_034.png",
+   "residents_in_water_today": 5354.935,
+   "buildings_in_water_today": 5472,
+   "wet_km2": 18.619,
+   "max_depth_m": 11.756969451904297,
+   "overlay_plan": "physical_river/plan_034.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 2554.0,
+   "wet_km2_plan": 18.6391,
+   "max_depth_m_plan": 11.836249351501465
+  },
+  {
+   "minute": 350.0,
+   "overlay": "physical_river/today_035.png",
+   "residents_in_water_today": 5377.548,
+   "buildings_in_water_today": 5498,
+   "wet_km2": 18.6726,
+   "max_depth_m": 11.762702941894531,
+   "overlay_plan": "physical_river/plan_035.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 2575.0,
+   "wet_km2_plan": 18.7464,
+   "max_depth_m_plan": 11.835088729858398
+  },
+  {
+   "minute": 360.0,
+   "overlay": "physical_river/today_036.png",
+   "residents_in_water_today": 5377.74,
+   "buildings_in_water_today": 5504,
+   "wet_km2": 18.7196,
+   "max_depth_m": 11.761945724487305,
+   "overlay_plan": "physical_river/plan_036.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 2588.0,
+   "wet_km2_plan": 18.8469,
+   "max_depth_m_plan": 11.841567993164062
+  },
+  {
+   "minute": 370.0,
+   "overlay": "physical_river/today_037.png",
+   "residents_in_water_today": 5377.851,
+   "buildings_in_water_today": 5509,
+   "wet_km2": 18.7665,
+   "max_depth_m": 11.766511917114258,
+   "overlay_plan": "physical_river/plan_037.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 2594.0,
+   "wet_km2_plan": 18.9006,
+   "max_depth_m_plan": 11.844833374023438
+  },
+  {
+   "minute": 380.0,
+   "overlay": "physical_river/today_038.png",
+   "residents_in_water_today": 5444.765,
+   "buildings_in_water_today": 5530,
+   "wet_km2": 18.8201,
+   "max_depth_m": 11.76924991607666,
+   "overlay_plan": "physical_river/plan_038.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 2598.0,
+   "wet_km2_plan": 18.9341,
+   "max_depth_m_plan": 11.849736213684082
+  },
+  {
+   "minute": 390.0,
+   "overlay": "physical_river/today_039.png",
+   "residents_in_water_today": 5445.472,
+   "buildings_in_water_today": 5533,
+   "wet_km2": 18.8402,
+   "max_depth_m": 11.769247055053711,
+   "overlay_plan": "physical_river/plan_039.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 2599.0,
+   "wet_km2_plan": 18.9542,
+   "max_depth_m_plan": 11.857064247131348
+  },
+  {
+   "minute": 400.0,
+   "overlay": "physical_river/today_040.png",
+   "residents_in_water_today": 5446.837,
+   "buildings_in_water_today": 5539,
+   "wet_km2": 18.8536,
+   "max_depth_m": 11.770048141479492,
+   "overlay_plan": "physical_river/plan_040.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 2599.0,
+   "wet_km2_plan": 18.9743,
+   "max_depth_m_plan": 11.86370849609375
+  },
+  {
+   "minute": 410.0,
+   "overlay": "physical_river/today_041.png",
+   "residents_in_water_today": 5446.837,
+   "buildings_in_water_today": 5543,
+   "wet_km2": 18.8738,
+   "max_depth_m": 11.769674301147461,
+   "overlay_plan": "physical_river/plan_041.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 2599.0,
+   "wet_km2_plan": 18.9944,
+   "max_depth_m_plan": 11.86545467376709
+  },
+  {
+   "minute": 420.0,
+   "overlay": "physical_river/today_042.png",
+   "residents_in_water_today": 5447.112,
+   "buildings_in_water_today": 5544,
+   "wet_km2": 18.8805,
+   "max_depth_m": 11.768698692321777,
+   "overlay_plan": "physical_river/plan_042.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 2602.0,
+   "wet_km2_plan": 19.0146,
+   "max_depth_m_plan": 11.868317604064941
+  },
+  {
+   "minute": 430.0,
+   "overlay": "physical_river/today_043.png",
+   "residents_in_water_today": 5447.112,
+   "buildings_in_water_today": 5544,
+   "wet_km2": 18.8872,
+   "max_depth_m": 11.77028751373291,
+   "overlay_plan": "physical_river/plan_043.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 2604.0,
+   "wet_km2_plan": 19.0213,
+   "max_depth_m_plan": 11.870067596435547
+  },
+  {
+   "minute": 440.0,
+   "overlay": "physical_river/today_044.png",
+   "residents_in_water_today": 5447.112,
+   "buildings_in_water_today": 5544,
+   "wet_km2": 18.8872,
+   "max_depth_m": 11.769688606262207,
+   "overlay_plan": "physical_river/plan_044.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 2604.0,
+   "wet_km2_plan": 19.028,
+   "max_depth_m_plan": 11.869996070861816
+  },
+  {
+   "minute": 450.0,
+   "overlay": "physical_river/today_045.png",
+   "residents_in_water_today": 5447.112,
+   "buildings_in_water_today": 5544,
+   "wet_km2": 18.8872,
+   "max_depth_m": 11.768766403198242,
+   "overlay_plan": "physical_river/plan_045.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 2604.0,
+   "wet_km2_plan": 19.0347,
+   "max_depth_m_plan": 11.870938301086426
+  },
+  {
+   "minute": 460.0,
+   "overlay": "physical_river/today_046.png",
+   "residents_in_water_today": 5447.285,
+   "buildings_in_water_today": 5545,
+   "wet_km2": 18.8939,
+   "max_depth_m": 11.76940631866455,
+   "overlay_plan": "physical_river/plan_046.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 2604.0,
+   "wet_km2_plan": 19.0347,
+   "max_depth_m_plan": 11.870409965515137
+  },
+  {
+   "minute": 470.0,
+   "overlay": "physical_river/today_047.png",
+   "residents_in_water_today": 5447.285,
+   "buildings_in_water_today": 5547,
+   "wet_km2": 18.9073,
+   "max_depth_m": 11.769227027893066,
+   "overlay_plan": "physical_river/plan_047.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 2604.0,
+   "wet_km2_plan": 19.0414,
+   "max_depth_m_plan": 11.871031761169434
+  },
+  {
+   "minute": 480.0,
+   "overlay": "physical_river/today_048.png",
+   "residents_in_water_today": 5447.285,
+   "buildings_in_water_today": 5547,
+   "wet_km2": 18.914,
+   "max_depth_m": 11.770453453063965,
+   "overlay_plan": "physical_river/plan_048.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 2607.0,
+   "wet_km2_plan": 19.0548,
+   "max_depth_m_plan": 11.871379852294922
+  },
+  {
+   "minute": 490.0,
+   "overlay": "physical_river/today_049.png",
+   "residents_in_water_today": 5448.353,
+   "buildings_in_water_today": 5548,
+   "wet_km2": 18.9274,
+   "max_depth_m": 11.771138191223145,
+   "overlay_plan": "physical_river/plan_049.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 2609.0,
+   "wet_km2_plan": 19.0682,
+   "max_depth_m_plan": 11.872037887573242
+  },
+  {
+   "minute": 500.0,
+   "overlay": "physical_river/today_050.png",
+   "residents_in_water_today": 5448.353,
+   "buildings_in_water_today": 5548,
+   "wet_km2": 18.9341,
+   "max_depth_m": 11.770567893981934,
+   "overlay_plan": "physical_river/plan_050.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 2609.0,
+   "wet_km2_plan": 19.0749,
+   "max_depth_m_plan": 11.871673583984375
+  },
+  {
+   "minute": 510.0,
+   "overlay": "physical_river/today_051.png",
+   "residents_in_water_today": 5448.353,
+   "buildings_in_water_today": 5548,
+   "wet_km2": 18.9341,
+   "max_depth_m": 11.770713806152344,
+   "overlay_plan": "physical_river/plan_051.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 2609.0,
+   "wet_km2_plan": 19.0749,
+   "max_depth_m_plan": 11.871849060058594
+  },
+  {
+   "minute": 520.0,
+   "overlay": "physical_river/today_052.png",
+   "residents_in_water_today": 5448.353,
+   "buildings_in_water_today": 5548,
+   "wet_km2": 18.9341,
+   "max_depth_m": 11.770329475402832,
+   "overlay_plan": "physical_river/plan_052.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 2609.0,
+   "wet_km2_plan": 19.0749,
+   "max_depth_m_plan": 11.871792793273926
+  },
+  {
+   "minute": 530.0,
+   "overlay": "physical_river/today_053.png",
+   "residents_in_water_today": 5448.353,
+   "buildings_in_water_today": 5548,
+   "wet_km2": 18.9341,
+   "max_depth_m": 11.770221710205078,
+   "overlay_plan": "physical_river/plan_053.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 2609.0,
+   "wet_km2_plan": 19.0749,
+   "max_depth_m_plan": 11.87153434753418
+  },
+  {
+   "minute": 540.0,
+   "overlay": "physical_river/today_054.png",
+   "residents_in_water_today": 5448.353,
+   "buildings_in_water_today": 5548,
+   "wet_km2": 18.9341,
+   "max_depth_m": 11.770100593566895,
+   "overlay_plan": "physical_river/plan_054.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 2609.0,
+   "wet_km2_plan": 19.0749,
+   "max_depth_m_plan": 11.87219524383545
+  },
+  {
+   "minute": 550.0,
+   "overlay": "physical_river/today_055.png",
+   "residents_in_water_today": 5448.353,
+   "buildings_in_water_today": 5548,
+   "wet_km2": 18.9341,
+   "max_depth_m": 11.7699613571167,
+   "overlay_plan": "physical_river/plan_055.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 2609.0,
+   "wet_km2_plan": 19.0816,
+   "max_depth_m_plan": 11.87207317352295
+  },
+  {
+   "minute": 560.0,
+   "overlay": "physical_river/today_056.png",
+   "residents_in_water_today": 5448.353,
+   "buildings_in_water_today": 5548,
+   "wet_km2": 18.9341,
+   "max_depth_m": 11.770029067993164,
+   "overlay_plan": "physical_river/plan_056.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 2609.0,
+   "wet_km2_plan": 19.0816,
+   "max_depth_m_plan": 11.872515678405762
+  },
+  {
+   "minute": 570.0,
+   "overlay": "physical_river/today_057.png",
+   "residents_in_water_today": 5448.353,
+   "buildings_in_water_today": 5548,
+   "wet_km2": 18.9341,
+   "max_depth_m": 11.769615173339844,
+   "overlay_plan": "physical_river/plan_057.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 2611.0,
+   "wet_km2_plan": 19.0883,
+   "max_depth_m_plan": 11.872794151306152
+  },
+  {
+   "minute": 580.0,
+   "overlay": "physical_river/today_058.png",
+   "residents_in_water_today": 5448.353,
+   "buildings_in_water_today": 5548,
+   "wet_km2": 18.9341,
+   "max_depth_m": 11.769603729248047,
+   "overlay_plan": "physical_river/plan_058.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 2611.0,
+   "wet_km2_plan": 19.0883,
+   "max_depth_m_plan": 11.872604370117188
+  },
+  {
+   "minute": 590.0,
+   "overlay": "physical_river/today_059.png",
+   "residents_in_water_today": 5448.353,
+   "buildings_in_water_today": 5548,
+   "wet_km2": 18.9341,
+   "max_depth_m": 11.769733428955078,
+   "overlay_plan": "physical_river/plan_059.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 2611.0,
+   "wet_km2_plan": 19.0883,
+   "max_depth_m_plan": 11.873186111450195
+  },
+  {
+   "minute": 600.0,
+   "overlay": "physical_river/today_060.png",
+   "residents_in_water_today": 5448.353,
+   "buildings_in_water_today": 5548,
+   "wet_km2": 18.9341,
+   "max_depth_m": 11.76990795135498,
+   "overlay_plan": "physical_river/plan_060.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 2611.0,
+   "wet_km2_plan": 19.0883,
+   "max_depth_m_plan": 11.873199462890625
+  },
+  {
+   "minute": 610.0,
+   "overlay": "physical_river/today_061.png",
+   "residents_in_water_today": 5448.353,
+   "buildings_in_water_today": 5548,
+   "wet_km2": 18.9341,
+   "max_depth_m": 11.770246505737305,
+   "overlay_plan": "physical_river/plan_061.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 2611.0,
+   "wet_km2_plan": 19.0883,
+   "max_depth_m_plan": 11.873648643493652
+  },
+  {
+   "minute": 620.0,
+   "overlay": "physical_river/today_062.png",
+   "residents_in_water_today": 5448.353,
+   "buildings_in_water_today": 5548,
+   "wet_km2": 18.9341,
+   "max_depth_m": 11.7704496383667,
+   "overlay_plan": "physical_river/plan_062.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 2611.0,
+   "wet_km2_plan": 19.0883,
+   "max_depth_m_plan": 11.873758316040039
+  },
+  {
+   "minute": 630.0,
+   "overlay": "physical_river/today_063.png",
+   "residents_in_water_today": 5448.353,
+   "buildings_in_water_today": 5548,
+   "wet_km2": 18.9341,
+   "max_depth_m": 11.770727157592773,
+   "overlay_plan": "physical_river/plan_063.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 2611.0,
+   "wet_km2_plan": 19.0883,
+   "max_depth_m_plan": 11.874324798583984
+  },
+  {
+   "minute": 640.0,
+   "overlay": "physical_river/today_064.png",
+   "residents_in_water_today": 5448.353,
+   "buildings_in_water_today": 5548,
+   "wet_km2": 18.9341,
+   "max_depth_m": 11.770792007446289,
+   "overlay_plan": "physical_river/plan_064.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 2611.0,
+   "wet_km2_plan": 19.0883,
+   "max_depth_m_plan": 11.874600410461426
+  },
+  {
+   "minute": 650.0,
+   "overlay": "physical_river/today_065.png",
+   "residents_in_water_today": 5448.353,
+   "buildings_in_water_today": 5548,
+   "wet_km2": 18.9341,
+   "max_depth_m": 11.770962715148926,
+   "overlay_plan": "physical_river/plan_065.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 2611.0,
+   "wet_km2_plan": 19.0883,
+   "max_depth_m_plan": 11.874662399291992
+  },
+  {
+   "minute": 660.0,
+   "overlay": "physical_river/today_066.png",
+   "residents_in_water_today": 5448.353,
+   "buildings_in_water_today": 5548,
+   "wet_km2": 18.9341,
+   "max_depth_m": 11.770895957946777,
+   "overlay_plan": "physical_river/plan_066.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 2611.0,
+   "wet_km2_plan": 19.095,
+   "max_depth_m_plan": 11.875031471252441
+  },
+  {
+   "minute": 670.0,
+   "overlay": "physical_river/today_067.png",
+   "residents_in_water_today": 5448.353,
+   "buildings_in_water_today": 5548,
+   "wet_km2": 18.9341,
+   "max_depth_m": 11.770808219909668,
+   "overlay_plan": "physical_river/plan_067.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 2611.0,
+   "wet_km2_plan": 19.095,
+   "max_depth_m_plan": 11.875103950500488
+  },
+  {
+   "minute": 680.0,
+   "overlay": "physical_river/today_068.png",
+   "residents_in_water_today": 5448.353,
+   "buildings_in_water_today": 5548,
+   "wet_km2": 18.9341,
+   "max_depth_m": 11.770644187927246,
+   "overlay_plan": "physical_river/plan_068.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 2611.0,
+   "wet_km2_plan": 19.095,
+   "max_depth_m_plan": 11.875274658203125
+  },
+  {
+   "minute": 690.0,
+   "overlay": "physical_river/today_069.png",
+   "residents_in_water_today": 5448.353,
+   "buildings_in_water_today": 5548,
+   "wet_km2": 18.9341,
+   "max_depth_m": 11.770730018615723,
+   "overlay_plan": "physical_river/plan_069.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 2611.0,
+   "wet_km2_plan": 19.095,
+   "max_depth_m_plan": 11.87491226196289
+  },
+  {
+   "minute": 700.0,
+   "overlay": "physical_river/today_070.png",
+   "residents_in_water_today": 5448.353,
+   "buildings_in_water_today": 5548,
+   "wet_km2": 18.9341,
+   "max_depth_m": 11.770784378051758,
+   "overlay_plan": "physical_river/plan_070.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 2611.0,
+   "wet_km2_plan": 19.095,
+   "max_depth_m_plan": 11.874786376953125
+  },
+  {
+   "minute": 710.0,
+   "overlay": "physical_river/today_071.png",
+   "residents_in_water_today": 5448.353,
+   "buildings_in_water_today": 5548,
+   "wet_km2": 18.9341,
+   "max_depth_m": 11.770703315734863,
+   "overlay_plan": "physical_river/plan_071.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 2611.0,
+   "wet_km2_plan": 19.095,
+   "max_depth_m_plan": 11.874909400939941
+  },
+  {
+   "minute": 720.0,
+   "overlay": "physical_river/today_072.png",
+   "residents_in_water_today": 5448.353,
+   "buildings_in_water_today": 5548,
+   "wet_km2": 18.9341,
+   "max_depth_m": 11.770730018615723,
+   "overlay_plan": "physical_river/plan_072.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 2611.0,
+   "wet_km2_plan": 19.095,
+   "max_depth_m_plan": 11.874752044677734
+  }
+ ],
+ "timestep": "10 minutes between output frames, adaptive hydraulic substeps",
+ "depth_stack": {
+  "file": "physical_river.npz",
+  "arrays": {
+   "elevation_m": "float32 (145, 180)",
+   "bounds": "float64 (4,)",
+   "minutes": "float32 (73,)",
+   "permanent_water": "bool (145, 180)",
+   "storage_capacity_m": "float32 (145, 180)",
+   "depth_m": "float32 (73, 145, 180)",
+   "depth_cm": "uint16 (73, 145, 180)",
+   "surface_m": "float32 (73, 145, 180)",
+   "arrival_min": "float32 (145, 180)",
+   "velocity_x_m_s": "float32 (73, 145, 180)",
+   "velocity_y_m_s": "float32 (73, 145, 180)",
+   "storage_m": "float32 (73, 145, 180)",
+   "depth_m_plan": "float32 (73, 145, 180)",
+   "depth_cm_plan": "uint16 (73, 145, 180)",
+   "surface_m_plan": "float32 (73, 145, 180)",
+   "arrival_min_plan": "float32 (145, 180)",
+   "velocity_x_m_s_plan": "float32 (73, 145, 180)",
+   "velocity_y_m_s_plan": "float32 (73, 145, 180)",
+   "storage_m_plan": "float32 (73, 145, 180)",
+   "toolkit_rp500_depth_m": "float32 (145, 180)",
+   "mismatch_m": "float32 (145, 180)"
+  },
+  "surface": "surface_m and surface_m_plan are EGM2008 metres, NaN dry; depth_m plus elevation_m; row 0 north, EPSG:4326 bounds",
+  "velocity_axes": "x east, y toward increasing row (south), m/s"
+ },
+ "check": {
+  "mass_balance_today": {
+   "max_abs_residual_m3": 2.0265579223632812e-06,
+   "max_relative_residual": 2.6719135513703254e-15,
+   "tolerance_relative": 1e-07,
+   "passed": true,
+   "equation": "initial + hydrograph inflow + signed stage-reservoir exchange = surface + stored"
+  },
+  "mass_balance_plan": {
+   "max_abs_residual_m3": 2.7837231755256653e-06,
+   "max_relative_residual": 3.700499422218402e-15,
+   "tolerance_relative": 1e-07,
+   "passed": true,
+   "equation": "initial + hydrograph inflow + signed stage-reservoir exchange = surface + stored"
+  },
+  "toolkit_rp500_fit": {
+   "extent_iou": 0.757,
+   "depth_rmse_m_on_union": 2.726733067827815,
+   "depth_bias_m_on_union": 0.03277589937435545,
+   "target_volume_m3": 70415960.92050414,
+   "model_volume_on_land_m3": 71205655.6497255,
+   "target_wet_cells": 3485,
+   "model_wet_cells": 2824,
+   "false_wet_cells": 106,
+   "missed_wet_cells": 767
+  }
+ },
+ "calibration": {
+  "parameter": "single inlet hydrograph amplitude (assumption, not observed discharge)",
+  "objective": "1 - extent IoU + depth RMSE / 5 m, on valid non-permanent city land",
+  "acceptance": {
+   "minimum_iou": 0.5,
+   "maximum_depth_rmse_m": 3.0
+  },
+  "search": [
+   {
+    "peak_discharge_m3_s": 500.0,
+    "objective": 1.541165811627033,
+    "extent_iou": 0.134,
+    "depth_rmse_m_on_union": 3.3758290581351655,
+    "depth_bias_m_on_union": -2.8169686538523604,
+    "target_volume_m3": 70415960.92050414,
+    "model_volume_on_land_m3": 4122734.0042896587,
+    "target_wet_cells": 3485,
+    "model_wet_cells": 494,
+    "false_wet_cells": 25,
+    "missed_wet_cells": 3016
+   },
+   {
+    "peak_discharge_m3_s": 1500.0,
+    "objective": 1.3006124841166078,
+    "extent_iou": 0.321,
+    "depth_rmse_m_on_union": 3.108062420583038,
+    "depth_bias_m_on_union": -2.3205214276753714,
+    "target_volume_m3": 70415960.92050414,
+    "model_volume_on_land_m3": 15510282.080284134,
+    "target_wet_cells": 3485,
+    "model_wet_cells": 1178,
+    "false_wet_cells": 44,
+    "missed_wet_cells": 2351
+   },
+   {
+    "peak_discharge_m3_s": 3000.0,
+    "objective": 1.030624352285202,
+    "extent_iou": 0.532,
+    "depth_rmse_m_on_union": 2.813121761426011,
+    "depth_bias_m_on_union": -1.6797301853577746,
+    "target_volume_m3": 70415960.92050414,
+    "model_volume_on_land_m3": 30514443.637669813,
+    "target_wet_cells": 3485,
+    "model_wet_cells": 1944,
+    "false_wet_cells": 58,
+    "missed_wet_cells": 1599
+   },
+   {
+    "peak_discharge_m3_s": 6000.0,
+    "objective": 0.8452982758931052,
+    "extent_iou": 0.679,
+    "depth_rmse_m_on_union": 2.6214913794655264,
+    "depth_bias_m_on_union": -0.9004839793001872,
+    "target_volume_m3": 70415960.92050414,
+    "model_volume_on_land_m3": 48916978.3860291,
+    "target_wet_cells": 3485,
+    "model_wet_cells": 2495,
+    "false_wet_cells": 76,
+    "missed_wet_cells": 1066
+   },
+   {
+    "peak_discharge_m3_s": 12000.0,
+    "objective": 0.788346613565563,
+    "extent_iou": 0.757,
+    "depth_rmse_m_on_union": 2.726733067827815,
+    "depth_bias_m_on_union": 0.03277589937435545,
+    "target_volume_m3": 70415960.92050414,
+    "model_volume_on_land_m3": 71205655.6497255,
+    "target_wet_cells": 3485,
+    "model_wet_cells": 2824,
+    "false_wet_cells": 106,
+    "missed_wet_cells": 767
+   },
+   {
+    "peak_discharge_m3_s": 9000.0,
+    "objective": 0.8001610950727612,
+    "extent_iou": 0.727,
+    "depth_rmse_m_on_union": 2.635805475363806,
+    "depth_bias_m_on_union": -0.3905161275918235,
+    "target_volume_m3": 70415960.92050414,
+    "model_volume_on_land_m3": 61050409.13407993,
+    "target_wet_cells": 3485,
+    "model_wet_cells": 2693,
+    "false_wet_cells": 92,
+    "missed_wet_cells": 884
+   },
+   {
+    "peak_discharge_m3_s": 15000.0,
+    "objective": 0.8016362634854834,
+    "extent_iou": 0.771,
+    "depth_rmse_m_on_union": 2.863181317427417,
+    "depth_bias_m_on_union": 0.40841171950379723,
+    "target_volume_m3": 70415960.92050414,
+    "model_volume_on_land_m3": 80265821.278752,
+    "target_wet_cells": 3485,
+    "model_wet_cells": 2887,
+    "false_wet_cells": 112,
+    "missed_wet_cells": 710
+   }
+  ],
+  "selected": {
+   "peak_discharge_m3_s": 12000.0,
+   "objective": 0.788346613565563,
+   "extent_iou": 0.757,
+   "depth_rmse_m_on_union": 2.726733067827815,
+   "depth_bias_m_on_union": 0.03277589937435545,
+   "target_volume_m3": 70415960.92050414,
+   "model_volume_on_land_m3": 71205655.6497255,
+   "target_wet_cells": 3485,
+   "model_wet_cells": 2824,
+   "false_wet_cells": 106,
+   "missed_wet_cells": 767
+  },
+  "within_declared_tolerance": true,
+  "note": "A numerical balance is not field validation. If fit fails, the own scenario is explicitly uncalibrated; scored map remains toolkit RP500."
+ },
+ "sensitivity": [
+  {
+   "case": "plan_no_available_storage_capacity",
+   "final": {
+    "residents": 0.0,
+    "buildings": 2611.0,
+    "wet_km2": 19.095015449047846
+   },
+   "mass_balance": {
+    "max_abs_residual_m3": 3.6656856536865234e-06,
+    "max_relative_residual": 4.869403626129085e-15,
+    "tolerance_relative": 1e-07,
+    "passed": true,
+    "equation": "initial + hydrograph inflow + signed stage-reservoir exchange = surface + stored"
+   },
+   "max_final_depth_difference_m": 0.12972523272037506
+  },
+  {
+   "case": "today_roughness_plus_25_percent",
+   "final": {
+    "residents": 5524.0560126564815,
+    "buildings": 5602,
+    "wet_km2": 19.34979444731464
+   },
+   "mass_balance": {
+    "max_abs_residual_m3": 3.516674041748047e-06,
+    "max_relative_residual": 4.7412462715329565e-15,
+    "tolerance_relative": 1e-07,
+    "passed": true,
+    "equation": "initial + hydrograph inflow + signed stage-reservoir exchange = surface + stored"
+   },
+   "max_final_depth_difference_m": 3.0600266456604004
+  }
+ ],
+ "warning": {
+  "today": {
+   "first_residents_in_water_minute": 110.0,
+   "peak_frame": 49,
+   "peak_minute": 490.0,
+   "peak_residents": 5448.353,
+   "first_to_peak_minutes": 380.0,
+   "first_land_water_minute": 100.0,
+   "peak_wet_area_minute": 500.0,
+   "peak_land_depth_minute": 490.0,
+   "first_water_to_peak_area_minutes": 400.0,
+   "first_water_to_peak_depth_minutes": 390.0,
+   "timing_resolution_minutes": 10,
+   "forecast_horizon_minutes": 360,
+   "forecast_context": "hazard_ml/extreme_water 6-hour forecast; this assumed event clock is NOT its prediction or a warning guarantee"
+  },
+  "plan": {
+   "first_residents_in_water_minute": null,
+   "peak_frame": 0,
+   "peak_minute": 0.0,
+   "peak_residents": 0.0,
+   "first_to_peak_minutes": null,
+   "first_land_water_minute": 100.0,
+   "peak_wet_area_minute": 660.0,
+   "peak_land_depth_minute": 680.0,
+   "first_water_to_peak_area_minutes": 560.0,
+   "first_water_to_peak_depth_minutes": 580.0,
+   "timing_resolution_minutes": 10,
+   "forecast_horizon_minutes": 360,
+   "forecast_context": "hazard_ml/extreme_water 6-hour forecast; this assumed event clock is NOT its prediction or a warning guarantee"
+  }
+ },
+ "summary": {
+  "peak_frame_today": 49,
+  "peak_frame_plan": 0,
+  "worst_case_frame_today": 72,
+  "worst_case_frame_plan": 72,
+  "worst_case_definition": "end of 12-hour maximum-forcing scenario (also river calibration endpoint); resident peaks separately reported",
+  "peak_today": {
+   "minute": 490.0,
+   "overlay": "physical_river/today_049.png",
+   "residents_in_water_today": 5448.353,
+   "buildings_in_water_today": 5548,
+   "wet_km2": 18.9274,
+   "max_depth_m": 11.771138191223145,
+   "overlay_plan": "physical_river/plan_049.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 2609.0,
+   "wet_km2_plan": 19.0682,
+   "max_depth_m_plan": 11.872037887573242
+  },
+  "peak_plan": {
+   "minute": 0.0,
+   "overlay": "physical_river/today_000.png",
+   "residents_in_water_today": 0.0,
+   "buildings_in_water_today": 0,
+   "wet_km2": 0.0,
+   "max_depth_m": 0.0,
+   "overlay_plan": "physical_river/plan_000.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 0.0,
+   "wet_km2_plan": 0.0,
+   "max_depth_m_plan": 0.0
+  },
+  "final": {
+   "minute": 720.0,
+   "overlay": "physical_river/today_072.png",
+   "residents_in_water_today": 5448.353,
+   "buildings_in_water_today": 5548,
+   "wet_km2": 18.9341,
+   "max_depth_m": 11.770730018615723,
+   "overlay_plan": "physical_river/plan_072.png",
+   "residents_in_water_plan": 0.0,
+   "buildings_in_water_plan": 2611.0,
+   "wet_km2_plan": 19.095,
+   "max_depth_m_plan": 11.874752044677734
+  },
+  "wall_seconds": 73.27950320899981
+ },
+ "balance": {
+  "today": [
+   {
+    "minute": 0.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 0.0,
+    "boundary_m3": 0.0,
+    "surface_m3": 0.0,
+    "stored_m3": 0.0,
+    "residual_m3": 0.0
+   },
+   {
+    "minute": 10.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 18244.9495612819,
+    "boundary_m3": 0.0,
+    "surface_m3": 18244.9495612819,
+    "stored_m3": 0.0,
+    "residual_m3": 0.0
+   },
+   {
+    "minute": 20.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 145323.07593492247,
+    "boundary_m3": 0.0,
+    "surface_m3": 145323.07593492247,
+    "stored_m3": 0.0,
+    "residual_m3": 0.0
+   },
+   {
+    "minute": 30.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 486754.2362690059,
+    "boundary_m3": 0.0,
+    "surface_m3": 486754.2362690057,
+    "stored_m3": 0.0,
+    "residual_m3": 2.3283064365386963e-10
+   },
+   {
+    "minute": 40.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 1141548.1193097604,
+    "boundary_m3": 0.0,
+    "surface_m3": 1141548.1193097606,
+    "stored_m3": 0.0,
+    "residual_m3": -2.3283064365386963e-10
+   },
+   {
+    "minute": 50.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 2199193.2451609652,
+    "boundary_m3": 0.0,
+    "surface_m3": 2199193.2451609643,
+    "stored_m3": 0.0,
+    "residual_m3": 9.313225746154785e-10
+   },
+   {
+    "minute": 60.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 3736937.76138286,
+    "boundary_m3": 0.0,
+    "surface_m3": 3736937.761382857,
+    "stored_m3": 0.0,
+    "residual_m3": 3.259629011154175e-09
+   },
+   {
+    "minute": 70.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 5817442.249877379,
+    "boundary_m3": 0.0,
+    "surface_m3": 5817442.249877375,
+    "stored_m3": 0.0,
+    "residual_m3": 4.6566128730773926e-09
+   },
+   {
+    "minute": 80.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 8486875.800360298,
+    "boundary_m3": 0.0,
+    "surface_m3": 8486875.800360288,
+    "stored_m3": 0.0,
+    "residual_m3": 9.313225746154785e-09
+   },
+   {
+    "minute": 90.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 11773513.196764164,
+    "boundary_m3": 0.0,
+    "surface_m3": 11773513.196764162,
+    "stored_m3": 0.0,
+    "residual_m3": 1.862645149230957e-09
+   },
+   {
+    "minute": 100.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 15686875.798991095,
+    "boundary_m3": 0.0,
+    "surface_m3": 15686875.798991108,
+    "stored_m3": 0.0,
+    "residual_m3": -1.30385160446167e-08
+   },
+   {
+    "minute": 110.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 20217442.23920398,
+    "boundary_m3": 0.0,
+    "surface_m3": 20217442.23920397,
+    "stored_m3": 0.0,
+    "residual_m3": 7.450580596923828e-09
+   },
+   {
+    "minute": 120.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 25336937.724931028,
+    "boundary_m3": 0.0,
+    "surface_m3": 25336937.724931013,
+    "stored_m3": 0.0,
+    "residual_m3": 1.4901161193847656e-08
+   },
+   {
+    "minute": 130.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 30999193.15368177,
+    "boundary_m3": 0.0,
+    "surface_m3": 30999193.153681755,
+    "stored_m3": 0.0,
+    "residual_m3": 1.4901161193847656e-08
+   },
+   {
+    "minute": 140.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 37141547.93713171,
+    "boundary_m3": 0.0,
+    "surface_m3": 37141547.93713169,
+    "stored_m3": 0.0,
+    "residual_m3": 2.2351741790771484e-08
+   },
+   {
+    "minute": 150.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 43686753.91164208,
+    "boundary_m3": 0.0,
+    "surface_m3": 43686753.91164202,
+    "stored_m3": 0.0,
+    "residual_m3": 5.960464477539063e-08
+   },
+   {
+    "minute": 160.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 50545322.48400854,
+    "boundary_m3": 0.0,
+    "surface_m3": 50545322.48400849,
+    "stored_m3": 0.0,
+    "residual_m3": 5.21540641784668e-08
+   },
+   {
+    "minute": 170.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 57618243.69737046,
+    "boundary_m3": 0.0,
+    "surface_m3": 57618243.69737041,
+    "stored_m3": 0.0,
+    "residual_m3": 5.21540641784668e-08
+   },
+   {
+    "minute": 180.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 64799994.59817921,
+    "boundary_m3": 0.0,
+    "surface_m3": 64799994.59817916,
+    "stored_m3": 0.0,
+    "residual_m3": 5.21540641784668e-08
+   },
+   {
+    "minute": 190.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 71999994.59817909,
+    "boundary_m3": 0.0,
+    "surface_m3": 71999994.59817907,
+    "stored_m3": 0.0,
+    "residual_m3": 1.4901161193847656e-08
+   },
+   {
+    "minute": 200.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 79199994.598179,
+    "boundary_m3": 0.0,
+    "surface_m3": 79199994.59817898,
+    "stored_m3": 0.0,
+    "residual_m3": 1.4901161193847656e-08
+   },
+   {
+    "minute": 210.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 86399994.59817915,
+    "boundary_m3": 0.0,
+    "surface_m3": 86399994.5981791,
+    "stored_m3": 0.0,
+    "residual_m3": 4.470348358154297e-08
+   },
+   {
+    "minute": 220.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 93599994.59817915,
+    "boundary_m3": 0.0,
+    "surface_m3": 93599994.5981791,
+    "stored_m3": 0.0,
+    "residual_m3": 4.470348358154297e-08
+   },
+   {
+    "minute": 230.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 100799994.59817907,
+    "boundary_m3": 0.0,
+    "surface_m3": 100799994.59817907,
+    "stored_m3": 0.0,
+    "residual_m3": 0.0
+   },
+   {
+    "minute": 240.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 107999994.59817895,
+    "boundary_m3": 0.0,
+    "surface_m3": 107999994.59817894,
+    "stored_m3": 0.0,
+    "residual_m3": 1.4901161193847656e-08
+   },
+   {
+    "minute": 250.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 115199994.59817895,
+    "boundary_m3": -0.0013709862610082671,
+    "surface_m3": 115199994.59680796,
+    "stored_m3": 0.0,
+    "residual_m3": 1.4901161193847656e-08
+   },
+   {
+    "minute": 260.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 122399994.598179,
+    "boundary_m3": -117416.05291501255,
+    "surface_m3": 122282578.545264,
+    "stored_m3": 0.0,
+    "residual_m3": -1.4901161193847656e-08
+   },
+   {
+    "minute": 270.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 129599994.59817894,
+    "boundary_m3": -982090.2243949812,
+    "surface_m3": 128617904.37378386,
+    "stored_m3": 0.0,
+    "residual_m3": 1.043081283569336e-07
+   },
+   {
+    "minute": 280.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 136799994.59817898,
+    "boundary_m3": -3091406.2126783966,
+    "surface_m3": 133708588.38550045,
+    "stored_m3": 0.0,
+    "residual_m3": 1.341104507446289e-07
+   },
+   {
+    "minute": 290.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 143999994.59817907,
+    "boundary_m3": -6579678.76478546,
+    "surface_m3": 137420315.83339345,
+    "stored_m3": 0.0,
+    "residual_m3": 1.4901161193847656e-07
+   },
+   {
+    "minute": 300.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 151199994.5981792,
+    "boundary_m3": -11071622.314604068,
+    "surface_m3": 140128372.28357503,
+    "stored_m3": 0.0,
+    "residual_m3": 8.940696716308594e-08
+   },
+   {
+    "minute": 310.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 158399994.59817913,
+    "boundary_m3": -16275379.090607733,
+    "surface_m3": 142124615.50757128,
+    "stored_m3": 0.0,
+    "residual_m3": 1.1920928955078125e-07
+   },
+   {
+    "minute": 320.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 165599994.59817925,
+    "boundary_m3": -21987919.077208158,
+    "surface_m3": 143612075.52097097,
+    "stored_m3": 0.0,
+    "residual_m3": 1.1920928955078125e-07
+   },
+   {
+    "minute": 330.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 172799994.5981794,
+    "boundary_m3": -28071449.635981258,
+    "surface_m3": 144728544.96219787,
+    "stored_m3": 0.0,
+    "residual_m3": 2.682209014892578e-07
+   },
+   {
+    "minute": 340.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 179999994.59817958,
+    "boundary_m3": -34419619.21074101,
+    "surface_m3": 145580375.3874383,
+    "stored_m3": 0.0,
+    "residual_m3": 2.682209014892578e-07
+   },
+   {
+    "minute": 350.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 187199994.5981798,
+    "boundary_m3": -40959149.57683144,
+    "surface_m3": 146240845.02134815,
+    "stored_m3": 0.0,
+    "residual_m3": 2.086162567138672e-07
+   },
+   {
+    "minute": 360.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 194399994.5981796,
+    "boundary_m3": -47641566.16232646,
+    "surface_m3": 146758428.43585286,
+    "stored_m3": 0.0,
+    "residual_m3": 2.980232238769531e-07
+   },
+   {
+    "minute": 370.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 201599994.5981796,
+    "boundary_m3": -54434194.377249874,
+    "surface_m3": 147165800.22092947,
+    "stored_m3": 0.0,
+    "residual_m3": 2.682209014892578e-07
+   },
+   {
+    "minute": 380.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 208799994.59817973,
+    "boundary_m3": -61313880.4407249,
+    "surface_m3": 147486114.1574545,
+    "stored_m3": 0.0,
+    "residual_m3": 3.2782554626464844e-07
+   },
+   {
+    "minute": 390.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 215999994.59817943,
+    "boundary_m3": -68261125.5509422,
+    "surface_m3": 147738869.04723707,
+    "stored_m3": 0.0,
+    "residual_m3": 1.4901161193847656e-07
+   },
+   {
+    "minute": 400.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 223199994.59817955,
+    "boundary_m3": -75260274.8432489,
+    "surface_m3": 147939719.75493056,
+    "stored_m3": 0.0,
+    "residual_m3": 8.940696716308594e-08
+   },
+   {
+    "minute": 410.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 230399994.5981796,
+    "boundary_m3": -82300147.55217803,
+    "surface_m3": 148099847.04600164,
+    "stored_m3": 0.0,
+    "residual_m3": -5.960464477539063e-08
+   },
+   {
+    "minute": 420.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 237599994.59817946,
+    "boundary_m3": -89372724.38343035,
+    "surface_m3": 148227270.2147491,
+    "stored_m3": 0.0,
+    "residual_m3": 0.0
+   },
+   {
+    "minute": 430.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 244799994.59817907,
+    "boundary_m3": -96471493.12378235,
+    "surface_m3": 148328501.47439706,
+    "stored_m3": 0.0,
+    "residual_m3": -3.5762786865234375e-07
+   },
+   {
+    "minute": 440.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 251999994.59817892,
+    "boundary_m3": -103591048.53992459,
+    "surface_m3": 148408946.05825484,
+    "stored_m3": 0.0,
+    "residual_m3": -5.066394805908203e-07
+   },
+   {
+    "minute": 450.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 259199994.59817898,
+    "boundary_m3": -110727198.96413715,
+    "surface_m3": 148472795.63404238,
+    "stored_m3": 0.0,
+    "residual_m3": -5.364418029785156e-07
+   },
+   {
+    "minute": 460.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 266399994.59817904,
+    "boundary_m3": -117876482.96873085,
+    "surface_m3": 148523511.62944874,
+    "stored_m3": 0.0,
+    "residual_m3": -5.662441253662109e-07
+   },
+   {
+    "minute": 470.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 273599994.59817946,
+    "boundary_m3": -125036005.70165387,
+    "surface_m3": 148563988.89652604,
+    "stored_m3": 0.0,
+    "residual_m3": -4.470348358154297e-07
+   },
+   {
+    "minute": 480.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 280799994.59817904,
+    "boundary_m3": -132203522.69772969,
+    "surface_m3": 148596471.90045008,
+    "stored_m3": 0.0,
+    "residual_m3": -7.450580596923828e-07
+   },
+   {
+    "minute": 490.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 287999994.59817934,
+    "boundary_m3": -139377350.5325225,
+    "surface_m3": 148622644.06565753,
+    "stored_m3": 0.0,
+    "residual_m3": -6.854534149169922e-07
+   },
+   {
+    "minute": 500.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 295199994.59817916,
+    "boundary_m3": -146556310.3284487,
+    "surface_m3": 148643684.26973134,
+    "stored_m3": 0.0,
+    "residual_m3": -8.940696716308594e-07
+   },
+   {
+    "minute": 510.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 302399994.59817946,
+    "boundary_m3": -153739585.71218204,
+    "surface_m3": 148660408.88599807,
+    "stored_m3": 0.0,
+    "residual_m3": -6.556510925292969e-07
+   },
+   {
+    "minute": 520.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 309599994.5981805,
+    "boundary_m3": -160926370.05065462,
+    "surface_m3": 148673624.54752567,
+    "stored_m3": 0.0,
+    "residual_m3": 1.7881393432617188e-07
+   },
+   {
+    "minute": 530.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 316799994.5981804,
+    "boundary_m3": -168115903.26961812,
+    "surface_m3": 148684091.3285623,
+    "stored_m3": 0.0,
+    "residual_m3": 0.0
+   },
+   {
+    "minute": 540.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 323999994.59818107,
+    "boundary_m3": -175307557.75241995,
+    "surface_m3": 148692436.8457609,
+    "stored_m3": 0.0,
+    "residual_m3": 2.086162567138672e-07
+   },
+   {
+    "minute": 550.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 331199994.59818083,
+    "boundary_m3": -182500851.35204482,
+    "surface_m3": 148699143.24613583,
+    "stored_m3": 0.0,
+    "residual_m3": 1.7881393432617188e-07
+   },
+   {
+    "minute": 560.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 338399994.5981806,
+    "boundary_m3": -189695418.75516218,
+    "surface_m3": 148704575.8430182,
+    "stored_m3": 0.0,
+    "residual_m3": 2.086162567138672e-07
+   },
+   {
+    "minute": 570.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 345599994.59818023,
+    "boundary_m3": -196890982.20860782,
+    "surface_m3": 148709012.3895719,
+    "stored_m3": 0.0,
+    "residual_m3": 5.066394805908203e-07
+   },
+   {
+    "minute": 580.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 352799994.5981802,
+    "boundary_m3": -204087328.48675728,
+    "surface_m3": 148712666.11142212,
+    "stored_m3": 0.0,
+    "residual_m3": 7.748603820800781e-07
+   },
+   {
+    "minute": 590.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 359999994.59818107,
+    "boundary_m3": -211284292.11489168,
+    "surface_m3": 148715702.48328885,
+    "stored_m3": 0.0,
+    "residual_m3": 5.364418029785156e-07
+   },
+   {
+    "minute": 600.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 367199994.5981806,
+    "boundary_m3": -218481743.81620434,
+    "surface_m3": 148718250.78197634,
+    "stored_m3": 0.0,
+    "residual_m3": -8.940696716308594e-08
+   },
+   {
+    "minute": 610.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 374399994.5981808,
+    "boundary_m3": -225679582.04294476,
+    "surface_m3": 148720412.555236,
+    "stored_m3": 0.0,
+    "residual_m3": 0.0
+   },
+   {
+    "minute": 620.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 381599994.5981817,
+    "boundary_m3": -232877726.63053387,
+    "surface_m3": 148722267.96764767,
+    "stored_m3": 0.0,
+    "residual_m3": 1.7881393432617188e-07
+   },
+   {
+    "minute": 630.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 388799994.5981815,
+    "boundary_m3": -240076114.21956304,
+    "surface_m3": 148723880.3786178,
+    "stored_m3": 0.0,
+    "residual_m3": 6.556510925292969e-07
+   },
+   {
+    "minute": 640.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 395999994.59818184,
+    "boundary_m3": -247274694.70041963,
+    "surface_m3": 148725299.8977614,
+    "stored_m3": 0.0,
+    "residual_m3": 8.046627044677734e-07
+   },
+   {
+    "minute": 650.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 403199994.5981817,
+    "boundary_m3": -254473428.3763605,
+    "surface_m3": 148726566.22182027,
+    "stored_m3": 0.0,
+    "residual_m3": 9.5367431640625e-07
+   },
+   {
+    "minute": 660.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 410399994.5981819,
+    "boundary_m3": -261672283.72029352,
+    "surface_m3": 148727710.87788704,
+    "stored_m3": 0.0,
+    "residual_m3": 1.341104507446289e-06
+   },
+   {
+    "minute": 670.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 417599994.5981824,
+    "boundary_m3": -268871235.76354474,
+    "surface_m3": 148728758.83463612,
+    "stored_m3": 0.0,
+    "residual_m3": 1.519918441772461e-06
+   },
+   {
+    "minute": 680.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 424799994.5981818,
+    "boundary_m3": -276070264.74990374,
+    "surface_m3": 148729729.84827656,
+    "stored_m3": 0.0,
+    "residual_m3": 1.4901161193847656e-06
+   },
+   {
+    "minute": 690.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 431999994.59818125,
+    "boundary_m3": -283269354.98173696,
+    "surface_m3": 148730639.61644226,
+    "stored_m3": 0.0,
+    "residual_m3": 2.0265579223632812e-06
+   },
+   {
+    "minute": 700.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 439199994.59818083,
+    "boundary_m3": -290468493.9798604,
+    "surface_m3": 148731500.61831838,
+    "stored_m3": 0.0,
+    "residual_m3": 2.0265579223632812e-06
+   },
+   {
+    "minute": 710.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 446399994.59818065,
+    "boundary_m3": -297667671.8267683,
+    "surface_m3": 148732322.77141097,
+    "stored_m3": 0.0,
+    "residual_m3": 1.4007091522216797e-06
+   },
+   {
+    "minute": 720.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 453599994.59818095,
+    "boundary_m3": -304866880.6957203,
+    "surface_m3": 148733113.90245926,
+    "stored_m3": 0.0,
+    "residual_m3": 1.3709068298339844e-06
+   }
+  ],
+  "plan": [
+   {
+    "minute": 0.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 0.0,
+    "boundary_m3": 0.0,
+    "surface_m3": 0.0,
+    "stored_m3": 0.0,
+    "residual_m3": 0.0
+   },
+   {
+    "minute": 10.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 18244.9495612819,
+    "boundary_m3": 0.0,
+    "surface_m3": 18244.9495612819,
+    "stored_m3": 0.0,
+    "residual_m3": 0.0
+   },
+   {
+    "minute": 20.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 145323.07593492247,
+    "boundary_m3": 0.0,
+    "surface_m3": 145323.07593492247,
+    "stored_m3": 0.0,
+    "residual_m3": 0.0
+   },
+   {
+    "minute": 30.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 486754.2362690059,
+    "boundary_m3": 0.0,
+    "surface_m3": 486754.2362690057,
+    "stored_m3": 0.0,
+    "residual_m3": 2.3283064365386963e-10
+   },
+   {
+    "minute": 40.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 1141548.1193097604,
+    "boundary_m3": 0.0,
+    "surface_m3": 1141548.1193097606,
+    "stored_m3": 0.0,
+    "residual_m3": -2.3283064365386963e-10
+   },
+   {
+    "minute": 50.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 2199193.2451609652,
+    "boundary_m3": 0.0,
+    "surface_m3": 2199193.2451609643,
+    "stored_m3": 0.0,
+    "residual_m3": 9.313225746154785e-10
+   },
+   {
+    "minute": 60.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 3736937.76138286,
+    "boundary_m3": 0.0,
+    "surface_m3": 3736937.761382857,
+    "stored_m3": 0.0,
+    "residual_m3": 3.259629011154175e-09
+   },
+   {
+    "minute": 70.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 5817442.249877379,
+    "boundary_m3": 0.0,
+    "surface_m3": 5817442.249877375,
+    "stored_m3": 0.0,
+    "residual_m3": 4.6566128730773926e-09
+   },
+   {
+    "minute": 80.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 8486875.800360298,
+    "boundary_m3": 0.0,
+    "surface_m3": 8486875.800360288,
+    "stored_m3": 0.0,
+    "residual_m3": 9.313225746154785e-09
+   },
+   {
+    "minute": 90.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 11773513.196764164,
+    "boundary_m3": 0.0,
+    "surface_m3": 11773513.196764162,
+    "stored_m3": 0.0,
+    "residual_m3": 1.862645149230957e-09
+   },
+   {
+    "minute": 100.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 15686875.798991095,
+    "boundary_m3": 0.0,
+    "surface_m3": 15686875.798991108,
+    "stored_m3": 0.0,
+    "residual_m3": -1.30385160446167e-08
+   },
+   {
+    "minute": 110.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 20217442.23920393,
+    "boundary_m3": 0.0,
+    "surface_m3": 20215638.778955646,
+    "stored_m3": 1803.4602482840019,
+    "residual_m3": 4.001776687800884e-11
+   },
+   {
+    "minute": 120.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 25336937.724930573,
+    "boundary_m3": 0.0,
+    "surface_m3": 25327472.263710555,
+    "stored_m3": 9465.461220007663,
+    "residual_m3": 1.0903022484853864e-08
+   },
+   {
+    "minute": 130.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 30999193.153680753,
+    "boundary_m3": 0.0,
+    "surface_m3": 30976572.43518266,
+    "stored_m3": 22620.718498079998,
+    "residual_m3": 1.214721123687923e-08
+   },
+   {
+    "minute": 140.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 37141547.93712413,
+    "boundary_m3": 0.0,
+    "surface_m3": 37093831.06432832,
+    "stored_m3": 47716.872795815645,
+    "residual_m3": -2.8594513423740864e-09
+   },
+   {
+    "minute": 150.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 43686753.91162333,
+    "boundary_m3": 0.0,
+    "surface_m3": 43608532.52494542,
+    "stored_m3": 78221.38667789072,
+    "residual_m3": 1.5192199498414993e-08
+   },
+   {
+    "minute": 160.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 50545322.4839838,
+    "boundary_m3": 0.0,
+    "surface_m3": 50412700.58447571,
+    "stored_m3": 132621.8995081227,
+    "residual_m3": -3.387685865163803e-08
+   },
+   {
+    "minute": 170.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 57618243.69730818,
+    "boundary_m3": 0.0,
+    "surface_m3": 57420225.67780768,
+    "stored_m3": 198018.01950048993,
+    "residual_m3": 1.1525116860866547e-08
+   },
+   {
+    "minute": 180.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 64799994.59810653,
+    "boundary_m3": 0.0,
+    "surface_m3": 64565529.20763271,
+    "stored_m3": 234465.3904738351,
+    "residual_m3": -1.4842953532934189e-08
+   },
+   {
+    "minute": 190.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 71999994.59810647,
+    "boundary_m3": 0.0,
+    "surface_m3": 71735106.7608924,
+    "stored_m3": 264887.8372140167,
+    "residual_m3": 5.0873495638370514e-08
+   },
+   {
+    "minute": 200.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 79199994.59810647,
+    "boundary_m3": 0.0,
+    "surface_m3": 78907977.35434933,
+    "stored_m3": 292017.2437571396,
+    "residual_m3": 4.016328603029251e-09
+   },
+   {
+    "minute": 210.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 86399994.59810661,
+    "boundary_m3": 0.0,
+    "surface_m3": 86067028.87354916,
+    "stored_m3": 332965.7245574027,
+    "residual_m3": 4.173489287495613e-08
+   },
+   {
+    "minute": 220.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 93599994.59810668,
+    "boundary_m3": 0.0,
+    "surface_m3": 93240869.30537194,
+    "stored_m3": 359125.29273463023,
+    "residual_m3": 1.1193333193659782e-07
+   },
+   {
+    "minute": 230.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 100799994.59810683,
+    "boundary_m3": 0.0,
+    "surface_m3": 100411637.15958394,
+    "stored_m3": 388357.4385226951,
+    "residual_m3": 1.9511207938194275e-07
+   },
+   {
+    "minute": 240.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 107999994.5981068,
+    "boundary_m3": 0.0,
+    "surface_m3": 107588357.80532187,
+    "stored_m3": 411636.7927847035,
+    "residual_m3": 2.2578751668334007e-07
+   },
+   {
+    "minute": 250.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 115199994.59810676,
+    "boundary_m3": 0.0,
+    "surface_m3": 114761113.50034246,
+    "stored_m3": 438881.09776401875,
+    "residual_m3": 2.7957139536738396e-07
+   },
+   {
+    "minute": 260.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 122399994.5981067,
+    "boundary_m3": -15855.085103169415,
+    "surface_m3": 121920942.36935697,
+    "stored_m3": 463197.14364637336,
+    "residual_m3": 1.7980346456170082e-07
+   },
+   {
+    "minute": 270.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 129599994.59810668,
+    "boundary_m3": -522274.4175957173,
+    "surface_m3": 128601211.99463451,
+    "stored_m3": 476508.1858763274,
+    "residual_m3": 1.3149110600352287e-07
+   },
+   {
+    "minute": 280.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 136799994.5981067,
+    "boundary_m3": -1975591.217989002,
+    "surface_m3": 134329999.23301432,
+    "stored_m3": 494404.14710312546,
+    "residual_m3": 2.735760062932968e-07
+   },
+   {
+    "minute": 290.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 143999994.59810674,
+    "boundary_m3": -4738380.40439506,
+    "surface_m3": 138752294.55520794,
+    "stored_m3": 509319.638503353,
+    "residual_m3": 3.7730205804109573e-07
+   },
+   {
+    "minute": 300.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 151199994.598107,
+    "boundary_m3": -8548070.028735403,
+    "surface_m3": 142136026.2570272,
+    "stored_m3": 515898.31234385696,
+    "residual_m3": 5.451147444546223e-07
+   },
+   {
+    "minute": 310.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 158399994.59810704,
+    "boundary_m3": -13178026.744021336,
+    "surface_m3": 144700075.02069545,
+    "stored_m3": 521892.8333896632,
+    "residual_m3": 6.025074981153011e-07
+   },
+   {
+    "minute": 320.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 165599994.5981071,
+    "boundary_m3": -18402614.867188737,
+    "surface_m3": 146672638.30085173,
+    "stored_m3": 524741.4300661415,
+    "residual_m3": 4.738103598356247e-07
+   },
+   {
+    "minute": 330.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 172799994.59810734,
+    "boundary_m3": -24050441.636492465,
+    "surface_m3": 148219987.94487563,
+    "stored_m3": 529565.0167386992,
+    "residual_m3": 5.50062395632267e-07
+   },
+   {
+    "minute": 340.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 179999994.5981072,
+    "boundary_m3": -30028599.27809447,
+    "surface_m3": 149440364.64960214,
+    "stored_m3": 531030.6704099784,
+    "residual_m3": 5.951151251792908e-07
+   },
+   {
+    "minute": 350.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 187199994.59810767,
+    "boundary_m3": -36263361.39556457,
+    "surface_m3": 150401744.99847266,
+    "stored_m3": 534888.204069666,
+    "residual_m3": 7.530907168984413e-07
+   },
+   {
+    "minute": 360.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 194399994.59810778,
+    "boundary_m3": -42693665.99496542,
+    "surface_m3": 151169110.80663946,
+    "stored_m3": 537217.7965021408,
+    "residual_m3": 7.771886885166168e-07
+   },
+   {
+    "minute": 370.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 201599994.59810773,
+    "boundary_m3": -49276341.20071583,
+    "surface_m3": 151783747.43265107,
+    "stored_m3": 539905.964740133,
+    "residual_m3": 6.797490641474724e-07
+   },
+   {
+    "minute": 380.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 208799994.59810773,
+    "boundary_m3": -55982419.53308311,
+    "surface_m3": 152276567.99350962,
+    "stored_m3": 541007.071514252,
+    "residual_m3": 7.419148460030556e-07
+   },
+   {
+    "minute": 390.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 215999994.59810746,
+    "boundary_m3": -62786604.58840579,
+    "surface_m3": 152672210.50086305,
+    "stored_m3": 541179.5088379297,
+    "residual_m3": 6.940681487321854e-07
+   },
+   {
+    "minute": 400.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 223199994.59810743,
+    "boundary_m3": -69667622.78510085,
+    "surface_m3": 152991092.12944296,
+    "stored_m3": 541279.6835628528,
+    "residual_m3": 7.670605555176735e-07
+   },
+   {
+    "minute": 410.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 230399994.59810734,
+    "boundary_m3": -76610026.90035604,
+    "surface_m3": 153248402.2824489,
+    "stored_m3": 541565.4153016738,
+    "residual_m3": 7.220078259706497e-07
+   },
+   {
+    "minute": 420.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 237599994.5981075,
+    "boundary_m3": -83602020.26979059,
+    "surface_m3": 153455732.78530663,
+    "stored_m3": 542241.5430093597,
+    "residual_m3": 9.048962965607643e-07
+   },
+   {
+    "minute": 430.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 244799994.5981073,
+    "boundary_m3": -90633989.50226961,
+    "surface_m3": 153622830.9428153,
+    "stored_m3": 543174.1530214883,
+    "residual_m3": 9.201467037200928e-07
+   },
+   {
+    "minute": 440.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 251999994.59810764,
+    "boundary_m3": -97698507.5222758,
+    "surface_m3": 153757907.17120418,
+    "stored_m3": 543579.9046266967,
+    "residual_m3": 9.542563930153847e-07
+   },
+   {
+    "minute": 450.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 259199994.5981078,
+    "boundary_m3": -104789349.28124437,
+    "surface_m3": 153866813.29295647,
+    "stored_m3": 543832.0239059385,
+    "residual_m3": 1.037493348121643e-06
+   },
+   {
+    "minute": 460.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 266399994.5981079,
+    "boundary_m3": -111901092.94789729,
+    "surface_m3": 153954768.82672864,
+    "stored_m3": 544132.8234806475,
+    "residual_m3": 1.3294629752635956e-06
+   },
+   {
+    "minute": 470.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 273599994.59810805,
+    "boundary_m3": -119029479.4800737,
+    "surface_m3": 154026041.2600466,
+    "stored_m3": 544473.8579862716,
+    "residual_m3": 1.4898832887411118e-06
+   },
+   {
+    "minute": 480.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 280799994.5981086,
+    "boundary_m3": -126171159.80928221,
+    "surface_m3": 154084077.91861668,
+    "stored_m3": 544756.8702075672,
+    "residual_m3": 2.126675099134445e-06
+   },
+   {
+    "minute": 490.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 287999994.5981088,
+    "boundary_m3": -133323476.17233704,
+    "surface_m3": 154131600.1630981,
+    "stored_m3": 544918.2626713633,
+    "residual_m3": 2.312706783413887e-06
+   },
+   {
+    "minute": 500.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 295199994.59810835,
+    "boundary_m3": -140484322.47958198,
+    "surface_m3": 154170581.44860443,
+    "stored_m3": 545090.6699199625,
+    "residual_m3": 1.9720755517482758e-06
+   },
+   {
+    "minute": 510.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 302399994.5981084,
+    "boundary_m3": -147651997.73893222,
+    "surface_m3": 154202724.78538498,
+    "stored_m3": 545272.0737894226,
+    "residual_m3": 1.7832498997449875e-06
+   },
+   {
+    "minute": 520.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 309599994.59810865,
+    "boundary_m3": -154825149.02082258,
+    "surface_m3": 154229395.88218528,
+    "stored_m3": 545449.6950989186,
+    "residual_m3": 1.8656719475984573e-06
+   },
+   {
+    "minute": 530.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 316799994.59810907,
+    "boundary_m3": -162002706.82211438,
+    "surface_m3": 154251786.38078138,
+    "stored_m3": 545501.3952114338,
+    "residual_m3": 1.8721912056207657e-06
+   },
+   {
+    "minute": 540.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 323999994.5981087,
+    "boundary_m3": -169183820.3087495,
+    "surface_m3": 154270619.45217872,
+    "stored_m3": 545554.8371785639,
+    "residual_m3": 1.9313301891088486e-06
+   },
+   {
+    "minute": 550.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 331199994.5981085,
+    "boundary_m3": -176367809.83290145,
+    "surface_m3": 154286575.03837994,
+    "stored_m3": 545609.7268252508,
+    "residual_m3": 1.834239810705185e-06
+   },
+   {
+    "minute": 560.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 338399994.5981087,
+    "boundary_m3": -183554132.61970946,
+    "surface_m3": 154300196.14847693,
+    "stored_m3": 545665.8299204801,
+    "residual_m3": 1.8383143469691277e-06
+   },
+   {
+    "minute": 570.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 345599994.59810936,
+    "boundary_m3": -190742352.7694736,
+    "surface_m3": 154311918.8705057,
+    "stored_m3": 545722.9581280343,
+    "residual_m3": 2.02737282961607e-06
+   },
+   {
+    "minute": 580.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 352799994.5981103,
+    "boundary_m3": -197932118.01927403,
+    "surface_m3": 154322095.61518535,
+    "stored_m3": 545780.9636486472,
+    "residual_m3": 2.294662408530712e-06
+   },
+   {
+    "minute": 590.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 359999994.5981103,
+    "boundary_m3": -205123143.34113613,
+    "surface_m3": 154331001.749162,
+    "stored_m3": 545849.507809659,
+    "residual_m3": 2.542976289987564e-06
+   },
+   {
+    "minute": 600.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 367199994.59811,
+    "boundary_m3": -212315197.41151136,
+    "surface_m3": 154338803.0075549,
+    "stored_m3": 545994.179041207,
+    "residual_m3": 2.56288331001997e-06
+   },
+   {
+    "minute": 610.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 374399994.59811014,
+    "boundary_m3": -219508092.07474554,
+    "surface_m3": 154345673.532911,
+    "stored_m3": 546228.9904510459,
+    "residual_m3": 2.5549670681357384e-06
+   },
+   {
+    "minute": 620.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 381599994.59811026,
+    "boundary_m3": -226701673.7553582,
+    "surface_m3": 154351807.5129645,
+    "stored_m3": 546513.329784833,
+    "residual_m3": 2.7491478249430656e-06
+   },
+   {
+    "minute": 630.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 388799994.5981107,
+    "boundary_m3": -233895814.3870268,
+    "surface_m3": 154357362.44551528,
+    "stored_m3": 546817.7655658303,
+    "residual_m3": 2.7837231755256653e-06
+   },
+   {
+    "minute": 640.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 395999994.59811044,
+    "boundary_m3": -241090408.47206095,
+    "surface_m3": 154362456.29247022,
+    "stored_m3": 547129.8335766545,
+    "residual_m3": 2.6174820959568024e-06
+   },
+   {
+    "minute": 650.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 403199994.59810954,
+    "boundary_m3": -248285370.69257954,
+    "surface_m3": 154367443.92308015,
+    "stored_m3": 547179.9824476647,
+    "residual_m3": 2.194661647081375e-06
+   },
+   {
+    "minute": 660.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 410399994.5981097,
+    "boundary_m3": -255480632.4420498,
+    "surface_m3": 154372182.0921664,
+    "stored_m3": 547180.0638912289,
+    "residual_m3": 2.2979220375418663e-06
+   },
+   {
+    "minute": 670.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 417599994.59810954,
+    "boundary_m3": -262676138.92697462,
+    "surface_m3": 154376675.5192867,
+    "stored_m3": 547180.1518460909,
+    "residual_m3": 2.135871909558773e-06
+   },
+   {
+    "minute": 680.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 424799994.5981088,
+    "boundary_m3": -269871846.36202794,
+    "surface_m3": 154380967.9901166,
+    "stored_m3": 547180.2459621509,
+    "residual_m3": 2.137850970029831e-06
+   },
+   {
+    "minute": 690.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 431999994.5981088,
+    "boundary_m3": -277067719.64685243,
+    "surface_m3": 154385094.6052663,
+    "stored_m3": 547180.3459877488,
+    "residual_m3": 2.342741936445236e-06
+   },
+   {
+    "minute": 700.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 439199994.59810954,
+    "boundary_m3": -284263730.7105239,
+    "surface_m3": 154389083.43582982,
+    "stored_m3": 547180.451753295,
+    "residual_m3": 2.5266781449317932e-06
+   },
+   {
+    "minute": 710.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 446399994.5981093,
+    "boundary_m3": -291459857.33958954,
+    "surface_m3": 154392956.69536215,
+    "stored_m3": 547180.5631550516,
+    "residual_m3": 2.566492184996605e-06
+   },
+   {
+    "minute": 720.0,
+    "initial_m3": 0.0,
+    "inflow_m3": 453599994.59810936,
+    "boundary_m3": -298656081.652501,
+    "surface_m3": 154396732.26544616,
+    "stored_m3": 547180.680159697,
+    "residual_m3": 2.5242334231734276e-06
+   }
+  ]
+ },
+ "diagnostics": {
+  "today": {
+   "steps": 13040,
+   "min_dt_s": 0.013851153085852275,
+   "max_dt_s": 20.0,
+   "limited_face_steps": 35,
+   "max_sampled_speed_m_s": 8.048089771110314,
+   "wet_threshold_m": 0.05,
+   "maximum_mass_residual_m3": 2.0265579223632812e-06,
+   "relative_mass_residual": 4.467720340602068e-15,
+   "elapsed_seconds": 16.74287274999915
+  },
+  "plan": {
+   "steps": 13055,
+   "min_dt_s": 0.20385356999940996,
+   "max_dt_s": 20.0,
+   "limited_face_steps": 35,
+   "max_sampled_speed_m_s": 8.048089771110314,
+   "wet_threshold_m": 0.05,
+   "maximum_mass_residual_m3": 2.7837231755256653e-06,
+   "relative_mass_residual": 6.136955927418055e-15,
+   "elapsed_seconds": 16.51655966599901
+  }
+ },
+ "use": "Own explanatory hydraulic scenario. Scored worst-case exposure remains toolkit RP500 / coastal zone; no safety claim",
+ "receipt_record": "20261206T110056Z-own-dbdccd"
+}

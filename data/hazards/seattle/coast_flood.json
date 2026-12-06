@@ -1,0 +1,183 @@
+{
+ "city": "seattle",
+ "hazard": "flood_coast",
+ "kind": "own model (bathtub) on toolkit elevation, checked against the toolkit's zone",
+ "inputs": {
+  "export_grid_20m": [
+   "d3c7c9c89492eacb",
+   "ce4ba5659c43fecf"
+  ],
+  "check_city": "91365d9e4bb2bf67",
+  "files": [
+   "data/toolkit/20261206T024843Z-export_grid-bece5c/grid_20m_4cc9ee4f.tif",
+   "data/toolkit/20261206T024852Z-export_grid-97377c/grid_20m_13a290d2.tif"
+  ],
+  "sea_level_2100_m": 0.976,
+  "storm_tide_rp1000_m": 2.541,
+  "level_m": 3.517
+ },
+ "bounds": [
+  -122.46031582479824,
+  47.480274679080495,
+  -122.22369957896116,
+  47.734857230599964
+ ],
+ "cell_m": 20,
+ "source_grain_m": 30,
+ "timestep": "none: one still water level per step",
+ "steps": [
+  {
+   "level_m": 0.0,
+   "overlay": "img/coast_000cm.png",
+   "is": "in between",
+   "wet_km2": 0.0,
+   "residents_in_water_model": 0,
+   "overlap_with_toolkit_zone": 0.0,
+   "buildings_in_water_model": 0
+  },
+  {
+   "level_m": 0.5,
+   "overlay": "img/coast_050cm.png",
+   "is": "in between",
+   "wet_km2": 2.19,
+   "residents_in_water_model": 897,
+   "overlap_with_toolkit_zone": 0.235,
+   "buildings_in_water_model": 125
+  },
+  {
+   "level_m": 0.976,
+   "overlay": "img/coast_098cm.png",
+   "is": "sea-level rise by 2100",
+   "wet_km2": 2.33,
+   "residents_in_water_model": 954,
+   "overlap_with_toolkit_zone": 0.25,
+   "buildings_in_water_model": 144
+  },
+  {
+   "level_m": 1.5,
+   "overlay": "img/coast_150cm.png",
+   "is": "in between",
+   "wet_km2": 2.64,
+   "residents_in_water_model": 1085,
+   "overlap_with_toolkit_zone": 0.283,
+   "buildings_in_water_model": 216
+  },
+  {
+   "level_m": 2.0,
+   "overlay": "img/coast_200cm.png",
+   "is": "in between",
+   "wet_km2": 2.8,
+   "residents_in_water_model": 1163,
+   "overlap_with_toolkit_zone": 0.3,
+   "buildings_in_water_model": 264
+  },
+  {
+   "level_m": 2.5,
+   "overlay": "img/coast_250cm.png",
+   "is": "in between",
+   "wet_km2": 3.48,
+   "residents_in_water_model": 1348,
+   "overlap_with_toolkit_zone": 0.373,
+   "buildings_in_water_model": 395
+  },
+  {
+   "level_m": 3.0,
+   "overlay": "img/coast_300cm.png",
+   "is": "in between",
+   "wet_km2": 3.84,
+   "residents_in_water_model": 1460,
+   "overlap_with_toolkit_zone": 0.411,
+   "buildings_in_water_model": 490
+  },
+  {
+   "level_m": 3.517,
+   "overlay": "img/coast_352cm.png",
+   "is": "sea-level rise by 2100 plus 1-in-1000-year storm tide (the toolkit's worst case)",
+   "wet_km2": 11.2,
+   "residents_in_water_model": 2727,
+   "overlap_with_toolkit_zone": 0.714,
+   "buildings_in_water_model": 2183
+  }
+ ],
+ "check": {
+  "check_city_residents_in_zone": 2871.9,
+  "toolkit_zone_km2_on_land": 9.33,
+  "toolkit_zone_residents_20m": 2354,
+  "overlap_at_top_level": 0.714,
+  "best_overlap": {
+   "level_m": 3.517,
+   "overlap": 0.714
+  },
+  "note": "Our still-water level floods more than the toolkit's zone, which falls 0.5 m per km inland; the last frame shown should be the toolkit's own zone, not ours."
+ },
+ "assumptions": [
+  "The sea is the largest connected body of permanent water (water in 75% of months or more) below 1.0 m.",
+  "Still water: no waves, no flow, no drainage, no defences, no fall of the level inland.",
+  "The steps between 0 m and the top level are ours; the toolkit gives the two parts of the top level only.",
+  "Elevation is a surface model on EGM2008: buildings and trees stand in the water's way, and 0 m is not local mean sea level."
+ ],
+ "design": {
+  "plan": "data/rehousing/seattle-plan-compact_sponge.tif",
+  "steps": [
+   {
+    "level_m": 0.0,
+    "residents_in_water_today": 0,
+    "residents_in_water_plan": 0,
+    "buildings_in_water_today": 0,
+    "buildings_in_water_plan": 0
+   },
+   {
+    "level_m": 0.5,
+    "residents_in_water_today": 897,
+    "residents_in_water_plan": 0,
+    "buildings_in_water_today": 125,
+    "buildings_in_water_plan": 50
+   },
+   {
+    "level_m": 0.976,
+    "residents_in_water_today": 954,
+    "residents_in_water_plan": 0,
+    "buildings_in_water_today": 144,
+    "buildings_in_water_plan": 54
+   },
+   {
+    "level_m": 1.5,
+    "residents_in_water_today": 1085,
+    "residents_in_water_plan": 0,
+    "buildings_in_water_today": 216,
+    "buildings_in_water_plan": 91
+   },
+   {
+    "level_m": 2.0,
+    "residents_in_water_today": 1163,
+    "residents_in_water_plan": 0,
+    "buildings_in_water_today": 264,
+    "buildings_in_water_plan": 99
+   },
+   {
+    "level_m": 2.5,
+    "residents_in_water_today": 1348,
+    "residents_in_water_plan": 0,
+    "buildings_in_water_today": 395,
+    "buildings_in_water_plan": 163
+   },
+   {
+    "level_m": 3.0,
+    "residents_in_water_today": 1460,
+    "residents_in_water_plan": 0,
+    "buildings_in_water_today": 490,
+    "buildings_in_water_plan": 221
+   },
+   {
+    "level_m": 3.517,
+    "residents_in_water_today": 2727,
+    "residents_in_water_plan": 814,
+    "buildings_in_water_today": 2183,
+    "buildings_in_water_plan": 1412
+   }
+  ],
+  "note": "The same bathtub masks over the residents after the plan (our own model, spread from 100 m to 20 m cells by plan/today) and over today's buildings that still stand after it (our rule, see river_flood.json). The plan bars new homes from the toolkit's coastal zone and 100 m around it; the bathtub floods more than that zone, so residents can remain in its water."
+ },
+ "use": "Picture of water rising. No exposure count comes from it: the counted residents are check_city's.",
+ "receipt_record": "20261206T105648Z-own-d84874"
+}

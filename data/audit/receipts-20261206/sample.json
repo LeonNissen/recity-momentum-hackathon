@@ -1,0 +1,2568 @@
+{
+  "seed": 202612061045,
+  "sample_size": 25,
+  "pool_size": 147,
+  "sample_matches": 25,
+  "sample_misses": [],
+  "broader_replay": {
+    "rederived_keys": 501,
+    "shown_keys_rederived": 114,
+    "mismatches": [],
+    "own_shown_not_rederived": [
+      "seattle.building_uses.compact_sponge.flood_coast.occupied_cell_touch_excluded",
+      "seattle.building_uses.compact_sponge.flood_river.occupied_cell_touch_excluded",
+      "seattle.building_uses.compact_sponge.landslide.occupied_cell_touch_excluded",
+      "seattle.building_uses.compact_sponge.liquefaction.occupied_cell_touch_excluded",
+      "seattle.building_uses.compact_sponge.unique_retained_footprints",
+      "seattle.building_uses.compact_sponge.wildfire.occupied_cell_touch_excluded",
+      "seattle.compare.grid.worst_single_loss.dark.new_city",
+      "seattle.sim.evacuation.cars_simulated",
+      "seattle.sim.evacuation.shelters3.minutes_95_percent",
+      "seattle.sim.evacuation.shelters8.minutes_95_percent",
+      "seattle.sim.grid_design.microgrids",
+      "seattle.sim.grid_design.n1_against_design.design.residents_dark",
+      "seattle.sim.grid_design.n1_today.today.residents_dark",
+      "seattle.sim.grid_design.residents_in_microgrid_districts",
+      "seattle.sim.sponge_control.residents_over_30cm_plan",
+      "seattle.sim.sponge_full.residents_over_30cm_plan",
+      "seattle.sim.sponge_storage.residents_over_30cm_plan"
+    ]
+  },
+  "storage": {
+    "records": 1023,
+    "own": 224,
+    "toolkit": 799,
+    "tool_counts": {
+      "check_city": 109,
+      "find_place": 102,
+      "export_features": 241,
+      "export_grid": 166,
+      "find_scenes": 43,
+      "read_sites": 44,
+      "save_shapes": 91,
+      "own": 224,
+      "list_layers": 3
+    },
+    "finished_toolkit_without_call_id": [],
+    "unfinished_toolkit": [
+      "20261205T232702Z-export_features-bc9aa6",
+      "20261205T232703Z-export_features-30d1b9",
+      "20261205T232704Z-export_features-347d33",
+      "20261205T232705Z-export_features-5973c3",
+      "20261205T232738Z-export_grid-91f0af",
+      "20261205T232743Z-export_grid-f8235e",
+      "20261205T232802Z-export_grid-ab7bc7",
+      "20261205T232823Z-export_grid-d09e35",
+      "20261205T232851Z-export_grid-50fd8e",
+      "20261205T232853Z-export_grid-21e21b",
+      "20261205T233027Z-export_features-8ce6f5",
+      "20261205T233030Z-export_features-2339f8",
+      "20261205T233039Z-export_features-888276",
+      "20261205T233044Z-export_features-8ce6f5",
+      "20261205T233121Z-export_grid-91f0af",
+      "20261205T233126Z-export_grid-ab7bc7",
+      "20261205T233143Z-export_grid-b817d4",
+      "20261205T233310Z-export_grid-e979d2",
+      "20261205T233318Z-export_grid-d09e35",
+      "20261205T233434Z-export_grid-91f0af",
+      "20261205T233439Z-export_grid-ab7bc7",
+      "20261205T233536Z-export_grid-361b41",
+      "20261205T234201Z-export_grid-91f0af",
+      "20261205T235606Z-export_features-1df88a",
+      "20261205T235619Z-export_features-9603b7",
+      "20261205T235646Z-export_features-370eec",
+      "20261206T000151Z-export_features-8a724b",
+      "20261206T000201Z-export_features-a9a752",
+      "20261206T000203Z-export_features-81cbcf",
+      "20261206T000209Z-export_grid-fc8a07",
+      "20261206T000210Z-export_grid-44bf41",
+      "20261206T000301Z-export_features-c80f99",
+      "20261206T000325Z-export_features-7c164d",
+      "20261206T000336Z-export_features-4ac08e",
+      "20261206T000351Z-export_grid-bf6e37",
+      "20261206T000356Z-export_grid-dd05f1",
+      "20261206T000358Z-export_grid-4a6fdc",
+      "20261206T000400Z-export_grid-bc9848",
+      "20261206T000504Z-export_grid-bf6e37",
+      "20261206T000505Z-export_grid-dd05f1",
+      "20261206T000722Z-export_grid-bf6e37",
+      "20261206T000723Z-export_grid-dd05f1",
+      "20261206T000801Z-export_grid-dd05f1",
+      "20261206T000846Z-export_grid-dd05f1",
+      "20261206T001001Z-export_grid-dd05f1",
+      "20261206T015645Z-find_place-520749",
+      "20261206T015653Z-find_place-33ea70",
+      "20261206T015654Z-find_place-a0371c",
+      "20261206T015659Z-find_place-9d966b",
+      "20261206T015735Z-check_city-90f893",
+      "20261206T015742Z-check_city-b7b5d8",
+      "20261206T015846Z-find_place-6d8b4d",
+      "20261206T015900Z-find_place-451b5c",
+      "20261206T015905Z-find_place-9879e7",
+      "20261206T015920Z-check_city-3df245",
+      "20261206T015946Z-check_city-eed186",
+      "20261206T015955Z-check_city-8c5b31",
+      "20261206T020101Z-check_city-1da1ab",
+      "20261206T020102Z-find_place-5125a0",
+      "20261206T020107Z-find_place-c7b9de",
+      "20261206T020119Z-check_city-2e13b3",
+      "20261206T020147Z-check_city-a912af",
+      "20261206T020148Z-find_place-0938e1",
+      "20261206T020149Z-find_place-8ad333",
+      "20261206T020155Z-check_city-18908c",
+      "20261206T020230Z-check_city-f594bd",
+      "20261206T020335Z-check_city-eaf71a",
+      "20261206T020403Z-find_place-5294ff",
+      "20261206T020404Z-find_place-45c887",
+      "20261206T020410Z-find_place-a3f4c5",
+      "20261206T020413Z-find_place-3521cd",
+      "20261206T020413Z-find_place-e5b1eb",
+      "20261206T020425Z-find_place-8cb422",
+      "20261206T020426Z-find_place-37f498",
+      "20261206T020431Z-check_city-ce91ab",
+      "20261206T020439Z-find_place-d83830",
+      "20261206T020440Z-find_place-649fd7",
+      "20261206T020531Z-check_city-58b74a",
+      "20261206T020542Z-check_city-e40bf4",
+      "20261206T020608Z-check_city-1064d4",
+      "20261206T020639Z-check_city-0bab5d",
+      "20261206T020718Z-check_city-9a42ed",
+      "20261206T020803Z-check_city-795568",
+      "20261206T021202Z-export_features-a02dc0",
+      "20261206T021203Z-export_features-4a2392",
+      "20261206T021207Z-export_features-54f55c",
+      "20261206T021208Z-export_features-e9580f",
+      "20261206T021212Z-export_features-94521e",
+      "20261206T021213Z-export_features-064837",
+      "20261206T021213Z-export_features-22fcac",
+      "20261206T021247Z-export_features-794a05",
+      "20261206T021252Z-export_features-4c7bc7",
+      "20261206T021252Z-export_features-56b7cc",
+      "20261206T021253Z-export_features-74ca8d",
+      "20261206T021254Z-export_features-120e12",
+      "20261206T021315Z-export_features-5358fd",
+      "20261206T021318Z-export_features-b1a70b",
+      "20261206T024815Z-export_features-4add10",
+      "20261206T030527Z-export_grid-d5f636",
+      "20261206T030528Z-export_grid-46ca2b",
+      "20261206T030646Z-export_grid-cb64f2",
+      "20261206T030730Z-export_grid-284745",
+      "20261206T030809Z-export_grid-7b5fa7",
+      "20261206T055245Z-export_features-3d2f3c",
+      "20261206T055248Z-export_features-3d2f3c",
+      "20261206T055251Z-export_features-3d2f3c",
+      "20261206T055255Z-export_features-3d2f3c",
+      "20261206T055258Z-export_features-b29bf4",
+      "20261206T055302Z-export_features-b29bf4",
+      "20261206T055305Z-export_features-c1475d",
+      "20261206T055330Z-export_features-ad1583",
+      "20261206T055333Z-export_features-ad1583",
+      "20261206T055336Z-export_features-ad1583",
+      "20261206T055339Z-export_features-56413b",
+      "20261206T055342Z-export_features-56413b",
+      "20261206T055346Z-export_features-5f092a",
+      "20261206T055350Z-export_features-b29bcf",
+      "20261206T055722Z-export_features-71a0c6",
+      "20261206T055741Z-export_features-3f88d0",
+      "20261206T055800Z-export_features-bdf3a6",
+      "20261206T055820Z-export_features-fa3842",
+      "20261206T055856Z-export_features-c7f6d2",
+      "20261206T055915Z-export_features-cf9af0",
+      "20261206T055934Z-export_features-767a3b",
+      "20261206T055953Z-export_features-61e0df",
+      "20261206T060017Z-export_features-fca5e5",
+      "20261206T060043Z-export_features-883da5",
+      "20261206T060113Z-export_features-2e30ff",
+      "20261206T060216Z-check_city-a4bb5e",
+      "20261206T060322Z-check_city-138280",
+      "20261206T060357Z-check_city-2c75ab",
+      "20261206T060400Z-find_place-f83d2f",
+      "20261206T060522Z-check_city-3e1343",
+      "20261206T060557Z-check_city-65d128",
+      "20261206T060700Z-check_city-87e4db",
+      "20261206T063819Z-export_grid-7153d5",
+      "20261206T115741Z-export_grid-43ce7c"
+    ],
+    "own_without_call_id": 224
+  },
+  "limits": [
+    "No toolkit call was repeated externally; toolkit values were independently resolved from stored responses",
+    "One sample is an aggregate recounted from a hashed ledger, not a full footprint-ledger regeneration",
+    "Existing tools/audit.py own_verdict only traces hashes and a stated step; it does not re-execute calculations",
+    "Broader replay covers supported own keys shown by results/numbers.json, not every prose/twin/forecast number",
+    "Receipt agreement proves reproducibility, not correctness of physical assumptions or organiser acceptance"
+  ],
+  "items": [
+    {
+      "key": "seattle.why.compact_sponge.trees_ha.plan",
+      "shown": {
+        "file": "results/numbers.json",
+        "where": "/trees_ha",
+        "value": 112.4
+      },
+      "kind": "own",
+      "logged_value": 112.4,
+      "unit": "ha",
+      "record": "20261206T111527Z-own-981935",
+      "step": "tools/rationale.py style compact_sponge: designer.py plan, scorecard numbers, and counterfactual plans with one rule switched off each (rail, buildings, edge, flood); tools/protect.py for refuge reach and the wildfire ring",
+      "sources": [
+        {
+          "path": "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T021012Z-export_grid-2dc372",
+          "toolkit_call_id": "8057e9fd01d762ba",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T021014Z-export_grid-bb0e24",
+          "toolkit_call_id": "708d7abb87db6deb",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T025003Z-export_grid-b5bea0",
+          "toolkit_call_id": "9ea99f75ea2cd102",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T025009Z-export_grid-315799",
+          "toolkit_call_id": "965543ae744133ee",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024811Z-export_features-4b790d",
+          "toolkit_call_id": "e5c185c075cb8d35",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024800Z-export_features-ea847c/substations_fc315b3e.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024800Z-export_features-ea847c",
+          "toolkit_call_id": "dc92b3a3510442c8",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024759Z-export_features-6f56dd/railways_e69b56d7.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024759Z-export_features-6f56dd",
+          "toolkit_call_id": "534d8e077a8321ab",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "tools/styles.json",
+          "unchanged": true
+        },
+        {
+          "path": "tools/scorecard_constants.json",
+          "unchanged": true
+        },
+        {
+          "path": "tools/energy_constants.json",
+          "unchanged": true
+        }
+      ],
+      "source_integrity": [
+        "traced",
+        "step stated, 10 sources unchanged, toolkit calls behind them: 534d8e077a8321ab, 708d7abb87db6deb, 8057e9fd01d762ba, 965543ae744133ee, 9ea99f75ea2cd102, dc92b3a3510442c8, e5c185c075cb8d35"
+      ],
+      "actual": 112.4,
+      "command": "uv run python tools/rationale.py --city seattle --styles compact_sponge",
+      "replay": "own computation rerun",
+      "matches": true
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.flood_coast.buildings_after",
+      "shown": {
+        "file": "results/numbers.json",
+        "where": "/hazards/1/buildings_after",
+        "value": 1108.4
+      },
+      "kind": "own",
+      "logged_value": 1108.4,
+      "unit": "buildings",
+      "record": "20261206T111138Z-own-cadf69",
+      "step": "tools/buildings_after.py style compact_sponge: each footprint with its zone flag (tools/building_flags.py) and the zone share of its 100 m cell; a cell that loses a share of its residents loses that share of its buildings, buildings on cells without residents stay, new footprint of the plan counted in buildings of today's mean footprint by cell share",
+      "sources": [
+        {
+          "path": "data/toolkit/20261206T032509Z-export_grid-007ed6/grid_10m_f29e481a.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T032509Z-export_grid-007ed6",
+          "toolkit_call_id": "5b2cb42ea1e9f727",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T032516Z-export_grid-1768f2/grid_10m_b32b81dc.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T032516Z-export_grid-1768f2",
+          "toolkit_call_id": "b35eb402f9a18571",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T032521Z-export_grid-ebb7fd/grid_10m_4f9ca1f4.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T032521Z-export_grid-ebb7fd",
+          "toolkit_call_id": "05475587ecd4ea15",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T032525Z-export_grid-0bd9db/grid_10m_7a0cb9ec.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T032525Z-export_grid-0bd9db",
+          "toolkit_call_id": "b2df7a4115d09095",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T032530Z-export_grid-a164b5/grid_10m_d8decc74.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T032530Z-export_grid-a164b5",
+          "toolkit_call_id": "9f89983dba92f204",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T032535Z-export_grid-5221f2/grid_10m_5f0f5af3.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T032535Z-export_grid-5221f2",
+          "toolkit_call_id": "cace55295cfca1f9",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T032540Z-export_grid-728623/grid_10m_9dce0328.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T032540Z-export_grid-728623",
+          "toolkit_call_id": "9c4ed1b953cb7e1f",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T032545Z-export_grid-f9a2de/grid_10m_87b00106.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T032545Z-export_grid-f9a2de",
+          "toolkit_call_id": "f474146659378f8b",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T024832Z-export_features-a93409/buildings_fcd05e8e.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024832Z-export_features-a93409",
+          "toolkit_call_id": "9a3189f8c2b1a511",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024833Z-export_features-7e30f9/buildings_45212d2b.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024833Z-export_features-7e30f9",
+          "toolkit_call_id": "f7f7bae6c1351f45",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024833Z-export_features-4e7b80/buildings_fbaa13a0.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024833Z-export_features-4e7b80",
+          "toolkit_call_id": "c8da7baf8f53693d",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024834Z-export_features-48cd2b/buildings_25d49a9b.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024834Z-export_features-48cd2b",
+          "toolkit_call_id": "2b08578da35d5e94",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T021012Z-export_grid-2dc372",
+          "toolkit_call_id": "8057e9fd01d762ba",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T021014Z-export_grid-bb0e24",
+          "toolkit_call_id": "708d7abb87db6deb",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T025003Z-export_grid-b5bea0",
+          "toolkit_call_id": "9ea99f75ea2cd102",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T025009Z-export_grid-315799",
+          "toolkit_call_id": "965543ae744133ee",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024811Z-export_features-4b790d",
+          "toolkit_call_id": "e5c185c075cb8d35",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024800Z-export_features-ea847c/substations_fc315b3e.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024800Z-export_features-ea847c",
+          "toolkit_call_id": "dc92b3a3510442c8",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024759Z-export_features-6f56dd/railways_e69b56d7.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024759Z-export_features-6f56dd",
+          "toolkit_call_id": "534d8e077a8321ab",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "tools/styles.json",
+          "unchanged": true
+        },
+        {
+          "path": "tools/buildings_after.py",
+          "unchanged": true
+        }
+      ],
+      "source_integrity": [
+        "traced",
+        "step stated, 21 sources unchanged, toolkit calls behind them: 05475587ecd4ea15, 2b08578da35d5e94, 534d8e077a8321ab, 5b2cb42ea1e9f727, 708d7abb87db6deb, 8057e9fd01d762ba, 965543ae744133ee, 9a3189f8c2b1a511, 9c4ed1b953cb7e1f, 9ea99f75ea2cd102, 9f89983dba92f204, b2df7a4115d09095, b35eb402f9a18571, c8da7baf8f53693d, cace55295cfca1f9, dc92b3a3510442c8, e5c185c075cb8d35, f474146659378f8b, f7f7bae6c1351f45"
+      ],
+      "actual": 1108.4,
+      "command": "uv run python tools/buildings_after.py --city seattle --style compact_sponge",
+      "replay": "own computation rerun",
+      "matches": true
+    },
+    {
+      "key": "seattle.energy.clean_share_of_electricity",
+      "shown": {
+        "file": "results/numbers.json",
+        "where": "/sustainable/clean_share",
+        "value": 0.467
+      },
+      "kind": "own",
+      "logged_value": 0.467,
+      "unit": "share",
+      "record": "20261206T105603Z-own-d1c4a1",
+      "step": "tools/energy.py on the 100 m grids (docs/research/energy-sizing.md): cooling = residents x floor m2 per person x cooling degree days x kWh per m2 per degree day / seasonal COP; rooftop = built surface x usable share x kWp per m2 x PVOUT x 365; fields and wind only on open ground clear of the zones flood_river, flood_coast, liquefaction, landslide, wildfire, not protected, not steep, no trees, biomass <= 0 Mg C per ha; battery = smallest that serves cooling through a 72 h grid cut on design hot days with the rooftop solar outside both flood zones. Constants: roof_usable_share=0.32; pv_kwp_per_m2=0.2; ground_pv_mwp_per_km2=86.0; wind_mw_per_km2=3.0; wind_min_speed_ms=6.0; turbine_cut_in_ms=4.0; turbine_rated_ms=9.8; turbine_cut_out_ms=25.0; pv_max_slope_deg=1.72; wind_max_slope_deg=11.31; battery_round_trip=0.85; ac_seasonal_cop=4.2; electricity_kwh_per_capita=13061; floor_m2_per_person=62.4; cooling_kwh_th_per_m2_cdd=0.0605; nonresidential_floor_m2_per_person=27.4; cdd_base_c=18.0; design_day_tmax_c=35.0; diurnal_range_k=8.0; wind_setback_m=500.0; field_min_ha=1.0",
+      "sources": [
+        {
+          "path": "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T021012Z-export_grid-2dc372",
+          "toolkit_call_id": "8057e9fd01d762ba",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T021014Z-export_grid-bb0e24",
+          "toolkit_call_id": "708d7abb87db6deb",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T025003Z-export_grid-b5bea0",
+          "toolkit_call_id": "9ea99f75ea2cd102",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T025009Z-export_grid-315799",
+          "toolkit_call_id": "965543ae744133ee",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024811Z-export_features-4b790d",
+          "toolkit_call_id": "e5c185c075cb8d35",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024800Z-export_features-ea847c/substations_fc315b3e.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024800Z-export_features-ea847c",
+          "toolkit_call_id": "dc92b3a3510442c8",
+          "toolkit_tool": "export_features"
+        }
+      ],
+      "source_integrity": [
+        "traced",
+        "step stated, 6 sources unchanged, toolkit calls behind them: 708d7abb87db6deb, 8057e9fd01d762ba, 965543ae744133ee, 9ea99f75ea2cd102, dc92b3a3510442c8, e5c185c075cb8d35"
+      ],
+      "actual": 0.467,
+      "command": "uv run python tools/energy.py --city seattle",
+      "replay": "own computation rerun",
+      "matches": true
+    },
+    {
+      "key": "seattle.exposure.quake_pga.buildings_today",
+      "shown": {
+        "file": "results/numbers.json",
+        "where": "/hazards/6/buildings_today",
+        "value": 300577.0
+      },
+      "kind": "own",
+      "logged_value": 300577.0,
+      "unit": "buildings",
+      "record": "20261206T052621Z-own-99d753",
+      "step": "tools/exposure.py: footprints of export_features binned to the 100 m grid by the mean corner of their largest part, each counted times the zone's in_zone share of its cell; after: tools/exposure.py on seattle-plan-v2.tif: residents per cell after the design times the zone's share; a cell that loses residents loses the same share of its buildings and built m2; new residents bring the city's average built m2 per resident and one building per 2.4 residents",
+      "sources": [
+        {
+          "path": "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T021012Z-export_grid-2dc372",
+          "toolkit_call_id": "8057e9fd01d762ba",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T021014Z-export_grid-bb0e24",
+          "toolkit_call_id": "708d7abb87db6deb",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T025003Z-export_grid-b5bea0",
+          "toolkit_call_id": "9ea99f75ea2cd102",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T025009Z-export_grid-315799",
+          "toolkit_call_id": "965543ae744133ee",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024811Z-export_features-4b790d",
+          "toolkit_call_id": "e5c185c075cb8d35",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024832Z-export_features-a93409/buildings_fcd05e8e.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024832Z-export_features-a93409",
+          "toolkit_call_id": "9a3189f8c2b1a511",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024833Z-export_features-7e30f9/buildings_45212d2b.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024833Z-export_features-7e30f9",
+          "toolkit_call_id": "f7f7bae6c1351f45",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024833Z-export_features-4e7b80/buildings_fbaa13a0.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024833Z-export_features-4e7b80",
+          "toolkit_call_id": "c8da7baf8f53693d",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024834Z-export_features-48cd2b/buildings_25d49a9b.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024834Z-export_features-48cd2b",
+          "toolkit_call_id": "2b08578da35d5e94",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/rehousing/seattle-plan-v2.tif",
+          "unchanged": true
+        }
+      ],
+      "source_integrity": [
+        "traced",
+        "step stated, 10 sources unchanged, toolkit calls behind them: 2b08578da35d5e94, 708d7abb87db6deb, 8057e9fd01d762ba, 965543ae744133ee, 9a3189f8c2b1a511, 9ea99f75ea2cd102, c8da7baf8f53693d, e5c185c075cb8d35, f7f7bae6c1351f45"
+      ],
+      "actual": 300577.0,
+      "command": "uv run python tools/exposure.py --city seattle",
+      "replay": "own computation rerun",
+      "matches": true
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.transport.old_home_near_existing",
+      "shown": {
+        "file": "results/numbers.json",
+        "where": "/transport/movers_near_old",
+        "value": 28765.118495147675
+      },
+      "kind": "own",
+      "logged_value": 28765.118495147675,
+      "unit": "residents",
+      "record": "20261206T105850Z-own-e6384b",
+      "step": "tools/smart_capacity.py: fixed saved plan and shelter cells; clipped toolkit building footprints x floors x 0.5 / 4.5 m2 (Sphere 2018 standard 3, source URL in output); unique capacity within 800 m of residual-zone cells; GTFS rail boarding points existing today and existing plus sited after; positive population deltas for the same mover cohort. Unverified usable share and building availability, no capacity allocation.",
+      "sources": [
+        {
+          "path": "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T021012Z-export_grid-2dc372",
+          "toolkit_call_id": "8057e9fd01d762ba",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T021014Z-export_grid-bb0e24",
+          "toolkit_call_id": "708d7abb87db6deb",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T025003Z-export_grid-b5bea0",
+          "toolkit_call_id": "9ea99f75ea2cd102",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T025009Z-export_grid-315799",
+          "toolkit_call_id": "965543ae744133ee",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024811Z-export_features-4b790d",
+          "toolkit_call_id": "e5c185c075cb8d35",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024832Z-export_features-a93409/buildings_fcd05e8e.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024832Z-export_features-a93409",
+          "toolkit_call_id": "9a3189f8c2b1a511",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024833Z-export_features-7e30f9/buildings_45212d2b.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024833Z-export_features-7e30f9",
+          "toolkit_call_id": "f7f7bae6c1351f45",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024833Z-export_features-4e7b80/buildings_fbaa13a0.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024833Z-export_features-4e7b80",
+          "toolkit_call_id": "c8da7baf8f53693d",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024834Z-export_features-48cd2b/buildings_25d49a9b.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024834Z-export_features-48cd2b",
+          "toolkit_call_id": "2b08578da35d5e94",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/shapes/seattle-compact_sponge.geojson",
+          "unchanged": true
+        },
+        {
+          "path": "data/siting/seattle-shelters.geojson",
+          "unchanged": true
+        },
+        {
+          "path": "data/siting/seattle-stops.geojson",
+          "unchanged": true
+        },
+        {
+          "path": "tools/smart_capacity.py",
+          "unchanged": true
+        },
+        {
+          "path": "tools/exposure.py",
+          "unchanged": true
+        },
+        {
+          "path": "tools/protect.py",
+          "unchanged": true
+        },
+        {
+          "path": "data/siting/rail-inputs/sound-transit.zip",
+          "unchanged": true
+        },
+        {
+          "path": "data/siting/rail-inputs/king-county.zip",
+          "unchanged": true
+        },
+        {
+          "path": "data/siting/rail-inputs/monorail.zip",
+          "unchanged": true
+        },
+        {
+          "path": "data/siting/rail-inputs/manifest.json",
+          "unchanged": true
+        },
+        {
+          "path": "data/siting/seattle-smart-capacity.json",
+          "unchanged": true
+        },
+        {
+          "path": "data/siting/seattle-existing-rail.geojson",
+          "unchanged": true
+        }
+      ],
+      "source_integrity": [
+        "traced",
+        "step stated, 21 sources unchanged, toolkit calls behind them: 2b08578da35d5e94, 708d7abb87db6deb, 8057e9fd01d762ba, 965543ae744133ee, 9a3189f8c2b1a511, 9ea99f75ea2cd102, c8da7baf8f53693d, e5c185c075cb8d35, f7f7bae6c1351f45"
+      ],
+      "actual": 28765.118495147675,
+      "command": "uv run python tools/smart_capacity.py",
+      "replay": "own computation rerun",
+      "matches": true
+    },
+    {
+      "key": "seattle.smart_capacity.compact_sponge.shelters.zone_residents_with_nonzero_capacity_in_reach",
+      "shown": {
+        "file": "results/numbers.json",
+        "where": "/shelters/zone_with_capacity",
+        "value": 0.0
+      },
+      "kind": "own",
+      "logged_value": 0.0,
+      "unit": "persons",
+      "record": "20261206T105850Z-own-e6384b",
+      "step": "tools/smart_capacity.py: fixed saved plan and shelter cells; clipped toolkit building footprints x floors x 0.5 / 4.5 m2 (Sphere 2018 standard 3, source URL in output); unique capacity within 800 m of residual-zone cells; GTFS rail boarding points existing today and existing plus sited after; positive population deltas for the same mover cohort. Unverified usable share and building availability, no capacity allocation.",
+      "sources": [
+        {
+          "path": "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T021012Z-export_grid-2dc372",
+          "toolkit_call_id": "8057e9fd01d762ba",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T021014Z-export_grid-bb0e24",
+          "toolkit_call_id": "708d7abb87db6deb",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T025003Z-export_grid-b5bea0",
+          "toolkit_call_id": "9ea99f75ea2cd102",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T025009Z-export_grid-315799",
+          "toolkit_call_id": "965543ae744133ee",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024811Z-export_features-4b790d",
+          "toolkit_call_id": "e5c185c075cb8d35",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024832Z-export_features-a93409/buildings_fcd05e8e.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024832Z-export_features-a93409",
+          "toolkit_call_id": "9a3189f8c2b1a511",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024833Z-export_features-7e30f9/buildings_45212d2b.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024833Z-export_features-7e30f9",
+          "toolkit_call_id": "f7f7bae6c1351f45",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024833Z-export_features-4e7b80/buildings_fbaa13a0.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024833Z-export_features-4e7b80",
+          "toolkit_call_id": "c8da7baf8f53693d",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024834Z-export_features-48cd2b/buildings_25d49a9b.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024834Z-export_features-48cd2b",
+          "toolkit_call_id": "2b08578da35d5e94",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/shapes/seattle-compact_sponge.geojson",
+          "unchanged": true
+        },
+        {
+          "path": "data/siting/seattle-shelters.geojson",
+          "unchanged": true
+        },
+        {
+          "path": "data/siting/seattle-stops.geojson",
+          "unchanged": true
+        },
+        {
+          "path": "tools/smart_capacity.py",
+          "unchanged": true
+        },
+        {
+          "path": "tools/exposure.py",
+          "unchanged": true
+        },
+        {
+          "path": "tools/protect.py",
+          "unchanged": true
+        },
+        {
+          "path": "data/siting/rail-inputs/sound-transit.zip",
+          "unchanged": true
+        },
+        {
+          "path": "data/siting/rail-inputs/king-county.zip",
+          "unchanged": true
+        },
+        {
+          "path": "data/siting/rail-inputs/monorail.zip",
+          "unchanged": true
+        },
+        {
+          "path": "data/siting/rail-inputs/manifest.json",
+          "unchanged": true
+        },
+        {
+          "path": "data/siting/seattle-smart-capacity.json",
+          "unchanged": true
+        },
+        {
+          "path": "data/siting/seattle-existing-rail.geojson",
+          "unchanged": true
+        }
+      ],
+      "source_integrity": [
+        "traced",
+        "step stated, 21 sources unchanged, toolkit calls behind them: 2b08578da35d5e94, 708d7abb87db6deb, 8057e9fd01d762ba, 965543ae744133ee, 9a3189f8c2b1a511, 9ea99f75ea2cd102, c8da7baf8f53693d, e5c185c075cb8d35, f7f7bae6c1351f45"
+      ],
+      "actual": 0.0,
+      "command": "uv run python tools/smart_capacity.py",
+      "replay": "own computation rerun",
+      "matches": true
+    },
+    {
+      "key": "seattle.why.compact_sponge.dry_rooftop_mwp.today",
+      "shown": {
+        "file": "results/numbers.json",
+        "where": "/power/rooftop_mwp_today",
+        "value": 2997.4
+      },
+      "kind": "own",
+      "logged_value": 2997.4,
+      "unit": "MWp",
+      "record": "20261206T111527Z-own-981935",
+      "step": "tools/rationale.py style compact_sponge: designer.py plan, scorecard numbers, and counterfactual plans with one rule switched off each (rail, buildings, edge, flood); tools/protect.py for refuge reach and the wildfire ring",
+      "sources": [
+        {
+          "path": "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T021012Z-export_grid-2dc372",
+          "toolkit_call_id": "8057e9fd01d762ba",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T021014Z-export_grid-bb0e24",
+          "toolkit_call_id": "708d7abb87db6deb",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T025003Z-export_grid-b5bea0",
+          "toolkit_call_id": "9ea99f75ea2cd102",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T025009Z-export_grid-315799",
+          "toolkit_call_id": "965543ae744133ee",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024811Z-export_features-4b790d",
+          "toolkit_call_id": "e5c185c075cb8d35",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024800Z-export_features-ea847c/substations_fc315b3e.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024800Z-export_features-ea847c",
+          "toolkit_call_id": "dc92b3a3510442c8",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024759Z-export_features-6f56dd/railways_e69b56d7.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024759Z-export_features-6f56dd",
+          "toolkit_call_id": "534d8e077a8321ab",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "tools/styles.json",
+          "unchanged": true
+        },
+        {
+          "path": "tools/scorecard_constants.json",
+          "unchanged": true
+        },
+        {
+          "path": "tools/energy_constants.json",
+          "unchanged": true
+        }
+      ],
+      "source_integrity": [
+        "traced",
+        "step stated, 10 sources unchanged, toolkit calls behind them: 534d8e077a8321ab, 708d7abb87db6deb, 8057e9fd01d762ba, 965543ae744133ee, 9ea99f75ea2cd102, dc92b3a3510442c8, e5c185c075cb8d35"
+      ],
+      "actual": 2997.4,
+      "command": "uv run python tools/rationale.py --city seattle --styles compact_sponge",
+      "replay": "own computation rerun",
+      "matches": true
+    },
+    {
+      "key": "seattle.energy.wind_median_ms",
+      "shown": {
+        "file": "results/numbers.json",
+        "where": "/sustainable/wind_median_ms",
+        "value": 5.29
+      },
+      "kind": "own",
+      "logged_value": 5.29,
+      "unit": "m/s",
+      "record": "20261206T105603Z-own-d1c4a1",
+      "step": "tools/energy.py on the 100 m grids (docs/research/energy-sizing.md): cooling = residents x floor m2 per person x cooling degree days x kWh per m2 per degree day / seasonal COP; rooftop = built surface x usable share x kWp per m2 x PVOUT x 365; fields and wind only on open ground clear of the zones flood_river, flood_coast, liquefaction, landslide, wildfire, not protected, not steep, no trees, biomass <= 0 Mg C per ha; battery = smallest that serves cooling through a 72 h grid cut on design hot days with the rooftop solar outside both flood zones. Constants: roof_usable_share=0.32; pv_kwp_per_m2=0.2; ground_pv_mwp_per_km2=86.0; wind_mw_per_km2=3.0; wind_min_speed_ms=6.0; turbine_cut_in_ms=4.0; turbine_rated_ms=9.8; turbine_cut_out_ms=25.0; pv_max_slope_deg=1.72; wind_max_slope_deg=11.31; battery_round_trip=0.85; ac_seasonal_cop=4.2; electricity_kwh_per_capita=13061; floor_m2_per_person=62.4; cooling_kwh_th_per_m2_cdd=0.0605; nonresidential_floor_m2_per_person=27.4; cdd_base_c=18.0; design_day_tmax_c=35.0; diurnal_range_k=8.0; wind_setback_m=500.0; field_min_ha=1.0",
+      "sources": [
+        {
+          "path": "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T021012Z-export_grid-2dc372",
+          "toolkit_call_id": "8057e9fd01d762ba",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T021014Z-export_grid-bb0e24",
+          "toolkit_call_id": "708d7abb87db6deb",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T025003Z-export_grid-b5bea0",
+          "toolkit_call_id": "9ea99f75ea2cd102",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T025009Z-export_grid-315799",
+          "toolkit_call_id": "965543ae744133ee",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024811Z-export_features-4b790d",
+          "toolkit_call_id": "e5c185c075cb8d35",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024800Z-export_features-ea847c/substations_fc315b3e.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024800Z-export_features-ea847c",
+          "toolkit_call_id": "dc92b3a3510442c8",
+          "toolkit_tool": "export_features"
+        }
+      ],
+      "source_integrity": [
+        "traced",
+        "step stated, 6 sources unchanged, toolkit calls behind them: 708d7abb87db6deb, 8057e9fd01d762ba, 965543ae744133ee, 9ea99f75ea2cd102, dc92b3a3510442c8, e5c185c075cb8d35"
+      ],
+      "actual": 5.29,
+      "command": "uv run python tools/energy.py --city seattle",
+      "replay": "own computation rerun",
+      "matches": true
+    },
+    {
+      "key": "seattle.why.compact_sponge.mean_move_km.plan",
+      "shown": {
+        "file": "results/numbers.json",
+        "where": "/mean_move_km",
+        "value": 0.51
+      },
+      "kind": "own",
+      "logged_value": 0.51,
+      "unit": "km",
+      "record": "20261206T111527Z-own-981935",
+      "step": "tools/rationale.py style compact_sponge: designer.py plan, scorecard numbers, and counterfactual plans with one rule switched off each (rail, buildings, edge, flood); tools/protect.py for refuge reach and the wildfire ring",
+      "sources": [
+        {
+          "path": "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T021012Z-export_grid-2dc372",
+          "toolkit_call_id": "8057e9fd01d762ba",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T021014Z-export_grid-bb0e24",
+          "toolkit_call_id": "708d7abb87db6deb",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T025003Z-export_grid-b5bea0",
+          "toolkit_call_id": "9ea99f75ea2cd102",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T025009Z-export_grid-315799",
+          "toolkit_call_id": "965543ae744133ee",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024811Z-export_features-4b790d",
+          "toolkit_call_id": "e5c185c075cb8d35",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024800Z-export_features-ea847c/substations_fc315b3e.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024800Z-export_features-ea847c",
+          "toolkit_call_id": "dc92b3a3510442c8",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024759Z-export_features-6f56dd/railways_e69b56d7.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024759Z-export_features-6f56dd",
+          "toolkit_call_id": "534d8e077a8321ab",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "tools/styles.json",
+          "unchanged": true
+        },
+        {
+          "path": "tools/scorecard_constants.json",
+          "unchanged": true
+        },
+        {
+          "path": "tools/energy_constants.json",
+          "unchanged": true
+        }
+      ],
+      "source_integrity": [
+        "traced",
+        "step stated, 10 sources unchanged, toolkit calls behind them: 534d8e077a8321ab, 708d7abb87db6deb, 8057e9fd01d762ba, 965543ae744133ee, 9ea99f75ea2cd102, dc92b3a3510442c8, e5c185c075cb8d35"
+      ],
+      "actual": 0.51,
+      "command": "uv run python tools/rationale.py --city seattle --styles compact_sponge",
+      "replay": "own computation rerun",
+      "matches": true
+    },
+    {
+      "key": "seattle.landcarbon_commitments.compact_sponge.soil.today_t_c",
+      "shown": {
+        "file": "results/numbers.json",
+        "where": "/sustainable/soil_today",
+        "value": 1897936.3
+      },
+      "kind": "own",
+      "logged_value": 1897936.3,
+      "unit": "t C",
+      "record": "20261206T123246Z-own-7c6304",
+      "step": "tools/landcarbon_commitments.py: our assumed UNCCD Figure 6 Global 0\u201330 cm class stocks x current WorldCover hectares; seal the existing open built-on hectares, unseal freed built footprint into grass/park and wetland. After is a stock scenario, no date/rate; no extra reserve/canopy soil credit. Replay saved style unchanged; map reserve + freed park x 30% canopy per cell, zero wetland trees; committed planting grows by 2050 (our assumed target, not a growth model), biomass at existing city tree-cover density, separate from current biomass after.",
+      "sources": [
+        {
+          "path": "data/landcarbon/sources/soil-proxy-source.json",
+          "unchanged": true
+        },
+        {
+          "path": "data/landcarbon/seattle.json",
+          "unchanged": true
+        },
+        {
+          "path": "data/styles/seattle-compact_sponge.geojson",
+          "unchanged": true
+        },
+        {
+          "path": "tools/landcarbon_commitments.py",
+          "unchanged": true
+        },
+        {
+          "path": "tools/designer.py",
+          "unchanged": true
+        },
+        {
+          "path": "tools/rehousing.py",
+          "unchanged": true
+        },
+        {
+          "path": "tools/landcarbon.py",
+          "unchanged": true
+        },
+        {
+          "path": "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T021012Z-export_grid-2dc372",
+          "toolkit_call_id": "8057e9fd01d762ba",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T021014Z-export_grid-bb0e24",
+          "toolkit_call_id": "708d7abb87db6deb",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T025003Z-export_grid-b5bea0",
+          "toolkit_call_id": "9ea99f75ea2cd102",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T025009Z-export_grid-315799",
+          "toolkit_call_id": "965543ae744133ee",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024811Z-export_features-4b790d",
+          "toolkit_call_id": "e5c185c075cb8d35",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024800Z-export_features-ea847c/substations_fc315b3e.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024800Z-export_features-ea847c",
+          "toolkit_call_id": "dc92b3a3510442c8",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024759Z-export_features-6f56dd/railways_e69b56d7.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024759Z-export_features-6f56dd",
+          "toolkit_call_id": "534d8e077a8321ab",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "tools/styles.json",
+          "unchanged": true
+        },
+        {
+          "path": "tools/scorecard_constants.json",
+          "unchanged": true
+        },
+        {
+          "path": "tools/energy_constants.json",
+          "unchanged": true
+        },
+        {
+          "path": "data/landcarbon/commitments/seattle-compact_sponge.json",
+          "unchanged": true
+        },
+        {
+          "path": "data/landcarbon/seattle-compact_sponge-planting.geojson",
+          "unchanged": true
+        }
+      ],
+      "source_integrity": [
+        "traced",
+        "step stated, 19 sources unchanged, toolkit calls behind them: 534d8e077a8321ab, 708d7abb87db6deb, 8057e9fd01d762ba, 965543ae744133ee, 9ea99f75ea2cd102, dc92b3a3510442c8, e5c185c075cb8d35"
+      ],
+      "actual": 1897936.3,
+      "command": "uv run python tools/landcarbon_commitments.py --city seattle --style compact_sponge",
+      "replay": "own computation rerun",
+      "matches": true
+    },
+    {
+      "key": "seattle.siting.compact_sponge.shelters.count",
+      "shown": {
+        "file": "results/numbers.json",
+        "where": "/shelters/sites",
+        "value": 86
+      },
+      "kind": "own",
+      "logged_value": 86,
+      "unit": "sites",
+      "record": "20261206T105618Z-own-af7282",
+      "step": "tools/siting.py on the plan of style compact_sponge (tools/designer.py): greedy maximal coverage on the 100 m grid, straight-line reach 800 m for shelters on buildable ground outside all five zones until 90% of residents are covered, and 500 m for stops on passenger rail lines at least 800 m apart while a stop adds 500 residents; shade proxy = residents on cells with under 10% tree cover",
+      "sources": [
+        {
+          "path": "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T021012Z-export_grid-2dc372",
+          "toolkit_call_id": "8057e9fd01d762ba",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T021014Z-export_grid-bb0e24",
+          "toolkit_call_id": "708d7abb87db6deb",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T025003Z-export_grid-b5bea0",
+          "toolkit_call_id": "9ea99f75ea2cd102",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T025009Z-export_grid-315799",
+          "toolkit_call_id": "965543ae744133ee",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024811Z-export_features-4b790d",
+          "toolkit_call_id": "e5c185c075cb8d35",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024800Z-export_features-ea847c/substations_fc315b3e.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024800Z-export_features-ea847c",
+          "toolkit_call_id": "dc92b3a3510442c8",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024759Z-export_features-6f56dd/railways_e69b56d7.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024759Z-export_features-6f56dd",
+          "toolkit_call_id": "534d8e077a8321ab",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "tools/styles.json",
+          "unchanged": true
+        },
+        {
+          "path": "data/variants/seattle-before-zero-built-up/plan.tar.gz",
+          "unchanged": true
+        }
+      ],
+      "source_integrity": [
+        "traced",
+        "step stated, 9 sources unchanged, toolkit calls behind them: 534d8e077a8321ab, 708d7abb87db6deb, 8057e9fd01d762ba, 965543ae744133ee, 9ea99f75ea2cd102, dc92b3a3510442c8, e5c185c075cb8d35"
+      ],
+      "actual": 86,
+      "command": "uv run python tools/siting.py --city seattle --style compact_sponge",
+      "replay": "own computation rerun",
+      "matches": true
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.landslide.buildings_after",
+      "shown": {
+        "file": "results/numbers.json",
+        "where": "/hazards/2/buildings_after",
+        "value": 2638.3
+      },
+      "kind": "own",
+      "logged_value": 2638.3,
+      "unit": "buildings",
+      "record": "20261206T111138Z-own-cadf69",
+      "step": "tools/buildings_after.py style compact_sponge: each footprint with its zone flag (tools/building_flags.py) and the zone share of its 100 m cell; a cell that loses a share of its residents loses that share of its buildings, buildings on cells without residents stay, new footprint of the plan counted in buildings of today's mean footprint by cell share",
+      "sources": [
+        {
+          "path": "data/toolkit/20261206T032509Z-export_grid-007ed6/grid_10m_f29e481a.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T032509Z-export_grid-007ed6",
+          "toolkit_call_id": "5b2cb42ea1e9f727",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T032516Z-export_grid-1768f2/grid_10m_b32b81dc.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T032516Z-export_grid-1768f2",
+          "toolkit_call_id": "b35eb402f9a18571",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T032521Z-export_grid-ebb7fd/grid_10m_4f9ca1f4.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T032521Z-export_grid-ebb7fd",
+          "toolkit_call_id": "05475587ecd4ea15",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T032525Z-export_grid-0bd9db/grid_10m_7a0cb9ec.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T032525Z-export_grid-0bd9db",
+          "toolkit_call_id": "b2df7a4115d09095",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T032530Z-export_grid-a164b5/grid_10m_d8decc74.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T032530Z-export_grid-a164b5",
+          "toolkit_call_id": "9f89983dba92f204",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T032535Z-export_grid-5221f2/grid_10m_5f0f5af3.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T032535Z-export_grid-5221f2",
+          "toolkit_call_id": "cace55295cfca1f9",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T032540Z-export_grid-728623/grid_10m_9dce0328.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T032540Z-export_grid-728623",
+          "toolkit_call_id": "9c4ed1b953cb7e1f",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T032545Z-export_grid-f9a2de/grid_10m_87b00106.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T032545Z-export_grid-f9a2de",
+          "toolkit_call_id": "f474146659378f8b",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T024832Z-export_features-a93409/buildings_fcd05e8e.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024832Z-export_features-a93409",
+          "toolkit_call_id": "9a3189f8c2b1a511",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024833Z-export_features-7e30f9/buildings_45212d2b.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024833Z-export_features-7e30f9",
+          "toolkit_call_id": "f7f7bae6c1351f45",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024833Z-export_features-4e7b80/buildings_fbaa13a0.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024833Z-export_features-4e7b80",
+          "toolkit_call_id": "c8da7baf8f53693d",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024834Z-export_features-48cd2b/buildings_25d49a9b.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024834Z-export_features-48cd2b",
+          "toolkit_call_id": "2b08578da35d5e94",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T021012Z-export_grid-2dc372",
+          "toolkit_call_id": "8057e9fd01d762ba",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T021014Z-export_grid-bb0e24",
+          "toolkit_call_id": "708d7abb87db6deb",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T025003Z-export_grid-b5bea0",
+          "toolkit_call_id": "9ea99f75ea2cd102",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T025009Z-export_grid-315799",
+          "toolkit_call_id": "965543ae744133ee",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024811Z-export_features-4b790d",
+          "toolkit_call_id": "e5c185c075cb8d35",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024800Z-export_features-ea847c/substations_fc315b3e.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024800Z-export_features-ea847c",
+          "toolkit_call_id": "dc92b3a3510442c8",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024759Z-export_features-6f56dd/railways_e69b56d7.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024759Z-export_features-6f56dd",
+          "toolkit_call_id": "534d8e077a8321ab",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "tools/styles.json",
+          "unchanged": true
+        },
+        {
+          "path": "tools/buildings_after.py",
+          "unchanged": true
+        }
+      ],
+      "source_integrity": [
+        "traced",
+        "step stated, 21 sources unchanged, toolkit calls behind them: 05475587ecd4ea15, 2b08578da35d5e94, 534d8e077a8321ab, 5b2cb42ea1e9f727, 708d7abb87db6deb, 8057e9fd01d762ba, 965543ae744133ee, 9a3189f8c2b1a511, 9c4ed1b953cb7e1f, 9ea99f75ea2cd102, 9f89983dba92f204, b2df7a4115d09095, b35eb402f9a18571, c8da7baf8f53693d, cace55295cfca1f9, dc92b3a3510442c8, e5c185c075cb8d35, f474146659378f8b, f7f7bae6c1351f45"
+      ],
+      "actual": 2638.3,
+      "command": "uv run python tools/buildings_after.py --city seattle --style compact_sponge",
+      "replay": "own computation rerun",
+      "matches": true
+    },
+    {
+      "key": "seattle.siting.compact_sponge.stops.count",
+      "shown": {
+        "file": "results/numbers.json",
+        "where": "/transport/stops",
+        "value": 22
+      },
+      "kind": "own",
+      "logged_value": 22,
+      "unit": "stops",
+      "record": "20261206T105618Z-own-af7282",
+      "step": "tools/siting.py on the plan of style compact_sponge (tools/designer.py): greedy maximal coverage on the 100 m grid, straight-line reach 800 m for shelters on buildable ground outside all five zones until 90% of residents are covered, and 500 m for stops on passenger rail lines at least 800 m apart while a stop adds 500 residents; shade proxy = residents on cells with under 10% tree cover",
+      "sources": [
+        {
+          "path": "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T021012Z-export_grid-2dc372",
+          "toolkit_call_id": "8057e9fd01d762ba",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T021014Z-export_grid-bb0e24",
+          "toolkit_call_id": "708d7abb87db6deb",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T025003Z-export_grid-b5bea0",
+          "toolkit_call_id": "9ea99f75ea2cd102",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T025009Z-export_grid-315799",
+          "toolkit_call_id": "965543ae744133ee",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024811Z-export_features-4b790d",
+          "toolkit_call_id": "e5c185c075cb8d35",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024800Z-export_features-ea847c/substations_fc315b3e.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024800Z-export_features-ea847c",
+          "toolkit_call_id": "dc92b3a3510442c8",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024759Z-export_features-6f56dd/railways_e69b56d7.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024759Z-export_features-6f56dd",
+          "toolkit_call_id": "534d8e077a8321ab",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "tools/styles.json",
+          "unchanged": true
+        },
+        {
+          "path": "data/variants/seattle-before-zero-built-up/plan.tar.gz",
+          "unchanged": true
+        }
+      ],
+      "source_integrity": [
+        "traced",
+        "step stated, 9 sources unchanged, toolkit calls behind them: 534d8e077a8321ab, 708d7abb87db6deb, 8057e9fd01d762ba, 965543ae744133ee, 9ea99f75ea2cd102, dc92b3a3510442c8, e5c185c075cb8d35"
+      ],
+      "actual": 22,
+      "command": "uv run python tools/siting.py --city seattle --style compact_sponge",
+      "replay": "own computation rerun",
+      "matches": true
+    },
+    {
+      "key": "seattle.why.compact_sponge.floors.plan",
+      "shown": {
+        "file": "results/numbers.json",
+        "where": "/floors",
+        "value": 8
+      },
+      "kind": "own",
+      "logged_value": 8,
+      "unit": "floors",
+      "record": "20261206T111527Z-own-981935",
+      "step": "tools/rationale.py style compact_sponge: designer.py plan, scorecard numbers, and counterfactual plans with one rule switched off each (rail, buildings, edge, flood); tools/protect.py for refuge reach and the wildfire ring",
+      "sources": [
+        {
+          "path": "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T021012Z-export_grid-2dc372",
+          "toolkit_call_id": "8057e9fd01d762ba",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T021014Z-export_grid-bb0e24",
+          "toolkit_call_id": "708d7abb87db6deb",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T025003Z-export_grid-b5bea0",
+          "toolkit_call_id": "9ea99f75ea2cd102",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T025009Z-export_grid-315799",
+          "toolkit_call_id": "965543ae744133ee",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024811Z-export_features-4b790d",
+          "toolkit_call_id": "e5c185c075cb8d35",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024800Z-export_features-ea847c/substations_fc315b3e.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024800Z-export_features-ea847c",
+          "toolkit_call_id": "dc92b3a3510442c8",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024759Z-export_features-6f56dd/railways_e69b56d7.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024759Z-export_features-6f56dd",
+          "toolkit_call_id": "534d8e077a8321ab",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "tools/styles.json",
+          "unchanged": true
+        },
+        {
+          "path": "tools/scorecard_constants.json",
+          "unchanged": true
+        },
+        {
+          "path": "tools/energy_constants.json",
+          "unchanged": true
+        }
+      ],
+      "source_integrity": [
+        "traced",
+        "step stated, 10 sources unchanged, toolkit calls behind them: 534d8e077a8321ab, 708d7abb87db6deb, 8057e9fd01d762ba, 965543ae744133ee, 9ea99f75ea2cd102, dc92b3a3510442c8, e5c185c075cb8d35"
+      ],
+      "actual": 8,
+      "command": "uv run python tools/rationale.py --city seattle --styles compact_sponge",
+      "replay": "own computation rerun",
+      "matches": true
+    },
+    {
+      "key": "seattle.residents_2025",
+      "shown": {
+        "file": "results/numbers.json",
+        "where": "/residents",
+        "value": 709946.1059659275
+      },
+      "kind": "toolkit",
+      "logged_value": 709946.1059659275,
+      "unit": "residents",
+      "record": "20261206T031634Z-check_city-3daacd",
+      "tool": "check_city",
+      "arguments": {
+        "boundary_ref": "c5eb1ec14f218590"
+      },
+      "pointer": "/payload/population_2025",
+      "call_id": "91365d9e4bb2bf67",
+      "data_version": "2026-12-02b",
+      "source_integrity": null,
+      "actual": 709946.1059659275,
+      "command": "Read response/payload/population_2025 in data/calls/20261206T031634Z-check_city-3daacd.json",
+      "replay": "stored toolkit response; no new server call",
+      "matches": true
+    },
+    {
+      "key": "seattle.why.compact_sponge.stress_flood_margin_all.plan",
+      "shown": {
+        "file": "results/numbers.json",
+        "where": "/stress/flood_margin_plan",
+        "value": 10949
+      },
+      "kind": "own",
+      "logged_value": 10949,
+      "unit": "residents",
+      "record": "20261206T111527Z-own-981935",
+      "step": "tools/rationale.py style compact_sponge: designer.py plan, scorecard numbers, and counterfactual plans with one rule switched off each (rail, buildings, edge, flood); tools/protect.py for refuge reach and the wildfire ring",
+      "sources": [
+        {
+          "path": "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T021012Z-export_grid-2dc372",
+          "toolkit_call_id": "8057e9fd01d762ba",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T021014Z-export_grid-bb0e24",
+          "toolkit_call_id": "708d7abb87db6deb",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T025003Z-export_grid-b5bea0",
+          "toolkit_call_id": "9ea99f75ea2cd102",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T025009Z-export_grid-315799",
+          "toolkit_call_id": "965543ae744133ee",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024811Z-export_features-4b790d",
+          "toolkit_call_id": "e5c185c075cb8d35",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024800Z-export_features-ea847c/substations_fc315b3e.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024800Z-export_features-ea847c",
+          "toolkit_call_id": "dc92b3a3510442c8",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024759Z-export_features-6f56dd/railways_e69b56d7.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024759Z-export_features-6f56dd",
+          "toolkit_call_id": "534d8e077a8321ab",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "tools/styles.json",
+          "unchanged": true
+        },
+        {
+          "path": "tools/scorecard_constants.json",
+          "unchanged": true
+        },
+        {
+          "path": "tools/energy_constants.json",
+          "unchanged": true
+        }
+      ],
+      "source_integrity": [
+        "traced",
+        "step stated, 10 sources unchanged, toolkit calls behind them: 534d8e077a8321ab, 708d7abb87db6deb, 8057e9fd01d762ba, 965543ae744133ee, 9ea99f75ea2cd102, dc92b3a3510442c8, e5c185c075cb8d35"
+      ],
+      "actual": 10949,
+      "command": "uv run python tools/rationale.py --city seattle --styles compact_sponge",
+      "replay": "own computation rerun",
+      "matches": true
+    },
+    {
+      "key": "seattle.why.compact_sponge.dry_rooftop_mwp.plan",
+      "shown": {
+        "file": "results/numbers.json",
+        "where": "/power/rooftop_mwp_plan",
+        "value": 2218.6
+      },
+      "kind": "own",
+      "logged_value": 2218.6,
+      "unit": "MWp",
+      "record": "20261206T111527Z-own-981935",
+      "step": "tools/rationale.py style compact_sponge: designer.py plan, scorecard numbers, and counterfactual plans with one rule switched off each (rail, buildings, edge, flood); tools/protect.py for refuge reach and the wildfire ring",
+      "sources": [
+        {
+          "path": "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T021012Z-export_grid-2dc372",
+          "toolkit_call_id": "8057e9fd01d762ba",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T021014Z-export_grid-bb0e24",
+          "toolkit_call_id": "708d7abb87db6deb",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T025003Z-export_grid-b5bea0",
+          "toolkit_call_id": "9ea99f75ea2cd102",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T025009Z-export_grid-315799",
+          "toolkit_call_id": "965543ae744133ee",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024811Z-export_features-4b790d",
+          "toolkit_call_id": "e5c185c075cb8d35",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024800Z-export_features-ea847c/substations_fc315b3e.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024800Z-export_features-ea847c",
+          "toolkit_call_id": "dc92b3a3510442c8",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024759Z-export_features-6f56dd/railways_e69b56d7.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024759Z-export_features-6f56dd",
+          "toolkit_call_id": "534d8e077a8321ab",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "tools/styles.json",
+          "unchanged": true
+        },
+        {
+          "path": "tools/scorecard_constants.json",
+          "unchanged": true
+        },
+        {
+          "path": "tools/energy_constants.json",
+          "unchanged": true
+        }
+      ],
+      "source_integrity": [
+        "traced",
+        "step stated, 10 sources unchanged, toolkit calls behind them: 534d8e077a8321ab, 708d7abb87db6deb, 8057e9fd01d762ba, 965543ae744133ee, 9ea99f75ea2cd102, dc92b3a3510442c8, e5c185c075cb8d35"
+      ],
+      "actual": 2218.6,
+      "command": "uv run python tools/rationale.py --city seattle --styles compact_sponge",
+      "replay": "own computation rerun",
+      "matches": true
+    },
+    {
+      "key": "seattle.quake_pga.residents",
+      "shown": {
+        "file": "results/numbers.json",
+        "where": "/hazards/6/residents_today",
+        "value": 709946.1059659275
+      },
+      "kind": "toolkit",
+      "logged_value": 709946.1059659275,
+      "unit": null,
+      "record": "20261206T031634Z-check_city-3daacd",
+      "tool": "check_city",
+      "arguments": {
+        "boundary_ref": "c5eb1ec14f218590"
+      },
+      "pointer": "/payload/hazards/2/residents_in_zone",
+      "call_id": "91365d9e4bb2bf67",
+      "data_version": "2026-12-02b",
+      "source_integrity": null,
+      "actual": 709946.1059659275,
+      "command": "Read response/payload/hazards/2/residents_in_zone in data/calls/20261206T031634Z-check_city-3daacd.json",
+      "replay": "stored toolkit response; no new server call",
+      "matches": true
+    },
+    {
+      "key": "seattle.why.compact_sponge.battery_mwh.plan",
+      "shown": {
+        "file": "results/numbers.json",
+        "where": "/power/battery_mwh",
+        "value": 5858.6
+      },
+      "kind": "own",
+      "logged_value": 5858.6,
+      "unit": "MWh",
+      "record": "20261206T111527Z-own-981935",
+      "step": "tools/rationale.py style compact_sponge: designer.py plan, scorecard numbers, and counterfactual plans with one rule switched off each (rail, buildings, edge, flood); tools/protect.py for refuge reach and the wildfire ring",
+      "sources": [
+        {
+          "path": "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T021012Z-export_grid-2dc372",
+          "toolkit_call_id": "8057e9fd01d762ba",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T021014Z-export_grid-bb0e24",
+          "toolkit_call_id": "708d7abb87db6deb",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T025003Z-export_grid-b5bea0",
+          "toolkit_call_id": "9ea99f75ea2cd102",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T025009Z-export_grid-315799",
+          "toolkit_call_id": "965543ae744133ee",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024811Z-export_features-4b790d",
+          "toolkit_call_id": "e5c185c075cb8d35",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024800Z-export_features-ea847c/substations_fc315b3e.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024800Z-export_features-ea847c",
+          "toolkit_call_id": "dc92b3a3510442c8",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024759Z-export_features-6f56dd/railways_e69b56d7.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024759Z-export_features-6f56dd",
+          "toolkit_call_id": "534d8e077a8321ab",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "tools/styles.json",
+          "unchanged": true
+        },
+        {
+          "path": "tools/scorecard_constants.json",
+          "unchanged": true
+        },
+        {
+          "path": "tools/energy_constants.json",
+          "unchanged": true
+        }
+      ],
+      "source_integrity": [
+        "traced",
+        "step stated, 10 sources unchanged, toolkit calls behind them: 534d8e077a8321ab, 708d7abb87db6deb, 8057e9fd01d762ba, 965543ae744133ee, 9ea99f75ea2cd102, dc92b3a3510442c8, e5c185c075cb8d35"
+      ],
+      "actual": 5858.6,
+      "command": "uv run python tools/rationale.py --city seattle --styles compact_sponge",
+      "replay": "own computation rerun",
+      "matches": true
+    },
+    {
+      "key": "seattle.why.compact_sponge.arrived_in_flood.plan",
+      "shown": {
+        "file": "results/numbers.json",
+        "where": "/arrived_in_flood",
+        "value": 0
+      },
+      "kind": "own",
+      "logged_value": 0,
+      "unit": "residents",
+      "record": "20261206T111527Z-own-981935",
+      "step": "tools/rationale.py style compact_sponge: designer.py plan, scorecard numbers, and counterfactual plans with one rule switched off each (rail, buildings, edge, flood); tools/protect.py for refuge reach and the wildfire ring",
+      "sources": [
+        {
+          "path": "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T021012Z-export_grid-2dc372",
+          "toolkit_call_id": "8057e9fd01d762ba",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T021014Z-export_grid-bb0e24",
+          "toolkit_call_id": "708d7abb87db6deb",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T025003Z-export_grid-b5bea0",
+          "toolkit_call_id": "9ea99f75ea2cd102",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T025009Z-export_grid-315799",
+          "toolkit_call_id": "965543ae744133ee",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024811Z-export_features-4b790d",
+          "toolkit_call_id": "e5c185c075cb8d35",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024800Z-export_features-ea847c/substations_fc315b3e.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024800Z-export_features-ea847c",
+          "toolkit_call_id": "dc92b3a3510442c8",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024759Z-export_features-6f56dd/railways_e69b56d7.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024759Z-export_features-6f56dd",
+          "toolkit_call_id": "534d8e077a8321ab",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "tools/styles.json",
+          "unchanged": true
+        },
+        {
+          "path": "tools/scorecard_constants.json",
+          "unchanged": true
+        },
+        {
+          "path": "tools/energy_constants.json",
+          "unchanged": true
+        }
+      ],
+      "source_integrity": [
+        "traced",
+        "step stated, 10 sources unchanged, toolkit calls behind them: 534d8e077a8321ab, 708d7abb87db6deb, 8057e9fd01d762ba, 965543ae744133ee, 9ea99f75ea2cd102, dc92b3a3510442c8, e5c185c075cb8d35"
+      ],
+      "actual": 0,
+      "command": "uv run python tools/rationale.py --city seattle --styles compact_sponge",
+      "replay": "own computation rerun",
+      "matches": true
+    },
+    {
+      "key": "seattle.landcarbon.compact_sponge.tree_cover.with_planting_at_maturity_ha",
+      "shown": {
+        "file": "results/numbers.json",
+        "where": "/sustainable/tree_grown_ha",
+        "value": 10287.7
+      },
+      "kind": "own",
+      "logged_value": 10287.7,
+      "unit": "ha",
+      "record": "20261206T123157Z-own-f89e93",
+      "step": "tools/landcarbon.py style compact_sponge: the plan of tools/designer.py on the 100 m grids; land cover of the new-home and emptied cells from the land_cover class shares; buildable ground split by class in proportion; tree cover cleared 0 by the solver's rule; biomass lost = cell biomass x open ground built on / vegetated ground of the cell (upper bound); planting potential = reserve + canopy share of freed land (assumption) x biomass only in cells with positive tree cover and a known biomass value / tree hectares in those same cells",
+      "sources": [
+        {
+          "path": "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T021012Z-export_grid-2dc372",
+          "toolkit_call_id": "8057e9fd01d762ba",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T021014Z-export_grid-bb0e24",
+          "toolkit_call_id": "708d7abb87db6deb",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T025003Z-export_grid-b5bea0",
+          "toolkit_call_id": "9ea99f75ea2cd102",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T025009Z-export_grid-315799",
+          "toolkit_call_id": "965543ae744133ee",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024811Z-export_features-4b790d",
+          "toolkit_call_id": "e5c185c075cb8d35",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024800Z-export_features-ea847c/substations_fc315b3e.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024800Z-export_features-ea847c",
+          "toolkit_call_id": "dc92b3a3510442c8",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024759Z-export_features-6f56dd/railways_e69b56d7.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024759Z-export_features-6f56dd",
+          "toolkit_call_id": "534d8e077a8321ab",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "tools/styles.json",
+          "unchanged": true
+        },
+        {
+          "path": "tools/scorecard_constants.json",
+          "unchanged": true
+        },
+        {
+          "path": "tools/energy_constants.json",
+          "unchanged": true
+        },
+        {
+          "path": "tools/landcarbon.py",
+          "unchanged": true
+        }
+      ],
+      "source_integrity": [
+        "traced",
+        "step stated, 11 sources unchanged, toolkit calls behind them: 534d8e077a8321ab, 708d7abb87db6deb, 8057e9fd01d762ba, 965543ae744133ee, 9ea99f75ea2cd102, dc92b3a3510442c8, e5c185c075cb8d35"
+      ],
+      "actual": 10287.7,
+      "command": "uv run python tools/landcarbon.py --city seattle --styles compact_sponge",
+      "replay": "own computation rerun",
+      "matches": true
+    },
+    {
+      "key": "seattle.building_uses.compact_sponge.flood_tolerant_nonoccupied_storage.unique_footprints",
+      "shown": {
+        "file": "results/numbers.json",
+        "where": "/building_uses/classes/flood_tolerant_nonoccupied_storage",
+        "value": 1136
+      },
+      "kind": "own",
+      "logged_value": 1136,
+      "unit": "buildings",
+      "record": "20261206T112151Z-own-31da9e",
+      "step": "tools/building_uses.py: retained original footprints on resident-free scored cells; planning-only uses from heritage/hazard classes; unknown original use stays unknown; no building exposure credit",
+      "sources": [
+        {
+          "path": "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T021012Z-export_grid-2dc372",
+          "toolkit_call_id": "8057e9fd01d762ba",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T021014Z-export_grid-bb0e24",
+          "toolkit_call_id": "708d7abb87db6deb",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T025003Z-export_grid-b5bea0",
+          "toolkit_call_id": "9ea99f75ea2cd102",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T025009Z-export_grid-315799",
+          "toolkit_call_id": "965543ae744133ee",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024811Z-export_features-4b790d",
+          "toolkit_call_id": "e5c185c075cb8d35",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024800Z-export_features-ea847c/substations_fc315b3e.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024800Z-export_features-ea847c",
+          "toolkit_call_id": "dc92b3a3510442c8",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024759Z-export_features-6f56dd/railways_e69b56d7.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024759Z-export_features-6f56dd",
+          "toolkit_call_id": "534d8e077a8321ab",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024832Z-export_features-a93409/buildings_fcd05e8e.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024832Z-export_features-a93409",
+          "toolkit_call_id": "9a3189f8c2b1a511",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024833Z-export_features-7e30f9/buildings_45212d2b.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024833Z-export_features-7e30f9",
+          "toolkit_call_id": "f7f7bae6c1351f45",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024833Z-export_features-4e7b80/buildings_fbaa13a0.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024833Z-export_features-4e7b80",
+          "toolkit_call_id": "c8da7baf8f53693d",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024834Z-export_features-48cd2b/buildings_25d49a9b.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024834Z-export_features-48cd2b",
+          "toolkit_call_id": "2b08578da35d5e94",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/heritage/seattle-districts.geojson",
+          "unchanged": true
+        },
+        {
+          "path": "data/exposure/seattle-building-flags.csv",
+          "unchanged": true
+        },
+        {
+          "path": "data/styles/seattle-compact_sponge.geojson",
+          "unchanged": true
+        },
+        {
+          "path": "data/exposure/seattle--compact_sponge-buildings.json",
+          "unchanged": true
+        },
+        {
+          "path": "data/building-uses/seattle-compact_sponge.csv",
+          "unchanged": true
+        },
+        {
+          "path": "data/building-uses/seattle-compact_sponge.json",
+          "unchanged": true
+        },
+        {
+          "path": "data/functional-exposure/facilities.geojson",
+          "unchanged": true
+        },
+        {
+          "path": "tools/building_uses.py",
+          "unchanged": true
+        }
+      ],
+      "source_integrity": [
+        "traced",
+        "step stated, 19 sources unchanged, toolkit calls behind them: 2b08578da35d5e94, 534d8e077a8321ab, 708d7abb87db6deb, 8057e9fd01d762ba, 965543ae744133ee, 9a3189f8c2b1a511, 9ea99f75ea2cd102, c8da7baf8f53693d, dc92b3a3510442c8, e5c185c075cb8d35, f7f7bae6c1351f45"
+      ],
+      "actual": 1136,
+      "command": "uv run --with networkx python tools/receipt_replay.py (Counter of planning_use_class in receipt-hashed data/building-uses/seattle-compact_sponge.csv; aggregate replay, not full ledger regeneration)",
+      "replay": "aggregate recounted from receipt-hashed per-footprint ledger",
+      "matches": true
+    },
+    {
+      "key": "seattle.exposure.compact_sponge.landslide.buildings_stay_empty",
+      "shown": {
+        "file": "results/numbers.json",
+        "where": "/hazards/2/buildings_stay_empty",
+        "value": 2638.3
+      },
+      "kind": "own",
+      "logged_value": 2638.3,
+      "unit": "buildings",
+      "record": "20261206T111138Z-own-cadf69",
+      "step": "tools/buildings_after.py style compact_sponge: each footprint with its zone flag (tools/building_flags.py) and the zone share of its 100 m cell; a cell that loses a share of its residents loses that share of its buildings, buildings on cells without residents stay, new footprint of the plan counted in buildings of today's mean footprint by cell share",
+      "sources": [
+        {
+          "path": "data/toolkit/20261206T032509Z-export_grid-007ed6/grid_10m_f29e481a.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T032509Z-export_grid-007ed6",
+          "toolkit_call_id": "5b2cb42ea1e9f727",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T032516Z-export_grid-1768f2/grid_10m_b32b81dc.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T032516Z-export_grid-1768f2",
+          "toolkit_call_id": "b35eb402f9a18571",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T032521Z-export_grid-ebb7fd/grid_10m_4f9ca1f4.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T032521Z-export_grid-ebb7fd",
+          "toolkit_call_id": "05475587ecd4ea15",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T032525Z-export_grid-0bd9db/grid_10m_7a0cb9ec.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T032525Z-export_grid-0bd9db",
+          "toolkit_call_id": "b2df7a4115d09095",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T032530Z-export_grid-a164b5/grid_10m_d8decc74.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T032530Z-export_grid-a164b5",
+          "toolkit_call_id": "9f89983dba92f204",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T032535Z-export_grid-5221f2/grid_10m_5f0f5af3.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T032535Z-export_grid-5221f2",
+          "toolkit_call_id": "cace55295cfca1f9",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T032540Z-export_grid-728623/grid_10m_9dce0328.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T032540Z-export_grid-728623",
+          "toolkit_call_id": "9c4ed1b953cb7e1f",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T032545Z-export_grid-f9a2de/grid_10m_87b00106.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T032545Z-export_grid-f9a2de",
+          "toolkit_call_id": "f474146659378f8b",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T024832Z-export_features-a93409/buildings_fcd05e8e.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024832Z-export_features-a93409",
+          "toolkit_call_id": "9a3189f8c2b1a511",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024833Z-export_features-7e30f9/buildings_45212d2b.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024833Z-export_features-7e30f9",
+          "toolkit_call_id": "f7f7bae6c1351f45",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024833Z-export_features-4e7b80/buildings_fbaa13a0.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024833Z-export_features-4e7b80",
+          "toolkit_call_id": "c8da7baf8f53693d",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024834Z-export_features-48cd2b/buildings_25d49a9b.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024834Z-export_features-48cd2b",
+          "toolkit_call_id": "2b08578da35d5e94",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T021012Z-export_grid-2dc372",
+          "toolkit_call_id": "8057e9fd01d762ba",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T021014Z-export_grid-bb0e24",
+          "toolkit_call_id": "708d7abb87db6deb",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T025003Z-export_grid-b5bea0",
+          "toolkit_call_id": "9ea99f75ea2cd102",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T025009Z-export_grid-315799",
+          "toolkit_call_id": "965543ae744133ee",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024811Z-export_features-4b790d",
+          "toolkit_call_id": "e5c185c075cb8d35",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024800Z-export_features-ea847c/substations_fc315b3e.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024800Z-export_features-ea847c",
+          "toolkit_call_id": "dc92b3a3510442c8",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024759Z-export_features-6f56dd/railways_e69b56d7.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024759Z-export_features-6f56dd",
+          "toolkit_call_id": "534d8e077a8321ab",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "tools/styles.json",
+          "unchanged": true
+        },
+        {
+          "path": "tools/buildings_after.py",
+          "unchanged": true
+        }
+      ],
+      "source_integrity": [
+        "traced",
+        "step stated, 21 sources unchanged, toolkit calls behind them: 05475587ecd4ea15, 2b08578da35d5e94, 534d8e077a8321ab, 5b2cb42ea1e9f727, 708d7abb87db6deb, 8057e9fd01d762ba, 965543ae744133ee, 9a3189f8c2b1a511, 9c4ed1b953cb7e1f, 9ea99f75ea2cd102, 9f89983dba92f204, b2df7a4115d09095, b35eb402f9a18571, c8da7baf8f53693d, cace55295cfca1f9, dc92b3a3510442c8, e5c185c075cb8d35, f474146659378f8b, f7f7bae6c1351f45"
+      ],
+      "actual": 2638.3,
+      "command": "uv run python tools/buildings_after.py --city seattle --style compact_sponge",
+      "replay": "own computation rerun",
+      "matches": true
+    },
+    {
+      "key": "seattle.landcarbon.compact_sponge.tree_cover.today_ha",
+      "shown": {
+        "file": "results/numbers.json",
+        "where": "/sustainable/tree_today_ha",
+        "value": 9735.2
+      },
+      "kind": "own",
+      "logged_value": 9735.2,
+      "unit": "ha",
+      "record": "20261206T123157Z-own-f89e93",
+      "step": "tools/landcarbon.py style compact_sponge: the plan of tools/designer.py on the 100 m grids; land cover of the new-home and emptied cells from the land_cover class shares; buildable ground split by class in proportion; tree cover cleared 0 by the solver's rule; biomass lost = cell biomass x open ground built on / vegetated ground of the cell (upper bound); planting potential = reserve + canopy share of freed land (assumption) x biomass only in cells with positive tree cover and a known biomass value / tree hectares in those same cells",
+      "sources": [
+        {
+          "path": "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T021012Z-export_grid-2dc372",
+          "toolkit_call_id": "8057e9fd01d762ba",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T021014Z-export_grid-bb0e24",
+          "toolkit_call_id": "708d7abb87db6deb",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T025003Z-export_grid-b5bea0",
+          "toolkit_call_id": "9ea99f75ea2cd102",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T025009Z-export_grid-315799",
+          "toolkit_call_id": "965543ae744133ee",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024811Z-export_features-4b790d",
+          "toolkit_call_id": "e5c185c075cb8d35",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024800Z-export_features-ea847c/substations_fc315b3e.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024800Z-export_features-ea847c",
+          "toolkit_call_id": "dc92b3a3510442c8",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024759Z-export_features-6f56dd/railways_e69b56d7.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024759Z-export_features-6f56dd",
+          "toolkit_call_id": "534d8e077a8321ab",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "tools/styles.json",
+          "unchanged": true
+        },
+        {
+          "path": "tools/scorecard_constants.json",
+          "unchanged": true
+        },
+        {
+          "path": "tools/energy_constants.json",
+          "unchanged": true
+        },
+        {
+          "path": "tools/landcarbon.py",
+          "unchanged": true
+        }
+      ],
+      "source_integrity": [
+        "traced",
+        "step stated, 11 sources unchanged, toolkit calls behind them: 534d8e077a8321ab, 708d7abb87db6deb, 8057e9fd01d762ba, 965543ae744133ee, 9ea99f75ea2cd102, dc92b3a3510442c8, e5c185c075cb8d35"
+      ],
+      "actual": 9735.2,
+      "command": "uv run python tools/landcarbon.py --city seattle --styles compact_sponge",
+      "replay": "own computation rerun",
+      "matches": true
+    },
+    {
+      "key": "seattle.sim.grid_design.n1_today.design.residents_on_critical_supply_only",
+      "shown": {
+        "file": "results/numbers.json",
+        "where": "/power/n1_critical_only",
+        "value": 95939
+      },
+      "kind": "own",
+      "logged_value": 95939,
+      "unit": "residents",
+      "record": "20261206T105744Z-own-4492b8",
+      "step": "tools/hazards/grid_design.py: outage study of grid_outage.py (population band summed over the cells of dark substations); districts with 5% of the residents or more count as on critical supply instead of dark; battery per district by PyPSA and HiGHS for 20% of the load through 72 h with roof solar",
+      "sources": [
+        {
+          "path": "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T021012Z-export_grid-2dc372",
+          "toolkit_call_id": "8057e9fd01d762ba",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "data/toolkit/20261206T024800Z-export_features-ea847c/substations_fc315b3e.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024800Z-export_features-ea847c",
+          "toolkit_call_id": "dc92b3a3510442c8",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024805Z-export_features-ee1725/power_lines_d65bb175.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024805Z-export_features-ee1725",
+          "toolkit_call_id": "e1e473a6f8076274",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024832Z-export_features-a93409/buildings_fcd05e8e.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024832Z-export_features-a93409",
+          "toolkit_call_id": "9a3189f8c2b1a511",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024833Z-export_features-4e7b80/buildings_fbaa13a0.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024833Z-export_features-4e7b80",
+          "toolkit_call_id": "c8da7baf8f53693d",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024833Z-export_features-7e30f9/buildings_45212d2b.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024833Z-export_features-7e30f9",
+          "toolkit_call_id": "f7f7bae6c1351f45",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T024834Z-export_features-48cd2b/buildings_25d49a9b.geojson",
+          "unchanged": true,
+          "toolkit_record": "20261206T024834Z-export_features-48cd2b",
+          "toolkit_call_id": "2b08578da35d5e94",
+          "toolkit_tool": "export_features"
+        },
+        {
+          "path": "data/toolkit/20261206T025014Z-export_grid-09d59c/grid_100m_c3784d3e.tif",
+          "unchanged": true,
+          "toolkit_record": "20261206T025014Z-export_grid-09d59c",
+          "toolkit_call_id": "627fb6977138ed8e",
+          "toolkit_tool": "export_grid"
+        },
+        {
+          "path": "tools/energy_constants.json",
+          "unchanged": true
+        }
+      ],
+      "source_integrity": [
+        "traced",
+        "step stated, 9 sources unchanged, toolkit calls behind them: 2b08578da35d5e94, 627fb6977138ed8e, 8057e9fd01d762ba, 9a3189f8c2b1a511, c8da7baf8f53693d, dc92b3a3510442c8, e1e473a6f8076274, f7f7bae6c1351f45"
+      ],
+      "actual": 95939,
+      "command": "uv run --with networkx python tools/receipt_replay.py (grid_outage.study -> all N-1 graph outages -> grid_design.worst/states; no battery solve/output writes)",
+      "replay": "own computation rerun",
+      "matches": true
+    }
+  ]
+}

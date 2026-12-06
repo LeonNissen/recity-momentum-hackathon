@@ -1,0 +1,259 @@
+{
+ "about": "Candidate sites for the Flair building concepts of docs/research/flair-buildings.md, checked by tools/flair_sites.py. Hand-drawn sites are approximate outlines in lon/lat (our drawing, not survey data). use: homes (new) | kept_homes | occupied | workplace | open | aerial | retrofit (the last two reported only). empty_only keeps cells with no building and no resident today (water). answers: the hazards the concept's design is built for; a site passes when every zone it touches is answered, homes never touch a flood zone, and open ground keeps no residents.",
+ "sites": [
+  {
+   "id": "F01",
+   "concept": "Rocking timber blocks (every new 8-storey block)",
+   "use": "homes",
+   "answers": [],
+   "derive": "receiving_cells"
+  },
+  {
+   "id": "F02",
+   "concept": "Duwamish Sponge Delta (cloudburst marsh, Heron Line, Pump Grove)",
+   "use": "open",
+   "answers": [
+    "flood_river",
+    "flood_coast",
+    "liquefaction"
+   ],
+   "derive": "emptied_cells",
+   "bbox": [
+    -122.37,
+    47.5,
+    -122.3,
+    47.6
+   ]
+  },
+  {
+   "id": "F03",
+   "concept": "Seattle Powerhouse hub tower on shelter site S01",
+   "use": "occupied",
+   "answers": [],
+   "point": [
+    -122.32045,
+    47.61116
+   ]
+  },
+  {
+   "id": "F04",
+   "concept": "Base-isolated resilience hubs on the 96 shelter sites",
+   "use": "occupied",
+   "answers": [],
+   "derive": "shelter_sites"
+  },
+  {
+   "id": "F05",
+   "concept": "Cable car station: Queen Anne hilltop",
+   "use": "occupied",
+   "answers": [],
+   "point": [
+    -122.357,
+    47.637
+   ]
+  },
+  {
+   "id": "F06",
+   "concept": "Cable car station: Seattle Center",
+   "use": "occupied",
+   "answers": [],
+   "point": [
+    -122.3493,
+    47.6205
+   ]
+  },
+  {
+   "id": "F07",
+   "concept": "Cable car station: Olympic Sculpture Park waterfront",
+   "use": "occupied",
+   "answers": [],
+   "point": [
+    -122.3555,
+    47.6166
+   ]
+  },
+  {
+   "id": "F08",
+   "concept": "Cable car line, Queen Anne to the waterfront (aerial, nobody lives on it)",
+   "use": "aerial",
+   "answers": [],
+   "line": [
+    [
+     -122.357,
+     47.637
+    ],
+    [
+     -122.3493,
+     47.6205
+    ],
+    [
+     -122.3555,
+     47.6166
+    ]
+   ]
+  },
+  {
+   "id": "F09",
+   "concept": "Yesler Terrace pile spine (hillside blocks)",
+   "use": "homes",
+   "answers": [
+    "landslide",
+    "liquefaction"
+   ],
+   "polygon": [
+    [
+     -122.3225,
+     47.5985
+    ],
+    [
+     -122.312,
+     47.5985
+    ],
+    [
+     -122.312,
+     47.604
+    ],
+    [
+     -122.3225,
+     47.604
+    ],
+    [
+     -122.3225,
+     47.5985
+    ]
+   ]
+  },
+  {
+   "id": "F10",
+   "concept": "Base isolators under Pioneer Square",
+   "use": "kept_homes",
+   "answers": [
+    "liquefaction",
+    "landslide"
+   ],
+   "heritage": "Pioneer Square Preservation District"
+  },
+  {
+   "id": "F11",
+   "concept": "Base isolators under Pike Place Market",
+   "use": "kept_homes",
+   "answers": [
+    "liquefaction",
+    "landslide"
+   ],
+   "heritage": "Pike Place Market Historical District"
+  },
+  {
+   "id": "F12",
+   "concept": "Warft quarter: Duwamish workplaces on raised plinths",
+   "use": "workplace",
+   "answers": [
+    "flood_river",
+    "flood_coast",
+    "liquefaction"
+   ],
+   "derive": "kept_built_in_flood",
+   "bbox": [
+    -122.37,
+    47.5,
+    -122.3,
+    47.6
+   ]
+  },
+  {
+   "id": "F13",
+   "concept": "Floating offices on the Duwamish Waterway",
+   "use": "workplace",
+   "answers": [
+    "flood_river",
+    "flood_coast",
+    "liquefaction"
+   ],
+   "polygon": [
+    [
+     -122.3445,
+     47.561
+    ],
+    [
+     -122.338,
+     47.561
+    ],
+    [
+     -122.338,
+     47.57
+    ],
+    [
+     -122.3445,
+     47.57
+    ],
+    [
+     -122.3445,
+     47.561
+    ]
+   ],
+   "empty_only": true
+  },
+  {
+   "id": "F14",
+   "concept": "Floating pavilion and offices on Lake Union",
+   "use": "workplace",
+   "answers": [
+    "flood_river",
+    "flood_coast"
+   ],
+   "polygon": [
+    [
+     -122.342,
+     47.63
+    ],
+    [
+     -122.332,
+     47.63
+    ],
+    [
+     -122.332,
+     47.642
+    ],
+    [
+     -122.342,
+     47.642
+    ],
+    [
+     -122.342,
+     47.63
+    ]
+   ],
+   "empty_only": true
+  },
+  {
+   "id": "F15",
+   "concept": "Ember-proof 5-ft skirt on buildings in the wildfire zone",
+   "use": "retrofit",
+   "answers": [
+    "wildfire"
+   ],
+   "derive": "built_in_zone",
+   "zone": "wildfire"
+  },
+  {
+   "id": "F16",
+   "concept": "Cable car station: Queen Anne hilltop, moved to the nearest clear cell",
+   "use": "occupied",
+   "answers": [],
+   "point": [
+    -122.35369,
+    47.63721
+   ]
+  },
+  {
+   "id": "F17",
+   "concept": "Cable car station: waterfront, moved to the nearest clear cell",
+   "use": "occupied",
+   "answers": [],
+   "point": [
+    -122.35458,
+    47.61745
+   ]
+  }
+ ]
+}

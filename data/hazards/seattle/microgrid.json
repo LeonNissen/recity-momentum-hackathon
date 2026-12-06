@@ -1,0 +1,106 @@
+{
+ "city": "seattle",
+ "scenario": "a district islands itself when its substation is lost",
+ "kind": "own model (PyPSA 1 bus, HiGHS) on toolkit data and sourced constants",
+ "inputs": {
+  "grid_outage": "grid_outage.json",
+  "buildings": [
+   "9a3189f8c2b1a511",
+   "f7f7bae6c1351f45",
+   "c8da7baf8f53693d",
+   "2b08578da35d5e94"
+  ],
+  "solar_grid_100m": "627fb6977138ed8e",
+  "constants": "tools/energy_constants.json"
+ },
+ "timestep": "1 hour",
+ "district": {
+  "lost_substation": [
+   "Canal Substation"
+  ],
+  "residents": 95939,
+  "buildings": 47286,
+  "roof_m2": 5674617,
+  "solar_mwp_on_roofs": 363.2,
+  "solar_pvout_kwh_per_kwp_day": 3.454,
+  "mean_load_mw": 143.0
+ },
+ "constants": {
+  "electricity_kwh_per_capita": 13061,
+  "roof_usable_share": 0.32,
+  "pv_kwp_per_m2": 0.2,
+  "battery_round_trip": 0.85
+ },
+ "cases": [
+  {
+   "cut_hours": 24,
+   "load": "all load",
+   "load_share": 1.0,
+   "battery_mwh": 2374.8,
+   "load_mwh": 3433.0,
+   "solar_available_mwh": 1254.6,
+   "solar_used_mwh": 1254.6,
+   "balance_error_mwh": -0.0,
+   "battery_mwh_without_solar": 3723.7,
+   "check_no_solar_by_hand_mwh": 3723.7,
+   "check_no_solar_deviation": 1e-05,
+   "solar_share_of_load_in_cut": 0.365,
+   "battery_kwh_per_resident": 24.75
+  },
+  {
+   "cut_hours": 24,
+   "load": "critical load only",
+   "load_share": 0.2,
+   "battery_mwh": 403.4,
+   "load_mwh": 686.6,
+   "solar_available_mwh": 1254.6,
+   "solar_used_mwh": 314.7,
+   "balance_error_mwh": 0.0,
+   "battery_mwh_without_solar": 744.7,
+   "check_no_solar_by_hand_mwh": 744.7,
+   "check_no_solar_deviation": -4e-05,
+   "solar_share_of_load_in_cut": 0.458,
+   "battery_kwh_per_resident": 4.2
+  },
+  {
+   "cut_hours": 72,
+   "load": "all load",
+   "load_share": 1.0,
+   "battery_mwh": 7124.3,
+   "load_mwh": 10299.1,
+   "solar_available_mwh": 3763.7,
+   "solar_used_mwh": 3763.7,
+   "balance_error_mwh": 0.0,
+   "battery_mwh_without_solar": 11171.0,
+   "check_no_solar_by_hand_mwh": 11171.0,
+   "check_no_solar_deviation": 0.0,
+   "solar_share_of_load_in_cut": 0.365,
+   "battery_kwh_per_resident": 74.26
+  },
+  {
+   "cut_hours": 72,
+   "load": "critical load only",
+   "load_share": 0.2,
+   "battery_mwh": 403.4,
+   "load_mwh": 2059.8,
+   "solar_available_mwh": 3763.7,
+   "solar_used_mwh": 1819.2,
+   "balance_error_mwh": -0.0,
+   "battery_mwh_without_solar": 2234.2,
+   "check_no_solar_by_hand_mwh": 2234.2,
+   "check_no_solar_deviation": 0.0,
+   "solar_share_of_load_in_cut": 0.883,
+   "battery_kwh_per_resident": 4.2
+  }
+ ],
+ "assumptions": [
+  "Load per resident is the national electricity use per person (all sectors), spread over the year; the district's real load is not in the data.",
+  "Hourly load shape: flat with an evening rise of 20%. Hourly solar shape: half sine from 6 to 18 h.",
+  "The cut starts at 18:00 on a day with the long-term mean solar yield. The toolkit has no monthly solar, so a December cut, when Seattle's yield is far below the mean, is not modelled.",
+  "Critical load is 20% of all load.",
+  "One bus: no wires, no losses inside the district, every roof feeds every home.",
+  "The roof area is the footprint of every building in the district times the usable share; shading and roof shape are in that share only."
+ ],
+ "use": "Order of magnitude for the storage a district needs. Not an exposure count and not a cost.",
+ "receipt_record": "20261206T105724Z-own-d92a9c"
+}

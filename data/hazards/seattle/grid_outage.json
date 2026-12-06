@@ -1,0 +1,930 @@
+{
+ "city": "seattle",
+ "scenario": "grid loss, by accident, attack or hazard",
+ "kind": "own model (networkx) on toolkit features",
+ "inputs": {
+  "substations": "dc92b3a3510442c8",
+  "power_lines": "e1e473a6f8076274",
+  "grid_100m": "8057e9fd01d762ba",
+  "check_city": "91365d9e4bb2bf67"
+ },
+ "timestep": "none: a static connectivity study",
+ "residents": 709946,
+ "substations": 30,
+ "power_line_parts": 264,
+ "data_quality": {
+  "substations_touching_a_line": 21,
+  "lines_touching_a_substation": 110,
+  "lines_leaving_the_boundary": 13,
+  "substations_with_a_voltage": 9,
+  "top_voltage_kv": 230.0,
+  "single_losses_that_darken_another_substation": 0,
+  "substations_left_out_no_path_to_a_source": [
+   "unnamed 823057",
+   "unnamed 823058",
+   "Broadway and Minor Traction Substation",
+   "Capitol Rectifier Sub. No. 6",
+   "North Broadway Rectifier Sub. No. 13",
+   "unnamed 823125",
+   "West Receiving Station",
+   "unnamed 823187",
+   "unnamed 823189",
+   "Building 42"
+  ],
+  "residents_nearest_to_a_left_out_substation": 245276
+ },
+ "nothing_removed": {
+  "off": [],
+  "off_index": [],
+  "dark_index": [
+   0,
+   1,
+   8,
+   10,
+   14,
+   16,
+   22,
+   25,
+   27,
+   29
+  ],
+  "residents_dark": 0,
+  "share": 0.0,
+  "residents_dark_plan": 0
+ },
+ "n1_worst": [
+  {
+   "off": [
+    "Canal Substation"
+   ],
+   "off_index": [
+    23
+   ],
+   "dark_index": [
+    0,
+    1,
+    8,
+    10,
+    14,
+    16,
+    22,
+    23,
+    25,
+    27,
+    29
+   ],
+   "residents_dark": 95939,
+   "share": 0.1351,
+   "residents_dark_plan": 104034,
+   "added_by_the_loss": 95939
+  },
+  {
+   "off": [
+    "North Substation"
+   ],
+   "off_index": [
+    26
+   ],
+   "dark_index": [
+    0,
+    1,
+    8,
+    10,
+    14,
+    16,
+    22,
+    25,
+    26,
+    27,
+    29
+   ],
+   "residents_dark": 92839,
+   "share": 0.1308,
+   "residents_dark_plan": 90725,
+   "added_by_the_loss": 92839
+  },
+  {
+   "off": [
+    "Viewland/Hoffman Substation"
+   ],
+   "off_index": [
+    28
+   ],
+   "dark_index": [
+    0,
+    1,
+    8,
+    10,
+    14,
+    16,
+    22,
+    25,
+    27,
+    28,
+    29
+   ],
+   "residents_dark": 89352,
+   "share": 0.1259,
+   "residents_dark_plan": 86570,
+   "added_by_the_loss": 89352
+  },
+  {
+   "off": [
+    "Delridge Substation"
+   ],
+   "off_index": [
+    20
+   ],
+   "dark_index": [
+    0,
+    1,
+    8,
+    10,
+    14,
+    16,
+    20,
+    22,
+    25,
+    27,
+    29
+   ],
+   "residents_dark": 76349,
+   "share": 0.1075,
+   "residents_dark_plan": 80144,
+   "added_by_the_loss": 76349
+  },
+  {
+   "off": [
+    "unnamed 823124"
+   ],
+   "off_index": [
+    15
+   ],
+   "dark_index": [
+    0,
+    1,
+    8,
+    10,
+    14,
+    15,
+    16,
+    22,
+    25,
+    27,
+    29
+   ],
+   "residents_dark": 60465,
+   "share": 0.0852,
+   "residents_dark_plan": 60578,
+   "added_by_the_loss": 60465
+  },
+  {
+   "off": [
+    "University Receiving Substation"
+   ],
+   "off_index": [
+    24
+   ],
+   "dark_index": [
+    0,
+    1,
+    8,
+    10,
+    14,
+    16,
+    22,
+    24,
+    25,
+    27,
+    29
+   ],
+   "residents_dark": 59325,
+   "share": 0.0836,
+   "residents_dark_plan": 54600,
+   "added_by_the_loss": 59325
+  },
+  {
+   "off": [
+    "East Pine Substation"
+   ],
+   "off_index": [
+    9
+   ],
+   "dark_index": [
+    0,
+    1,
+    8,
+    9,
+    10,
+    14,
+    16,
+    22,
+    25,
+    27,
+    29
+   ],
+   "residents_dark": 46611,
+   "share": 0.0657,
+   "residents_dark_plan": 40813,
+   "added_by_the_loss": 46611
+  },
+  {
+   "off": [
+    "Creston-Nelson Substation"
+   ],
+   "off_index": [
+    21
+   ],
+   "dark_index": [
+    0,
+    1,
+    8,
+    10,
+    14,
+    16,
+    21,
+    22,
+    25,
+    27,
+    29
+   ],
+   "residents_dark": 32275,
+   "share": 0.0455,
+   "residents_dark_plan": 30970,
+   "added_by_the_loss": 32275
+  }
+ ],
+ "n2_worst": [
+  {
+   "off": [
+    "Canal Substation",
+    "North Substation"
+   ],
+   "off_index": [
+    23,
+    26
+   ],
+   "dark_index": [
+    0,
+    1,
+    8,
+    10,
+    14,
+    16,
+    22,
+    23,
+    25,
+    26,
+    27,
+    29
+   ],
+   "residents_dark": 188778,
+   "share": 0.2659,
+   "residents_dark_plan": 194758,
+   "added_by_the_loss": 188778
+  },
+  {
+   "off": [
+    "Canal Substation",
+    "Viewland/Hoffman Substation"
+   ],
+   "off_index": [
+    23,
+    28
+   ],
+   "dark_index": [
+    0,
+    1,
+    8,
+    10,
+    14,
+    16,
+    22,
+    23,
+    25,
+    27,
+    28,
+    29
+   ],
+   "residents_dark": 185291,
+   "share": 0.261,
+   "residents_dark_plan": 190604,
+   "added_by_the_loss": 185291
+  },
+  {
+   "off": [
+    "North Substation",
+    "Viewland/Hoffman Substation"
+   ],
+   "off_index": [
+    26,
+    28
+   ],
+   "dark_index": [
+    0,
+    1,
+    8,
+    10,
+    14,
+    16,
+    22,
+    25,
+    26,
+    27,
+    28,
+    29
+   ],
+   "residents_dark": 182192,
+   "share": 0.2566,
+   "residents_dark_plan": 177295,
+   "added_by_the_loss": 182192
+  },
+  {
+   "off": [
+    "Delridge Substation",
+    "Canal Substation"
+   ],
+   "off_index": [
+    20,
+    23
+   ],
+   "dark_index": [
+    0,
+    1,
+    8,
+    10,
+    14,
+    16,
+    20,
+    22,
+    23,
+    25,
+    27,
+    29
+   ],
+   "residents_dark": 172289,
+   "share": 0.2427,
+   "residents_dark_plan": 184178,
+   "added_by_the_loss": 172289
+  },
+  {
+   "off": [
+    "Delridge Substation",
+    "North Substation"
+   ],
+   "off_index": [
+    20,
+    26
+   ],
+   "dark_index": [
+    0,
+    1,
+    8,
+    10,
+    14,
+    16,
+    20,
+    22,
+    25,
+    26,
+    27,
+    29
+   ],
+   "residents_dark": 169189,
+   "share": 0.2383,
+   "residents_dark_plan": 170869,
+   "added_by_the_loss": 169189
+  }
+ ],
+ "hazard_compound": {
+  "liquefaction": {
+   "off": [
+    "Union Street Substation",
+    "Waterfront Streetcar Rectifier Sub. No. 20",
+    "Massachusetts Substation",
+    "South Substation",
+    "Creston-Nelson Substation"
+   ],
+   "off_index": [
+    6,
+    7,
+    17,
+    18,
+    21
+   ],
+   "dark_index": [
+    0,
+    1,
+    6,
+    7,
+    8,
+    10,
+    14,
+    16,
+    17,
+    18,
+    21,
+    22,
+    25,
+    27,
+    29
+   ],
+   "residents_dark": 75006,
+   "share": 0.1057,
+   "residents_dark_plan": 46331,
+   "substations_in_zone": 5,
+   "added_by_the_loss": 75006
+  },
+  "landslide": {
+   "off": [
+    "unnamed 823058",
+    "unnamed 823112",
+    "North Broadway Rectifier Sub. No. 13",
+    "unnamed 823128",
+    "Delridge Substation",
+    "Creston-Nelson Substation"
+   ],
+   "off_index": [
+    1,
+    13,
+    14,
+    19,
+    20,
+    21
+   ],
+   "dark_index": [
+    0,
+    1,
+    8,
+    10,
+    13,
+    14,
+    16,
+    19,
+    20,
+    21,
+    22,
+    25,
+    27,
+    29
+   ],
+   "residents_dark": 146005,
+   "share": 0.2057,
+   "residents_dark_plan": 142487,
+   "substations_in_zone": 6,
+   "added_by_the_loss": 146005
+  },
+  "flood_river": {
+   "off": [
+    "Massachusetts Substation",
+    "South Substation"
+   ],
+   "off_index": [
+    17,
+    18
+   ],
+   "dark_index": [
+    0,
+    1,
+    8,
+    10,
+    14,
+    16,
+    17,
+    18,
+    22,
+    25,
+    27,
+    29
+   ],
+   "residents_dark": 16488,
+   "share": 0.0232,
+   "residents_dark_plan": 4168,
+   "substations_in_zone": 2,
+   "added_by_the_loss": 16488
+  },
+  "flood_coast": {
+   "off": [],
+   "off_index": [],
+   "dark_index": [
+    0,
+    1,
+    8,
+    10,
+    14,
+    16,
+    22,
+    25,
+    27,
+    29
+   ],
+   "residents_dark": 0,
+   "share": 0.0,
+   "residents_dark_plan": 0,
+   "substations_in_zone": 0,
+   "added_by_the_loss": 0
+  },
+  "wildfire": {
+   "off": [
+    "unnamed 823128"
+   ],
+   "off_index": [
+    19
+   ],
+   "dark_index": [
+    0,
+    1,
+    8,
+    10,
+    14,
+    16,
+    19,
+    22,
+    25,
+    27,
+    29
+   ],
+   "residents_dark": 18013,
+   "share": 0.0254,
+   "residents_dark_plan": 17870,
+   "substations_in_zone": 1,
+   "added_by_the_loss": 18013
+  }
+ },
+ "substations_table": [
+  {
+   "index": 0,
+   "name": "unnamed 823057",
+   "kv": 0.0,
+   "lon": -122.397856,
+   "lat": 47.651659,
+   "residents_served": 0,
+   "touches_a_line": true,
+   "dark_with_nothing_removed": true,
+   "zones": []
+  },
+  {
+   "index": 1,
+   "name": "unnamed 823058",
+   "kv": 0.0,
+   "lon": -122.387768,
+   "lat": 47.638242,
+   "residents_served": 0,
+   "touches_a_line": false,
+   "dark_with_nothing_removed": true,
+   "zones": [
+    "landslide"
+   ]
+  },
+  {
+   "index": 2,
+   "name": "Broad Street Substation",
+   "kv": 115.0,
+   "lon": -122.345673,
+   "lat": 47.621368,
+   "residents_served": 7007,
+   "touches_a_line": true,
+   "dark_with_nothing_removed": false,
+   "zones": []
+  },
+  {
+   "index": 3,
+   "name": "Denny Substation",
+   "kv": 0.0,
+   "lon": -122.331858,
+   "lat": 47.619045,
+   "residents_served": 3706,
+   "touches_a_line": true,
+   "dark_with_nothing_removed": false,
+   "zones": []
+  },
+  {
+   "index": 4,
+   "name": "Denny Substation",
+   "kv": 0.0,
+   "lon": -122.33241,
+   "lat": 47.619111,
+   "residents_served": 4619,
+   "touches_a_line": true,
+   "dark_with_nothing_removed": false,
+   "zones": []
+  },
+  {
+   "index": 5,
+   "name": "Broad Street Substation Annex",
+   "kv": 0.0,
+   "lon": -122.34665,
+   "lat": 47.621193,
+   "residents_served": 29128,
+   "touches_a_line": true,
+   "dark_with_nothing_removed": false,
+   "zones": []
+  },
+  {
+   "index": 6,
+   "name": "Union Street Substation",
+   "kv": 0.0,
+   "lon": -122.339462,
+   "lat": 47.60709,
+   "residents_served": 18063,
+   "touches_a_line": true,
+   "dark_with_nothing_removed": false,
+   "zones": [
+    "liquefaction"
+   ]
+  },
+  {
+   "index": 7,
+   "name": "Waterfront Streetcar Rectifier Sub. No. 20",
+   "kv": 0.0,
+   "lon": -122.344391,
+   "lat": 47.609748,
+   "residents_served": 8181,
+   "touches_a_line": true,
+   "dark_with_nothing_removed": false,
+   "zones": [
+    "liquefaction"
+   ]
+  },
+  {
+   "index": 8,
+   "name": "Broadway and Minor Traction Substation",
+   "kv": 0.0,
+   "lon": -122.32101,
+   "lat": 47.606394,
+   "residents_served": 0,
+   "touches_a_line": false,
+   "dark_with_nothing_removed": true,
+   "zones": []
+  },
+  {
+   "index": 9,
+   "name": "East Pine Substation",
+   "kv": 230.0,
+   "lon": -122.303159,
+   "lat": 47.614704,
+   "residents_served": 46611,
+   "touches_a_line": true,
+   "dark_with_nothing_removed": false,
+   "zones": []
+  },
+  {
+   "index": 10,
+   "name": "Capitol Rectifier Sub. No. 6",
+   "kv": 0.0,
+   "lon": -122.312486,
+   "lat": 47.62127,
+   "residents_served": 0,
+   "touches_a_line": false,
+   "dark_with_nothing_removed": true,
+   "zones": []
+  },
+  {
+   "index": 11,
+   "name": "TPSS #66",
+   "kv": 0.0,
+   "lon": -122.320224,
+   "lat": 47.617529,
+   "residents_served": 21824,
+   "touches_a_line": true,
+   "dark_with_nothing_removed": false,
+   "zones": []
+  },
+  {
+   "index": 12,
+   "name": "Bellevue Rectifier Sub. No. 5",
+   "kv": 0.0,
+   "lon": -122.326329,
+   "lat": 47.620218,
+   "residents_served": 10392,
+   "touches_a_line": true,
+   "dark_with_nothing_removed": false,
+   "zones": []
+  },
+  {
+   "index": 13,
+   "name": "unnamed 823112",
+   "kv": 0.0,
+   "lon": -122.324844,
+   "lat": 47.632328,
+   "residents_served": 19367,
+   "touches_a_line": true,
+   "dark_with_nothing_removed": false,
+   "zones": [
+    "landslide"
+   ]
+  },
+  {
+   "index": 14,
+   "name": "North Broadway Rectifier Sub. No. 13",
+   "kv": 0.0,
+   "lon": -122.320347,
+   "lat": 47.634001,
+   "residents_served": 0,
+   "touches_a_line": false,
+   "dark_with_nothing_removed": true,
+   "zones": [
+    "landslide"
+   ]
+  },
+  {
+   "index": 15,
+   "name": "unnamed 823124",
+   "kv": 0.0,
+   "lon": -122.314552,
+   "lat": 47.561071,
+   "residents_served": 60465,
+   "touches_a_line": true,
+   "dark_with_nothing_removed": false,
+   "zones": []
+  },
+  {
+   "index": 16,
+   "name": "unnamed 823125",
+   "kv": 0.0,
+   "lon": -122.293197,
+   "lat": 47.590269,
+   "residents_served": 0,
+   "touches_a_line": false,
+   "dark_with_nothing_removed": true,
+   "zones": []
+  },
+  {
+   "index": 17,
+   "name": "Massachusetts Substation",
+   "kv": 230.0,
+   "lon": -122.335918,
+   "lat": 47.588727,
+   "residents_served": 13972,
+   "touches_a_line": true,
+   "dark_with_nothing_removed": false,
+   "zones": [
+    "liquefaction",
+    "flood_river"
+   ]
+  },
+  {
+   "index": 18,
+   "name": "South Substation",
+   "kv": 230.0,
+   "lon": -122.330155,
+   "lat": 47.568437,
+   "residents_served": 2516,
+   "touches_a_line": true,
+   "dark_with_nothing_removed": false,
+   "zones": [
+    "liquefaction",
+    "flood_river"
+   ]
+  },
+  {
+   "index": 19,
+   "name": "unnamed 823128",
+   "kv": 0.0,
+   "lon": -122.356556,
+   "lat": 47.556266,
+   "residents_served": 18013,
+   "touches_a_line": true,
+   "dark_with_nothing_removed": false,
+   "zones": [
+    "landslide",
+    "wildfire"
+   ]
+  },
+  {
+   "index": 20,
+   "name": "Delridge Substation",
+   "kv": 0.0,
+   "lon": -122.366196,
+   "lat": 47.549378,
+   "residents_served": 76349,
+   "touches_a_line": true,
+   "dark_with_nothing_removed": false,
+   "zones": [
+    "landslide"
+   ]
+  },
+  {
+   "index": 21,
+   "name": "Creston-Nelson Substation",
+   "kv": 230.0,
+   "lon": -122.267034,
+   "lat": 47.506484,
+   "residents_served": 32275,
+   "touches_a_line": true,
+   "dark_with_nothing_removed": false,
+   "zones": [
+    "liquefaction",
+    "landslide"
+   ]
+  },
+  {
+   "index": 22,
+   "name": "West Receiving Station",
+   "kv": 0.0,
+   "lon": -122.312536,
+   "lat": 47.653676,
+   "residents_served": 0,
+   "touches_a_line": false,
+   "dark_with_nothing_removed": true,
+   "zones": []
+  },
+  {
+   "index": 23,
+   "name": "Canal Substation",
+   "kv": 115.0,
+   "lon": -122.365118,
+   "lat": 47.661935,
+   "residents_served": 95939,
+   "touches_a_line": true,
+   "dark_with_nothing_removed": false,
+   "zones": []
+  },
+  {
+   "index": 24,
+   "name": "University Receiving Substation",
+   "kv": 115.0,
+   "lon": -122.323462,
+   "lat": 47.654858,
+   "residents_served": 59325,
+   "touches_a_line": true,
+   "dark_with_nothing_removed": false,
+   "zones": []
+  },
+  {
+   "index": 25,
+   "name": "unnamed 823187",
+   "kv": 0.0,
+   "lon": -122.290867,
+   "lat": 47.685237,
+   "residents_served": 0,
+   "touches_a_line": false,
+   "dark_with_nothing_removed": true,
+   "zones": []
+  },
+  {
+   "index": 26,
+   "name": "North Substation",
+   "kv": 115.0,
+   "lon": -122.319501,
+   "lat": 47.684362,
+   "residents_served": 92839,
+   "touches_a_line": true,
+   "dark_with_nothing_removed": false,
+   "zones": []
+  },
+  {
+   "index": 27,
+   "name": "unnamed 823189",
+   "kv": 0.0,
+   "lon": -122.330689,
+   "lat": 47.696211,
+   "residents_served": 0,
+   "touches_a_line": false,
+   "dark_with_nothing_removed": true,
+   "zones": []
+  },
+  {
+   "index": 28,
+   "name": "Viewland/Hoffman Substation",
+   "kv": 115.0,
+   "lon": -122.350485,
+   "lat": 47.706041,
+   "residents_served": 89352,
+   "touches_a_line": true,
+   "dark_with_nothing_removed": false,
+   "zones": []
+  },
+  {
+   "index": 29,
+   "name": "Building 42",
+   "kv": 0.0,
+   "lon": -122.26344,
+   "lat": 47.68123,
+   "residents_served": 0,
+   "touches_a_line": false,
+   "dark_with_nothing_removed": true,
+   "zones": []
+  }
+ ],
+ "cells_file": "grid_outage_cells.json",
+ "design": {
+  "plan": "data/rehousing/seattle-plan-compact_sponge.tif",
+  "residents_in_cells_empty_today_not_assigned": 41883,
+  "note": "residents_dark_plan in every case: the same lost substations, the residents where the re-housing plan puts them. Cells that are empty today and receive residents are not hung on a substation here."
+ },
+ "check": {
+  "check_city_population": 709946.1,
+  "residents_hung_on_substations": 709946.1
+ },
+ "assumptions": [
+  "Nearest connected substation serves each cell: the real feeder areas are not in the data.",
+  "A substation with no path to a source in the map (no mapped line) is left out as a supplier; it is listed under data_quality.",
+  "A line within 300 m of a substation is connected to it; line ends within 300 m are joined.",
+  "Power enters at the top-voltage substations and on every line that leaves the boundary.",
+  "A substation in a hazard zone (half or more of its 100 m cell) is lost when the hazard strikes: a worst case, not a fragility estimate.",
+  "No load flow: a substation with any path to a source counts as lit, however thin the path."
+ ],
+ "use": "Scenario picture and a ranking of where a microgrid matters most. Residents per substation are sums of the toolkit's population band; which cells a substation serves is our assumption.",
+ "receipt_record": "20261206T105711Z-own-14ac2b"
+}

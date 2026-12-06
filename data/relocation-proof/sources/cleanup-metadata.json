@@ -1,0 +1,1131 @@
+{
+  "currentVersion": 12,
+  "id": 0,
+  "name": "CleanupSites",
+  "type": "Feature Layer",
+  "serviceItemId": "66c66b67baa641a3a42778bd3b732671",
+  "cacheMaxAge": 30,
+  "displayField": "CleanupSiteName",
+  "description": "",
+  "copyrightText": "",
+  "defaultVisibility": true,
+  "editingInfo": {
+    "lastEditDate": 1796469399738,
+    "schemaLastEditDate": 1796469399738,
+    "dataLastEditDate": 1796469399738
+  },
+  "relationships": [],
+  "isDataVersioned": false,
+  "hasContingentValuesDefinition": false,
+  "supportsAppend": true,
+  "supportsCalculate": true,
+  "supportsASyncCalculate": true,
+  "supportsTruncate": false,
+  "supportsAttachmentsByUploadId": true,
+  "supportsAttachmentsResizing": true,
+  "supportsRollbackOnFailureParameter": true,
+  "supportsStatistics": true,
+  "supportsExceedsLimitStatistics": true,
+  "supportsAdvancedQueries": true,
+  "supportsValidateSql": true,
+  "supportsCoordinatesQuantization": true,
+  "supportsLayerOverrides": true,
+  "supportsTilesAndBasicQueriesMode": true,
+  "supportsFieldDescriptionProperty": true,
+  "supportsQuantizationEditMode": true,
+  "supportsColumnStoreIndex": true,
+  "supportsApplyEditsWithGlobalIds": true,
+  "supportsReturningQueryGeometry": true,
+  "enableNullGeometry": false,
+  "advancedQueryCapabilities": {
+    "supportsPagination": true,
+    "supportsPaginationOnAggregatedQueries": true,
+    "supportsQueryRelatedPagination": true,
+    "supportsQueryWithDistance": true,
+    "supportsOutDistance": true,
+    "supportsReturningQueryExtent": true,
+    "supportsStatistics": true,
+    "supportsOrderBy": true,
+    "supportsDistinct": true,
+    "supportsQueryWithResultType": true,
+    "supportsSqlExpression": true,
+    "supportsTimeRelation": true,
+    "supportsAdvancedQueryRelated": true,
+    "supportsCountDistinct": true,
+    "supportsPercentileStatistics": true,
+    "supportsApproxPercentileStatistics": true,
+    "supportsSpatialAggregationStatistics": true,
+    "supportedSpatialAggregationStatistics": [
+      "EnvelopeAggregate",
+      "CentroidAggregate",
+      "ConvexHullAggregate"
+    ],
+    "supportsLod": true,
+    "supportsQueryWithLodSR": false,
+    "supportedLodTypes": [
+      "geohash"
+    ],
+    "supportsReturningGeometryCentroid": false,
+    "supportsReturningGeometryEnvelope": false,
+    "supportsQueryWithDatumTransformation": true,
+    "supportsCurrentUserQueries": true,
+    "supportsHavingClause": true,
+    "supportsOutFieldSQLExpression": true,
+    "supportsMaxRecordCountFactor": true,
+    "supportsTopFeaturesQuery": true,
+    "supportsDisjointSpatialRel": true,
+    "supportsQueryWithCacheHint": true,
+    "supportedOperationsWithCacheHint": [
+      "query",
+      "queryTopFilter",
+      "queryAnalytics",
+      "queryAttachments",
+      "queryRelated",
+      "queryBins",
+      "queryPivot"
+    ],
+    "supportsQueryAnalytic": true,
+    "supportsQueryPivot": true,
+    "supportsQueryBins": true,
+    "supportsDefaultSR": true,
+    "supportsTranslations": false,
+    "supportsAggIds": true,
+    "supportsQueryWithCollation": true,
+    "supportsISODOW": true,
+    "supportsISOWeek": true,
+    "supportsFullTextSearch": true,
+    "fullTextSearchCapabilities": {
+      "supportsAccentSensitivity": true,
+      "supportsStopWords": true,
+      "supportsSearchOperator": true,
+      "supportsOperator": true
+    }
+  },
+  "advancedQueryAnalyticCapabilities": {
+    "supportsLinearRegression": true,
+    "supportsTrendlineRegression": true,
+    "supportsAsync": true,
+    "supportsPercentileAnalytic": true
+  },
+  "queryBinsCapabilities": {
+    "supportsAsync": true,
+    "supportsAutoIntervalBin": true,
+    "supportsFixedIntervalBin": true,
+    "supportsFixedBoundariesBin": true,
+    "supportsDateBin": true,
+    "supportsClassificationBin": true,
+    "supportsStackBy": true,
+    "supportsSplitBy": true,
+    "supportsFirstDayOfWeek": true,
+    "supportsSnapToData": true,
+    "supportsReturnFullIntervalBin": true,
+    "supportsReturnStackValueRange": true,
+    "supportsNormalization": true,
+    "supportedStatisticTypes": [
+      "COUNT",
+      "SUM",
+      "AVG",
+      "VAR",
+      "VAR_SAMP",
+      "VAR_POP",
+      "STDDEV",
+      "STDDEV_SAMP",
+      "STDDEV_POP",
+      "MIN",
+      "MAX",
+      "PERCENTILE_CONT",
+      "PERCENTILE_DISC",
+      "APPROX_PERCENTILE_CONT",
+      "APPROX_PERCENTILE_DISC",
+      "CentroidAggregate",
+      "EnvelopeAggregate",
+      "ConvexHullAggregate"
+    ],
+    "supportedNormalizationTypes": [
+      "boxCox",
+      "field",
+      "inverse",
+      "log",
+      "naturalLog",
+      "percentOfTotal",
+      "squareRoot"
+    ]
+  },
+  "supportedOperationsWithCollation": "query,addField,updateField",
+  "advancedEditingCapabilities": {
+    "supportedSqlFormatsInCalculate": [
+      "standard"
+    ],
+    "supportsAsyncApplyEdits": true,
+    "supportsReturnEditResults": true,
+    "supportsApplyEditsbyUploadID": true,
+    "supportedApplyEditsUploadIDFormats": "JSON,PBF",
+    "supportsTranslation": false,
+    "supportsMaxTranslations": 10
+  },
+  "infoInEstimates": [
+    "extent",
+    "count"
+  ],
+  "useStandardizedQueries": true,
+  "geometryType": "esriGeometryPoint",
+  "minScale": 591657529,
+  "maxScale": 70.52,
+  "extent": {
+    "xmin": 630429.5855722278,
+    "ymin": 89625.51870331168,
+    "xmax": 2512845.994944468,
+    "ymax": 1350311.9887951463,
+    "spatialReference": {
+      "wkid": 2927,
+      "latestWkid": 2927
+    }
+  },
+  "spatialReference": {
+    "wkid": 2927,
+    "latestWkid": 2927
+  },
+  "drawingInfo": {
+    "renderer": {
+      "type": "uniqueValue",
+      "field1": "SiteStatus",
+      "uniqueValueGroups": [
+        {
+          "heading": "Cleanup Status",
+          "classes": [
+            {
+              "label": "Awaiting Cleanup",
+              "symbol": {
+                "type": "esriPMS",
+                "url": "fca4d43772846ef931b29ec09ce66194",
+                "imageData": "iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAACXBIWXMAAA7EAAAOxAGVKw4bAAABrUlEQVQ4jWNhoDJgGdIGikpycKVqcQno8rOyCTMyMPx//+fnm6ufP1x++ev7XAYGhtdEGyjExhnmISyZGyWpbMnCyMSMLPfn/7/fi5/dddvx+sm0j39/rSFooDgbZ0SevFarMZ+IElYXMDKxJkqrOmrxCkhNvHeF8d3fX6vxGSjqISJdisswZGDOJ6ruLSZXsvj5nQPI3kcxUJtbsDRUQsmIgUgQLqlodvrT68IbXz9WYTVQjZvPmIWRkVjzQN5n0ODmN7nx9SNCDFkBHwubJNGmwfQwo+pBMZCZkYGVVAOZmJjYcBr4/e9fhNuJBN/+/v6A08BnP79f+/P/P9Hh+Of/P4aXv75fw2ngD8afVTvePPH2EZUVIsbAra+fvHn+/XcNTgNPvnv3hJ+Rs+8KB0+TDq8gEz7DLn959/v6l489t76/fYrTQBDY9fZpKysjM9ujn19L3ISludC9/+f/f4adb558ufn1Y+eB9886icrLW988qg9lU1828/H1flF2Tj0uJhaR/5AIePXy148L/xkZCne9fXqXpNJm9bObNxkYGLzweZskA8kFVDcQALawmXADNF5iAAAAAElFTkSuQmCC",
+                "contentType": "image/png",
+                "width": 15,
+                "height": 15,
+                "angle": 0,
+                "xoffset": 0,
+                "yoffset": 0
+              },
+              "values": [
+                [
+                  "Awaiting Cleanup"
+                ]
+              ]
+            },
+            {
+              "label": "Cleanup Started",
+              "symbol": {
+                "type": "esriPMS",
+                "url": "4d6877ebf3c7cc5758675f1a3e5000c8",
+                "imageData": "iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAACXBIWXMAAA7EAAAOxAGVKw4bAAABq0lEQVQ4jWNhoDJgGdIGisoLs6Say3HoCnIxCzMwMPx/8/Xvm9MPf1x+9P7PXAYGhtdEGyjBzxwWYciXW+wkaMnKzMiMLPfr7//fPXvfuS059Xnau+9/1xA0UFaQOaLLX6zVUZVLCZtlbMyMrFVuwo6mcpxSpetfMb748nc1PgNFo4wFSnEZhgxcNbjUY835S7r3vjuA7H0UA83k2Etz7PiNGIgEefYCZntufSs8//hHFVYD9WU4jFmZGYk1jwGk1lia3eT84x8MWA0U5maWZCARCPGg6kExkJmJkZVUA1mYGdhwGvjl59+PpBr4+fu/DzgNfPju77Xff/8THY6///5nePT+9zWcBj7/9qdq2dlP3vFm/ELEGLjo9Kc3D97/q8Fp4Mk7358o8DH3qYuxN1kocDDhM+z4/R+/zzz62XPxyfenOA0EgZXnvrSyMTOx3X79qyTCiJcL3fsgby47+/nL+UffO9df/NJJVF5efPpTfT6byLK6bW/7pQVY9HjYmERA4p9//n315P2fCwx/GQtXnP9yl6TSZuLRNzcZGBi88HmbJAPJBVQ3EAAznZhkvBuUKAAAAABJRU5ErkJggg==",
+                "contentType": "image/png",
+                "width": 15,
+                "height": 15,
+                "angle": 0,
+                "xoffset": 0,
+                "yoffset": 0
+              },
+              "values": [
+                [
+                  "Cleanup Started"
+                ],
+                [
+                  "Tracked by EPA"
+                ]
+              ]
+            },
+            {
+              "label": "Complete",
+              "symbol": {
+                "type": "esriPMS",
+                "url": "d9335e3735cb622cc718f2427aee08b6",
+                "imageData": "iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAACXBIWXMAAA7EAAAOxAGVKw4bAAABtklEQVQ4jWNhoDJgGdIGigoKSqZKS2jpcnLxCzMyMP7/+vX9mydPr17++PnlXAYGhtdEG8jDIxSmr+ORa20eZcnMzMKMLPf375/fR44vdjt/ece0798/riFooCCfeIS7S16rooKxEjbLmJlZWO1tEh2lpbSktu+cyPjl+7vV+AwU1dXxKMVlGDJQUTJXNzTwLjl8fPEBZO+jGCgjpV1qaRZqxEAksDQLN7v34HTh0+c3qrAaKCmhZszERHzEMzOzMEhKaJg8fX4DLoaim5ODT5KBRMDFiaoHxUAmZmZWUg1kZGJiw2ngr1/fP5Jq4K+f3z7gNPDjh2fX/v37Q3Q4/v37h+H9x5fXcBr48++PqguXd3gb6fsIEWPg+Utb33z59rwGp4F37px8wsXB3/fk6ZUmGWkdJnyGPXpy+fezF9d7njy59RSngSBw6cquVmZmVrY37x6V6Gm7caF7/9+/PwwXL+/88vTFzc6r1w90ouvHGljnL26tNzEJXbb7wMx+fh5RPTZ2LhEGhv8MP399e/Xx48sLv//9L7xyddddbHpZcHnpzJnVNxkYGLzweZskA8kFVDcQAB2TnbGDXatRAAAAAElFTkSuQmCC",
+                "contentType": "image/png",
+                "width": 15,
+                "height": 15,
+                "angle": 0,
+                "xoffset": 0,
+                "yoffset": 0
+              },
+              "values": [
+                [
+                  "No Further Action"
+                ],
+                [
+                  "Reported Cleaned Up"
+                ]
+              ]
+            },
+            {
+              "label": "Monitoring",
+              "symbol": {
+                "type": "esriPMS",
+                "url": "6bc2481a174b72da6c3b4067077afc8e",
+                "imageData": "iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAACXBIWXMAAA7EAAAOxAGVKw4bAAABqklEQVQ4jWNhoDJgGdIGinKxCKcKs8rpsjNzCTMwMPz/+ffrm3e/H17++uf9XAYGhtdEG8jJzB8mx2WYq87rZMnEyMyMLPfv/9/fNz7vdXvw7dS0X3+/ryFoICezYIShoH+rGLuqEjbLmBiZWbX43ByF2eSkLnxYz/j975fV+AwUVeA2LsVlGDIQ59BQV+A2L7n+ae8BZO+jGCjELleqymNnxEAkUOWxN3vx41bh+1+Pq7AaKMgqY8zEiBJkeAFIrSCbtMn7X48ZsBrIzsQtSbRpMD2MPJK4w5CRiZVUAxkZmdlwGvjn/8+PpBr45//3DzgN/Pb73bV///8SHY7//v9l+Pr3/TWcBv5n+Fb18NtZb0VuMyFiDHz47fSbH//f1+A08On3O09YGPn63rCKNYmwKTDhM+zNz/u/3/581PP2+5OnOA2E2HqulZmJme3L79clclxGXOjeB3nz4bezXz78etT55PvFTqLy8r0vp+vVedmWXfm4rZ+LRUCPmYFN5D8oAhh+vvr+5/0FZpa/hQ+/nb9LUmlz8/PRmwwMDF74vE2SgeQCqhsIAMo0mLDcTDqxAAAAAElFTkSuQmCC",
+                "contentType": "image/png",
+                "width": 15,
+                "height": 15,
+                "angle": 0,
+                "xoffset": 0,
+                "yoffset": 0
+              },
+              "values": [
+                [
+                  "Cleanup Complete-Active O&M/Monitoring"
+                ],
+                [
+                  "Construction Complete-Performance Monitoring"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "uniqueValueInfos": [
+        {
+          "symbol": {
+            "type": "esriPMS",
+            "url": "fca4d43772846ef931b29ec09ce66194",
+            "imageData": "iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAACXBIWXMAAA7EAAAOxAGVKw4bAAABrUlEQVQ4jWNhoDJgGdIGikpycKVqcQno8rOyCTMyMPx//+fnm6ufP1x++ev7XAYGhtdEGyjExhnmISyZGyWpbMnCyMSMLPfn/7/fi5/dddvx+sm0j39/rSFooDgbZ0SevFarMZ+IElYXMDKxJkqrOmrxCkhNvHeF8d3fX6vxGSjqISJdisswZGDOJ6ruLSZXsvj5nQPI3kcxUJtbsDRUQsmIgUgQLqlodvrT68IbXz9WYTVQjZvPmIWRkVjzQN5n0ODmN7nx9SNCDFkBHwubJNGmwfQwo+pBMZCZkYGVVAOZmJjYcBr4/e9fhNuJBN/+/v6A08BnP79f+/P/P9Hh+Of/P4aXv75fw2ngD8afVTvePPH2EZUVIsbAra+fvHn+/XcNTgNPvnv3hJ+Rs+8KB0+TDq8gEz7DLn959/v6l489t76/fYrTQBDY9fZpKysjM9ujn19L3ISludC9/+f/f4adb558ufn1Y+eB9886icrLW988qg9lU1828/H1flF2Tj0uJhaR/5AIePXy148L/xkZCne9fXqXpNJm9bObNxkYGLzweZskA8kFVDcQALawmXADNF5iAAAAAElFTkSuQmCC",
+            "contentType": "image/png",
+            "width": 15,
+            "height": 15,
+            "angle": 0,
+            "xoffset": 0,
+            "yoffset": 0
+          },
+          "value": "Awaiting Cleanup",
+          "label": "Awaiting Cleanup"
+        },
+        {
+          "symbol": {
+            "type": "esriPMS",
+            "url": "4d6877ebf3c7cc5758675f1a3e5000c8",
+            "imageData": "iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAACXBIWXMAAA7EAAAOxAGVKw4bAAABq0lEQVQ4jWNhoDJgGdIGisoLs6Say3HoCnIxCzMwMPx/8/Xvm9MPf1x+9P7PXAYGhtdEGyjBzxwWYciXW+wkaMnKzMiMLPfr7//fPXvfuS059Xnau+9/1xA0UFaQOaLLX6zVUZVLCZtlbMyMrFVuwo6mcpxSpetfMb748nc1PgNFo4wFSnEZhgxcNbjUY835S7r3vjuA7H0UA83k2Etz7PiNGIgEefYCZntufSs8//hHFVYD9WU4jFmZGYk1jwGk1lia3eT84x8MWA0U5maWZCARCPGg6kExkJmJkZVUA1mYGdhwGvjl59+PpBr4+fu/DzgNfPju77Xff/8THY6///5nePT+9zWcBj7/9qdq2dlP3vFm/ELEGLjo9Kc3D97/q8Fp4Mk7358o8DH3qYuxN1kocDDhM+z4/R+/zzz62XPxyfenOA0EgZXnvrSyMTOx3X79qyTCiJcL3fsgby47+/nL+UffO9df/NJJVF5efPpTfT6byLK6bW/7pQVY9HjYmERA4p9//n315P2fCwx/GQtXnP9yl6TSZuLRNzcZGBi88HmbJAPJBVQ3EAAznZhkvBuUKAAAAABJRU5ErkJggg==",
+            "contentType": "image/png",
+            "width": 15,
+            "height": 15,
+            "angle": 0,
+            "xoffset": 0,
+            "yoffset": 0
+          },
+          "value": "Cleanup Started",
+          "label": "Cleanup Started"
+        },
+        {
+          "symbol": {
+            "type": "esriPMS",
+            "url": "4d6877ebf3c7cc5758675f1a3e5000c8",
+            "imageData": "iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAACXBIWXMAAA7EAAAOxAGVKw4bAAABq0lEQVQ4jWNhoDJgGdIGisoLs6Say3HoCnIxCzMwMPx/8/Xvm9MPf1x+9P7PXAYGhtdEGyjBzxwWYciXW+wkaMnKzMiMLPfr7//fPXvfuS059Xnau+9/1xA0UFaQOaLLX6zVUZVLCZtlbMyMrFVuwo6mcpxSpetfMb748nc1PgNFo4wFSnEZhgxcNbjUY835S7r3vjuA7H0UA83k2Etz7PiNGIgEefYCZntufSs8//hHFVYD9WU4jFmZGYk1jwGk1lia3eT84x8MWA0U5maWZCARCPGg6kExkJmJkZVUA1mYGdhwGvjl59+PpBr4+fu/DzgNfPju77Xff/8THY6///5nePT+9zWcBj7/9qdq2dlP3vFm/ELEGLjo9Kc3D97/q8Fp4Mk7358o8DH3qYuxN1kocDDhM+z4/R+/zzz62XPxyfenOA0EgZXnvrSyMTOx3X79qyTCiJcL3fsgby47+/nL+UffO9df/NJJVF5efPpTfT6byLK6bW/7pQVY9HjYmERA4p9//n315P2fCwx/GQtXnP9yl6TSZuLRNzcZGBi88HmbJAPJBVQ3EAAznZhkvBuUKAAAAABJRU5ErkJggg==",
+            "contentType": "image/png",
+            "width": 15,
+            "height": 15,
+            "angle": 0,
+            "xoffset": 0,
+            "yoffset": 0
+          },
+          "value": "Tracked by EPA",
+          "label": "Cleanup Started"
+        },
+        {
+          "symbol": {
+            "type": "esriPMS",
+            "url": "d9335e3735cb622cc718f2427aee08b6",
+            "imageData": "iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAACXBIWXMAAA7EAAAOxAGVKw4bAAABtklEQVQ4jWNhoDJgGdIGigoKSqZKS2jpcnLxCzMyMP7/+vX9mydPr17++PnlXAYGhtdEG8jDIxSmr+ORa20eZcnMzMKMLPf375/fR44vdjt/ece0798/riFooCCfeIS7S16rooKxEjbLmJlZWO1tEh2lpbSktu+cyPjl+7vV+AwU1dXxKMVlGDJQUTJXNzTwLjl8fPEBZO+jGCgjpV1qaRZqxEAksDQLN7v34HTh0+c3qrAaKCmhZszERHzEMzOzMEhKaJg8fX4DLoaim5ODT5KBRMDFiaoHxUAmZmZWUg1kZGJiw2ngr1/fP5Jq4K+f3z7gNPDjh2fX/v37Q3Q4/v37h+H9x5fXcBr48++PqguXd3gb6fsIEWPg+Utb33z59rwGp4F37px8wsXB3/fk6ZUmGWkdJnyGPXpy+fezF9d7njy59RSngSBw6cquVmZmVrY37x6V6Gm7caF7/9+/PwwXL+/88vTFzc6r1w90ouvHGljnL26tNzEJXbb7wMx+fh5RPTZ2LhEGhv8MP399e/Xx48sLv//9L7xyddddbHpZcHnpzJnVNxkYGLzweZskA8kFVDcQAB2TnbGDXatRAAAAAElFTkSuQmCC",
+            "contentType": "image/png",
+            "width": 15,
+            "height": 15,
+            "angle": 0,
+            "xoffset": 0,
+            "yoffset": 0
+          },
+          "value": "No Further Action",
+          "label": "Complete"
+        },
+        {
+          "symbol": {
+            "type": "esriPMS",
+            "url": "d9335e3735cb622cc718f2427aee08b6",
+            "imageData": "iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAACXBIWXMAAA7EAAAOxAGVKw4bAAABtklEQVQ4jWNhoDJgGdIGigoKSqZKS2jpcnLxCzMyMP7/+vX9mydPr17++PnlXAYGhtdEG8jDIxSmr+ORa20eZcnMzMKMLPf375/fR44vdjt/ece0798/riFooCCfeIS7S16rooKxEjbLmJlZWO1tEh2lpbSktu+cyPjl+7vV+AwU1dXxKMVlGDJQUTJXNzTwLjl8fPEBZO+jGCgjpV1qaRZqxEAksDQLN7v34HTh0+c3qrAaKCmhZszERHzEMzOzMEhKaJg8fX4DLoaim5ODT5KBRMDFiaoHxUAmZmZWUg1kZGJiw2ngr1/fP5Jq4K+f3z7gNPDjh2fX/v37Q3Q4/v37h+H9x5fXcBr48++PqguXd3gb6fsIEWPg+Utb33z59rwGp4F37px8wsXB3/fk6ZUmGWkdJnyGPXpy+fezF9d7njy59RSngSBw6cquVmZmVrY37x6V6Gm7caF7/9+/PwwXL+/88vTFzc6r1w90ouvHGljnL26tNzEJXbb7wMx+fh5RPTZ2LhEGhv8MP399e/Xx48sLv//9L7xyddddbHpZcHnpzJnVNxkYGLzweZskA8kFVDcQAB2TnbGDXatRAAAAAElFTkSuQmCC",
+            "contentType": "image/png",
+            "width": 15,
+            "height": 15,
+            "angle": 0,
+            "xoffset": 0,
+            "yoffset": 0
+          },
+          "value": "Reported Cleaned Up",
+          "label": "Complete"
+        },
+        {
+          "symbol": {
+            "type": "esriPMS",
+            "url": "6bc2481a174b72da6c3b4067077afc8e",
+            "imageData": "iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAACXBIWXMAAA7EAAAOxAGVKw4bAAABqklEQVQ4jWNhoDJgGdIGinKxCKcKs8rpsjNzCTMwMPz/+ffrm3e/H17++uf9XAYGhtdEG8jJzB8mx2WYq87rZMnEyMyMLPfv/9/fNz7vdXvw7dS0X3+/ryFoICezYIShoH+rGLuqEjbLmBiZWbX43ByF2eSkLnxYz/j975fV+AwUVeA2LsVlGDIQ59BQV+A2L7n+ae8BZO+jGCjELleqymNnxEAkUOWxN3vx41bh+1+Pq7AaKMgqY8zEiBJkeAFIrSCbtMn7X48ZsBrIzsQtSbRpMD2MPJK4w5CRiZVUAxkZmdlwGvjn/8+PpBr45//3DzgN/Pb73bV///8SHY7//v9l+Pr3/TWcBv5n+Fb18NtZb0VuMyFiDHz47fSbH//f1+A08On3O09YGPn63rCKNYmwKTDhM+zNz/u/3/581PP2+5OnOA2E2HqulZmJme3L79clclxGXOjeB3nz4bezXz78etT55PvFTqLy8r0vp+vVedmWXfm4rZ+LRUCPmYFN5D8oAhh+vvr+5/0FZpa/hQ+/nb9LUmlz8/PRmwwMDF74vE2SgeQCqhsIAMo0mLDcTDqxAAAAAElFTkSuQmCC",
+            "contentType": "image/png",
+            "width": 15,
+            "height": 15,
+            "angle": 0,
+            "xoffset": 0,
+            "yoffset": 0
+          },
+          "value": "Cleanup Complete-Active O&M/Monitoring",
+          "label": "Monitoring"
+        },
+        {
+          "symbol": {
+            "type": "esriPMS",
+            "url": "6bc2481a174b72da6c3b4067077afc8e",
+            "imageData": "iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAACXBIWXMAAA7EAAAOxAGVKw4bAAABqklEQVQ4jWNhoDJgGdIGinKxCKcKs8rpsjNzCTMwMPz/+ffrm3e/H17++uf9XAYGhtdEG8jJzB8mx2WYq87rZMnEyMyMLPfv/9/fNz7vdXvw7dS0X3+/ryFoICezYIShoH+rGLuqEjbLmBiZWbX43ByF2eSkLnxYz/j975fV+AwUVeA2LsVlGDIQ59BQV+A2L7n+ae8BZO+jGCjELleqymNnxEAkUOWxN3vx41bh+1+Pq7AaKMgqY8zEiBJkeAFIrSCbtMn7X48ZsBrIzsQtSbRpMD2MPJK4w5CRiZVUAxkZmdlwGvjn/8+PpBr45//3DzgN/Pb73bV///8SHY7//v9l+Pr3/TWcBv5n+Fb18NtZb0VuMyFiDHz47fSbH//f1+A08On3O09YGPn63rCKNYmwKTDhM+zNz/u/3/581PP2+5OnOA2E2HqulZmJme3L79clclxGXOjeB3nz4bezXz78etT55PvFTqLy8r0vp+vVedmWXfm4rZ+LRUCPmYFN5D8oAhh+vvr+5/0FZpa/hQ+/nb9LUmlz8/PRmwwMDF74vE2SgeQCqhsIAMo0mLDcTDqxAAAAAElFTkSuQmCC",
+            "contentType": "image/png",
+            "width": 15,
+            "height": 15,
+            "angle": 0,
+            "xoffset": 0,
+            "yoffset": 0
+          },
+          "value": "Construction Complete-Performance Monitoring",
+          "label": "Monitoring"
+        }
+      ],
+      "fieldDelimiter": ",",
+      "authoringInfo": {
+        "colorRamp": {
+          "type": "multipart",
+          "colorRamps": [
+            {
+              "type": "algorithmic",
+              "algorithm": "esriCIELabAlgorithm",
+              "fromColor": [
+                63,
+                172,
+                235,
+                255
+              ],
+              "toColor": [
+                63,
+                172,
+                235,
+                255
+              ]
+            },
+            {
+              "type": "algorithmic",
+              "algorithm": "esriCIELabAlgorithm",
+              "fromColor": [
+                187,
+                226,
+                237,
+                255
+              ],
+              "toColor": [
+                187,
+                226,
+                237,
+                255
+              ]
+            },
+            {
+              "type": "algorithmic",
+              "algorithm": "esriCIELabAlgorithm",
+              "fromColor": [
+                109,
+                156,
+                168,
+                255
+              ],
+              "toColor": [
+                109,
+                156,
+                168,
+                255
+              ]
+            },
+            {
+              "type": "algorithmic",
+              "algorithm": "esriCIELabAlgorithm",
+              "fromColor": [
+                66,
+                123,
+                173,
+                255
+              ],
+              "toColor": [
+                66,
+                123,
+                173,
+                255
+              ]
+            },
+            {
+              "type": "algorithmic",
+              "algorithm": "esriCIELabAlgorithm",
+              "fromColor": [
+                64,
+                191,
+                219,
+                255
+              ],
+              "toColor": [
+                64,
+                191,
+                219,
+                255
+              ]
+            },
+            {
+              "type": "algorithmic",
+              "algorithm": "esriCIELabAlgorithm",
+              "fromColor": [
+                142,
+                212,
+                245,
+                255
+              ],
+              "toColor": [
+                142,
+                212,
+                245,
+                255
+              ]
+            },
+            {
+              "type": "algorithmic",
+              "algorithm": "esriCIELabAlgorithm",
+              "fromColor": [
+                124,
+                175,
+                222,
+                255
+              ],
+              "toColor": [
+                124,
+                175,
+                222,
+                255
+              ]
+            },
+            {
+              "type": "algorithmic",
+              "algorithm": "esriCIELabAlgorithm",
+              "fromColor": [
+                45,
+                131,
+                207,
+                255
+              ],
+              "toColor": [
+                45,
+                131,
+                207,
+                255
+              ]
+            },
+            {
+              "type": "algorithmic",
+              "algorithm": "esriCIELabAlgorithm",
+              "fromColor": [
+                161,
+                190,
+                214,
+                255
+              ],
+              "toColor": [
+                161,
+                190,
+                214,
+                255
+              ]
+            },
+            {
+              "type": "algorithmic",
+              "algorithm": "esriCIELabAlgorithm",
+              "fromColor": [
+                44,
+                151,
+                184,
+                255
+              ],
+              "toColor": [
+                44,
+                151,
+                184,
+                255
+              ]
+            },
+            {
+              "type": "algorithmic",
+              "algorithm": "esriCIELabAlgorithm",
+              "fromColor": [
+                111,
+                182,
+                201,
+                255
+              ],
+              "toColor": [
+                111,
+                182,
+                201,
+                255
+              ]
+            },
+            {
+              "type": "algorithmic",
+              "algorithm": "esriCIELabAlgorithm",
+              "fromColor": [
+                60,
+                158,
+                250,
+                255
+              ],
+              "toColor": [
+                60,
+                158,
+                250,
+                255
+              ]
+            },
+            {
+              "type": "algorithmic",
+              "algorithm": "esriCIELabAlgorithm",
+              "fromColor": [
+                105,
+                143,
+                179,
+                255
+              ],
+              "toColor": [
+                105,
+                143,
+                179,
+                255
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "scaleSymbols": true,
+    "transparency": 0,
+    "labelingInfo": null
+  },
+  "allowGeometryUpdates": true,
+  "hasAttachments": false,
+  "htmlPopupType": "esriServerHTMLPopupTypeAsHTMLText",
+  "hasM": false,
+  "hasZ": false,
+  "objectIdField": "OBJECTID",
+  "uniqueIdField": {
+    "name": "OBJECTID",
+    "isSystemMaintained": true
+  },
+  "globalIdField": "GlobalID",
+  "typeIdField": "SiteStatus",
+  "collation": {
+    "locale": "neutral",
+    "caseSensitive": false,
+    "accentSensitive": true
+  },
+  "fields": [
+    {
+      "name": "OBJECTID",
+      "type": "esriFieldTypeOID",
+      "alias": "OBJECTID",
+      "sqlType": "sqlTypeOther",
+      "nullable": false,
+      "editable": false,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "CleanupSiteId",
+      "type": "esriFieldTypeInteger",
+      "alias": "CleanupSiteId",
+      "sqlType": "sqlTypeOther",
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "FacilitySiteId",
+      "type": "esriFieldTypeInteger",
+      "alias": "FacilitySiteId",
+      "sqlType": "sqlTypeOther",
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "CleanupSiteName",
+      "type": "esriFieldTypeString",
+      "alias": "CleanupSiteName",
+      "sqlType": "sqlTypeOther",
+      "length": 512,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "AlternateSiteNames",
+      "type": "esriFieldTypeString",
+      "alias": "AlternateSiteNames",
+      "sqlType": "sqlTypeOther",
+      "length": 6999,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "SiteStatus",
+      "type": "esriFieldTypeString",
+      "alias": "SiteStatus",
+      "sqlType": "sqlTypeOther",
+      "length": 128,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "SiteRank",
+      "type": "esriFieldTypeString",
+      "alias": "SiteRank",
+      "sqlType": "sqlTypeOther",
+      "length": 128,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "HasInstitutionalControl",
+      "type": "esriFieldTypeString",
+      "alias": "HasInstitutionalControl",
+      "sqlType": "sqlTypeOther",
+      "length": 4,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "CurrentVCP",
+      "type": "esriFieldTypeString",
+      "alias": "CurrentVCP",
+      "sqlType": "sqlTypeOther",
+      "length": 4,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "Address",
+      "type": "esriFieldTypeString",
+      "alias": "Address",
+      "sqlType": "sqlTypeOther",
+      "length": 50,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "City",
+      "type": "esriFieldTypeString",
+      "alias": "City",
+      "sqlType": "sqlTypeOther",
+      "length": 30,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "ZipCode",
+      "type": "esriFieldTypeString",
+      "alias": "ZipCode",
+      "sqlType": "sqlTypeOther",
+      "length": 10,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "County",
+      "type": "esriFieldTypeString",
+      "alias": "County",
+      "sqlType": "sqlTypeOther",
+      "length": 20,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "Latitude",
+      "type": "esriFieldTypeDouble",
+      "alias": "Latitude",
+      "sqlType": "sqlTypeOther",
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "Longitude",
+      "type": "esriFieldTypeDouble",
+      "alias": "Longitude",
+      "sqlType": "sqlTypeOther",
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "Region",
+      "type": "esriFieldTypeString",
+      "alias": "Region",
+      "sqlType": "sqlTypeOther",
+      "length": 9,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "ResponsibleUnit",
+      "type": "esriFieldTypeString",
+      "alias": "ResponsibleUnit",
+      "sqlType": "sqlTypeOther",
+      "length": 128,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "GlobalID",
+      "type": "esriFieldTypeGlobalID",
+      "alias": "GlobalID",
+      "sqlType": "sqlTypeOther",
+      "length": 38,
+      "nullable": false,
+      "editable": false,
+      "domain": null,
+      "defaultValue": null
+    }
+  ],
+  "indexes": [
+    {
+      "name": "PK__TCP_CLEA__F4B70D8591F4B45E",
+      "fields": "OBJECTID",
+      "isAscending": true,
+      "isUnique": true,
+      "description": "",
+      "indexType": "Attribute"
+    },
+    {
+      "name": "user_639.TCP_CLEANUPSITES52_Shape_sidx",
+      "fields": "Shape",
+      "isAscending": true,
+      "isUnique": false,
+      "description": "",
+      "indexType": "Spatial"
+    },
+    {
+      "name": "I3FacilitySiteId",
+      "fields": "FacilitySiteId",
+      "isAscending": true,
+      "isUnique": false,
+      "description": "",
+      "indexType": "Attribute"
+    },
+    {
+      "name": "I3CleanupSiteId",
+      "fields": "CleanupSiteId",
+      "isAscending": true,
+      "isUnique": false,
+      "description": "",
+      "indexType": "Attribute"
+    },
+    {
+      "name": "GlobalID_idx",
+      "fields": "GlobalID",
+      "isAscending": true,
+      "isUnique": true,
+      "description": "",
+      "indexType": "Attribute"
+    }
+  ],
+  "dateFieldsTimeReference": {
+    "timeZone": "UTC",
+    "timeZoneIANA": "Etc/UTC",
+    "respectsDaylightSaving": false
+  },
+  "preferredTimeReference": null,
+  "types": [
+    {
+      "id": "Awaiting Cleanup",
+      "name": "Awaiting Cleanup",
+      "domains": {},
+      "templates": [
+        {
+          "name": "Awaiting Cleanup",
+          "description": "",
+          "drawingTool": "esriFeatureEditToolPoint",
+          "prototype": {
+            "attributes": {
+              "Region": null,
+              "ResponsibleUnit": null,
+              "CleanupSiteId": null,
+              "FacilitySiteId": null,
+              "CleanupSiteName": null,
+              "AlternateSiteNames": null,
+              "SiteStatus": "Awaiting Cleanup",
+              "SiteRank": null,
+              "HasInstitutionalControl": null,
+              "CurrentVCP": null,
+              "Address": null,
+              "City": null,
+              "ZipCode": null,
+              "County": null,
+              "Latitude": null,
+              "Longitude": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "Cleanup Started",
+      "name": "Cleanup Started",
+      "domains": {},
+      "templates": [
+        {
+          "name": "Cleanup Started",
+          "description": "",
+          "drawingTool": "esriFeatureEditToolPoint",
+          "prototype": {
+            "attributes": {
+              "Region": null,
+              "ResponsibleUnit": null,
+              "CleanupSiteId": null,
+              "FacilitySiteId": null,
+              "CleanupSiteName": null,
+              "AlternateSiteNames": null,
+              "SiteStatus": "Cleanup Started",
+              "SiteRank": null,
+              "HasInstitutionalControl": null,
+              "CurrentVCP": null,
+              "Address": null,
+              "City": null,
+              "ZipCode": null,
+              "County": null,
+              "Latitude": null,
+              "Longitude": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "Tracked by EPA",
+      "name": "Cleanup Started",
+      "domains": {},
+      "templates": [
+        {
+          "name": "Tracked by EPA",
+          "description": "",
+          "drawingTool": "esriFeatureEditToolPoint",
+          "prototype": {
+            "attributes": {
+              "Region": null,
+              "ResponsibleUnit": null,
+              "CleanupSiteId": null,
+              "FacilitySiteId": null,
+              "CleanupSiteName": null,
+              "AlternateSiteNames": null,
+              "SiteStatus": "Tracked by EPA",
+              "SiteRank": null,
+              "HasInstitutionalControl": null,
+              "CurrentVCP": null,
+              "Address": null,
+              "City": null,
+              "ZipCode": null,
+              "County": null,
+              "Latitude": null,
+              "Longitude": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "No Further Action",
+      "name": "Complete",
+      "domains": {},
+      "templates": [
+        {
+          "name": "No Further Action",
+          "description": "",
+          "drawingTool": "esriFeatureEditToolPoint",
+          "prototype": {
+            "attributes": {
+              "Region": null,
+              "ResponsibleUnit": null,
+              "CleanupSiteId": null,
+              "FacilitySiteId": null,
+              "CleanupSiteName": null,
+              "AlternateSiteNames": null,
+              "SiteStatus": "No Further Action",
+              "SiteRank": null,
+              "HasInstitutionalControl": null,
+              "CurrentVCP": null,
+              "Address": null,
+              "City": null,
+              "ZipCode": null,
+              "County": null,
+              "Latitude": null,
+              "Longitude": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "Reported Cleaned Up",
+      "name": "Complete",
+      "domains": {},
+      "templates": [
+        {
+          "name": "Reported Cleaned Up",
+          "description": "",
+          "drawingTool": "esriFeatureEditToolPoint",
+          "prototype": {
+            "attributes": {
+              "Region": null,
+              "ResponsibleUnit": null,
+              "CleanupSiteId": null,
+              "FacilitySiteId": null,
+              "CleanupSiteName": null,
+              "AlternateSiteNames": null,
+              "SiteStatus": "Reported Cleaned Up",
+              "SiteRank": null,
+              "HasInstitutionalControl": null,
+              "CurrentVCP": null,
+              "Address": null,
+              "City": null,
+              "ZipCode": null,
+              "County": null,
+              "Latitude": null,
+              "Longitude": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "Cleanup Complete-Active O&M/Monitoring",
+      "name": "Monitoring",
+      "domains": {},
+      "templates": [
+        {
+          "name": "Cleanup Complete-Active O&M/Monitoring",
+          "description": "",
+          "drawingTool": "esriFeatureEditToolPoint",
+          "prototype": {
+            "attributes": {
+              "Region": null,
+              "ResponsibleUnit": null,
+              "CleanupSiteId": null,
+              "FacilitySiteId": null,
+              "CleanupSiteName": null,
+              "AlternateSiteNames": null,
+              "SiteStatus": "Cleanup Complete-Active O&M/Monitoring",
+              "SiteRank": null,
+              "HasInstitutionalControl": null,
+              "CurrentVCP": null,
+              "Address": null,
+              "City": null,
+              "ZipCode": null,
+              "County": null,
+              "Latitude": null,
+              "Longitude": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "Construction Complete-Performance Monitoring",
+      "name": "Monitoring",
+      "domains": {},
+      "templates": [
+        {
+          "name": "Construction Complete-Performance Monitoring",
+          "description": "",
+          "drawingTool": "esriFeatureEditToolPoint",
+          "prototype": {
+            "attributes": {
+              "Region": null,
+              "ResponsibleUnit": null,
+              "CleanupSiteId": null,
+              "FacilitySiteId": null,
+              "CleanupSiteName": null,
+              "AlternateSiteNames": null,
+              "SiteStatus": "Construction Complete-Performance Monitoring",
+              "SiteRank": null,
+              "HasInstitutionalControl": null,
+              "CurrentVCP": null,
+              "Address": null,
+              "City": null,
+              "ZipCode": null,
+              "County": null,
+              "Latitude": null,
+              "Longitude": null
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "templates": [],
+  "supportedQueryFormats": "JSON, geoJSON, PBF",
+  "supportedAppendFormats": "sqlite,geoPackage,shapefile,filegdb,featureCollection,geojson,csv,excel,jsonl,featureService,pbf",
+  "supportedAppendSourceFilterFormats": "sqlite,geoPackage,shapefile,filegdb,featureService",
+  "supportedExportFormats": "csv,shapefile,sqlite,geoPackage,filegdb,featureCollection,geojson,kml,excel,parquet",
+  "supportedConvertFileFormats": "JSON,PBF,Parquet",
+  "supportedConvertContentFormats": "LayerEditCollection,FeatureCollection",
+  "supportedSpatialRelationships": [
+    "esriSpatialRelIntersects",
+    "esriSpatialRelContains",
+    "esriSpatialRelCrosses",
+    "esriSpatialRelEnvelopeIntersects",
+    "esriSpatialRelIndexIntersects",
+    "esriSpatialRelOverlaps",
+    "esriSpatialRelTouches",
+    "esriSpatialRelWithin",
+    "esriSpatialRelDisjoint",
+    "esriSpatialRelRelation"
+  ],
+  "guidFormat": "",
+  "supportsContingentValues": true,
+  "supportsEditingContingentValues": true,
+  "supportedContingentValuesFormats": "JSON, PBF",
+  "supportsFieldGroups": true,
+  "supportedSyncDataOptions": 49412,
+  "hasStaticData": false,
+  "maxRecordCount": 2000,
+  "standardMaxRecordCount": 16000,
+  "maxIdsCount": 1000000,
+  "standardMaxRecordCountNoGeometry": 32000,
+  "tileMaxRecordCount": 8000,
+  "maxRecordCountFactor": 1,
+  "capabilities": "Query,Extract,Sync"
+}

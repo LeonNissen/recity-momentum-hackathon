@@ -1,0 +1,755 @@
+{
+ "city": "Oakland",
+ "shared": {
+  "margin_cells": 0,
+  "receive_outside": [
+   "flood_river",
+   "flood_coast",
+   "liquefaction",
+   "landslide"
+  ],
+  "edge_m": 300,
+  "residential_share": 0.5,
+  "floor_m2_per_person": "energy_constants.json floor_m2_per_person for the city's country",
+  "storey_m": 3.0,
+  "measures": {
+   "min_share": 0.5,
+   "order": [
+    "flood_coast",
+    "flood_river",
+    "liquefaction",
+    "landslide",
+    "wildfire"
+   ],
+   "by_hazard": {
+    "flood_coast": {
+     "measure": "tidal marsh",
+     "what": "Marsh that takes the storm tide and its waves; the first row can be opened to the sea later",
+     "source": "docs/research/sea-the-change-thesis.md (living shoreline, RQ3); docs/research/city-lessons.md (rule 5, tidal marsh)"
+    },
+    "flood_river": {
+     "measure": "wetland and pond chain",
+     "what": "Flood plain as wetland with a chain of ponds that fills when the river rises",
+     "source": "docs/research/city-lessons.md (rule 5: Spiegelwaal, Enghave Park); docs/research/sea-the-change-thesis.md (pond chain)"
+    },
+    "liquefaction": {
+     "measure": "groundwater canals and ponds",
+     "what": "Open canals and ponds that hold the groundwater down in old fill",
+     "source": "docs/research/sea-the-change-thesis.md (placement rules: groundwater canal, artificial pond; impact claim on soil stability)"
+    },
+    "liquefaction_at_the_water": {
+     "measure": "salt marsh",
+     "what": "Liquefiable fill that the coastal flood also reaches: a salt marsh at the water's edge",
+     "source": "docs/research/sea-the-change-thesis.md (salt-marsh barrier, RQ3)"
+    },
+    "landslide": {
+     "measure": "root forest with terraces",
+     "what": "Forest whose roots hold the slope, with terraces and trails",
+     "source": "docs/research/city-lessons.md (rule 6: landslide zones become forest)"
+    },
+    "wildfire": {
+     "measure": "firebreak orchard and meadow",
+     "what": "Low, watered planting between the wild vegetation and the homes",
+     "source": "docs/research/city-lessons.md (Athens, Mati 2018); tools/protect.py (wildfire edge ring, #i65)"
+    }
+   },
+   "none": "the style's own use"
+  }
+ },
+ "styles": {
+  "garden": {
+   "title": "Garden city",
+   "idea": "Low houses among trees: Freiburg Vauban's density, Pattern Language's four-storey limit, a third of the new ground kept as tree cover (3-30-300).",
+   "cap": 96,
+   "site_coverage": 0.3,
+   "max_floors": 4,
+   "green_reserve": 0.3,
+   "freed_land_becomes": "forest",
+   "sources": [
+    "Freiburg Vauban about 125 to 135 p/ha (docs/research/city-design-principles.md, Freiburg city information board)",
+    "Pattern Language four-storey limit (docs/research/city-design-principles.md, F10)",
+    "30% tree canopy per district, 3-30-300 and EU Nature Restoration Regulation Art. 8 (docs/research/city-design-principles.md, S7)"
+   ],
+   "freed_dry_land_becomes": "forest",
+   "freed_land_becomes_note": "freed_land_becomes: emptied cells at least half in a flood zone; freed_dry_land_becomes: the others",
+   "cap_of_style": 130
+  },
+  "sponge": {
+   "title": "Sponge city",
+   "idea": "Mid-rise blocks on dry ground; the emptied flood plain becomes wetland and water squares that fill when the worst case comes (Rotterdam, Copenhagen, Nijmegen).",
+   "cap": 160,
+   "site_coverage": 0.4,
+   "max_floors": 5,
+   "green_reserve": 0.1,
+   "freed_land_becomes": "wetland",
+   "sources": [
+    "UN-Habitat sustainable-neighbourhood band 150 to 600 p/ha (docs/research/rehousing-verification.md)",
+    "London Plan: 4 to 5 storeys, about 130 dwellings/ha (docs/research/rehousing-verification.md)",
+    "Water squares and room for the river: Rotterdam, Copenhagen, Nijmegen (docs/research/city-adaptation.md)"
+   ],
+   "freed_dry_land_becomes": "park",
+   "freed_land_becomes_note": "freed_land_becomes: emptied cells at least half in a flood zone; freed_dry_land_becomes: the others",
+   "cap_of_style": 200
+  },
+  "compact": {
+   "title": "Compact city",
+   "idea": "Perimeter blocks of six to eight storeys like Barcelona's Eixample: the most people on the least dry ground, parks where the floods were.",
+   "cap": 320,
+   "site_coverage": 0.5,
+   "max_floors": 8,
+   "green_reserve": 0.0,
+   "freed_land_becomes": "park",
+   "sources": [
+    "Barcelona Eixample about 36,000/km2 gross with 6 to 8 storeys (docs/research/city-design-principles.md)",
+    "4 to 8 storey perimeter blocks deliver about 230 to 400 people/ha (docs/research/rehousing-verification.md)"
+   ],
+   "freed_dry_land_becomes": "park",
+   "freed_land_becomes_note": "freed_land_becomes: emptied cells at least half in a flood zone; freed_dry_land_becomes: the others",
+   "cap_of_style": 350
+  },
+  "compact_sponge": {
+   "title": "Compact sponge city",
+   "idea": "The designer loop's combination: Eixample-like blocks on dry ground (compact's hazard reduction) and the emptied flood plain as wetland and water squares (sponge's flood scene). Density and what emptied land becomes are independent settings.",
+   "cap": 320,
+   "site_coverage": 0.5,
+   "max_floors": 8,
+   "green_reserve": 0.1,
+   "freed_land_becomes": "wetland",
+   "freed_dry_land_becomes": "park",
+   "freed_land_becomes_note": "freed_land_becomes: emptied cells at least half in a flood zone; freed_dry_land_becomes: the others",
+   "sources": [
+    "Compact and sponge entries above; the 10% green reserve as in the sponge city"
+   ],
+   "cap_of_style": 350
+  }
+ },
+ "designs": [
+  {
+   "design": "today",
+   "residents": 402406.55569503014,
+   "moved": 0.0,
+   "mean_move_km": null,
+   "share_moved_within_3km": null,
+   "hazards": {
+    "flood_river": {
+     "residents_today": 494.6526519959089,
+     "residents": 494.6526519959089,
+     "built_m2_today": 52678.153722061004,
+     "built_m2": 52678.153722061004
+    },
+    "flood_coast": {
+     "residents_today": 568.0096039991756,
+     "residents": 568.0096039991756,
+     "built_m2_today": 1234677.5773748634,
+     "built_m2": 1234677.5773748634
+    },
+    "liquefaction": {
+     "residents_today": 29751.728642866023,
+     "residents": 29751.728642866023,
+     "built_m2_today": 6998280.856342001,
+     "built_m2": 6998280.856342001
+    },
+    "landslide": {
+     "residents_today": 72982.12066926679,
+     "residents": 72982.12066926679,
+     "built_m2_today": 7908030.602573752,
+     "built_m2": 7908030.602573752
+    },
+    "wildfire": {
+     "residents_today": 118324.76244614366,
+     "residents": 118324.76244614366,
+     "built_m2_today": 10844342.285496324,
+     "built_m2": 10844342.285496324
+    }
+   },
+   "power": {
+    "cooling_electricity_gwh_per_year": 261.4926729117523,
+    "peak_cooling_mw": 255.69268072911854,
+    "rooftop_mwp": 2069.2914559139317,
+    "rooftop_gwh_per_year": 3567.867219331681,
+    "rooftop_mwp_outside_flood_zones": 1989.7148725341635,
+    "rooftop_gwh_outside_flood_zones": 3429.6612543313972,
+    "clean_over_cooling": 13.644234003205716,
+    "battery_mwh_for_cut": 1886.8282114566814,
+    "cooling_served_in_cut_without_battery": null
+   },
+   "shade": {
+    "covered_roof_m2": 10346457.279569658,
+    "thermal_gwh_per_year": 61.14756252225668,
+    "electricity_gwh_per_year": 14.558943457680162,
+    "share_of_cooling_electricity": 0.05567629599546548
+   },
+   "green": {
+    "built_land_freed_ha": 0.0,
+    "of_it_in_a_flood_zone_ha": 0.0,
+    "new_park_cells": 0,
+    "biomass_mgc": 349747.88406548765,
+    "tree_cover_ha": 4334.006499708228
+   },
+   "life": {
+    "share_within_300m_of_green": 0.41173887989018104,
+    "share_within_500m_of_rail": 0.2836718433314165
+   }
+  },
+  {
+   "design": "garden",
+   "residents": 402406.55569503014,
+   "moved": 98402.57051001323,
+   "mean_move_km": 2.5021797247701896,
+   "share_moved_within_3km": 0.5664282312811422,
+   "hazards": {
+    "flood_river": {
+     "residents_today": 494.6526519959089,
+     "residents": 0.0,
+     "built_m2_today": 52678.153722061004,
+     "built_m2": 35081.70103347235
+    },
+    "flood_coast": {
+     "residents_today": 568.0096039991756,
+     "residents": 0.0,
+     "built_m2_today": 1234677.5773748634,
+     "built_m2": 876854.9108703469
+    },
+    "liquefaction": {
+     "residents_today": 29751.728642866023,
+     "residents": 628.231738339634,
+     "built_m2_today": 6998280.856342001,
+     "built_m2": 3963604.444163153
+    },
+    "landslide": {
+     "residents_today": 72982.12066926679,
+     "residents": 6298.60873293829,
+     "built_m2_today": 7908030.602573752,
+     "built_m2": 788945.9860002059
+    },
+    "wildfire": {
+     "residents_today": 118324.76244614366,
+     "residents": 65347.42876969509,
+     "built_m2_today": 10844342.285496324,
+     "built_m2": 4145779.413869962
+    }
+   },
+   "power": {
+    "cooling_electricity_gwh_per_year": 262.2752712105142,
+    "peak_cooling_mw": 255.69268072911854,
+    "rooftop_mwp": 1567.483412852482,
+    "rooftop_gwh_per_year": 2707.317564586445,
+    "rooftop_mwp_outside_flood_zones": 1511.1327399924294,
+    "rooftop_gwh_outside_flood_zones": 2609.36447002118,
+    "clean_over_cooling": 10.322427852580228,
+    "battery_mwh_for_cut": 1960.747922558947,
+    "cooling_served_in_cut_without_battery": null
+   },
+   "shade": {
+    "covered_roof_m2": 7837417.06426241,
+    "thermal_gwh_per_year": 46.31913484979084,
+    "electricity_gwh_per_year": 11.028365440426391,
+    "share_of_cooling_electricity": 0.0420488191262779
+   },
+   "green": {
+    "built_land_freed_ha": 1033.9035891397523,
+    "of_it_in_a_flood_zone_ha": 36.290485187054884,
+    "new_park_cells": 6766,
+    "biomass_mgc": 349747.88406548765,
+    "tree_cover_ha": 4334.006499708228
+   },
+   "life": {
+    "share_within_300m_of_green": 0.4131224338894261,
+    "share_within_500m_of_rail": 0.33584770352846627
+   },
+   "style": {
+    "title": "Garden city",
+    "cap": 96,
+    "max_floors": 4,
+    "floor_m2_per_person": 62.4,
+    "receiving_cells": 3549,
+    "receiving_ha": 1814.3486755875406,
+    "trees_kept_on_new_ground_ha": 777.5780038232317,
+    "floors_median": 4.0,
+    "floors_max": 4.0,
+    "cells_over_height_limit": 0,
+    "freed_cells": 6766,
+    "freed_land_becomes": "forest",
+    "freed_dry_land_becomes": "forest",
+    "freed_built_ha": 1033.8191109706536,
+    "freed_built_ha_in_flood_zone": 36.29048518705489,
+    "measures": [
+     {
+      "measure": "root forest with terraces",
+      "emptied_for": [
+       "landslide"
+      ],
+      "cells": 5035,
+      "freed_built_ha": 700.0928690937817
+     },
+     {
+      "measure": "groundwater canals and ponds",
+      "emptied_for": [
+       "liquefaction"
+      ],
+      "cells": 1057,
+      "freed_built_ha": 246.82758023035527
+     },
+     {
+      "measure": "salt marsh",
+      "emptied_for": [
+       "liquefaction"
+      ],
+      "cells": 301,
+      "freed_built_ha": 55.184687051677706
+     },
+     {
+      "measure": "firebreak orchard and meadow",
+      "emptied_for": [
+       "wildfire"
+      ],
+      "cells": 68,
+      "freed_built_ha": 14.183610558700561
+     },
+     {
+      "measure": "tidal marsh",
+      "emptied_for": [
+       "flood_coast"
+      ],
+      "cells": 244,
+      "freed_built_ha": 10.160160053791106
+     },
+     {
+      "measure": "forest",
+      "emptied_for": [],
+      "cells": 58,
+      "freed_built_ha": 7.247709825277329
+     },
+     {
+      "measure": "wetland and pond chain",
+      "emptied_for": [
+       "flood_river"
+      ],
+      "cells": 3,
+      "freed_built_ha": 0.12249415706992149
+     }
+    ]
+   }
+  },
+  {
+   "design": "sponge",
+   "residents": 402406.5556950301,
+   "moved": 153590.50604331493,
+   "mean_move_km": 1.562287181531531,
+   "share_moved_within_3km": 0.8093644091700137,
+   "hazards": {
+    "flood_river": {
+     "residents_today": 494.6526519959089,
+     "residents": 0.0,
+     "built_m2_today": 52678.153722061004,
+     "built_m2": 35081.70103347235
+    },
+    "flood_coast": {
+     "residents_today": 568.0096039991756,
+     "residents": 0.0,
+     "built_m2_today": 1234677.5773748634,
+     "built_m2": 876854.9108703469
+    },
+    "liquefaction": {
+     "residents_today": 29751.728642866023,
+     "residents": 18.250112988890066,
+     "built_m2_today": 6998280.856342001,
+     "built_m2": 3899792.892429796
+    },
+    "landslide": {
+     "residents_today": 72982.12066926679,
+     "residents": 115.05186948015806,
+     "built_m2_today": 7908030.602573752,
+     "built_m2": 253715.11368687433
+    },
+    "wildfire": {
+     "residents_today": 118324.76244614366,
+     "residents": 5657.124328290758,
+     "built_m2_today": 10844342.285496324,
+     "built_m2": 730133.8965135573
+    }
+   },
+   "power": {
+    "cooling_electricity_gwh_per_year": 261.98915778788773,
+    "peak_cooling_mw": 255.69268072911854,
+    "rooftop_mwp": 1363.963862267083,
+    "rooftop_gwh_per_year": 2357.249909085539,
+    "rooftop_mwp_outside_flood_zones": 1307.6131894070304,
+    "rooftop_gwh_outside_flood_zones": 2259.296814520273,
+    "clean_over_cooling": 8.997509396911841,
+    "battery_mwh_for_cut": 1998.1999687464506,
+    "cooling_served_in_cut_without_battery": null
+   },
+   "shade": {
+    "covered_roof_m2": 6819819.311335415,
+    "thermal_gwh_per_year": 40.3051321299923,
+    "electricity_gwh_per_year": 9.596460030950547,
+    "share_of_cooling_electricity": 0.03662922585033101
+   },
+   "green": {
+    "built_land_freed_ha": 1401.4217621476582,
+    "of_it_in_a_flood_zone_ha": 36.290485187054884,
+    "new_park_cells": 8333,
+    "biomass_mgc": 349747.88406548765,
+    "tree_cover_ha": 4334.006499708228
+   },
+   "life": {
+    "share_within_300m_of_green": 0.460163934651823,
+    "share_within_500m_of_rail": 0.35607157515624377
+   },
+   "style": {
+    "title": "Sponge city",
+    "cap": 160,
+    "max_floors": 5,
+    "floor_m2_per_person": 62.4,
+    "receiving_cells": 2360,
+    "receiving_ha": 1529.287712141294,
+    "trees_kept_on_new_ground_ha": 169.9208569045882,
+    "floors_median": 5.0,
+    "floors_max": 5.0,
+    "cells_over_height_limit": 0,
+    "freed_cells": 8333,
+    "freed_land_becomes": "wetland",
+    "freed_dry_land_becomes": "park",
+    "freed_built_ha": 1401.3693100248665,
+    "freed_built_ha_in_flood_zone": 36.29048518705489,
+    "measures": [
+     {
+      "measure": "root forest with terraces",
+      "emptied_for": [
+       "landslide"
+      ],
+      "cells": 5278,
+      "freed_built_ha": 748.3177450275376
+     },
+     {
+      "measure": "firebreak orchard and meadow",
+      "emptied_for": [
+       "wildfire"
+      ],
+      "cells": 1312,
+      "freed_built_ha": 312.16920154109596
+     },
+     {
+      "measure": "groundwater canals and ponds",
+      "emptied_for": [
+       "liquefaction"
+      ],
+      "cells": 1068,
+      "freed_built_ha": 249.82496865808963
+     },
+     {
+      "measure": "salt marsh",
+      "emptied_for": [
+       "liquefaction"
+      ],
+      "cells": 301,
+      "freed_built_ha": 55.184687051677706
+     },
+     {
+      "measure": "park",
+      "emptied_for": [],
+      "cells": 127,
+      "freed_built_ha": 25.590053535604476
+     },
+     {
+      "measure": "tidal marsh",
+      "emptied_for": [
+       "flood_coast"
+      ],
+      "cells": 244,
+      "freed_built_ha": 10.160160053791106
+     },
+     {
+      "measure": "wetland and pond chain",
+      "emptied_for": [
+       "flood_river"
+      ],
+      "cells": 3,
+      "freed_built_ha": 0.12249415706992149
+     }
+    ]
+   }
+  },
+  {
+   "design": "compact",
+   "residents": 402406.55569503014,
+   "moved": 153590.50604331473,
+   "mean_move_km": 1.2527678633571215,
+   "share_moved_within_3km": 0.8731870234543887,
+   "hazards": {
+    "flood_river": {
+     "residents_today": 494.6526519959089,
+     "residents": 0.0,
+     "built_m2_today": 52678.153722061004,
+     "built_m2": 35081.70103347235
+    },
+    "flood_coast": {
+     "residents_today": 568.0096039991756,
+     "residents": 0.0,
+     "built_m2_today": 1234677.5773748634,
+     "built_m2": 876854.9108703469
+    },
+    "liquefaction": {
+     "residents_today": 29751.728642866023,
+     "residents": 48.512117090066475,
+     "built_m2_today": 6998280.856342001,
+     "built_m2": 3901406.09889838
+    },
+    "landslide": {
+     "residents_today": 72982.12066926679,
+     "residents": 130.22237918051187,
+     "built_m2_today": 7908030.602573752,
+     "built_m2": 254959.8906630801
+    },
+    "wildfire": {
+     "residents_today": 118324.76244614366,
+     "residents": 5512.1744553106755,
+     "built_m2_today": 10844342.285496324,
+     "built_m2": 716981.6324985893
+    }
+   },
+   "power": {
+    "cooling_electricity_gwh_per_year": 262.2905177144112,
+    "peak_cooling_mw": 255.69268072911854,
+    "rooftop_mwp": 1267.0092403930764,
+    "rooftop_gwh_per_year": 2189.778874030405,
+    "rooftop_mwp_outside_flood_zones": 1210.6585675330236,
+    "rooftop_gwh_outside_flood_zones": 2091.8257794651395,
+    "clean_over_cooling": 8.348677234358483,
+    "battery_mwh_for_cut": 2032.45115522919,
+    "cooling_served_in_cut_without_battery": null
+   },
+   "shade": {
+    "covered_roof_m2": 6335046.201965381,
+    "thermal_gwh_per_year": 37.44012305361541,
+    "electricity_gwh_per_year": 8.914315012765574,
+    "share_of_cooling_electricity": 0.033986417391084316
+   },
+   "green": {
+    "built_land_freed_ha": 1400.4703304923453,
+    "of_it_in_a_flood_zone_ha": 36.290485187054884,
+    "new_park_cells": 8318,
+    "biomass_mgc": 349747.88406548765,
+    "tree_cover_ha": 4334.006499708228
+   },
+   "life": {
+    "share_within_300m_of_green": 0.4758862629366229,
+    "share_within_500m_of_rail": 0.3199655871312361
+   },
+   "style": {
+    "title": "Compact city",
+    "cap": 320,
+    "max_floors": 8,
+    "floor_m2_per_person": 62.4,
+    "receiving_cells": 828,
+    "receiving_ha": 588.5994241685438,
+    "trees_kept_on_new_ground_ha": 0.0,
+    "floors_median": 8.0,
+    "floors_max": 8.0,
+    "cells_over_height_limit": 0,
+    "freed_cells": 8318,
+    "freed_land_becomes": "park",
+    "freed_dry_land_becomes": "park",
+    "freed_built_ha": 1400.204665836975,
+    "freed_built_ha_in_flood_zone": 36.29048518705489,
+    "measures": [
+     {
+      "measure": "root forest with terraces",
+      "emptied_for": [
+       "landslide"
+      ],
+      "cells": 5276,
+      "freed_built_ha": 748.3090749684646
+     },
+     {
+      "measure": "firebreak orchard and meadow",
+      "emptied_for": [
+       "wildfire"
+      ],
+      "cells": 1309,
+      "freed_built_ha": 313.4823782057345
+     },
+     {
+      "measure": "groundwater canals and ponds",
+      "emptied_for": [
+       "liquefaction"
+      ],
+      "cells": 1068,
+      "freed_built_ha": 249.82496865808963
+     },
+     {
+      "measure": "salt marsh",
+      "emptied_for": [
+       "liquefaction"
+      ],
+      "cells": 301,
+      "freed_built_ha": 55.184687051677706
+     },
+     {
+      "measure": "park",
+      "emptied_for": [],
+      "cells": 117,
+      "freed_built_ha": 23.120902742147447
+     },
+     {
+      "measure": "tidal marsh",
+      "emptied_for": [
+       "flood_coast"
+      ],
+      "cells": 244,
+      "freed_built_ha": 10.160160053791106
+     },
+     {
+      "measure": "wetland and pond chain",
+      "emptied_for": [
+       "flood_river"
+      ],
+      "cells": 3,
+      "freed_built_ha": 0.12249415706992149
+     }
+    ]
+   }
+  },
+  {
+   "design": "compact_sponge",
+   "residents": 402406.55569503014,
+   "moved": 153590.5060433147,
+   "mean_move_km": 1.280438214792548,
+   "share_moved_within_3km": 0.8728459344159271,
+   "hazards": {
+    "flood_river": {
+     "residents_today": 494.6526519959089,
+     "residents": 0.0,
+     "built_m2_today": 52678.153722061004,
+     "built_m2": 35081.70103347235
+    },
+    "flood_coast": {
+     "residents_today": 568.0096039991756,
+     "residents": 0.0,
+     "built_m2_today": 1234677.5773748634,
+     "built_m2": 876854.9108703469
+    },
+    "liquefaction": {
+     "residents_today": 29751.728642866023,
+     "residents": 48.512117090066475,
+     "built_m2_today": 6998280.856342001,
+     "built_m2": 3901406.09889838
+    },
+    "landslide": {
+     "residents_today": 72982.12066926679,
+     "residents": 129.96142328135954,
+     "built_m2_today": 7908030.602573752,
+     "built_m2": 254936.1768864949
+    },
+    "wildfire": {
+     "residents_today": 118324.76244614366,
+     "residents": 5512.597538998941,
+     "built_m2_today": 10844342.285496324,
+     "built_m2": 721745.0081505626
+    }
+   },
+   "power": {
+    "cooling_electricity_gwh_per_year": 262.35343380772855,
+    "peak_cooling_mw": 255.69268072911848,
+    "rooftop_mwp": 1268.5431445162485,
+    "rooftop_gwh_per_year": 2192.4225802448445,
+    "rooftop_mwp_outside_flood_zones": 1212.1924716561957,
+    "rooftop_gwh_outside_flood_zones": 2094.4694856795786,
+    "clean_over_cooling": 8.356751990719546,
+    "battery_mwh_for_cut": 2031.9104642701434,
+    "cooling_served_in_cut_without_battery": null
+   },
+   "shade": {
+    "covered_roof_m2": 6342715.722581242,
+    "thermal_gwh_per_year": 37.485449920455146,
+    "electricity_gwh_per_year": 8.925107123917892,
+    "share_of_cooling_electricity": 0.03401940273615344
+   },
+   "green": {
+    "built_land_freed_ha": 1400.0291846204211,
+    "of_it_in_a_flood_zone_ha": 36.290485187054884,
+    "new_park_cells": 8317,
+    "biomass_mgc": 349747.88406548765,
+    "tree_cover_ha": 4334.006499708228
+   },
+   "life": {
+    "share_within_300m_of_green": 0.4725082049117797,
+    "share_within_500m_of_rail": 0.32365173816629506
+   },
+   "style": {
+    "title": "Compact sponge city",
+    "cap": 320,
+    "max_floors": 8,
+    "floor_m2_per_person": 62.4,
+    "receiving_cells": 938,
+    "receiving_ha": 599.2453370906333,
+    "trees_kept_on_new_ground_ha": 66.58281523229257,
+    "floors_median": 8.0,
+    "floors_max": 8.0,
+    "cells_over_height_limit": 0,
+    "freed_cells": 8317,
+    "freed_land_becomes": "wetland",
+    "freed_dry_land_becomes": "park",
+    "freed_built_ha": 1399.9807670820921,
+    "freed_built_ha_in_flood_zone": 36.29048518705489,
+    "measures": [
+     {
+      "measure": "root forest with terraces",
+      "emptied_for": [
+       "landslide"
+      ],
+      "cells": 5276,
+      "freed_built_ha": 748.3090749684646
+     },
+     {
+      "measure": "firebreak orchard and meadow",
+      "emptied_for": [
+       "wildfire"
+      ],
+      "cells": 1308,
+      "freed_built_ha": 313.25847945085167
+     },
+     {
+      "measure": "groundwater canals and ponds",
+      "emptied_for": [
+       "liquefaction"
+      ],
+      "cells": 1068,
+      "freed_built_ha": 249.82496865808963
+     },
+     {
+      "measure": "salt marsh",
+      "emptied_for": [
+       "liquefaction"
+      ],
+      "cells": 301,
+      "freed_built_ha": 55.184687051677706
+     },
+     {
+      "measure": "park",
+      "emptied_for": [],
+      "cells": 117,
+      "freed_built_ha": 23.120902742147447
+     },
+     {
+      "measure": "tidal marsh",
+      "emptied_for": [
+       "flood_coast"
+      ],
+      "cells": 244,
+      "freed_built_ha": 10.160160053791106
+     },
+     {
+      "measure": "wetland and pond chain",
+      "emptied_for": [
+       "flood_river"
+      ],
+      "cells": 3,
+      "freed_built_ha": 0.12249415706992149
+     }
+    ]
+   }
+  }
+ ]
+}

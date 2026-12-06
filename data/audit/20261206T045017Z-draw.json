@@ -1,0 +1,118 @@
+{
+  "stamp": "20261206T045017Z",
+  "seed": 1796532617,
+  "n": 5,
+  "pool": "toolkit",
+  "city": "seattle",
+  "files": [
+    "twin/public/data/cities.json",
+    "data/design/kochi/compact.json",
+    "data/design/kochi/compact_sponge.json",
+    "data/design/kochi/garden.json",
+    "data/design/kochi/sponge.json",
+    "data/design/seattle/compact.json",
+    "data/design/seattle/compact_sponge.json",
+    "data/design/seattle/garden.json",
+    "data/design/seattle/sponge.json"
+  ],
+  "pool_size": 21,
+  "shown_total": 2284,
+  "items": [
+    {
+      "key": "seattle.landslide.built_m2",
+      "shown": {
+        "file": "twin/public/data/cities.json",
+        "where": "/cities/4/numbers/landslide.built_m2",
+        "value": 12553120.152831024
+      },
+      "kind": "toolkit",
+      "logged_value": 12553120.152831024,
+      "unit": "m2",
+      "record": "20261206T031634Z-check_city-3daacd",
+      "tool": "check_city",
+      "arguments": {
+        "boundary_ref": "c5eb1ec14f218590"
+      },
+      "pointer": "/payload/hazards/4/built_m2_in_zone",
+      "call_id": "91365d9e4bb2bf67",
+      "data_version": "2026-12-02b"
+    },
+    {
+      "key": "seattle.residents_2025",
+      "shown": {
+        "file": "twin/public/data/cities.json",
+        "where": "/cities/4/numbers/residents_2025",
+        "value": 709946.1059659275
+      },
+      "kind": "toolkit",
+      "logged_value": 709946.1059659275,
+      "unit": "residents",
+      "record": "20261206T031634Z-check_city-3daacd",
+      "tool": "check_city",
+      "arguments": {
+        "boundary_ref": "c5eb1ec14f218590"
+      },
+      "pointer": "/payload/population_2025",
+      "call_id": "91365d9e4bb2bf67",
+      "data_version": "2026-12-02b"
+    },
+    {
+      "key": "seattle.boundary.area_km2",
+      "shown": {
+        "file": "twin/public/data/cities.json",
+        "where": "/cities/4/numbers/boundary.area_km2",
+        "value": 373.39561289047117
+      },
+      "kind": "toolkit",
+      "logged_value": 373.39561289047117,
+      "unit": "km2",
+      "record": "20261206T031612Z-find_place-17fcdb",
+      "tool": "find_place",
+      "arguments": {
+        "name": "Seattle",
+        "country": "US"
+      },
+      "pointer": "/payload/candidates/0/area_km2",
+      "call_id": "628e91e1a3a9bde0",
+      "data_version": "2026-12-02b"
+    },
+    {
+      "key": "seattle.hazards_passing",
+      "shown": {
+        "file": "twin/public/data/cities.json",
+        "where": "/cities/4/numbers/hazards_passing",
+        "value": 4
+      },
+      "kind": "toolkit",
+      "logged_value": 4,
+      "unit": null,
+      "record": "20261206T031634Z-check_city-3daacd",
+      "tool": "check_city",
+      "arguments": {
+        "boundary_ref": "c5eb1ec14f218590"
+      },
+      "pointer": "/payload/hazard_check/count",
+      "call_id": "91365d9e4bb2bf67",
+      "data_version": "2026-12-02b"
+    },
+    {
+      "key": "seattle.liquefaction.built_m2",
+      "shown": {
+        "file": "twin/public/data/cities.json",
+        "where": "/cities/4/numbers/liquefaction.built_m2",
+        "value": 9613132.885209339
+      },
+      "kind": "toolkit",
+      "logged_value": 9613132.885209339,
+      "unit": "m2",
+      "record": "20261206T031634Z-check_city-3daacd",
+      "tool": "check_city",
+      "arguments": {
+        "boundary_ref": "c5eb1ec14f218590"
+      },
+      "pointer": "/payload/hazards/3/built_m2_in_zone",
+      "call_id": "91365d9e4bb2bf67",
+      "data_version": "2026-12-02b"
+    }
+  ]
+}

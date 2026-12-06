@@ -1,0 +1,3216 @@
+{
+  "type": "FeatureCollection",
+  "reference_date": "2026-12-06",
+  "method": "Boarding points of rail trips serving any day in the preceding seven days; platform points retained; union reach counts residents once.",
+  "sources": {
+    "sound-transit": {
+      "rail_boarding_points": 119,
+      "rail_routes": {
+        "100479": {
+          "agency_id": "40",
+          "route_id": "100479",
+          "route_short_name": "1 Line",
+          "route_long_name": "Lynnwood - Federal Way",
+          "route_type": "0",
+          "route_desc": "1 Line runs between Lynnwood City Center Station and Federal Way Downtown Station seven days a week",
+          "route_url": "https://www.soundtransit.org/1",
+          "route_color": "28813F",
+          "route_text_color": "FFFFFF"
+        },
+        "2LINE": {
+          "agency_id": "40",
+          "route_id": "2LINE",
+          "route_short_name": "2 Line",
+          "route_long_name": "Lynnwood - Downtown Redmond",
+          "route_type": "0",
+          "route_desc": "2 Line runs between Lynnwood City Center Station and Downtown Redmond Station seven days a week",
+          "route_url": "https://www.soundtransit.org/2",
+          "route_color": "007CAD",
+          "route_text_color": "FFFFFF"
+        },
+        "SNDR_EV": {
+          "agency_id": "40",
+          "route_id": "SNDR_EV",
+          "route_short_name": "N Line",
+          "route_long_name": "Everett - Seattle",
+          "route_type": "2",
+          "route_desc": "N Line runs between Everett Station and King Street Station weekdays",
+          "route_url": "https://www.soundtransit.org/N",
+          "route_color": "9AB6D3",
+          "route_text_color": "000000"
+        },
+        "SNDR_TL": {
+          "agency_id": "40",
+          "route_id": "SNDR_TL",
+          "route_short_name": "S Line",
+          "route_long_name": "Seattle - Tacoma/Lakewood",
+          "route_type": "2",
+          "route_desc": "S Line runs between King Street Station and Tacoma Dome or Lakewood Stations weekdays",
+          "route_url": "https://www.soundtransit.org/S",
+          "route_color": "9AB6D3",
+          "route_text_color": "000000"
+        },
+        "TLINE": {
+          "agency_id": "40",
+          "route_id": "TLINE",
+          "route_short_name": "T Line",
+          "route_long_name": "Tacoma Dome - St Joseph",
+          "route_type": "0",
+          "route_desc": "T Line runs between Tacoma Dome Station and St Joseph Station seven days a week",
+          "route_url": "https://www.soundtransit.org/T",
+          "route_color": "F38B00",
+          "route_text_color": "000000"
+        }
+      },
+      "feed_info": [
+        {
+          "feed_id": "40",
+          "feed_publisher_name": "Sound Transit",
+          "feed_publisher_url": "https://www.soundtransit.org",
+          "feed_lang": "en",
+          "feed_start_date": "20261130",
+          "feed_end_date": "20270326",
+          "feed_version": "20261130_1358",
+          "default_lang": "en",
+          "feed_contact_email": "open_transit_data@soundtransit.org",
+          "feed_contact_url": "https://www.soundtransit.org/help-contacts/business-information/open-transit-data-otd"
+        }
+      ]
+    },
+    "king-county": {
+      "rail_boarding_points": 31,
+      "rail_routes": {
+        "100340": {
+          "route_id": "100340",
+          "agency_id": "23",
+          "route_short_name": "South Lake Union Streetcar",
+          "route_long_name": "",
+          "route_desc": "Streetcar: Fairview/Aloha - Westlake/McGraw",
+          "route_type": "0",
+          "route_url": "https://www.seattle.gov/transportation/getting-around/transit/streetcar/south-lake-union-line",
+          "route_color": "F47836",
+          "route_text_color": "FFFFFF"
+        },
+        "102638": {
+          "route_id": "102638",
+          "agency_id": "23",
+          "route_short_name": "First Hill Streetcar",
+          "route_long_name": "",
+          "route_desc": "Streetcar: Pioneer Square - Capitol Hill",
+          "route_type": "0",
+          "route_url": "https://www.seattle.gov/transportation/getting-around/transit/streetcar/first-hill-line",
+          "route_color": "F47836",
+          "route_text_color": "FFFFFF"
+        }
+      },
+      "feed_info": [
+        {
+          "feed_publisher_name": "Metro Transit",
+          "feed_publisher_url": "https://kingcounty.gov/en/dept/metro",
+          "feed_lang": "EN",
+          "feed_start_date": "20261123",
+          "feed_end_date": "20270326",
+          "feed_version": "FAL26-161.6",
+          "feed_contact_email": "mtdtechopscore@kingcounty.gov"
+        }
+      ]
+    },
+    "monorail": {
+      "rail_boarding_points": 2,
+      "rail_routes": {
+        "SCM": {
+          "route_id": "SCM",
+          "agency_id": "96",
+          "route_short_name": "Monorail",
+          "route_long_name": "Seattle Center - Westlake",
+          "route_desc": "",
+          "route_type": "12",
+          "route_url": "",
+          "route_color": "",
+          "route_text_color": ""
+        }
+      },
+      "feed_info": [
+        {
+          "feed_version": "2026-Apr-A",
+          "feed_start_date": "20250523",
+          "feed_end_date": "20261130",
+          "feed_publisher_name": "Seattle Monorail Services",
+          "feed_lang": "en",
+          "feed_contact_email": "info@seattlemonorail.com",
+          "feed_publisher_url": "https://www.seattlemonorail.com"
+        }
+      ]
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "sound-transit:1108",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.337532,
+          47.61145
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "1108",
+        "name": "Westlake",
+        "parent_station": "C03",
+        "routes": [
+          "100479",
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:1121",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.335785,
+          47.611759
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "1121",
+        "name": "Westlake",
+        "parent_station": "C03",
+        "routes": [
+          "100479",
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:455",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.335754,
+          47.607246
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "455",
+        "name": "Symphony",
+        "parent_station": "C05",
+        "routes": [
+          "100479",
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:501",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.331055,
+          47.602139
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "501",
+        "name": "Pioneer Square",
+        "parent_station": "C07",
+        "routes": [
+          "100479",
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:532",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.331581,
+          47.603199
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "532",
+        "name": "Pioneer Square",
+        "parent_station": "C07",
+        "routes": [
+          "100479",
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:55578",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.279083,
+          47.522953
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "55578",
+        "name": "Rainier Beach",
+        "parent_station": "C29",
+        "routes": [
+          "100479"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:55656",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.281693,
+          47.538502
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "55656",
+        "name": "Othello",
+        "parent_station": "C27",
+        "routes": [
+          "100479"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:55778",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.292892,
+          47.56028
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "55778",
+        "name": "Columbia City",
+        "parent_station": "C25",
+        "routes": [
+          "100479"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:55860",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.297867,
+          47.576992
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "55860",
+        "name": "Mount Baker",
+        "parent_station": "C23",
+        "routes": [
+          "100479"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:55949",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.297737,
+          47.576439
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "55949",
+        "name": "Mount Baker",
+        "parent_station": "C23",
+        "routes": [
+          "100479"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:56039",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.292389,
+          47.559025
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "56039",
+        "name": "Columbia City",
+        "parent_station": "C25",
+        "routes": [
+          "100479"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:56159",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.281471,
+          47.537529
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "56159",
+        "name": "Othello",
+        "parent_station": "C27",
+        "routes": [
+          "100479"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:56173",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.279587,
+          47.522266
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "56173",
+        "name": "Rainier Beach",
+        "parent_station": "C29",
+        "routes": [
+          "100479"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:565",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.336166,
+          47.608246
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "565",
+        "name": "Symphony",
+        "parent_station": "C05",
+        "routes": [
+          "100479",
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:621",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.32782,
+          47.598438
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "621",
+        "name": "Int'l Dist/Chinatown",
+        "parent_station": "C09",
+        "routes": [
+          "100479",
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:623",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.328217,
+          47.59766
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "623",
+        "name": "Int'l Dist/Chinatown",
+        "parent_station": "C09",
+        "routes": [
+          "100479",
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:990001",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.314194,
+          47.659875
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "990001",
+        "name": "U District",
+        "parent_station": "N07",
+        "routes": [
+          "100479",
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:990002",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.314067,
+          47.660749
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "990002",
+        "name": "U District",
+        "parent_station": "N07",
+        "routes": [
+          "100479",
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:990003",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.316041,
+          47.676107
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "990003",
+        "name": "Roosevelt",
+        "parent_station": "N09",
+        "routes": [
+          "100479",
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:990004",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.315928,
+          47.677081
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "990004",
+        "name": "Roosevelt",
+        "parent_station": "N09",
+        "routes": [
+          "100479",
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:990005",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.32832,
+          47.702662
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "990005",
+        "name": "Northgate",
+        "parent_station": "N11",
+        "routes": [
+          "100479",
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:990006",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.328244,
+          47.703414
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "990006",
+        "name": "Northgate",
+        "parent_station": "N11",
+        "routes": [
+          "100479",
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:99101",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.327354,
+          47.591824
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "99101",
+        "name": "Stadium",
+        "parent_station": "C13",
+        "routes": [
+          "100479"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:99111",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.327473,
+          47.580792
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "99111",
+        "name": "SODO",
+        "parent_station": "C15",
+        "routes": [
+          "100479"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:99121",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.311279,
+          47.579124
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "99121",
+        "name": "Beacon Hill",
+        "parent_station": "C19",
+        "routes": [
+          "100479"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:99240",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.311401,
+          47.579678
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "99240",
+        "name": "Beacon Hill",
+        "parent_station": "C19",
+        "routes": [
+          "100479"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:99256",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.327347,
+          47.581806
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "99256",
+        "name": "SODO",
+        "parent_station": "C15",
+        "routes": [
+          "100479"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:99260",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.326988,
+          47.592285
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "99260",
+        "name": "Stadium",
+        "parent_station": "C13",
+        "routes": [
+          "100479"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:99603",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.320038,
+          47.619621
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "99603",
+        "name": "Capitol Hill",
+        "parent_station": "N03",
+        "routes": [
+          "100479",
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:99604",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.303795,
+          47.649349
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "99604",
+        "name": "Univ of Washington",
+        "parent_station": "N05",
+        "routes": [
+          "100479",
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:99605",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.303736,
+          47.650312
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "99605",
+        "name": "Univ of Washington",
+        "parent_station": "N05",
+        "routes": [
+          "100479",
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:99610",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.320389,
+          47.61956
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "99610",
+        "name": "Capitol Hill",
+        "parent_station": "N03",
+        "routes": [
+          "100479",
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:99900",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.288399,
+          47.464272
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "99900",
+        "name": "Tukwila Int'l Blvd",
+        "parent_station": "C35",
+        "routes": [
+          "100479"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:99903",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.296692,
+          47.445053
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "99903",
+        "name": "SeaTac/Airport",
+        "parent_station": "C37",
+        "routes": [
+          "100479"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:99904",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.297028,
+          47.444969
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "99904",
+        "name": "SeaTac/Airport",
+        "parent_station": "C37",
+        "routes": [
+          "100479"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:99905",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.288002,
+          47.463924
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "99905",
+        "name": "Tukwila Int'l Blvd",
+        "parent_station": "C35",
+        "routes": [
+          "100479"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:99913",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.297765,
+          47.423025
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "99913",
+        "name": "Angle Lake",
+        "parent_station": "S01",
+        "routes": [
+          "100479"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:99914",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.297834,
+          47.422145
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "99914",
+        "name": "Angle Lake",
+        "parent_station": "S01",
+        "routes": [
+          "100479"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:E01-T1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.304989,
+          47.590311
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "E01-T1",
+        "name": "Judkins Park",
+        "parent_station": "E01",
+        "routes": [
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:E01-T2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.303603,
+          47.590281
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "E01-T2",
+        "name": "Judkins Park",
+        "parent_station": "E01",
+        "routes": [
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:E07-T1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.233786,
+          47.588413
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "E07-T1",
+        "name": "Mercer Island",
+        "parent_station": "E07",
+        "routes": [
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:E07-T2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.232737,
+          47.588003
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "E07-T2",
+        "name": "Mercer Island",
+        "parent_station": "E07",
+        "routes": [
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:E09-T1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.190201,
+          47.58621
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "E09-T1",
+        "name": "South Bellevue",
+        "parent_station": "E09",
+        "routes": [
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:E09-T2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.190604,
+          47.586932
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "E09-T2",
+        "name": "South Bellevue",
+        "parent_station": "E09",
+        "routes": [
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:E11-T1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.191202,
+          47.607707
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "E11-T1",
+        "name": "East Main",
+        "parent_station": "E11",
+        "routes": [
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:E11-T2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.191099,
+          47.608403
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "E11-T2",
+        "name": "East Main",
+        "parent_station": "E11",
+        "routes": [
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:E15-T1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.192531,
+          47.615285
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "E15-T1",
+        "name": "Bellevue Downtown",
+        "parent_station": "E15",
+        "routes": [
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:E15-T2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.191303,
+          47.615183
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "E15-T2",
+        "name": "Bellevue Downtown",
+        "parent_station": "E15",
+        "routes": [
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:E19-T1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.183806,
+          47.617909
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "E19-T1",
+        "name": "Wilburton",
+        "parent_station": "E19",
+        "routes": [
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:E19-T2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.183687,
+          47.618229
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "E19-T2",
+        "name": "Wilburton",
+        "parent_station": "E19",
+        "routes": [
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:E21-T1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.178901,
+          47.623772
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "E21-T1",
+        "name": "Spring District",
+        "parent_station": "E21",
+        "routes": [
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:E21-T2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.178239,
+          47.623776
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "E21-T2",
+        "name": "Spring District",
+        "parent_station": "E21",
+        "routes": [
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:E23-T1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.166364,
+          47.624499
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "E23-T1",
+        "name": "BelRed",
+        "parent_station": "E23",
+        "routes": [
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:E23-T2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.165224,
+          47.6244
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "E23-T2",
+        "name": "BelRed",
+        "parent_station": "E23",
+        "routes": [
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:E25-T1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.139236,
+          47.636151
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "E25-T1",
+        "name": "Overlake Village",
+        "parent_station": "E25",
+        "routes": [
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:E25-T2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.138361,
+          47.636622
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "E25-T2",
+        "name": "Overlake Village",
+        "parent_station": "E25",
+        "routes": [
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:E27-T1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.133556,
+          47.644424
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "E27-T1",
+        "name": "Redmond Technology",
+        "parent_station": "E27",
+        "routes": [
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:E27-T2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.133673,
+          47.645199
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "E27-T2",
+        "name": "Redmond Technology",
+        "parent_station": "E27",
+        "routes": [
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:E29-T1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.110398,
+          47.667166
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "E29-T1",
+        "name": "Marymoor Village",
+        "parent_station": "E29",
+        "routes": [
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:E29-T2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.109118,
+          47.667381
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "E29-T2",
+        "name": "Marymoor Village",
+        "parent_station": "E29",
+        "routes": [
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:E31-T1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.117864,
+          47.671467
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "E31-T1",
+        "name": "Downtown Redmond",
+        "parent_station": "E31",
+        "routes": [
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:E31-T2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.118952,
+          47.671788
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "E31-T2",
+        "name": "Downtown Redmond",
+        "parent_station": "E31",
+        "routes": [
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:N13-T1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.32375,
+          47.724508
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "N13-T1",
+        "name": "Pinehurst",
+        "parent_station": "N13",
+        "routes": [
+          "100479",
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:N13-T2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.323917,
+          47.72359
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "N13-T2",
+        "name": "Pinehurst",
+        "parent_station": "N13",
+        "routes": [
+          "100479",
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:N15-T1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.325446,
+          47.736499
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "N15-T1",
+        "name": "Shoreline South/148th",
+        "parent_station": "N15",
+        "routes": [
+          "100479",
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:N15-T2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.32504,
+          47.735753
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "N15-T2",
+        "name": "Shoreline South/148th",
+        "parent_station": "N15",
+        "routes": [
+          "100479",
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:N17-T1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.322731,
+          47.764477
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "N17-T1",
+        "name": "Shoreline North/185th",
+        "parent_station": "N17",
+        "routes": [
+          "100479",
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:N17-T2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.323048,
+          47.763699
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "N17-T2",
+        "name": "Shoreline North/185th",
+        "parent_station": "N17",
+        "routes": [
+          "100479",
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:N19-T1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.314761,
+          47.785448
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "N19-T1",
+        "name": "Mountlake Terrace",
+        "parent_station": "N19",
+        "routes": [
+          "100479",
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:N19-T2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.314801,
+          47.784548
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "N19-T2",
+        "name": "Mountlake Terrace",
+        "parent_station": "N19",
+        "routes": [
+          "100479",
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:N23-T1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.294275,
+          47.815876
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "N23-T1",
+        "name": "Lynnwood City Center",
+        "parent_station": "N23",
+        "routes": [
+          "100479",
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:N23-T2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.295185,
+          47.815403
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "N23-T2",
+        "name": "Lynnwood City Center",
+        "parent_station": "N23",
+        "routes": [
+          "100479",
+          "2LINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:S03-T1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.294272,
+          47.389904
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "S03-T1",
+        "name": "Kent Des Moines",
+        "parent_station": "S03",
+        "routes": [
+          "100479"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:S03-T2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.294524,
+          47.389185
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "S03-T2",
+        "name": "Kent Des Moines",
+        "parent_station": "S03",
+        "routes": [
+          "100479"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:S05-T1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.297205,
+          47.359625
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "S05-T1",
+        "name": "Star Lake",
+        "parent_station": "S05",
+        "routes": [
+          "100479"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:S05-T2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.297634,
+          47.359011
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "S05-T2",
+        "name": "Star Lake",
+        "parent_station": "S05",
+        "routes": [
+          "100479"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:S07-T1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.303587,
+          47.316208
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "S07-T1",
+        "name": "Federal Way Downtown",
+        "parent_station": "S07",
+        "routes": [
+          "100479"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:S07-T2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.303689,
+          47.316241
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "S07-T2",
+        "name": "Federal Way Downtown",
+        "parent_station": "S07",
+        "routes": [
+          "100479"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:S_AU_NB",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.232137,
+          47.306299
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "S_AU_NB",
+        "name": "Auburn Station",
+        "parent_station": "SS04",
+        "routes": [
+          "SNDR_TL"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:S_AU_SB",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.232375,
+          47.306299
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "S_AU_SB",
+        "name": "Auburn Station",
+        "parent_station": "SS04",
+        "routes": [
+          "SNDR_TL"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:S_ED",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.384373,
+          47.811152
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "S_ED",
+        "name": "Edmonds Station",
+        "parent_station": "SN02",
+        "routes": [
+          "SNDR_EV"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:S_EV",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.197257,
+          47.974947
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "S_EV",
+        "name": "Everett Station",
+        "parent_station": "SN04",
+        "routes": [
+          "SNDR_EV"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:S_KE_NB",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.232903,
+          47.384022
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "S_KE_NB",
+        "name": "Kent Sounder Station",
+        "parent_station": "SS03",
+        "routes": [
+          "SNDR_TL"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:S_KE_SB",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.233151,
+          47.384257
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "S_KE_SB",
+        "name": "Kent Sounder Station",
+        "parent_station": "SS03",
+        "routes": [
+          "SNDR_TL"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:S_KS",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.329456,
+          47.597702
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "S_KS",
+        "name": "King Street Station",
+        "parent_station": "SS01",
+        "routes": [
+          "SNDR_TL"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:S_KS_T3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.329503,
+          47.597722
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "S_KS_T3",
+        "name": "King Street Station",
+        "parent_station": "SS01",
+        "routes": [
+          "SNDR_EV"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:S_LW",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.499103,
+          47.153189
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "S_LW",
+        "name": "Lakewood Station",
+        "parent_station": "SS09",
+        "routes": [
+          "SNDR_TL"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:S_MU",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.29903,
+          47.94911
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "S_MU",
+        "name": "Mukilteo Station",
+        "parent_station": "SN03",
+        "routes": [
+          "SNDR_EV"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:S_PU_NB",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.295644,
+          47.192634
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "S_PU_NB",
+        "name": "Puyallup Station",
+        "parent_station": "SS06",
+        "routes": [
+          "SNDR_TL"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:S_PU_SB",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.295349,
+          47.192736
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "S_PU_SB",
+        "name": "Puyallup Station",
+        "parent_station": "SS06",
+        "routes": [
+          "SNDR_TL"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:S_ST",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.485552,
+          47.203491
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "S_ST",
+        "name": "South Tacoma Station",
+        "parent_station": "SS08",
+        "routes": [
+          "SNDR_TL"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:S_SU_NB",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.244497,
+          47.201418
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "S_SU_NB",
+        "name": "Sumner Station",
+        "parent_station": "SS05",
+        "routes": [
+          "SNDR_TL"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:S_SU_SB",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.245037,
+          47.201218
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "S_SU_SB",
+        "name": "Sumner Station",
+        "parent_station": "SS05",
+        "routes": [
+          "SNDR_TL"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:S_TD",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.428193,
+          47.239443
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "S_TD",
+        "name": "Tacoma Dome Station",
+        "parent_station": "SS07",
+        "routes": [
+          "SNDR_TL"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:S_TD_T2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42787,
+          47.239378
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "S_TD_T2",
+        "name": "Tacoma Dome Station",
+        "parent_station": "SS07",
+        "routes": [
+          "SNDR_TL"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:S_TK_NB",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.240293,
+          47.460527
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "S_TK_NB",
+        "name": "Tukwila Sounder Station",
+        "parent_station": "SS02",
+        "routes": [
+          "SNDR_TL"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:S_TK_SB",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.240507,
+          47.460432
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "S_TK_SB",
+        "name": "Tukwila Sounder Station",
+        "parent_station": "SS02",
+        "routes": [
+          "SNDR_TL"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:T01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.428118,
+          47.239868
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "T01",
+        "name": "Tacoma Dome",
+        "parent_station": "",
+        "routes": [
+          "TLINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:T03",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.434202,
+          47.239081
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "T03",
+        "name": "S 25th",
+        "parent_station": "",
+        "routes": [
+          "TLINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:T05-T1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.436616,
+          47.244915
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "T05-T1",
+        "name": "Union Station",
+        "parent_station": "T05",
+        "routes": [
+          "TLINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:T05-T2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.436628,
+          47.24477
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "T05-T2",
+        "name": "Union Station",
+        "parent_station": "T05",
+        "routes": [
+          "TLINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:T07-T1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4385,
+          47.249514
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "T07-T1",
+        "name": "Convention Center",
+        "parent_station": "T07",
+        "routes": [
+          "TLINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:T07-T2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.438656,
+          47.249493
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "T07-T2",
+        "name": "Convention Center",
+        "parent_station": "T07",
+        "routes": [
+          "TLINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:T09-T1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.439266,
+          47.253016
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "T09-T1",
+        "name": "Theater District",
+        "parent_station": "T09",
+        "routes": [
+          "TLINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:T09-T2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.439308,
+          47.252651
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "T09-T2",
+        "name": "Theater District",
+        "parent_station": "T09",
+        "routes": [
+          "TLINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:T13-T1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.440413,
+          47.2578
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "T13-T1",
+        "name": "Old City Hall",
+        "parent_station": "T13",
+        "routes": [
+          "TLINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:T13-T2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.440423,
+          47.257689
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "T13-T2",
+        "name": "Old City Hall",
+        "parent_station": "T13",
+        "routes": [
+          "TLINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:T15-T1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.442799,
+          47.261428
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "T15-T1",
+        "name": "S 4th",
+        "parent_station": "T15",
+        "routes": [
+          "TLINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:T15-T2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.442654,
+          47.261224
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "T15-T2",
+        "name": "S 4th",
+        "parent_station": "T15",
+        "routes": [
+          "TLINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:T17-T1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.449052,
+          47.263816
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "T17-T1",
+        "name": "Stadium District",
+        "parent_station": "T17",
+        "routes": [
+          "TLINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:T17-T2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.448921,
+          47.263956
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "T17-T2",
+        "name": "Stadium District",
+        "parent_station": "T17",
+        "routes": [
+          "TLINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:T19-T1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.453565,
+          47.260036
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "T19-T1",
+        "name": "Tacoma General",
+        "parent_station": "T19",
+        "routes": [
+          "TLINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:T19-T2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.453558,
+          47.260145
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "T19-T2",
+        "name": "Tacoma General",
+        "parent_station": "T19",
+        "routes": [
+          "TLINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:T21-T1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.452839,
+          47.256867
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "T21-T1",
+        "name": "6th Ave",
+        "parent_station": "T21",
+        "routes": [
+          "TLINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:T21-T2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.452842,
+          47.256985
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "T21-T2",
+        "name": "6th Ave",
+        "parent_station": "T21",
+        "routes": [
+          "TLINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:T23-T1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.451667,
+          47.251708
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "T23-T1",
+        "name": "Hilltop District",
+        "parent_station": "T23",
+        "routes": [
+          "TLINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:T23-T2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.451671,
+          47.251838
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "T23-T2",
+        "name": "Hilltop District",
+        "parent_station": "T23",
+        "routes": [
+          "TLINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:T25-T1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.450179,
+          47.245186
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "T25-T1",
+        "name": "St Joseph",
+        "parent_station": "T25",
+        "routes": [
+          "TLINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sound-transit:T25-T2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.450202,
+          47.245392
+        ]
+      },
+      "properties": {
+        "feed": "sound-transit",
+        "stop_id": "T25-T2",
+        "name": "St Joseph",
+        "parent_station": "T25",
+        "routes": [
+          "TLINE"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "king-county:11175",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.320946,
+          47.6180534
+        ]
+      },
+      "properties": {
+        "feed": "king-county",
+        "stop_id": "11175",
+        "name": "Broadway And Denny",
+        "parent_station": "",
+        "routes": [
+          "102638"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "king-county:1551",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.333282,
+          47.5992737
+        ]
+      },
+      "properties": {
+        "feed": "king-county",
+        "stop_id": "1551",
+        "name": "Occidental Mall",
+        "parent_station": "",
+        "routes": [
+          "102638"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "king-county:1619",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.33786,
+          47.6148643
+        ]
+      },
+      "properties": {
+        "feed": "king-county",
+        "stop_id": "1619",
+        "name": "Westlake And 7th",
+        "parent_station": "",
+        "routes": [
+          "100340"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "king-county:1651",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.327095,
+          47.5992661
+        ]
+      },
+      "properties": {
+        "feed": "king-county",
+        "stop_id": "1651",
+        "name": "5th & Jackson",
+        "parent_station": "",
+        "routes": [
+          "102638"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "king-county:1652",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.327095,
+          47.5991249
+        ]
+      },
+      "properties": {
+        "feed": "king-county",
+        "stop_id": "1652",
+        "name": "5th & Jackson",
+        "parent_station": "",
+        "routes": [
+          "102638"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "king-county:1661",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.323296,
+          47.5992661
+        ]
+      },
+      "properties": {
+        "feed": "king-county",
+        "stop_id": "1661",
+        "name": "7th & Jackson",
+        "parent_station": "",
+        "routes": [
+          "102638"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "king-county:1662",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.323296,
+          47.5991287
+        ]
+      },
+      "properties": {
+        "feed": "king-county",
+        "stop_id": "1662",
+        "name": "7th & Jackson",
+        "parent_station": "",
+        "routes": [
+          "102638"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "king-county:1671",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.315758,
+          47.5992737
+        ]
+      },
+      "properties": {
+        "feed": "king-county",
+        "stop_id": "1671",
+        "name": "12th & Jackson",
+        "parent_station": "",
+        "routes": [
+          "102638"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "king-county:1672",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.315758,
+          47.5991402
+        ]
+      },
+      "properties": {
+        "feed": "king-county",
+        "stop_id": "1672",
+        "name": "12th & Jackson",
+        "parent_station": "",
+        "routes": [
+          "102638"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "king-county:1681",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.31424,
+          47.6005898
+        ]
+      },
+      "properties": {
+        "feed": "king-county",
+        "stop_id": "1681",
+        "name": "14th & Washington",
+        "parent_station": "",
+        "routes": [
+          "102638"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "king-county:1682",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.314041,
+          47.6005936
+        ]
+      },
+      "properties": {
+        "feed": "king-county",
+        "stop_id": "1682",
+        "name": "14th & Washington",
+        "parent_station": "",
+        "routes": [
+          "102638"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "king-county:26641",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.338547,
+          47.6241531
+        ]
+      },
+      "properties": {
+        "feed": "king-county",
+        "stop_id": "26641",
+        "name": "Westlake & Mercer",
+        "parent_station": "",
+        "routes": [
+          "100340"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "king-county:26645",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.33857,
+          47.6213799
+        ]
+      },
+      "properties": {
+        "feed": "king-county",
+        "stop_id": "26645",
+        "name": "Westlake & Thomas",
+        "parent_station": "",
+        "routes": [
+          "100340"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "king-county:26665",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.338463,
+          47.617794
+        ]
+      },
+      "properties": {
+        "feed": "king-county",
+        "stop_id": "26665",
+        "name": "Westlake & 9th-Denny",
+        "parent_station": "",
+        "routes": [
+          "100340"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "king-county:26680",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.337318,
+          47.613121
+        ]
+      },
+      "properties": {
+        "feed": "king-county",
+        "stop_id": "26680",
+        "name": "Westlake Hub",
+        "parent_station": "",
+        "routes": [
+          "100340"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "king-county:26689",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.337807,
+          47.6156235
+        ]
+      },
+      "properties": {
+        "feed": "king-county",
+        "stop_id": "26689",
+        "name": "Westlake And 7th",
+        "parent_station": "",
+        "routes": [
+          "100340"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "king-county:26690",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.338341,
+          47.6182671
+        ]
+      },
+      "properties": {
+        "feed": "king-county",
+        "stop_id": "26690",
+        "name": "Westlake & 9th-Denny",
+        "parent_station": "",
+        "routes": [
+          "100340"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "king-county:26693",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.337051,
+          47.6215019
+        ]
+      },
+      "properties": {
+        "feed": "king-county",
+        "stop_id": "26693",
+        "name": "Terry & Thomas",
+        "parent_station": "",
+        "routes": [
+          "100340"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "king-county:26698",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.337044,
+          47.6234169
+        ]
+      },
+      "properties": {
+        "feed": "king-county",
+        "stop_id": "26698",
+        "name": "Terry & Mercer",
+        "parent_station": "",
+        "routes": [
+          "100340"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "king-county:26700",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.332367,
+          47.6276665
+        ]
+      },
+      "properties": {
+        "feed": "king-county",
+        "stop_id": "26700",
+        "name": "Fairview & Campus Drive",
+        "parent_station": "",
+        "routes": [
+          "100340"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "king-county:26701",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.336372,
+          47.6258316
+        ]
+      },
+      "properties": {
+        "feed": "king-county",
+        "stop_id": "26701",
+        "name": "Lake Union Park",
+        "parent_station": "",
+        "routes": [
+          "100340"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "king-county:26702",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.336533,
+          47.6259689
+        ]
+      },
+      "properties": {
+        "feed": "king-county",
+        "stop_id": "26702",
+        "name": "Lake Union Park",
+        "parent_station": "",
+        "routes": [
+          "100340"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "king-county:26705",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.332207,
+          47.6275864
+        ]
+      },
+      "properties": {
+        "feed": "king-county",
+        "stop_id": "26705",
+        "name": "Fairview & Campus Drive",
+        "parent_station": "",
+        "routes": [
+          "100340"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "king-county:27420",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.320297,
+          47.601757
+        ]
+      },
+      "properties": {
+        "feed": "king-county",
+        "stop_id": "27420",
+        "name": "Yesler & Broadway",
+        "parent_station": "",
+        "routes": [
+          "102638"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "king-county:27500",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.319832,
+          47.6016235
+        ]
+      },
+      "properties": {
+        "feed": "king-county",
+        "stop_id": "27500",
+        "name": "Yesler & Broadway",
+        "parent_station": "",
+        "routes": [
+          "102638"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "king-county:41904",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.320648,
+          47.6054497
+        ]
+      },
+      "properties": {
+        "feed": "king-county",
+        "stop_id": "41904",
+        "name": "Broadway & Terrace St",
+        "parent_station": "",
+        "routes": [
+          "102638"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "king-county:41908",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.320663,
+          47.6099854
+        ]
+      },
+      "properties": {
+        "feed": "king-county",
+        "stop_id": "41908",
+        "name": "Broadway & Marion",
+        "parent_station": "",
+        "routes": [
+          "102638"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "king-county:41970",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.320702,
+          47.6151657
+        ]
+      },
+      "properties": {
+        "feed": "king-county",
+        "stop_id": "41970",
+        "name": "Broadway & Pike-Pine",
+        "parent_station": "",
+        "routes": [
+          "102638"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "king-county:41980",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.320885,
+          47.6141396
+        ]
+      },
+      "properties": {
+        "feed": "king-county",
+        "stop_id": "41980",
+        "name": "Broadway & Pike-Pine",
+        "parent_station": "",
+        "routes": [
+          "102638"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "king-county:41986",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.320869,
+          47.609745
+        ]
+      },
+      "properties": {
+        "feed": "king-county",
+        "stop_id": "41986",
+        "name": "Broadway & Marion",
+        "parent_station": "",
+        "routes": [
+          "102638"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "king-county:41988",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.320854,
+          47.604641
+        ]
+      },
+      "properties": {
+        "feed": "king-county",
+        "stop_id": "41988",
+        "name": "Broadway & Terrace St",
+        "parent_station": "",
+        "routes": [
+          "102638"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "monorail:SC",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3499548,
+          47.621263
+        ]
+      },
+      "properties": {
+        "feed": "monorail",
+        "stop_id": "SC",
+        "name": "Seattle Center",
+        "parent_station": "",
+        "routes": [
+          "SCM"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "monorail:WL",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3369601,
+          47.6120461
+        ]
+      },
+      "properties": {
+        "feed": "monorail",
+        "stop_id": "WL",
+        "name": "Westlake Center",
+        "parent_station": "",
+        "routes": [
+          "SCM"
+        ]
+      }
+    }
+  ]
+}

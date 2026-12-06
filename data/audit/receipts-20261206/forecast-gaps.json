@@ -1,0 +1,87 @@
+{
+  "MAE_replay": [
+    {
+      "claim": "chronos2_finetuned MAE h1",
+      "pitch_cm": 1.881,
+      "rederived_cm": 1.8806593847248352,
+      "stored_m": 0.018806593918199922,
+      "samples": 2424,
+      "matches": true,
+      "sources": [
+        "hazard_ml/timeseries_scale/results/final/water/chronos2_finetuned-water.csv.gz",
+        "hazard_ml/timeseries_scale/results/final/water/metrics.json"
+      ]
+    },
+    {
+      "claim": "chronos2_finetuned MAE h6",
+      "pitch_cm": 2.866,
+      "rederived_cm": 2.8660097350763207,
+      "stored_m": 0.028660097646201765,
+      "samples": 2424,
+      "matches": true,
+      "sources": [
+        "hazard_ml/timeseries_scale/results/final/water/chronos2_finetuned-water.csv.gz",
+        "hazard_ml/timeseries_scale/results/final/water/metrics.json"
+      ]
+    },
+    {
+      "claim": "chronos2_finetuned MAE h24",
+      "pitch_cm": 4.496,
+      "rederived_cm": 4.495626523589109,
+      "stored_m": 0.04495626514089653,
+      "samples": 2424,
+      "matches": true,
+      "sources": [
+        "hazard_ml/timeseries_scale/results/final/water/chronos2_finetuned-water.csv.gz",
+        "hazard_ml/timeseries_scale/results/final/water/metrics.json"
+      ]
+    },
+    {
+      "claim": "lightgbm_refit MAE h1",
+      "pitch_cm": 2.04,
+      "rederived_cm": 2.040285289118588,
+      "stored_m": 0.02040285289118588,
+      "samples": 2424,
+      "matches": true,
+      "sources": [
+        "hazard_ml/timeseries_scale/results/final/water/lightgbm_refit-water.csv.gz",
+        "hazard_ml/timeseries_scale/results/final/water/metrics.json"
+      ]
+    },
+    {
+      "claim": "lightgbm_refit MAE h6",
+      "pitch_cm": 3.965,
+      "rederived_cm": 3.9652034166444685,
+      "stored_m": 0.03965203416644469,
+      "samples": 2424,
+      "matches": true,
+      "sources": [
+        "hazard_ml/timeseries_scale/results/final/water/lightgbm_refit-water.csv.gz",
+        "hazard_ml/timeseries_scale/results/final/water/metrics.json"
+      ]
+    },
+    {
+      "claim": "lightgbm_refit MAE h24",
+      "pitch_cm": 4.746,
+      "rederived_cm": 4.745800375657381,
+      "stored_m": 0.04745800375657381,
+      "samples": 2424,
+      "matches": true,
+      "sources": [
+        "hazard_ml/timeseries_scale/results/final/water/lightgbm_refit-water.csv.gz",
+        "hazard_ml/timeseries_scale/results/final/water/metrics.json"
+      ]
+    }
+  ],
+  "relevant_own_receipts": [],
+  "gap": "The pitch's Seattle forecast/Chronos/warning experiment values have committed source reports and this MAE replay, but no own call-log receipt naming those experiments or hashing their files",
+  "missing_receipt_groups": [
+    "6 main water MAEs and 2,424 origins/horizon: hazard_ml/timeseries_scale/results/final/water/metrics.json and saved predictions",
+    "119,477,664 and 1,507,479,406 parameter counts; 4 fine-tunes x 1,000 steps: preflight.json, aux_preflight.json, trials/*/validation.json",
+    "26,208 origins, 8/9 and 5/9 warnings, false-positive pairs, false/alert episodes, warning-hours and 24h/moderate/major counts: hazard_ml/extreme_water/results/review/data.json",
+    "7/9 follow-up and its false-positive/warning-hour counts: hazard_ml/extreme_water/iteration_results/replay.json",
+    "2.078 m threshold and temporal split/grouping constants: hazard_ml/extreme_water/analysis_protocol.json and review/data.json"
+  ],
+  "reproduction": "uv run --with networkx python tools/receipt_replay.py (forecast_gaps recomputes MAEs from prediction CSVs; no training or cloud call)",
+  "limits": "Only six MAEs independently rederived here; warning reports/protocols are sourced but not re-executed by this supplement. No missing receipt was invented."
+}

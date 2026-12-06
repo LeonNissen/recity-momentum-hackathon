@@ -1,0 +1,917 @@
+{
+ "city": "Seattle",
+ "style": "compact",
+ "title": "Compact city",
+ "idea": "Perimeter blocks of six to eight storeys like Barcelona's Eixample: the most people on the least dry ground, parks where the floods were.",
+ "doc": "docs/design/seattle/compact.md",
+ "decisions": [
+  {
+   "id": "leave_floods",
+   "title": "Homes leave the slopes that slide",
+   "criterion": "Hazard-proof",
+   "what": "220,858 residents move out of the worst-case zones (the landslide zone, liquefiable ground, the wildfire edge, the river flood, the storm-tide flood) to dry, firm ground inside the city.",
+   "why": "The score counts people and buildings in each worst-case zone, hazard by hazard, against today. Moving homes is the only measure the toolkit's maps count: a wall does not change the flood map. Christchurch did the same after 2011.",
+   "sources": [
+    "docs/challenge-brief.md (Scoring)",
+    "docs/research/city-adaptation.md (Christchurch)",
+    "docs/research/rehousing-solver.md"
+   ],
+   "caption": "Nobody sleeps under a sliding slope",
+   "numbers": [
+    {
+     "metric": "flood_river",
+     "label": "Residents in the 1-in-500-year river flood",
+     "without_label": null,
+     "today": {
+      "value": 11079,
+      "unit": "residents",
+      "receipt": "seattle.why.compact.flood_river.today"
+     },
+     "plan": {
+      "value": 3,
+      "unit": "residents",
+      "receipt": "seattle.why.compact.flood_river.plan"
+     },
+     "without": null
+    },
+    {
+     "metric": "flood_coast",
+     "label": "Residents in the 2100 storm-tide flood",
+     "without_label": null,
+     "today": {
+      "value": 2872,
+      "unit": "residents",
+      "receipt": "seattle.why.compact.flood_coast.today"
+     },
+     "plan": {
+      "value": 0,
+      "unit": "residents",
+      "receipt": "seattle.why.compact.flood_coast.plan"
+     },
+     "without": null
+    },
+    {
+     "metric": "liquefaction",
+     "label": "Residents on liquefiable ground",
+     "without_label": null,
+     "today": {
+      "value": 81020,
+      "unit": "residents",
+      "receipt": "seattle.why.compact.liquefaction.today"
+     },
+     "plan": {
+      "value": 654,
+      "unit": "residents",
+      "receipt": "seattle.why.compact.liquefaction.plan"
+     },
+     "without": null
+    },
+    {
+     "metric": "landslide",
+     "label": "Residents in the landslide zone",
+     "without_label": null,
+     "today": {
+      "value": 149575,
+      "unit": "residents",
+      "receipt": "seattle.why.compact.landslide.today"
+     },
+     "plan": {
+      "value": 6060,
+      "unit": "residents",
+      "receipt": "seattle.why.compact.landslide.plan"
+     },
+     "without": null
+    },
+    {
+     "metric": "moved",
+     "label": "Residents who move",
+     "without_label": null,
+     "today": null,
+     "plan": {
+      "value": 220858,
+      "unit": "residents",
+      "receipt": "seattle.why.compact.moved.plan"
+     },
+     "without": null
+    }
+   ],
+   "camera": {
+    "lon": -122.38204,
+    "lat": 47.55977,
+    "cells": 1660,
+    "weight": 32761.2,
+    "look_at": "the largest emptied landslide district"
+   },
+   "honest": null
+  },
+  {
+   "id": "emptied_land",
+   "title": "Where homes stood, now park",
+   "criterion": "Sustainable, Flair",
+   "what": "1,550 ha of built land are given back, 212 ha of it in a flood zone; flood land becomes park, dry land park.",
+   "why": "Land the water will reach is better as wetland or park that can flood than as homes: Rotterdam's water squares, Copenhagen's cloudburst parks, Nijmegen's room for the river, Christchurch's river corridor. It brings green within reach of most residents, and in the worst case the water fills it while the homes stay dry.",
+   "sources": [
+    "docs/research/city-adaptation.md (precedents)",
+    "docs/research/city-design-principles.md (S7, 3-30-300)"
+   ],
+   "caption": "Where homes stood, now park",
+   "numbers": [
+    {
+     "metric": "freed_ha",
+     "label": "Built land given back",
+     "without_label": null,
+     "today": null,
+     "plan": {
+      "value": 1550.1,
+      "unit": "ha",
+      "receipt": "seattle.why.compact.freed_ha.plan"
+     },
+     "without": null
+    },
+    {
+     "metric": "freed_in_flood_ha",
+     "label": "Of it in a flood zone",
+     "without_label": null,
+     "today": null,
+     "plan": {
+      "value": 212.5,
+      "unit": "ha",
+      "receipt": "seattle.why.compact.freed_in_flood_ha.plan"
+     },
+     "without": null
+    },
+    {
+     "metric": "green_300m",
+     "label": "Residents within 300 m of green",
+     "without_label": null,
+     "today": {
+      "value": 0.9371,
+      "unit": "share",
+      "receipt": "seattle.why.compact.green_300m.today"
+     },
+     "plan": {
+      "value": 0.9682,
+      "unit": "share",
+      "receipt": "seattle.why.compact.green_300m.plan"
+     },
+     "without": null
+    }
+   ],
+   "camera": {
+    "lon": -122.38204,
+    "lat": 47.55977,
+    "cells": 1660,
+    "weight": 32761.2,
+    "look_at": "the same district as park, with the worst-case landslide zone switched on"
+   },
+   "honest": "New parks count as green by our own rule (a cell that loses half its buildings); trees kept inside new blocks do not count."
+  },
+  {
+   "id": "measures",
+   "title": "Each emptied zone gets its own cure: root forest with terraces first",
+   "criterion": "Sustainable, Flair",
+   "what": "Emptied land is not one park. Each cell gets the measure of the hazard it was emptied for: 881 ha root forest with terraces; 398 ha groundwater canals and ponds; 139 ha wetland and pond chain; 42 ha firebreak orchard and meadow; 27 ha tidal marsh; 5 ha salt marsh.",
+   "why": "A measure that fits the ground does work a lawn does not: a marsh takes the storm tide and its waves, a pond chain holds the river's flood, open canals keep groundwater down in old fill, roots hold a slope, low watered planting stops a fire short of the homes. The placement follows Anna Hinge's Marina thesis and the lessons of 24 cities.",
+   "sources": [
+    "docs/research/city-lessons.md (Athens, Mati 2018)",
+    "docs/research/city-lessons.md (rule 5, tidal marsh)",
+    "docs/research/city-lessons.md (rule 5: Spiegelwaal, Enghave Park)",
+    "docs/research/city-lessons.md (rule 6: landslide zones become forest)",
+    "docs/research/sea-the-change-thesis.md (living shoreline, RQ3)",
+    "docs/research/sea-the-change-thesis.md (placement rules: groundwater canal, artificial pond",
+    "docs/research/sea-the-change-thesis.md (pond chain)",
+    "docs/research/sea-the-change-thesis.md (salt-marsh barrier, RQ3)",
+    "impact claim on soil stability)",
+    "tools/protect.py (wildfire edge ring, #i65)"
+   ],
+   "caption": "881 ha become root forest with terraces",
+   "numbers": [
+    {
+     "metric": "measure_root_forest_with_terraces_ha",
+     "label": "Built land that becomes root forest with terraces",
+     "without_label": null,
+     "today": null,
+     "plan": {
+      "value": 881.0,
+      "unit": "ha",
+      "receipt": "seattle.why.compact.measure_root_forest_with_terraces_ha.plan"
+     },
+     "without": null
+    },
+    {
+     "metric": "measure_groundwater_canals_and_ponds_ha",
+     "label": "Built land that becomes groundwater canals and ponds",
+     "without_label": null,
+     "today": null,
+     "plan": {
+      "value": 398.0,
+      "unit": "ha",
+      "receipt": "seattle.why.compact.measure_groundwater_canals_and_ponds_ha.plan"
+     },
+     "without": null
+    },
+    {
+     "metric": "measure_wetland_and_pond_chain_ha",
+     "label": "Built land that becomes wetland and pond chain",
+     "without_label": null,
+     "today": null,
+     "plan": {
+      "value": 138.6,
+      "unit": "ha",
+      "receipt": "seattle.why.compact.measure_wetland_and_pond_chain_ha.plan"
+     },
+     "without": null
+    },
+    {
+     "metric": "measure_firebreak_orchard_and_meadow_ha",
+     "label": "Built land that becomes firebreak orchard and meadow",
+     "without_label": null,
+     "today": null,
+     "plan": {
+      "value": 42.2,
+      "unit": "ha",
+      "receipt": "seattle.why.compact.measure_firebreak_orchard_and_meadow_ha.plan"
+     },
+     "without": null
+    },
+    {
+     "metric": "measure_tidal_marsh_ha",
+     "label": "Built land that becomes tidal marsh",
+     "without_label": null,
+     "today": null,
+     "plan": {
+      "value": 26.8,
+      "unit": "ha",
+      "receipt": "seattle.why.compact.measure_tidal_marsh_ha.plan"
+     },
+     "without": null
+    },
+    {
+     "metric": "measure_salt_marsh_ha",
+     "label": "Built land that becomes salt marsh",
+     "without_label": null,
+     "today": null,
+     "plan": {
+      "value": 5.2,
+      "unit": "ha",
+      "receipt": "seattle.why.compact.measure_salt_marsh_ha.plan"
+     },
+     "without": null
+    }
+   ],
+   "camera": {
+    "lon": -122.38204,
+    "lat": 47.55977,
+    "cells": 1660,
+    "weight": 32761.2,
+    "look_at": "the emptied landslide district, drawn as its measure"
+   },
+   "honest": "The measure follows the hazard with the largest share in the 100 m cell, a rule of ours. The thesis places canals and ponds by groundwater depth; the toolkit has no groundwater layer, so liquefiable ground stands in for it. No hazard row changes with the measure: the toolkit's maps do not count a marsh or a forest."
+  },
+  {
+   "id": "grow_from_town",
+   "title": "New homes grow from the old town",
+   "criterion": "Flair (quality of life)",
+   "what": "Every new block lies within 300 m of today's town; residents move 0.4 km on average, 99% of them within 3 km.",
+   "why": "Relocation works when it is short and in groups: neighbours stay neighbours, schools and work stay in reach. A new district far from today's town would be a commute and a loss of community. The solver minimises resident-kilometres.",
+   "sources": [
+    "docs/research/rehousing-verification.md (rules 1 and 2: move short, relocate as groups)"
+   ],
+   "caption": "New homes grow from the old town",
+   "numbers": [
+    {
+     "metric": "far_cells",
+     "label": "New-home cells more than 300 m from today's town",
+     "without_label": "without the edge rule",
+     "today": null,
+     "plan": {
+      "value": 0,
+      "unit": "cells",
+      "receipt": "seattle.why.compact.far_cells.plan"
+     },
+     "without": {
+      "value": 31,
+      "unit": "cells",
+      "receipt": "seattle.why.compact.far_cells.without"
+     }
+    },
+    {
+     "metric": "mean_move_km",
+     "label": "Mean move",
+     "without_label": null,
+     "today": null,
+     "plan": {
+      "value": 0.44,
+      "unit": "km",
+      "receipt": "seattle.why.compact.mean_move_km.plan"
+     },
+     "without": null
+    },
+    {
+     "metric": "within_3km",
+     "label": "Movers who stay within 3 km",
+     "without_label": null,
+     "today": null,
+     "plan": {
+      "value": 0.9938,
+      "unit": "share",
+      "receipt": "seattle.why.compact.within_3km.plan"
+     },
+     "without": null
+    }
+   ],
+   "camera": {
+    "lon": -122.32135,
+    "lat": 47.60759,
+    "cells": 144,
+    "weight": 27334.1,
+    "look_at": "the largest new district, at the edge of the old town"
+   },
+   "honest": "Moves inside one 2 km block count 0 km, so the mean is a floor."
+  },
+  {
+   "id": "rail",
+   "title": "Rail access keeps its city-wide share",
+   "criterion": "Smart (transit where people live)",
+   "what": "The share of residents within 500 m of a railway line does not fall.",
+   "why": "The brief asks for transit where people actually live. Without this rule the solver is free to put new homes away from the lines, and fewer people could reach a train on foot.",
+   "sources": [
+    "docs/challenge-brief.md (Smart)",
+    "docs/research/scorecard.md"
+   ],
+   "caption": "Rail access keeps its city-wide share",
+   "numbers": [
+    {
+     "metric": "rail_500m",
+     "label": "Residents within 500 m of a railway line",
+     "without_label": "without the rail rule",
+     "today": {
+      "value": 0.3177,
+      "unit": "share",
+      "receipt": "seattle.why.compact.rail_500m.today"
+     },
+     "plan": {
+      "value": 0.3177,
+      "unit": "share",
+      "receipt": "seattle.why.compact.rail_500m.plan"
+     },
+     "without": {
+      "value": 0.2972,
+      "unit": "share",
+      "receipt": "seattle.why.compact.rail_500m.without"
+     }
+    }
+   ],
+   "camera": {
+    "lon": -122.32135,
+    "lat": 47.60759,
+    "cells": 144,
+    "weight": 27334.1,
+    "look_at": "new blocks along the railway"
+   },
+   "honest": "Railway lines, not stations: the toolkit has no stations."
+  },
+  {
+   "id": "blocks",
+   "title": "8 storeys, like Barcelona's Eixample",
+   "criterion": "Flair",
+   "what": "New blocks of 8 storeys (limit 8) at up to 320 residents per hectare on 907 ha.",
+   "why": "Admired cities house many people in mid-rise blocks, not towers: Barcelona's Eixample and Paris reach 20,000 to 40,000 people per km² with 6 to 8 storeys, Freiburg's Vauban about 130 per hectare in four. Dense enough to fit everyone on safe ground at the edge of today's town, low enough to stay a street.",
+   "sources": [
+    "docs/research/city-design-principles.md (R1, density benchmarks)",
+    "Barcelona Eixample about 36,000/km2 gross with 6 to 8 storeys (docs/research/city-design-principles.md)",
+    "4 to 8 storey perimeter blocks deliver about 230 to 400 people/ha (docs/research/rehousing-verification.md)"
+   ],
+   "caption": "8 storeys, like Barcelona's Eixample",
+   "numbers": [
+    {
+     "metric": "floors",
+     "label": "Storeys of the new blocks (median)",
+     "without_label": null,
+     "today": null,
+     "plan": {
+      "value": 8,
+      "unit": "floors",
+      "receipt": "seattle.why.compact.floors.plan"
+     },
+     "without": null
+    },
+    {
+     "metric": "density_cap",
+     "label": "Residents per hectare of new homes ground, at most",
+     "without_label": null,
+     "today": null,
+     "plan": {
+      "value": 320,
+      "unit": "residents/ha",
+      "receipt": "seattle.why.compact.density_cap.plan"
+     },
+     "without": null
+    },
+    {
+     "metric": "new_ground_ha",
+     "label": "New homes ground",
+     "without_label": null,
+     "today": null,
+     "plan": {
+      "value": 906.6,
+      "unit": "ha",
+      "receipt": "seattle.why.compact.new_ground_ha.plan"
+     },
+     "without": null
+    }
+   ],
+   "camera": {
+    "lon": -122.32135,
+    "lat": 47.60759,
+    "cells": 144,
+    "weight": 27334.1,
+    "look_at": "the new blocks rising"
+   },
+   "honest": "Heights are per 100 m cell, from 62.4 m² of floor per person (an assumption) and the style's site coverage."
+  },
+  {
+   "id": "roofs",
+   "title": "Roofs that power and cool homes",
+   "criterion": "Smart (power), Sustainable",
+   "what": "Solar on the usable roofs; 2,286 MWp of it on roofs outside both flood zones, and a battery that keeps cooling on through a 72-hour grid cut.",
+   "why": "The grid must be sized for the hottest projected cooling demand. Roofs on dry ground keep producing when the flood comes. Battery size depends on the roofs retained and where cooling demand moves; a redesign can need more storage. Panels also shade the roofs they stand on, which cuts the heat coming in.",
+   "sources": [
+    "docs/research/energy-sizing.md",
+    "docs/research/scorecard.md (roof shading, Dominguez et al. 2011)"
+   ],
+   "caption": "Roofs that power and cool homes",
+   "numbers": [
+    {
+     "metric": "dry_rooftop_mwp",
+     "label": "Rooftop solar outside both flood zones",
+     "without_label": null,
+     "today": {
+      "value": 2997.4,
+      "unit": "MWp",
+      "receipt": "seattle.why.compact.dry_rooftop_mwp.today"
+     },
+     "plan": {
+      "value": 2285.8,
+      "unit": "MWp",
+      "receipt": "seattle.why.compact.dry_rooftop_mwp.plan"
+     },
+     "without": null
+    },
+    {
+     "metric": "battery_mwh",
+     "label": "Battery for a 72 h grid cut",
+     "without_label": null,
+     "today": {
+      "value": 3267.1,
+      "unit": "MWh",
+      "receipt": "seattle.why.compact.battery_mwh.today"
+     },
+     "plan": {
+      "value": 5403.6,
+      "unit": "MWh",
+      "receipt": "seattle.why.compact.battery_mwh.plan"
+     },
+     "without": null
+    },
+    {
+     "metric": "shade_gwh",
+     "label": "Cooling saved because panels shade roofs, a year",
+     "without_label": null,
+     "today": {
+      "value": 24.36,
+      "unit": "GWh/a",
+      "receipt": "seattle.why.compact.shade_gwh.today"
+     },
+     "plan": {
+      "value": 18.39,
+      "unit": "GWh/a",
+      "receipt": "seattle.why.compact.shade_gwh.plan"
+     },
+     "without": null
+    }
+   ],
+   "camera": {
+    "lon": -122.32135,
+    "lat": 47.60759,
+    "cells": 144,
+    "weight": 27334.1,
+    "look_at": "roofs of the new blocks"
+   },
+   "honest": "The shading figure is one measured building in San Diego (5.91 kWh per m² of roof a year); the authors say it may not be generally applicable."
+  },
+  {
+   "id": "no_new_danger",
+   "title": "No one moved into new danger",
+   "criterion": "Hazard-proof",
+   "what": "No hazard row rises against today, for residents or for buildings, and no new home stands in a flood zone.",
+   "why": "Moving people out of one zone into another is not an improvement: the score compares each hazard on its own, and PangeAI's agent said a move into another zone \"should not count as full improvement\". The flood rule keeps new homes out of flood cells that are free of the other hazards.",
+   "sources": [
+    "docs/challenge-brief.md (hazard by hazard)",
+    "docs/research/pangeai-mcp-playground.md (no transfer)",
+    "docs/research/rehousing-solver.md (the 8 m flood found by read_sites)"
+   ],
+   "caption": "No one moved into new danger",
+   "numbers": [
+    {
+     "metric": "largest_rise",
+     "label": "Largest rise of any hazard row, residents or built m²",
+     "without_label": "built m² rise without the buildings rule",
+     "today": null,
+     "plan": {
+      "value": 0,
+      "unit": "m2",
+      "receipt": "seattle.why.compact.largest_rise.plan"
+     },
+     "without": {
+      "value": 0,
+      "unit": "m2",
+      "receipt": "seattle.why.compact.largest_rise.without"
+     }
+    },
+    {
+     "metric": "arrived_in_flood",
+     "label": "New residents arriving in a flood zone",
+     "without_label": "without the flood rule",
+     "today": null,
+     "plan": {
+      "value": 0,
+      "unit": "residents",
+      "receipt": "seattle.why.compact.arrived_in_flood.plan"
+     },
+     "without": {
+      "value": 0,
+      "unit": "residents",
+      "receipt": "seattle.why.compact.arrived_in_flood.without"
+     }
+    }
+   ],
+   "camera": null,
+   "honest": null
+  },
+  {
+   "id": "stress",
+   "title": "Still safe one step beyond the worst case",
+   "criterion": "Hazard-proof (limits count toward proof)",
+   "what": "No new home stands within 100 m of a flood or wildfire zone. One class lower on the liquefaction and landslide maps, 188,977 and 204,668 of the arriving residents are on that ground.",
+   "why": "The worst case is a line on a 100 m grid, and the next flood can be larger than the map. A design that holds one tier beyond its worst case is robust; where it does not, saying so is part of the proof. The next class down of the liquefaction and landslide maps covers most of the city, so no plan inside the boundary avoids it.",
+   "sources": [
+    "docs/design/README.md (stress test, tools/stress.py)",
+    "docs/research/pangeai-mcp.md (how each zone is drawn)"
+   ],
+   "caption": "Still dry at the next level",
+   "numbers": [
+    {
+     "metric": "stress_flood_margin",
+     "label": "Arriving residents within 100 m of the flood edge",
+     "without_label": null,
+     "today": null,
+     "plan": {
+      "value": 0,
+      "unit": "residents",
+      "receipt": "seattle.why.compact.stress_flood_margin.plan"
+     },
+     "without": null
+    },
+    {
+     "metric": "stress_wildfire_margin",
+     "label": "Arriving residents within 100 m of the wildfire edge",
+     "without_label": null,
+     "today": null,
+     "plan": {
+      "value": 0,
+      "unit": "residents",
+      "receipt": "seattle.why.compact.stress_wildfire_margin.plan"
+     },
+     "without": null
+    },
+    {
+     "metric": "stress_flood_margin_all",
+     "label": "All residents within 100 m of the flood edge",
+     "without_label": null,
+     "today": {
+      "value": 46032,
+      "unit": "residents",
+      "receipt": "seattle.why.compact.stress_flood_margin_all.today"
+     },
+     "plan": {
+      "value": 12211,
+      "unit": "residents",
+      "receipt": "seattle.why.compact.stress_flood_margin_all.plan"
+     },
+     "without": null
+    },
+    {
+     "metric": "stress_liquefaction_lower",
+     "label": "Residents on liquefiable ground, one class lower",
+     "without_label": null,
+     "today": {
+      "value": 560728,
+      "unit": "residents",
+      "receipt": "seattle.why.compact.stress_liquefaction_lower.today"
+     },
+     "plan": {
+      "value": 557484,
+      "unit": "residents",
+      "receipt": "seattle.why.compact.stress_liquefaction_lower.plan"
+     },
+     "without": null
+    },
+    {
+     "metric": "stress_landslide_lower",
+     "label": "Residents in the landslide zone, one class lower",
+     "without_label": null,
+     "today": {
+      "value": 653859,
+      "unit": "residents",
+      "receipt": "seattle.why.compact.stress_landslide_lower.today"
+     },
+     "plan": {
+      "value": 643141,
+      "unit": "residents",
+      "receipt": "seattle.why.compact.stress_landslide_lower.plan"
+     },
+     "without": null
+    }
+   ],
+   "camera": null,
+   "honest": "The tiers are our own widening of the toolkit's zones (one cell; one class), not a second hazard map."
+  },
+  {
+   "id": "heritage",
+   "title": "Historic districts stay standing",
+   "criterion": "Flair (identity), Hazard-proof (named cost)",
+   "what": "The buildings of 8 historic districts stay and no new blocks are added there. Of the 9,651 people who live in them, 7,782 live in a worst-case zone and move to safe ground like everyone else; vacated buildings in scored zones become nonoccupied preservation assets under the #i134 planning rule, pending site assessment; no regular work, shop or public occupancy is authorised. 2 districts stay as they are, 4 are kept and retrofitted, 2 get raised entrances and ground floors.",
+   "why": "A city that demolishes its market and its oldest square to lower a count has lost what it was protecting. The zones that take in these districts come from 1 km maps, too coarse to condemn a district. So the people leave the zone and the buildings are kept, transformed or raised, case by case; their built m² stays in the hazard rows, and we say so.",
+   "sources": [
+    "docs/design/seattle/heritage.md (districts, source, measure per district)",
+    "docs/research/sea-the-change-thesis.md (RQ2: move, transform, raise)",
+    "docs/research/city-lessons.md"
+   ],
+   "caption": "The old city stays standing",
+   "numbers": [
+    {
+     "metric": "heritage_cells_emptied",
+     "label": "Cells of historic districts whose buildings the plan removes",
+     "without_label": "without the heritage rule",
+     "today": null,
+     "plan": {
+      "value": 0,
+      "unit": "cells",
+      "receipt": "seattle.why.compact.heritage_cells_emptied.plan"
+     },
+     "without": {
+      "value": 174,
+      "unit": "cells",
+      "receipt": "seattle.why.compact.heritage_cells_emptied.without"
+     }
+    },
+    {
+     "metric": "heritage_landslide",
+     "label": "Residents in the landslide zone",
+     "without_label": "without the heritage rule",
+     "today": {
+      "value": 149575,
+      "unit": "residents",
+      "receipt": "seattle.why.compact.heritage_landslide.today"
+     },
+     "plan": {
+      "value": 6060,
+      "unit": "residents",
+      "receipt": "seattle.why.compact.heritage_landslide.plan"
+     },
+     "without": {
+      "value": 6060,
+      "unit": "residents",
+      "receipt": "seattle.why.compact.heritage_landslide.without"
+     }
+    },
+    {
+     "metric": "heritage_liquefaction",
+     "label": "Residents on liquefiable ground",
+     "without_label": "without the heritage rule",
+     "today": {
+      "value": 81020,
+      "unit": "residents",
+      "receipt": "seattle.why.compact.heritage_liquefaction.today"
+     },
+     "plan": {
+      "value": 654,
+      "unit": "residents",
+      "receipt": "seattle.why.compact.heritage_liquefaction.plan"
+     },
+     "without": {
+      "value": 654,
+      "unit": "residents",
+      "receipt": "seattle.why.compact.heritage_liquefaction.without"
+     }
+    },
+    {
+     "metric": "heritage_flood_river",
+     "label": "Residents in the river flood zone",
+     "without_label": "without the heritage rule",
+     "today": {
+      "value": 11079,
+      "unit": "residents",
+      "receipt": "seattle.why.compact.heritage_flood_river.today"
+     },
+     "plan": {
+      "value": 3,
+      "unit": "residents",
+      "receipt": "seattle.why.compact.heritage_flood_river.plan"
+     },
+     "without": {
+      "value": 3,
+      "unit": "residents",
+      "receipt": "seattle.why.compact.heritage_flood_river.without"
+     }
+    },
+    {
+     "metric": "heritage_built_landslide",
+     "label": "Built m² in the landslide zone",
+     "without_label": "without the heritage rule",
+     "today": {
+      "value": 12553120,
+      "unit": "m2",
+      "receipt": "seattle.why.compact.heritage_built_landslide.today"
+     },
+     "plan": {
+      "value": 2297592,
+      "unit": "m2",
+      "receipt": "seattle.why.compact.heritage_built_landslide.plan"
+     },
+     "without": {
+      "value": 2160771,
+      "unit": "m2",
+      "receipt": "seattle.why.compact.heritage_built_landslide.without"
+     }
+    },
+    {
+     "metric": "heritage_built_liquefaction",
+     "label": "Built m² on liquefiable ground",
+     "without_label": "without the heritage rule",
+     "today": {
+      "value": 9613133,
+      "unit": "m2",
+      "receipt": "seattle.why.compact.heritage_built_liquefaction.today"
+     },
+     "plan": {
+      "value": 4629965,
+      "unit": "m2",
+      "receipt": "seattle.why.compact.heritage_built_liquefaction.plan"
+     },
+     "without": {
+      "value": 4466936,
+      "unit": "m2",
+      "receipt": "seattle.why.compact.heritage_built_liquefaction.without"
+     }
+    }
+   ],
+   "camera": null,
+   "honest": "The rule costs building reduction: the districts' built m² stays in the zones and counts in the buildings rows. That the emptied homes become workplaces, shops and culture is our assumption; the toolkit counts residents at home, so people at work there are not in any row. Retrofit and raised entrances do not change the toolkit's maps. The measure per district is a first sorting by zone, not a survey of buildings; a cell is in a district when the district covers 20% of it."
+  },
+  {
+   "id": "protect_stay",
+   "title": "Those who stay: safe ground in reach",
+   "criterion": "Hazard-proof (in place), Smart (shelter siting)",
+   "what": "6,711 residents still live in a flood, landslide or liquefaction zone (largest group: the landslide zone). 95% of them are within 400 m of ground outside all four zones; the farthest settled cell in the landslide zone is 1,200 m away. ",
+   "why": "A plan that cannot move everyone owes the rest a way out: a marked route to firm, dry ground they can walk in minutes, and a refuge building where that ground is too far. In Tōhoku 2011 the mean evacuation walk was about 450 m. Wildfire is answered where houses meet vegetation, by clearing fuel next to them.",
+   "sources": [
+    "docs/research/city-design-principles.md (shelters: walk to safety in time, Tōhoku 450 m)",
+    "docs/research/city-safe-ground.md (wildfire answered in place)",
+    "tools/protect.py (the measure)"
+   ],
+   "caption": "Safe ground within 400 m for 95%",
+   "numbers": [
+    {
+     "metric": "stay_ground",
+     "label": "Residents in a flood, landslide or liquefaction zone",
+     "without_label": null,
+     "today": {
+      "value": 211573,
+      "unit": "residents",
+      "receipt": "seattle.why.compact.stay_ground.today"
+     },
+     "plan": {
+      "value": 6711,
+      "unit": "residents",
+      "receipt": "seattle.why.compact.stay_ground.plan"
+     },
+     "without": null
+    },
+    {
+     "metric": "stay_in_reach",
+     "label": "Of them within 400 m of ground outside the four zones",
+     "without_label": null,
+     "today": {
+      "value": 0.6672,
+      "unit": "share",
+      "receipt": "seattle.why.compact.stay_in_reach.today"
+     },
+     "plan": {
+      "value": 0.9517,
+      "unit": "share",
+      "receipt": "seattle.why.compact.stay_in_reach.plan"
+     },
+     "without": null
+    },
+    {
+     "metric": "fire_ring_ha",
+     "label": "Wild vegetation touching settled wildfire-zone cells",
+     "without_label": null,
+     "today": {
+      "value": 554.8,
+      "unit": "ha",
+      "receipt": "seattle.why.compact.fire_ring_ha.today"
+     },
+     "plan": {
+      "value": 1.4,
+      "unit": "ha",
+      "receipt": "seattle.why.compact.fire_ring_ha.plan"
+     },
+     "without": null
+    },
+    {
+     "metric": "fire_beside_ring",
+     "label": "Wildfire-zone residents beside that ring",
+     "without_label": null,
+     "today": {
+      "value": 7570,
+      "unit": "residents",
+      "receipt": "seattle.why.compact.fire_beside_ring.today"
+     },
+     "plan": {
+      "value": 1,
+      "unit": "residents",
+      "receipt": "seattle.why.compact.fire_beside_ring.plan"
+     },
+     "without": null
+    }
+   ],
+   "camera": null,
+   "honest": "The toolkit's maps do not count in-place measures: none of this changes a hazard row. Distances are straight lines between 100 m cell centres, a floor of the walk; a refuge here is any land cell outside the four zones, not a sited shelter (#i17). Residents are counted in the zone covering most of their cell, a floor of the union. The 400 m reach is the ticket's choice and the one-cell ring is ours; a real fuel break is narrower than 100 m."
+  },
+  {
+   "id": "built_up_only",
+   "title": "Rebuild built-up land and keep open land unbuilt",
+   "criterion": "Sustainable, Hazard-proof",
+   "what": "Receiving ground uses only the built-up share of each cell. Grassland, cropland, bare ground, trees, water and wetland are not offered. Mixed cells keep those shares. The shown compact sponge solve uses zero tolerance; eight floors, reserve, heritage, rail, town-edge and hazard margins remain in force.",
+   "why": "Felix's 6 December 01:20 PT decision keeps grassland unbuilt and eliminates scored residual residents.",
+   "sources": [
+    "docs/decisions.md",
+    "tools/styles.json",
+    "tools/landcarbon.py"
+   ],
+   "caption": "Homes on already built-up ground",
+   "numbers": [
+    {
+     "metric": "receiving_open_ground",
+     "label": "Open hectares offered for receiving homes",
+     "without_label": null,
+     "today": null,
+     "plan": {
+      "value": 0.0,
+      "unit": "ha",
+      "receipt": "seattle.why.compact.receiving_open_ground.plan"
+     },
+     "without": null
+    }
+   ],
+   "camera": null,
+   "honest": "This allocates land-cover shares at 100 m, not surveyed footprints. No construction-carbon claim follows. The solver minimises movers then district travel; it does not prove minimum parcels or dollars."
+  },
+  {
+   "id": "not_solved",
+   "title": "What the plan does not solve",
+   "criterion": "Hazard-proof (limits count toward proof)",
+   "what": "Residents who stay in a zone: the landslide zone 6,060. Heat is one 28 km cell for the whole city.",
+   "why": "A cell partly in a zone can keep residents, and this comparison style may give up 1% of its gain to move fewer people. Liquefaction and landslide come from 1 km maps: a 100 m cell inherits a 1 km class. The brief says naming where the data ends counts toward proof.",
+   "sources": [
+    "docs/research/city-safe-ground.md",
+    "docs/research/rehousing-solver.md (Limits)",
+    "docs/challenge-brief.md (limits)"
+   ],
+   "caption": "Where our maps end",
+   "numbers": [
+    {
+     "metric": "wildfire",
+     "label": "Residents in the wildfire zone",
+     "without_label": null,
+     "today": {
+      "value": 15836,
+      "unit": "residents",
+      "receipt": "seattle.why.compact.wildfire.today"
+     },
+     "plan": {
+      "value": 18,
+      "unit": "residents",
+      "receipt": "seattle.why.compact.wildfire.plan"
+     },
+     "without": null
+    }
+   ],
+   "camera": null,
+   "honest": null
+  }
+ ]
+}

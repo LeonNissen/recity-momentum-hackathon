@@ -1,0 +1,28 @@
+{
+  "status": "owner review pending",
+  "owners": {
+    "pitch": "Codex: three-act pitch fly-through",
+    "film": "Codex: film rough cut v2",
+    "real_3d_model": "Florian"
+  },
+  "rule": "Original shot assets unchanged; copies preserve every source byte. Current analytical values are context for the owners. The dynamic pitch scoreboard reads committed results; owners review the rebuilt model and labels against this plan.",
+  "current_plan_sha256": "0287c9ea82e50ef9c5dbb66a6598958c146211b3bcfe113b2b82891c5e61adde",
+  "files": {
+    "pitch": {
+      "source": "twin/shots/seattle-pitch-2080.json",
+      "source_sha256": "ee46e3f2976633b24f9abec623fec2bb57e4ea39e5abaf0d92e3d01e66598819",
+      "review_copy": "data/presentation/seattle-pitch-2080.json"
+    },
+    "film": {
+      "source": "twin/shots/seattle-film-2080.json",
+      "source_sha256": "f6686d61f89cd890f4a36bce4b671c8be7b0efcdaa247bec41d1e5a416e7097d",
+      "review_copy": "data/presentation/seattle-film-2080.json"
+    }
+  },
+  "plan_numbers": {
+    "landslide_residents": 0.0,
+    "landslide_reduction": 100,
+    "year10_moved": 60052.9,
+    "freed_ha": 1680.75971364927
+  }
+}

@@ -1,0 +1,200 @@
+{
+ "city": "seattle",
+ "hazards": [
+  "quake_pga",
+  "liquefaction",
+  "landslide",
+  "wildfire"
+ ],
+ "kind": "toolkit maps read out, no simulation",
+ "inputs": {
+  "grid_100m": "8057e9fd01d762ba",
+  "buildings": [
+   "9a3189f8c2b1a511",
+   "f7f7bae6c1351f45",
+   "c8da7baf8f53693d",
+   "2b08578da35d5e94"
+  ],
+  "substations": "dc92b3a3510442c8",
+  "roads": "bf1b94835716bc61",
+  "check_city": "91365d9e4bb2bf67",
+  "files": [
+   "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif"
+  ]
+ },
+ "residents": 709946,
+ "buildings_total": 300581,
+ "substations_total": 30,
+ "quake": {
+  "pga_g_min": 0.283,
+  "pga_g_max": 0.355,
+  "pga_g_resident_weighted_mean": 0.307,
+  "residents_at_0_1_g_or_more": 709946,
+  "note": "475-year peak ground acceleration on rock, 5 km cells (GEM 2023): the city covers a handful of cells, so shaking is one number for the city, not a street map. Site amplification is not in the data."
+ },
+ "classes": {
+  "liquefaction": {
+   "by_class": [
+    {
+     "class": "very low",
+     "residents": 65858
+    },
+    {
+     "class": "low",
+     "residents": 62542
+    },
+    {
+     "class": "moderate",
+     "residents": 479708
+    },
+    {
+     "class": "high",
+     "residents": 52216
+    },
+    {
+     "class": "very high",
+     "residents": 28804
+    }
+   ],
+   "residents_without_class": 20818
+  },
+  "landslide": {
+   "by_class": [
+    {
+     "class": "very low",
+     "residents": 56087
+    },
+    {
+     "class": "low",
+     "residents": 504284
+    },
+    {
+     "class": "moderate",
+     "residents": 140720
+    },
+    {
+     "class": "high",
+     "residents": 8855
+    },
+    {
+     "class": "very high",
+     "residents": 0
+    }
+   ],
+   "residents_without_class": 0
+  }
+ },
+ "zones": {
+  "liquefaction": {
+   "residents": 81020,
+   "share_of_residents": 0.1141,
+   "buildings": 30519,
+   "buildings_with_height": 21111,
+   "buildings_over_20_m": 542,
+   "substations": 5,
+   "substation_names": [
+    "Union Street Substation",
+    "Waterfront Streetcar Rectifier Sub. No. 20",
+    "Massachusetts Substation",
+    "South Substation",
+    "Creston-Nelson Substation"
+   ],
+   "road_km": 1477.4,
+   "road_km_share": 0.151
+  },
+  "landslide": {
+   "residents": 149575,
+   "share_of_residents": 0.2107,
+   "buildings": 70880,
+   "buildings_with_height": 47064,
+   "buildings_over_20_m": 505,
+   "substations": 6,
+   "substation_names": [
+    "unnamed 823058",
+    "unnamed 823112",
+    "North Broadway Rectifier Sub. No. 13",
+    "unnamed 823128",
+    "Delridge Substation",
+    "Creston-Nelson Substation"
+   ],
+   "road_km": 2329.3,
+   "road_km_share": 0.2381
+  },
+  "wildfire": {
+   "residents": 15836,
+   "share_of_residents": 0.0223,
+   "buildings": 8919,
+   "buildings_with_height": 5682,
+   "buildings_over_20_m": 112,
+   "substations": 1,
+   "substation_names": [
+    "unnamed 823128"
+   ],
+   "road_km": 497.2,
+   "road_km_share": 0.0508
+  },
+  "flood_river": {
+   "residents": 11079,
+   "share_of_residents": 0.0156,
+   "buildings": 8449,
+   "buildings_with_height": 5676,
+   "buildings_over_20_m": 96,
+   "substations": 2,
+   "substation_names": [
+    "Massachusetts Substation",
+    "South Substation"
+   ],
+   "road_km": 865.4,
+   "road_km_share": 0.0885
+  },
+  "flood_coast": {
+   "residents": 2872,
+   "share_of_residents": 0.004,
+   "buildings": 1971,
+   "buildings_with_height": 1118,
+   "buildings_over_20_m": 19,
+   "substations": 0,
+   "substation_names": [],
+   "road_km": 180.8,
+   "road_km_share": 0.0185
+  }
+ },
+ "check": {
+  "liquefaction": {
+   "check_city": 81020.4,
+   "ours": 81020.4,
+   "deviation": 0.0
+  },
+  "landslide": {
+   "check_city": 149575.2,
+   "ours": 149575.2,
+   "deviation": 0.0
+  },
+  "wildfire": {
+   "check_city": 15836.4,
+   "ours": 15836.4,
+   "deviation": 0.0
+  },
+  "flood_river": {
+   "check_city": 11079.3,
+   "ours": 11079.3,
+   "deviation": 0.0
+  },
+  "flood_coast": {
+   "check_city": 2871.9,
+   "ours": 2871.9,
+   "deviation": 0.0
+  }
+ },
+ "assumptions": [
+  "A building, a substation or a road segment is in a zone when 50% or more of its 100 m cell is.",
+  "Liquefaction and landslide are 1 km susceptibility classes: they say where the ground is prone, not what fails in a given quake or storm."
+ ],
+ "cannot_show": [
+  "Ground shaking per street or per building (no site amplification, 5 km cells).",
+  "Damage per building: needs a fragility curve by construction type; the building data has footprint and height only.",
+  "Where a slide runs out, how deep liquefied ground settles, or which pipes and bridges break.",
+  "Fire spread: wildfire is a map of where homes meet vegetation, not a burn model."
+ ],
+ "receipt_record": "20261206T105709Z-own-2084fe"
+}

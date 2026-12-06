@@ -1,0 +1,550 @@
+{
+ "city": "Seattle",
+ "key": "seattle",
+ "style": "compact_sponge",
+ "style_title": "Compact sponge city",
+ "sites": [
+  {
+   "id": "F01",
+   "concept": "Rocking timber blocks (every new 8-storey block)",
+   "use": "homes",
+   "answers": [],
+   "cells": 2523,
+   "touches": [],
+   "zone_share_mean": {
+    "flood_river": 0.0,
+    "flood_coast": 0.0,
+    "liquefaction": 0.0,
+    "landslide": 0.0,
+    "wildfire": 0.0
+   },
+   "residents_today": 70265.34618679807,
+   "residents_plan": 291123.46247592714,
+   "residents_plan_in_zone": {},
+   "built_m2_plan": 7180060.646364115,
+   "cells_clear": 2523,
+   "residents_plan_on_blocked_cells": 0.0,
+   "verdict": "pass",
+   "reasons": []
+  },
+  {
+   "id": "F02",
+   "concept": "Duwamish Sponge Delta (cloudburst marsh, Heron Line, Pump Grove)",
+   "use": "open",
+   "answers": [
+    "flood_coast",
+    "flood_river",
+    "liquefaction"
+   ],
+   "cells": 983,
+   "touches": [
+    "flood_river",
+    "flood_coast",
+    "liquefaction",
+    "landslide",
+    "wildfire"
+   ],
+   "zone_share_mean": {
+    "flood_river": 0.610374241521618,
+    "flood_coast": 0.07912427209704236,
+    "liquefaction": 0.8320345883830882,
+    "landslide": 0.3987995933661747,
+    "wildfire": 0.032492785531712934
+   },
+   "residents_today": 13953.848975336528,
+   "residents_plan": 0.0,
+   "residents_plan_in_zone": {
+    "flood_river": 0.0,
+    "flood_coast": 0.0,
+    "liquefaction": 0.0,
+    "landslide": 0.0,
+    "wildfire": 0.0
+   },
+   "built_m2_plan": 0.0,
+   "cells_clear": 559,
+   "residents_plan_on_blocked_cells": 0.0,
+   "verdict": "fail",
+   "reasons": [
+    "419 of 983 cells in landslide, which the design does not answer",
+    "48 of 983 cells in wildfire, which the design does not answer"
+   ]
+  },
+  {
+   "id": "F03",
+   "concept": "Seattle Powerhouse hub tower on shelter site S01",
+   "use": "occupied",
+   "answers": [],
+   "cells": 1,
+   "touches": [],
+   "zone_share_mean": {
+    "flood_river": 0.0,
+    "flood_coast": 0.0,
+    "liquefaction": 0.0,
+    "landslide": 0.0,
+    "wildfire": 0.0
+   },
+   "residents_today": 0.0,
+   "residents_plan": 0.0,
+   "residents_plan_in_zone": {},
+   "built_m2_plan": 2349.442626953125,
+   "cells_clear": 1,
+   "residents_plan_on_blocked_cells": 0.0,
+   "verdict": "pass",
+   "reasons": []
+  },
+  {
+   "id": "F04",
+   "concept": "Base-isolated resilience hubs on the 96 shelter sites",
+   "use": "occupied",
+   "answers": [],
+   "cells": 86,
+   "touches": [],
+   "zone_share_mean": {
+    "flood_river": 0.0,
+    "flood_coast": 0.0,
+    "liquefaction": 0.0,
+    "landslide": 0.0,
+    "wildfire": 0.0
+   },
+   "residents_today": 2087.4278161525726,
+   "residents_plan": 4164.796717410847,
+   "residents_plan_in_zone": {},
+   "built_m2_plan": 173498.1964077085,
+   "cells_clear": 86,
+   "residents_plan_on_blocked_cells": 0.0,
+   "verdict": "pass",
+   "reasons": []
+  },
+  {
+   "id": "F05",
+   "concept": "Cable car station: Queen Anne hilltop",
+   "use": "occupied",
+   "answers": [],
+   "cells": 1,
+   "touches": [
+    "liquefaction"
+   ],
+   "zone_share_mean": {
+    "flood_river": 0.0,
+    "flood_coast": 0.0,
+    "liquefaction": 1.0,
+    "landslide": 0.0,
+    "wildfire": 0.0
+   },
+   "residents_today": 31.700992584228516,
+   "residents_plan": 0.0,
+   "residents_plan_in_zone": {
+    "liquefaction": 0.0
+   },
+   "built_m2_plan": 0.0,
+   "cells_clear": 0,
+   "residents_plan_on_blocked_cells": 0.0,
+   "verdict": "fail",
+   "reasons": [
+    "1 of 1 cells in liquefaction, which the design does not answer"
+   ],
+   "nearest_clear": {
+    "lon": -122.35369,
+    "lat": 47.63721,
+    "distance_m": 270
+   }
+  },
+  {
+   "id": "F06",
+   "concept": "Cable car station: Seattle Center",
+   "use": "occupied",
+   "answers": [],
+   "cells": 1,
+   "touches": [],
+   "zone_share_mean": {
+    "flood_river": 0.0,
+    "flood_coast": 0.0,
+    "liquefaction": 0.0,
+    "landslide": 0.0,
+    "wildfire": 0.0
+   },
+   "residents_today": 0.0,
+   "residents_plan": 0.0,
+   "residents_plan_in_zone": {},
+   "built_m2_plan": 1409.42333984375,
+   "cells_clear": 1,
+   "residents_plan_on_blocked_cells": 0.0,
+   "verdict": "pass",
+   "reasons": []
+  },
+  {
+   "id": "F07",
+   "concept": "Cable car station: Olympic Sculpture Park waterfront",
+   "use": "occupied",
+   "answers": [],
+   "cells": 1,
+   "touches": [
+    "flood_river"
+   ],
+   "zone_share_mean": {
+    "flood_river": 0.9399999976158142,
+    "flood_coast": 0.0,
+    "liquefaction": 0.0,
+    "landslide": 0.0,
+    "wildfire": 0.0
+   },
+   "residents_today": 0.0,
+   "residents_plan": 0.0,
+   "residents_plan_in_zone": {
+    "flood_river": 0.0
+   },
+   "built_m2_plan": 293.2287292480469,
+   "cells_clear": 0,
+   "residents_plan_on_blocked_cells": 0.0,
+   "verdict": "fail",
+   "reasons": [
+    "1 of 1 cells in flood_river, which the design does not answer"
+   ],
+   "nearest_clear": {
+    "lon": -122.35458,
+    "lat": 47.61745,
+    "distance_m": 120
+   }
+  },
+  {
+   "id": "F08",
+   "concept": "Cable car line, Queen Anne to the waterfront (aerial, nobody lives on it)",
+   "use": "aerial",
+   "answers": [],
+   "cells": 40,
+   "touches": [
+    "flood_river",
+    "liquefaction"
+   ],
+   "zone_share_mean": {
+    "flood_river": 0.031499999761581424,
+    "flood_coast": 0.0,
+    "liquefaction": 0.23000000044703484,
+    "landslide": 0.0,
+    "wildfire": 0.0
+   },
+   "residents_today": 1057.3776330947876,
+   "residents_plan": 1757.5224392099608,
+   "residents_plan_in_zone": {
+    "flood_river": 0.0,
+    "liquefaction": 37.703419674983905
+   },
+   "built_m2_plan": 82482.48224730062,
+   "cells_clear": 27,
+   "residents_plan_on_blocked_cells": 94.25854778289795,
+   "verdict": "pass",
+   "reasons": []
+  },
+  {
+   "id": "F09",
+   "concept": "Yesler Terrace pile spine (hillside blocks)",
+   "use": "homes",
+   "answers": [
+    "landslide",
+    "liquefaction"
+   ],
+   "cells": 84,
+   "touches": [
+    "liquefaction",
+    "landslide"
+   ],
+   "zone_share_mean": {
+    "flood_river": 0.0,
+    "flood_coast": 0.0,
+    "liquefaction": 0.047142859016145976,
+    "landslide": 0.3000000002128737,
+    "wildfire": 0.0
+   },
+   "residents_today": 3254.2453842163086,
+   "residents_plan": 5326.677909030259,
+   "residents_plan_in_zone": {
+    "liquefaction": 0.0,
+    "landslide": 34.423790109512055
+   },
+   "built_m2_plan": 175237.37585779512,
+   "cells_clear": 84,
+   "residents_plan_on_blocked_cells": 0.0,
+   "verdict": "pass",
+   "reasons": []
+  },
+  {
+   "id": "F10",
+   "concept": "Base isolators under Pioneer Square",
+   "use": "kept_homes",
+   "answers": [
+    "landslide",
+    "liquefaction"
+   ],
+   "cells": 101,
+   "touches": [
+    "flood_river",
+    "flood_coast",
+    "liquefaction"
+   ],
+   "zone_share_mean": {
+    "flood_river": 0.2574257436807793,
+    "flood_coast": 0.07762376272516085,
+    "liquefaction": 0.5558415843118535,
+    "landslide": 0.0,
+    "wildfire": 0.0
+   },
+   "residents_today": 2801.071692466736,
+   "residents_plan": 480.94854122400284,
+   "residents_plan_in_zone": {
+    "flood_river": 0.0,
+    "flood_coast": 0.0,
+    "liquefaction": 0.0
+   },
+   "built_m2_plan": 189147.01117134094,
+   "cells_clear": 52,
+   "residents_plan_on_blocked_cells": 0.0,
+   "verdict": "fail",
+   "reasons": [
+    "46 of 101 cells in flood_river, which the design does not answer",
+    "16 of 101 cells in flood_coast, which the design does not answer"
+   ]
+  },
+  {
+   "id": "F11",
+   "concept": "Base isolators under Pike Place Market",
+   "use": "kept_homes",
+   "answers": [
+    "landslide",
+    "liquefaction"
+   ],
+   "cells": 18,
+   "touches": [
+    "flood_coast",
+    "liquefaction"
+   ],
+   "zone_share_mean": {
+    "flood_river": 0.0,
+    "flood_coast": 0.002222222172551685,
+    "liquefaction": 1.0,
+    "landslide": 0.0,
+    "wildfire": 0.0
+   },
+   "residents_today": 1203.6827487945557,
+   "residents_plan": 0.0,
+   "residents_plan_in_zone": {
+    "flood_coast": 0.0,
+    "liquefaction": 0.0
+   },
+   "built_m2_plan": 31773.420654296875,
+   "cells_clear": 17,
+   "residents_plan_on_blocked_cells": 0.0,
+   "verdict": "fail",
+   "reasons": [
+    "1 of 18 cells in flood_coast, which the design does not answer"
+   ]
+  },
+  {
+   "id": "F12",
+   "concept": "Warft quarter: Duwamish workplaces on raised plinths",
+   "use": "workplace",
+   "answers": [
+    "flood_coast",
+    "flood_river",
+    "liquefaction"
+   ],
+   "cells": 2453,
+   "touches": [
+    "flood_river",
+    "flood_coast",
+    "liquefaction",
+    "landslide",
+    "wildfire"
+   ],
+   "zone_share_mean": {
+    "flood_river": 0.8185901275869721,
+    "flood_coast": 0.3468668111651237,
+    "liquefaction": 0.7435426011809124,
+    "landslide": 0.24453730180804895,
+    "wildfire": 0.005152874066210794
+   },
+   "residents_today": 258.4393666982651,
+   "residents_plan": 0.0,
+   "residents_plan_in_zone": {
+    "flood_river": 0.0,
+    "flood_coast": 0.0,
+    "liquefaction": 0.0,
+    "landslide": 0.0,
+    "wildfire": 0.0
+   },
+   "built_m2_plan": 4587395.40464133,
+   "cells_clear": 1789,
+   "residents_plan_on_blocked_cells": 0.0,
+   "verdict": "fail",
+   "reasons": [
+    "664 of 2,453 cells in landslide, which the design does not answer",
+    "21 of 2,453 cells in wildfire, which the design does not answer"
+   ]
+  },
+  {
+   "id": "F13",
+   "concept": "Floating offices on the Duwamish Waterway",
+   "use": "workplace",
+   "answers": [
+    "flood_coast",
+    "flood_river",
+    "liquefaction"
+   ],
+   "cells": 0,
+   "touches": [],
+   "zone_share_mean": {
+    "flood_river": 0.0,
+    "flood_coast": 0.0,
+    "liquefaction": 0.0,
+    "landslide": 0.0,
+    "wildfire": 0.0
+   },
+   "residents_today": 0.0,
+   "residents_plan": 0.0,
+   "residents_plan_in_zone": {},
+   "built_m2_plan": 0.0,
+   "cells_clear": 0,
+   "residents_plan_on_blocked_cells": 0.0,
+   "verdict": "fail",
+   "reasons": [
+    "no cell: outside the city boundary, or no empty cell at 100 m"
+   ]
+  },
+  {
+   "id": "F14",
+   "concept": "Floating pavilion and offices on Lake Union",
+   "use": "workplace",
+   "answers": [
+    "flood_coast",
+    "flood_river"
+   ],
+   "cells": 85,
+   "touches": [
+    "landslide"
+   ],
+   "zone_share_mean": {
+    "flood_river": 0.0,
+    "flood_coast": 0.0,
+    "liquefaction": 0.0,
+    "landslide": 0.04870588271056905,
+    "wildfire": 0.0
+   },
+   "residents_today": 0.0,
+   "residents_plan": 0.0,
+   "residents_plan_in_zone": {
+    "landslide": 0.0
+   },
+   "built_m2_plan": 0.0,
+   "cells_clear": 79,
+   "residents_plan_on_blocked_cells": 0.0,
+   "verdict": "fail",
+   "reasons": [
+    "6 of 85 cells in landslide, which the design does not answer"
+   ]
+  },
+  {
+   "id": "F15",
+   "concept": "Ember-proof 5-ft skirt on buildings in the wildfire zone",
+   "use": "retrofit",
+   "answers": [
+    "wildfire"
+   ],
+   "cells": 585,
+   "touches": [
+    "flood_river",
+    "flood_coast",
+    "liquefaction",
+    "landslide",
+    "wildfire"
+   ],
+   "zone_share_mean": {
+    "flood_river": 0.07208547048015981,
+    "flood_coast": 0.016000000056293276,
+    "liquefaction": 0.09623931624695786,
+    "landslide": 0.32919658143550923,
+    "wildfire": 0.7049595094771467
+   },
+   "residents_today": 757.0366804813966,
+   "residents_plan": 732.9340687175281,
+   "residents_plan_in_zone": {
+    "flood_river": 0.0,
+    "flood_coast": 0.0,
+    "liquefaction": 0.0,
+    "landslide": 20.183549637101823,
+    "wildfire": 18.84022593973044
+   },
+   "built_m2_plan": 322038.6971449852,
+   "cells_clear": 287,
+   "residents_plan_on_blocked_cells": 74.10835361480713,
+   "verdict": "pass",
+   "reasons": []
+  },
+  {
+   "id": "F16",
+   "concept": "Cable car station: Queen Anne hilltop, moved to the nearest clear cell",
+   "use": "occupied",
+   "answers": [],
+   "cells": 1,
+   "touches": [],
+   "zone_share_mean": {
+    "flood_river": 0.0,
+    "flood_coast": 0.0,
+    "liquefaction": 0.0,
+    "landslide": 0.0,
+    "wildfire": 0.0
+   },
+   "residents_today": 29.17340087890625,
+   "residents_plan": 77.49398662609289,
+   "residents_plan_in_zone": {},
+   "built_m2_plan": 3638.971331063226,
+   "cells_clear": 1,
+   "residents_plan_on_blocked_cells": 0.0,
+   "verdict": "pass",
+   "reasons": []
+  },
+  {
+   "id": "F17",
+   "concept": "Cable car station: waterfront, moved to the nearest clear cell",
+   "use": "occupied",
+   "answers": [],
+   "cells": 1,
+   "touches": [],
+   "zone_share_mean": {
+    "flood_river": 0.0,
+    "flood_coast": 0.0,
+    "liquefaction": 0.0,
+    "landslide": 0.0,
+    "wildfire": 0.0
+   },
+   "residents_today": 108.061279296875,
+   "residents_plan": 108.061279296875,
+   "residents_plan_in_zone": {},
+   "built_m2_plan": 2872.918212890625,
+   "cells_clear": 1,
+   "residents_plan_on_blocked_cells": 0.0,
+   "verdict": "pass",
+   "reasons": []
+  }
+ ],
+ "sources": [
+  "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+  "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+  "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+  "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+  "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+  "data/toolkit/20261206T024800Z-export_features-ea847c/substations_fc315b3e.geojson",
+  "data/toolkit/20261206T024759Z-export_features-6f56dd/railways_e69b56d7.geojson",
+  "data/flair/seattle-sites.json",
+  "data/siting/seattle-shelters.geojson",
+  "data/heritage/seattle-districts.geojson",
+  "tools/styles.json"
+ ],
+ "call_ids": [
+  "8057e9fd01d762ba",
+  "708d7abb87db6deb",
+  "9ea99f75ea2cd102",
+  "965543ae744133ee",
+  "e5c185c075cb8d35",
+  "dc92b3a3510442c8",
+  "534d8e077a8321ab"
+ ]
+}

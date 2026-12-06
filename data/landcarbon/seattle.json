@@ -1,0 +1,477 @@
+{
+ "city": "Seattle",
+ "key": "seattle",
+ "toolkit_today": {
+  "call_id": "91365d9e4bb2bf67",
+  "biomass_carbon_t": 823117.6913368448,
+  "green_ha": 10665.59510106245,
+  "soil_carbon_t": null
+ },
+ "canopy_share": {
+  "park": {
+   "value": 0.3,
+   "status": "assumption",
+   "source": "3-30-300 rule, 30% canopy per neighbourhood (docs/research/city-design-principles.md, S7)"
+  },
+  "forest": {
+   "value": 1.0,
+   "status": "assumption",
+   "source": "a forest is closed canopy; no source"
+  },
+  "wetland": {
+   "value": 0.0,
+   "status": "assumption",
+   "source": "no trees counted on wetland and water squares; no source"
+  }
+ },
+ "sources": [
+  "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+  "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+  "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+  "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+  "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+  "data/toolkit/20261206T024800Z-export_features-ea847c/substations_fc315b3e.geojson",
+  "data/toolkit/20261206T024759Z-export_features-6f56dd/railways_e69b56d7.geojson",
+  "tools/styles.json",
+  "tools/scorecard_constants.json",
+  "tools/energy_constants.json"
+ ],
+ "styles": {
+  "garden": {
+   "city": {
+    "area_ha": 36754.58466883986,
+    "cover_ha": {
+     "tree cover": 9735.186724328703,
+     "shrubland": 0.0,
+     "grassland": 960.537361525583,
+     "cropland": 12.49508024758629,
+     "built-up": 10918.500598759736,
+     "bare": 148.46879400579735,
+     "snow and ice": 0.0,
+     "water": 14977.546170716461,
+     "wetland": 1.849941440289342,
+     "mangroves": 0.0,
+     "moss and lichen": 0.0
+    }
+   },
+   "new_homes": {
+    "cells": 5912,
+    "area_ha": 3977.378836347923,
+    "cover_today_ha": {
+     "tree cover": 1092.3796590826666,
+     "shrubland": 0.0,
+     "grassland": 131.56218915082738,
+     "cropland": 1.9100694065777,
+     "built-up": 2723.5332543751238,
+     "bare": 8.332633718517295,
+     "snow and ice": 0.0,
+     "water": 19.661031708016992,
+     "wetland": 0.0,
+     "mangroves": 0.0,
+     "moss and lichen": 0.0
+    },
+    "buildable_ha": 2723.5332543751238,
+    "buildable_by_class_ha": {
+     "built-up": 2723.5332543751238,
+     "grassland": 0.0,
+     "cropland": 0.0,
+     "bare": 0.0,
+     "shrubland": 0.0,
+     "moss and lichen": 0.0
+    },
+    "built_on_ha": 1906.4732780625866,
+    "built_on_by_class_ha": {
+     "built-up": 1906.4732780625866,
+     "grassland": 0.0,
+     "cropland": 0.0,
+     "bare": 0.0,
+     "shrubland": 0.0,
+     "moss and lichen": 0.0
+    },
+    "reserved_for_trees_ha": 817.0599763125371,
+    "tree_cover_inside_cells_ha": 1092.3796590826666
+   },
+   "emptied": {
+    "cells": 5671,
+    "area_ha": 3816.678091517319,
+    "cover_today_ha": {
+     "tree cover": 1858.8033626343185,
+     "shrubland": 0.0,
+     "grassland": 217.36663781963694,
+     "cropland": 2.378060327565139,
+     "built-up": 1488.5634630121358,
+     "bare": 14.440742478407087,
+     "snow and ice": 0.0,
+     "water": 235.12582614167167,
+     "wetland": 0.0,
+     "mangroves": 0.0,
+     "moss and lichen": 0.0
+    },
+    "freed_built_ha": 774.363348297298,
+    "freed_built_by_use_ha": {
+     "forest": 774.363348297298
+    },
+    "tree_cover_inside_cells_ha": 1858.8033626343185
+   },
+   "tree_cover": {
+    "today_ha": 9735.186724328703,
+    "cleared_ha": 0.0,
+    "after_ha": 9735.186724328703,
+    "planted_potential_ha": 1591.4233246098352,
+    "planted_by_source_ha": {
+     "reserve in new districts": 817.0599763125371,
+     "forest": 774.363348297298
+    },
+    "with_planting_at_maturity_ha": 11326.610048938539
+   },
+   "biomass": {
+    "today_mgc": 823117.6916286983,
+    "lost_upper_bound_mgc": 0.0,
+    "after_mgc": 823117.6916286983,
+    "open_ground_built_on_ha": 0.0,
+    "open_ground_built_on_without_biomass_value_ha": 0.0,
+    "city_cells_without_value": 21966,
+    "land_cells_without_value": 597,
+    "mgc_per_ha_of_tree_cover_today": 83.61152132089026,
+    "cells_with_tree_cover_and_value": 27477,
+    "planting_potential_mgc": 133061.3252361773,
+    "with_planting_at_maturity_mgc": 956179.0168648756
+   },
+   "soil": {
+    "carbon": null,
+    "newly_sealed_ha": 0.0,
+    "unsealed_ha": 774.363348297298,
+    "built_on_already_built_up_ha": 1906.4732780625866
+   },
+   "title": "Garden city"
+  },
+  "sponge": {
+   "city": {
+    "area_ha": 36754.58466883986,
+    "cover_ha": {
+     "tree cover": 9735.186724328703,
+     "shrubland": 0.0,
+     "grassland": 960.537361525583,
+     "cropland": 12.49508024758629,
+     "built-up": 10918.500598759736,
+     "bare": 148.46879400579735,
+     "snow and ice": 0.0,
+     "water": 14977.546170716461,
+     "wetland": 1.849941440289342,
+     "mangroves": 0.0,
+     "moss and lichen": 0.0
+    }
+   },
+   "new_homes": {
+    "cells": 5811,
+    "area_ha": 3910.9955440734057,
+    "cover_today_ha": {
+     "tree cover": 1338.437349818714,
+     "shrubland": 0.0,
+     "grassland": 92.0530081599084,
+     "cropland": 0.5387155801379736,
+     "built-up": 2459.393629795207,
+     "bare": 4.165948738922932,
+     "snow and ice": 0.0,
+     "water": 16.406891410206256,
+     "wetland": 0.0,
+     "mangroves": 0.0,
+     "moss and lichen": 0.0
+    },
+    "buildable_ha": 2459.393629795207,
+    "buildable_by_class_ha": {
+     "built-up": 2459.393629795207,
+     "grassland": 0.0,
+     "cropland": 0.0,
+     "bare": 0.0,
+     "shrubland": 0.0,
+     "moss and lichen": 0.0
+    },
+    "built_on_ha": 2213.4542668156864,
+    "built_on_by_class_ha": {
+     "built-up": 2213.4542668156864,
+     "grassland": 0.0,
+     "cropland": 0.0,
+     "bare": 0.0,
+     "shrubland": 0.0,
+     "moss and lichen": 0.0
+    },
+    "reserved_for_trees_ha": 245.9393629795207,
+    "tree_cover_inside_cells_ha": 1338.437349818714
+   },
+   "emptied": {
+    "cells": 10490,
+    "area_ha": 7060.8468788597775,
+    "cover_today_ha": {
+     "tree cover": 3690.5376666690277,
+     "shrubland": 0.0,
+     "grassland": 305.50226448331864,
+     "cropland": 2.9637302778188315,
+     "built-up": 2787.116282319791,
+     "bare": 15.579063391898373,
+     "snow and ice": 0.0,
+     "water": 259.1478714056258,
+     "wetland": 0.0,
+     "mangroves": 0.0,
+     "moss and lichen": 0.0
+    },
+    "freed_built_ha": 1546.327315114469,
+    "freed_built_by_use_ha": {
+     "park": 1332.6155358823662,
+     "wetland": 213.71177923210263
+    },
+    "tree_cover_inside_cells_ha": 3690.5376666690277
+   },
+   "tree_cover": {
+    "today_ha": 9735.186724328703,
+    "cleared_ha": 0.0,
+    "after_ha": 9735.186724328703,
+    "planted_potential_ha": 645.7240237442305,
+    "planted_by_source_ha": {
+     "reserve in new districts": 245.9393629795207,
+     "park": 399.7846607647098,
+     "wetland": 0.0
+    },
+    "with_planting_at_maturity_ha": 10380.910748072934
+   },
+   "biomass": {
+    "today_mgc": 823117.6916286983,
+    "lost_upper_bound_mgc": 0.0,
+    "after_mgc": 823117.6916286983,
+    "open_ground_built_on_ha": 0.0,
+    "open_ground_built_on_without_biomass_value_ha": 0.0,
+    "city_cells_without_value": 21966,
+    "land_cells_without_value": 597,
+    "mgc_per_ha_of_tree_cover_today": 83.61152132089026,
+    "cells_with_tree_cover_and_value": 27477,
+    "planting_potential_mgc": 53989.96797870178,
+    "with_planting_at_maturity_mgc": 877107.6596074001
+   },
+   "soil": {
+    "carbon": null,
+    "newly_sealed_ha": 0.0,
+    "unsealed_ha": 1546.327315114469,
+    "built_on_already_built_up_ha": 2213.4542668156864
+   },
+   "title": "Sponge city"
+  },
+  "compact": {
+   "city": {
+    "area_ha": 36754.58466883986,
+    "cover_ha": {
+     "tree cover": 9735.186724328703,
+     "shrubland": 0.0,
+     "grassland": 960.537361525583,
+     "cropland": 12.49508024758629,
+     "built-up": 10918.500598759736,
+     "bare": 148.46879400579735,
+     "snow and ice": 0.0,
+     "water": 14977.546170716461,
+     "wetland": 1.849941440289342,
+     "mangroves": 0.0,
+     "moss and lichen": 0.0
+    }
+   },
+   "new_homes": {
+    "cells": 2340,
+    "area_ha": 1574.9320559328694,
+    "cover_today_ha": {
+     "tree cover": 628.4616127768056,
+     "shrubland": 0.0,
+     "grassland": 34.8893999683966,
+     "cropland": 0.13468659368569638,
+     "built-up": 906.5530473312949,
+     "bare": 1.3658278249792777,
+     "snow and ice": 0.0,
+     "water": 3.527480665529018,
+     "wetland": 0.0,
+     "mangroves": 0.0,
+     "moss and lichen": 0.0
+    },
+    "buildable_ha": 906.5530473312949,
+    "buildable_by_class_ha": {
+     "built-up": 906.5530473312949,
+     "grassland": 0.0,
+     "cropland": 0.0,
+     "bare": 0.0,
+     "shrubland": 0.0,
+     "moss and lichen": 0.0
+    },
+    "built_on_ha": 906.5530473312949,
+    "built_on_by_class_ha": {
+     "built-up": 906.5530473312949,
+     "grassland": 0.0,
+     "cropland": 0.0,
+     "bare": 0.0,
+     "shrubland": 0.0,
+     "moss and lichen": 0.0
+    },
+    "reserved_for_trees_ha": 0.0,
+    "tree_cover_inside_cells_ha": 628.4616127768056
+   },
+   "emptied": {
+    "cells": 10494,
+    "area_ha": 7063.478949921926,
+    "cover_today_ha": {
+     "tree cover": 3690.5494100261426,
+     "shrubland": 0.0,
+     "grassland": 303.58483703934456,
+     "cropland": 2.9637302778188315,
+     "built-up": 2791.6299489278294,
+     "bare": 15.572288464756237,
+     "snow and ice": 0.0,
+     "water": 259.17873511828145,
+     "wetland": 0.0,
+     "mangroves": 0.0,
+     "moss and lichen": 0.0
+    },
+    "freed_built_ha": 1550.08488854719,
+    "freed_built_by_use_ha": {
+     "park": 1550.08488854719
+    },
+    "tree_cover_inside_cells_ha": 3690.5494100261426
+   },
+   "tree_cover": {
+    "today_ha": 9735.186724328703,
+    "cleared_ha": 0.0,
+    "after_ha": 9735.186724328703,
+    "planted_potential_ha": 465.025466564157,
+    "planted_by_source_ha": {
+     "reserve in new districts": 0.0,
+     "park": 465.025466564157
+    },
+    "with_planting_at_maturity_ha": 10200.21219089286
+   },
+   "biomass": {
+    "today_mgc": 823117.6916286983,
+    "lost_upper_bound_mgc": 0.0,
+    "after_mgc": 823117.6916286983,
+    "open_ground_built_on_ha": 0.0,
+    "open_ground_built_on_without_biomass_value_ha": 0.0,
+    "city_cells_without_value": 21966,
+    "land_cells_without_value": 597,
+    "mgc_per_ha_of_tree_cover_today": 83.61152132089026,
+    "cells_with_tree_cover_and_value": 27477,
+    "planting_potential_mgc": 38881.48671238595,
+    "with_planting_at_maturity_mgc": 861999.1783410842
+   },
+   "soil": {
+    "carbon": null,
+    "newly_sealed_ha": 0.0,
+    "unsealed_ha": 1550.08488854719,
+    "built_on_already_built_up_ha": 906.5530473312949
+   },
+   "title": "Compact city"
+  },
+  "compact_sponge": {
+   "city": {
+    "area_ha": 36754.58466883986,
+    "cover_ha": {
+     "tree cover": 9735.186724328703,
+     "shrubland": 0.0,
+     "grassland": 960.537361525583,
+     "cropland": 12.49508024758629,
+     "built-up": 10918.500598759736,
+     "bare": 148.46879400579735,
+     "snow and ice": 0.0,
+     "water": 14977.546170716461,
+     "wetland": 1.849941440289342,
+     "mangroves": 0.0,
+     "moss and lichen": 0.0
+    }
+   },
+   "new_homes": {
+    "cells": 2859,
+    "area_ha": 1924.2074299966937,
+    "cover_today_ha": {
+     "tree cover": 748.0006550922943,
+     "shrubland": 0.0,
+     "grassland": 46.41881215137194,
+     "cropland": 0.2222976038598618,
+     "built-up": 1124.2142123138751,
+     "bare": 1.8239713133721056,
+     "snow and ice": 0.0,
+     "water": 3.527480665529018,
+     "wetland": 0.0,
+     "mangroves": 0.0,
+     "moss and lichen": 0.0
+    },
+    "buildable_ha": 1124.2142123138751,
+    "buildable_by_class_ha": {
+     "built-up": 1124.2142123138751,
+     "grassland": 0.0,
+     "cropland": 0.0,
+     "bare": 0.0,
+     "shrubland": 0.0,
+     "moss and lichen": 0.0
+    },
+    "built_on_ha": 1011.7927910824876,
+    "built_on_by_class_ha": {
+     "built-up": 1011.7927910824876,
+     "grassland": 0.0,
+     "cropland": 0.0,
+     "bare": 0.0,
+     "shrubland": 0.0,
+     "moss and lichen": 0.0
+    },
+    "reserved_for_trees_ha": 112.42142123138751,
+    "tree_cover_inside_cells_ha": 748.0006550922943
+   },
+   "emptied": {
+    "cells": 11259,
+    "area_ha": 7578.45663686465,
+    "cover_today_ha": {
+     "tree cover": 3954.9274209871633,
+     "shrubland": 0.0,
+     "grassland": 317.8275633416548,
+     "cropland": 3.0580320610141656,
+     "built-up": 3025.5166465631232,
+     "bare": 15.996152426608298,
+     "snow and ice": 0.0,
+     "water": 261.13082106267234,
+     "wetland": 0.0,
+     "mangroves": 0.0,
+     "moss and lichen": 0.0
+    },
+    "freed_built_ha": 1680.75971364927,
+    "freed_built_by_use_ha": {
+     "park": 1467.0479344171672,
+     "wetland": 213.71177923210263
+    },
+    "tree_cover_inside_cells_ha": 3954.9274209871633
+   },
+   "tree_cover": {
+    "today_ha": 9735.186724328703,
+    "cleared_ha": 0.0,
+    "after_ha": 9735.186724328703,
+    "planted_potential_ha": 552.5358015565376,
+    "planted_by_source_ha": {
+     "reserve in new districts": 112.42142123138751,
+     "park": 440.11438032515014,
+     "wetland": 0.0
+    },
+    "with_planting_at_maturity_ha": 10287.722525885241
+   },
+   "biomass": {
+    "today_mgc": 823117.6916286983,
+    "lost_upper_bound_mgc": 0.0,
+    "after_mgc": 823117.6916286983,
+    "open_ground_built_on_ha": 0.0,
+    "open_ground_built_on_without_biomass_value_ha": 0.0,
+    "city_cells_without_value": 21966,
+    "land_cells_without_value": 597,
+    "mgc_per_ha_of_tree_cover_today": 83.61152132089026,
+    "cells_with_tree_cover_and_value": 27477,
+    "planting_potential_mgc": 46198.35895239964,
+    "with_planting_at_maturity_mgc": 869316.050581098
+   },
+   "soil": {
+    "carbon": null,
+    "newly_sealed_ha": 0.0,
+    "unsealed_ha": 1680.75971364927,
+    "built_on_already_built_up_ha": 1011.7927910824876
+   },
+   "title": "Compact sponge city"
+  }
+ }
+}

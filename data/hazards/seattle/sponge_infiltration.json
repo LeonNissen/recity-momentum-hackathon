@@ -1,0 +1,276 @@
+{
+ "city": "seattle",
+ "hazard": "cloudburst (pluvial flood; not a toolkit hazard layer)",
+ "kind": "own model (landlab OverlandFlow) on toolkit elevation",
+ "inputs": {
+  "export_grid_20m": [
+   "d3c7c9c89492eacb",
+   "ce4ba5659c43fecf"
+  ],
+  "files": [
+   "data/toolkit/20261206T024843Z-export_grid-bece5c/grid_20m_4cc9ee4f.tif",
+   "data/toolkit/20261206T024852Z-export_grid-97377c/grid_20m_13a290d2.tif"
+  ],
+  "shown_plan": "data/rehousing/seattle-plan-compact_sponge.tif",
+  "storage_plan": [
+   "data/styles/seattle-compact_sponge.geojson",
+   "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+   "agentic/runs/seattle-20261205-230256/state.json",
+   "data/styles/seattle.json",
+   "tools/hazards/sponge.py",
+   "tools/hazards/cloudburst.py"
+  ]
+ },
+ "box": [
+  -122.37479620975006,
+  47.522675160490934,
+  -122.3081412156684,
+  47.567770587753735
+ ],
+ "overlay": "img/sponge_infiltration_overlay.png",
+ "overlay_note": "the overlay is in UTM cells of the box; corners are the box, so it is off by a few metres when placed by its corners",
+ "rain": {
+  "mm": 22.6,
+  "hours": 1.0,
+  "source": "City of Seattle Stormwater Manual, July 2021, Appendix F, Table F.18 (page F-66): 100-year, 60-minute intensity 0.89 in/hr = 22.6 mm in one hour. https://www.seattle.gov/documents/Departments/SDCI/Codes/StormwaterCode/2021SWManualApxFHydrologicAnalysisClean.pdf"
+ },
+ "grid": {
+  "cells": 64262,
+  "cell_m": 20.0,
+  "crs": "EPSG:32610"
+ },
+ "timestep": {
+  "rule": "adaptive (de Almeida stability), capped at 30 s",
+  "min_s": 0.46,
+  "max_s": 30.0,
+  "steps": 2124
+ },
+ "simulated_hours": 2.0,
+ "wall_seconds": 8.5,
+ "series": [
+  {
+   "minute": 0,
+   "km2_over_30cm": 0.0,
+   "residents_in_cells_over_30cm_model": 0,
+   "p99_depth_m": 0.0,
+   "residents_in_cells_over_30cm_plan": 0,
+   "storage_used_m3": 631.79,
+   "infiltrated_m3": 4.71
+  },
+  {
+   "minute": 10,
+   "km2_over_30cm": 0.0,
+   "residents_in_cells_over_30cm_model": 0,
+   "p99_depth_m": 0.02,
+   "residents_in_cells_over_30cm_plan": 0,
+   "storage_used_m3": 14814.28,
+   "infiltrated_m3": 96.67
+  },
+  {
+   "minute": 20,
+   "km2_over_30cm": 0.009,
+   "residents_in_cells_over_30cm_model": 31,
+   "p99_depth_m": 0.09,
+   "residents_in_cells_over_30cm_plan": 3,
+   "storage_used_m3": 30389.17,
+   "infiltrated_m3": 189.17
+  },
+  {
+   "minute": 30,
+   "km2_over_30cm": 0.07,
+   "residents_in_cells_over_30cm_model": 117,
+   "p99_depth_m": 0.16,
+   "residents_in_cells_over_30cm_plan": 32,
+   "storage_used_m3": 44186.4,
+   "infiltrated_m3": 282.65
+  },
+  {
+   "minute": 40,
+   "km2_over_30cm": 0.16,
+   "residents_in_cells_over_30cm_model": 244,
+   "p99_depth_m": 0.23,
+   "residents_in_cells_over_30cm_plan": 99,
+   "storage_used_m3": 56099.36,
+   "infiltrated_m3": 376.73
+  },
+  {
+   "minute": 50,
+   "km2_over_30cm": 0.255,
+   "residents_in_cells_over_30cm_model": 410,
+   "p99_depth_m": 0.3,
+   "residents_in_cells_over_30cm_plan": 169,
+   "storage_used_m3": 66288.3,
+   "infiltrated_m3": 470.97
+  },
+  {
+   "minute": 60,
+   "km2_over_30cm": 0.353,
+   "residents_in_cells_over_30cm_model": 574,
+   "p99_depth_m": 0.38,
+   "residents_in_cells_over_30cm_plan": 287,
+   "storage_used_m3": 75015.98,
+   "infiltrated_m3": 565.05
+  },
+  {
+   "minute": 70,
+   "km2_over_30cm": 0.417,
+   "residents_in_cells_over_30cm_model": 663,
+   "p99_depth_m": 0.42,
+   "residents_in_cells_over_30cm_plan": 363,
+   "storage_used_m3": 75686.5,
+   "infiltrated_m3": 659.63
+  },
+  {
+   "minute": 80,
+   "km2_over_30cm": 0.448,
+   "residents_in_cells_over_30cm_model": 721,
+   "p99_depth_m": 0.44,
+   "residents_in_cells_over_30cm_plan": 405,
+   "storage_used_m3": 75936.97,
+   "infiltrated_m3": 753.53
+  },
+  {
+   "minute": 90,
+   "km2_over_30cm": 0.46,
+   "residents_in_cells_over_30cm_model": 748,
+   "p99_depth_m": 0.45,
+   "residents_in_cells_over_30cm_plan": 428,
+   "storage_used_m3": 76047.36,
+   "infiltrated_m3": 847.84
+  },
+  {
+   "minute": 100,
+   "km2_over_30cm": 0.47,
+   "residents_in_cells_over_30cm_model": 767,
+   "p99_depth_m": 0.46,
+   "residents_in_cells_over_30cm_plan": 437,
+   "storage_used_m3": 76109.16,
+   "infiltrated_m3": 941.84
+  },
+  {
+   "minute": 110,
+   "km2_over_30cm": 0.477,
+   "residents_in_cells_over_30cm_model": 775,
+   "p99_depth_m": 0.46,
+   "residents_in_cells_over_30cm_plan": 440,
+   "storage_used_m3": 76135.46,
+   "infiltrated_m3": 1036.08
+  },
+  {
+   "minute": 120,
+   "km2_over_30cm": 0.48,
+   "residents_in_cells_over_30cm_model": 778,
+   "p99_depth_m": 0.47,
+   "residents_in_cells_over_30cm_plan": 441,
+   "storage_used_m3": 76133.07,
+   "infiltrated_m3": 1130.09
+  }
+ ],
+ "design": {
+  "plan": "data/rehousing/seattle-plan-compact_sponge.tif",
+  "at_minute": 120,
+  "residents_in_box_today": 37547,
+  "residents_in_box_plan": 24316,
+  "residents_in_cells_over_30cm_today": 778,
+  "residents_in_cells_over_30cm_plan": 441,
+  "buildings_in_box": 21636,
+  "buildings_in_cells_over_30cm_today": 300,
+  "buildings_in_cells_over_30cm_plan": 138,
+  "note": "Same shown-plan residents, with the stated local storage measure on plan cells. Own model; not scored zone exposure."
+ },
+ "check": {
+  "rain_m3": 571798,
+  "water_on_the_grid_at_the_end_m3": 494536,
+  "balance_error": 2e-06,
+  "overlap_of_water_over_30cm_with_river_zone": 0.019,
+  "note": "Rain = surface-water increase + storage increase + infiltration; closed edges. Storage initially full is subtracted from the balance."
+ },
+ "assumptions": [
+  "Uniform rain; no storm drains, evaporation or outside inflow. Local storage and optional infiltration as stated in retention.",
+  "Manning's n 0.05 everywhere.",
+  "The elevation is a surface model: roofs and tree crowns act as walls and hollows between them fill. Depths in such pits are artefacts."
+ ],
+ "use": "Picture for one scene: where water collects. No exposure count comes from it; the cells-over-30-cm series is shown to describe the run, not to score.",
+ "retention": {
+  "mode": "infiltration",
+  "assumptions": {
+   "street_share_of_receiving_cell": 0.2,
+   "street_reservoir_depth_m": 0.15,
+   "street_void_fraction": 0.3,
+   "court_share_of_receiving_cell": 0.1,
+   "court_ponding_depth_m": 0.3,
+   "basin_share_of_freed_footprint": 0.3,
+   "basin_ponding_depth_m": 0.5,
+   "basin_max_slope_degrees": 5.0,
+   "main_infiltration_mm_h": 0.0,
+   "sensitivity_infiltration_mm_h": 5.0
+  },
+  "infiltration_mm_h_on_receiving_facilities": 5.0,
+  "installed_in_box_m3": 117279.16,
+  "active_capacity_m3": 117279.16,
+  "capacity_by_kind_in_box_m3": {
+   "street": 3390.27,
+   "court": 11300.9,
+   "basin": 102587.98
+  },
+  "initial_storage_m3": 0.0,
+  "cell_ledger": "data/hazards/seattle/sponge_cells.geojson",
+  "shown_plan_sha256": "0287c9ea82e50ef9c5dbb66a6598958c146211b3bcfe113b2b82891c5e61adde",
+  "agent_park_connections": [
+   {
+    "id": "r1-merge-7",
+    "cell": 28464,
+    "row": 131,
+    "col": 147,
+    "lon": -122.32763465733379,
+    "lat": 47.61654910768142,
+    "already_on_storage_cell": false,
+    "proposal_source": "agentic/runs/seattle-20261205-230256/state.json",
+    "in_simulation_box": false
+   },
+   {
+    "id": "r1-merge-8",
+    "cell": 28111,
+    "row": 129,
+    "col": 147,
+    "lon": -122.32763465733379,
+    "lat": 47.61834573824966,
+    "already_on_storage_cell": false,
+    "proposal_source": "agentic/runs/seattle-20261205-230256/state.json",
+    "in_simulation_box": false
+   },
+   {
+    "id": "r2-merge-10",
+    "cell": 15597,
+    "row": 73,
+    "col": 92,
+    "lon": -122.37704199796036,
+    "lat": 47.66865139416035,
+    "already_on_storage_cell": false,
+    "proposal_source": "agentic/runs/seattle-20261205-230256/state.json",
+    "in_simulation_box": false
+   },
+   {
+    "id": "r2-merge-11",
+    "cell": 30791,
+    "row": 144,
+    "col": 160,
+    "lon": -122.31595655864024,
+    "lat": 47.604871008987864,
+    "already_on_storage_cell": false,
+    "proposal_source": "agentic/runs/seattle-20261205-230256/state.json",
+    "in_simulation_box": false
+   }
+  ],
+  "note": "Finite local off-surface storage. Unlimited inlet rate within each treated cell; no remote routing or terrain excavation. Initially empty except full mode; zero infiltration except sensitivity. Facility water is separate from inhabited surface depth.",
+  "final_storage_m3": 76133.07,
+  "additional_captured_m3": 77263.16,
+  "infiltrated_m3": 1130.09,
+  "balance_error": 2e-06
+ },
+ "software": {
+  "landlab": "2.12.0",
+  "numpy": "2.5.5"
+ },
+ "receipt_record": "20261206T105929Z-own-aabec5"
+}

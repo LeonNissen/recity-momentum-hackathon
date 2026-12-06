@@ -1,0 +1,446 @@
+{
+ "city": "seattle",
+ "hazard": "flood_river",
+ "kind": "own model (SUMO 1 s steps) on toolkit roads and population",
+ "inputs": {
+  "roads": "bf1b94835716bc61",
+  "export_grid_20m": [
+   "d3c7c9c89492eacb",
+   "ce4ba5659c43fecf"
+  ],
+  "grid_100m": "8057e9fd01d762ba"
+ },
+ "timestep": "1 second",
+ "box": [
+  -122.37479620975006,
+  47.522675160490934,
+  -122.3081412156684,
+  47.567770587753735
+ ],
+ "network": {
+  "build_seconds": 3.4,
+  "road_segments_in_box": 4475,
+  "by_class": {
+   "service": 2525,
+   "tertiary": 275,
+   "residential": 1172,
+   "unclassified": 205,
+   "primary": 124,
+   "trunk": 26,
+   "secondary": 76,
+   "motorway": 72
+  },
+  "junctions": 1452,
+  "directed_edges": 3972,
+  "lane_km": 564.7
+ },
+ "demand": {
+  "residents_in_zone_in_box": 4839,
+  "residents_per_car": 2.5,
+  "cars_needed": 1975,
+  "cars_simulated": 1974,
+  "share_simulated": 1.0,
+  "shelter_candidate_edges": 1094
+ },
+ "runs": [
+  {
+   "shelters": 3,
+   "cars": 1974,
+   "arrived_by_cut_off": 1974,
+   "not_arrived_at_cut_off": 0,
+   "cut_off_minutes": 180.0,
+   "minutes_until_50_percent_arrived": 31.8,
+   "minutes_until_95_percent_arrived": 62.6,
+   "last_arrival_minutes": 93.3,
+   "tail": "complete",
+   "mean_trip_minutes": 17.9,
+   "mean_trip_km": 4.39,
+   "mean_time_lost_in_traffic_minutes": 13.1,
+   "wall_seconds": 17.0,
+   "shelter_sites": [
+    [
+     -122.332832,
+     47.526929
+    ],
+    [
+     -122.372954,
+     47.566458
+    ],
+    [
+     -122.311996,
+     47.567442
+    ]
+   ],
+   "arrival_curve": [
+    [
+     0,
+     0
+    ],
+    [
+     5,
+     55
+    ],
+    [
+     10,
+     183
+    ],
+    [
+     15,
+     355
+    ],
+    [
+     20,
+     555
+    ],
+    [
+     25,
+     736
+    ],
+    [
+     30,
+     921
+    ],
+    [
+     35,
+     1102
+    ],
+    [
+     40,
+     1249
+    ],
+    [
+     45,
+     1395
+    ],
+    [
+     50,
+     1538
+    ],
+    [
+     55,
+     1676
+    ],
+    [
+     60,
+     1817
+    ],
+    [
+     65,
+     1922
+    ],
+    [
+     70,
+     1965
+    ],
+    [
+     75,
+     1967
+    ],
+    [
+     80,
+     1969
+    ],
+    [
+     85,
+     1971
+    ],
+    [
+     90,
+     1973
+    ],
+    [
+     95,
+     1974
+    ],
+    [
+     100,
+     1974
+    ],
+    [
+     105,
+     1974
+    ],
+    [
+     110,
+     1974
+    ],
+    [
+     115,
+     1974
+    ],
+    [
+     120,
+     1974
+    ],
+    [
+     125,
+     1974
+    ],
+    [
+     130,
+     1974
+    ],
+    [
+     135,
+     1974
+    ],
+    [
+     140,
+     1974
+    ],
+    [
+     145,
+     1974
+    ],
+    [
+     150,
+     1974
+    ],
+    [
+     155,
+     1974
+    ],
+    [
+     160,
+     1974
+    ],
+    [
+     165,
+     1974
+    ],
+    [
+     170,
+     1974
+    ],
+    [
+     175,
+     1974
+    ],
+    [
+     180,
+     1974
+    ]
+   ],
+   "trips_file": "evacuation_trips_3.json"
+  },
+  {
+   "shelters": 8,
+   "cars": 1974,
+   "arrived_by_cut_off": 1974,
+   "not_arrived_at_cut_off": 0,
+   "cut_off_minutes": 180.0,
+   "minutes_until_50_percent_arrived": 25.0,
+   "minutes_until_95_percent_arrived": 49.0,
+   "last_arrival_minutes": 93.2,
+   "tail": "complete",
+   "mean_trip_minutes": 10.9,
+   "mean_trip_km": 2.72,
+   "mean_time_lost_in_traffic_minutes": 7.5,
+   "wall_seconds": 8.8,
+   "shelter_sites": [
+    [
+     -122.332832,
+     47.526929
+    ],
+    [
+     -122.372954,
+     47.566458
+    ],
+    [
+     -122.311996,
+     47.567442
+    ],
+    [
+     -122.374626,
+     47.535573
+    ],
+    [
+     -122.319114,
+     47.54925
+    ],
+    [
+     -122.355951,
+     47.549091
+    ],
+    [
+     -122.357131,
+     47.522859
+    ],
+    [
+     -122.349891,
+     47.53552
+    ]
+   ],
+   "arrival_curve": [
+    [
+     0,
+     0
+    ],
+    [
+     5,
+     100
+    ],
+    [
+     10,
+     294
+    ],
+    [
+     15,
+     506
+    ],
+    [
+     20,
+     743
+    ],
+    [
+     25,
+     988
+    ],
+    [
+     30,
+     1232
+    ],
+    [
+     35,
+     1464
+    ],
+    [
+     40,
+     1613
+    ],
+    [
+     45,
+     1760
+    ],
+    [
+     50,
+     1902
+    ],
+    [
+     55,
+     1946
+    ],
+    [
+     60,
+     1952
+    ],
+    [
+     65,
+     1957
+    ],
+    [
+     70,
+     1962
+    ],
+    [
+     75,
+     1967
+    ],
+    [
+     80,
+     1969
+    ],
+    [
+     85,
+     1971
+    ],
+    [
+     90,
+     1973
+    ],
+    [
+     95,
+     1974
+    ],
+    [
+     100,
+     1974
+    ],
+    [
+     105,
+     1974
+    ],
+    [
+     110,
+     1974
+    ],
+    [
+     115,
+     1974
+    ],
+    [
+     120,
+     1974
+    ],
+    [
+     125,
+     1974
+    ],
+    [
+     130,
+     1974
+    ],
+    [
+     135,
+     1974
+    ],
+    [
+     140,
+     1974
+    ],
+    [
+     145,
+     1974
+    ],
+    [
+     150,
+     1974
+    ],
+    [
+     155,
+     1974
+    ],
+    [
+     160,
+     1974
+    ],
+    [
+     165,
+     1974
+    ],
+    [
+     170,
+     1974
+    ],
+    [
+     175,
+     1974
+    ],
+    [
+     180,
+     1974
+    ]
+   ],
+   "trips_file": "evacuation_trips_8.json"
+  }
+ ],
+ "design": {
+  "plan": "data/rehousing/seattle-plan-compact_sponge.tif",
+  "residents_in_zone_in_box_today": 4937,
+  "residents_in_zone_in_box_plan": 0,
+  "cars_needed_plan": 0,
+  "note": "After the re-housing plan (our own model) this many residents are left to evacuate from the same cells; no second SUMO run."
+ },
+ "check": {
+  "check_city_residents_in_zone": 11079.3,
+  "share_of_the_zone_in_the_box": 0.437
+ },
+ "assumptions": [
+  "Lanes and speed per road class as in DRIVE; every road is two-way; junctions have SUMO's default right of way, no signals.",
+  "2.5 residents per car; everyone drives; all leave within 30 minutes; no traffic besides the evacuees.",
+  "Shelter sites are road edges beside ground outside the river, coastal, liquefaction and landslide zones, picked far apart. They are not planned sites.",
+  "Roads stay open: water on the road, closed bridges and through traffic on the motorways are not modelled."
+ ],
+ "use": "Shows what more shelters buy in minutes. The minutes are model output, not a measured evacuation time.",
+ "receipt_record": "20261206T105817Z-own-5c9208"
+}

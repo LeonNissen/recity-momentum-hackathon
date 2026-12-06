@@ -1,0 +1,135 @@
+{
+ "rows": {
+  "flood_river": {
+   "cell_share": {
+    "today": 8356.679318236187,
+    "leave": 5077.725515473634,
+    "stay_lived": 0.0,
+    "stay_empty": 3278.953802762553,
+    "new": 0.0,
+    "after": 3278.953802762553
+   },
+   "touch": {
+    "today": 9101.0,
+    "leave": 5524.0,
+    "stay_lived": 21.0,
+    "stay_empty": 3556.0,
+    "new": 0.0,
+    "after": 3577.0
+   }
+  },
+  "flood_coast": {
+   "cell_share": {
+    "today": 2021.6494164578617,
+    "leave": 913.2251278106123,
+    "stay_lived": 0.0,
+    "stay_empty": 1108.4242886472493,
+    "new": 0.0,
+    "after": 1108.4242886472493
+   },
+   "touch": {
+    "today": 2231.0,
+    "leave": 903.0,
+    "stay_lived": 3.0,
+    "stay_empty": 1325.0,
+    "new": 0.0,
+    "after": 1328.0
+   }
+  },
+  "liquefaction": {
+   "cell_share": {
+    "today": 30329.960022956133,
+    "leave": 27079.980020217597,
+    "stay_lived": 0.0,
+    "stay_empty": 3249.9800027385354,
+    "new": 0.0,
+    "after": 3249.9800027385354
+   },
+   "touch": {
+    "today": 30518.0,
+    "leave": 27259.0,
+    "stay_lived": 0.0,
+    "stay_empty": 3259.0,
+    "new": 0.0,
+    "after": 3259.0
+   }
+  },
+  "landslide": {
+   "cell_share": {
+    "today": 70240.68917709216,
+    "leave": 67602.38584138267,
+    "stay_lived": 0.0,
+    "stay_empty": 2638.3033357094973,
+    "new": 0.0,
+    "after": 2638.3033357094973
+   },
+   "touch": {
+    "today": 70879.0,
+    "leave": 68204.0,
+    "stay_lived": 0.0,
+    "stay_empty": 2675.0,
+    "new": 0.0,
+    "after": 2675.0
+   }
+  },
+  "wildfire": {
+   "cell_share": {
+    "today": 9104.140883091837,
+    "leave": 8450.460884386674,
+    "stay_lived": 0.0,
+    "stay_empty": 653.6799987051636,
+    "new": 0.0,
+    "after": 653.6799987051636
+   },
+   "touch": {
+    "today": 9936.0,
+    "leave": 9234.0,
+    "stay_lived": 6.0,
+    "stay_empty": 696.0,
+    "new": 0.0,
+    "after": 702.0
+   }
+  }
+ },
+ "city": {
+  "today": 300577.0,
+  "leave": 101680.0,
+  "stay_lived": 188367.0,
+  "stay_empty": 10530.0,
+  "new": 17607.057767928207,
+  "after": 216504.0577679282
+ },
+ "mean_footprint_m2": 142.75857487296554,
+ "new_footprint_m2": 2513558.4746554084,
+ "cells_with_new_footprint": 2863,
+ "city_name": "Seattle",
+ "key": "seattle",
+ "style": "compact_sponge",
+ "title": "Compact sponge city",
+ "buildings_inside_boundary": 300577,
+ "built_rule": "designer card",
+ "held_cells": 378,
+ "sources": [
+  "data/toolkit/20261206T032509Z-export_grid-007ed6/grid_10m_f29e481a.tif",
+  "data/toolkit/20261206T032516Z-export_grid-1768f2/grid_10m_b32b81dc.tif",
+  "data/toolkit/20261206T032521Z-export_grid-ebb7fd/grid_10m_4f9ca1f4.tif",
+  "data/toolkit/20261206T032525Z-export_grid-0bd9db/grid_10m_7a0cb9ec.tif",
+  "data/toolkit/20261206T032530Z-export_grid-a164b5/grid_10m_d8decc74.tif",
+  "data/toolkit/20261206T032535Z-export_grid-5221f2/grid_10m_5f0f5af3.tif",
+  "data/toolkit/20261206T032540Z-export_grid-728623/grid_10m_9dce0328.tif",
+  "data/toolkit/20261206T032545Z-export_grid-f9a2de/grid_10m_87b00106.tif",
+  "data/toolkit/20261206T024832Z-export_features-a93409/buildings_fcd05e8e.geojson",
+  "data/toolkit/20261206T024833Z-export_features-7e30f9/buildings_45212d2b.geojson",
+  "data/toolkit/20261206T024833Z-export_features-4e7b80/buildings_fbaa13a0.geojson",
+  "data/toolkit/20261206T024834Z-export_features-48cd2b/buildings_25d49a9b.geojson",
+  "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+  "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+  "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+  "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+  "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+  "data/toolkit/20261206T024800Z-export_features-ea847c/substations_fc315b3e.geojson",
+  "data/toolkit/20261206T024759Z-export_features-6f56dd/railways_e69b56d7.geojson",
+  "tools/styles.json",
+  "tools/buildings_after.py"
+ ]
+}

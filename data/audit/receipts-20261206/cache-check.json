@@ -1,0 +1,13 @@
+{
+  "artifact_scope": "Local primary cached model, read-only; not a browser run or regenerated export",
+  "model_id": "084dcc7bb5f275867bd0bb498c6b2fd1415dc52c7ec194a0e798cb9fe0954c44",
+  "plan_id": "16af88886608b45b94f62490849a173bc3e6b5f94f2e1b61d52b208cf3686703",
+  "cache_path": "/Users/felix/Code/momentum-resilient-city/twin/public/data/seattle/seattle-plan.json",
+  "cache_sha256": "b3bcfe772273e6eb5b0420056a2ec784fa66a8f6e0c964f5d8c549d89f35d434",
+  "plan_path": "data/rehousing/seattle-plan-compact_sponge.tif",
+  "plan_sha256": "d3461518a1c6ff99e71cd8ccb37fd061092981692f673f227e4ee3b1e790622d",
+  "checked_cells": 54619,
+  "absolute_tolerance_residents": 0.001,
+  "mismatches": [],
+  "method": "For each raw model cell r<row>c<col>, compare before/after with rasterio.read([1,2]) at [row,col]; all rows checked, no sampling"
+}

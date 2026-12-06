@@ -1,0 +1,89 @@
+{
+  "city": "seattle",
+  "style": "compact_sponge",
+  "what": "Derived arguments for the README grader guide (#i215): arithmetic over receipted inputs, no new measurement",
+  "sources": [
+    "results/numbers.json",
+    "data/energy/seattle.json",
+    "data/phasing/seattle.json"
+  ],
+  "numbers": {
+    "solar_plan_gwh": {
+      "value": 2776.0,
+      "unit": "GWh per year",
+      "receipt": "seattle.arguments.compact_sponge.solar_plan_gwh",
+      "formula": "seattle.why.compact_sponge.dry_rooftop_mwp.plan x seattle.energy.rooftop_pvout x 365 / 1000",
+      "meaning": "Panels installed on every dry roof of the plan, at the solar atlas's mean rooftop yield"
+    },
+    "solar_plan_share_of_electricity_today": {
+      "value": 0.299,
+      "unit": "share",
+      "receipt": "seattle.arguments.compact_sponge.solar_plan_share_of_electricity_today",
+      "formula": "solar_plan_gwh / seattle.energy.electricity_today_gwh",
+      "meaning": "Against all of today's electricity, not only homes"
+    },
+    "solar_plan_over_cooling": {
+      "value": 5.67,
+      "unit": "times",
+      "receipt": "seattle.arguments.compact_sponge.solar_plan_over_cooling",
+      "formula": "solar_plan_gwh / seattle.energy.cooling_gwh",
+      "meaning": "Against the 2041-2060 high-emissions cooling demand of homes"
+    },
+    "solar_plan_mwp_over_peak_cooling": {
+      "value": 4.92,
+      "unit": "times",
+      "receipt": "seattle.arguments.compact_sponge.solar_plan_mwp_over_peak_cooling",
+      "formula": "seattle.why.compact_sponge.dry_rooftop_mwp.plan / seattle.energy.peak_cooling_mw",
+      "meaning": "Peak panel output against the peak cooling load; both peak on clear summer afternoons"
+    },
+    "move_years": {
+      "value": 50,
+      "unit": "years",
+      "receipt": "seattle.arguments.compact_sponge.move_years",
+      "formula": "data/phasing/seattle.json last phase year - year receivers are built",
+      "meaning": "The phasing model's move window"
+    },
+    "moves_per_year": {
+      "value": 4804,
+      "unit": "residents per year",
+      "receipt": "seattle.arguments.compact_sponge.moves_per_year",
+      "formula": "seattle.smart_capacity.compact_sponge.transport.movers / move_years",
+      "meaning": "Even spread over the move window"
+    },
+    "moves_per_year_share_of_city": {
+      "value": 0.0068,
+      "unit": "share per year",
+      "receipt": "seattle.arguments.compact_sponge.moves_per_year_share_of_city",
+      "formula": "moves_per_year / seattle.residents_2025",
+      "meaning": "Share of the city moving in a year"
+    },
+    "movers_share_of_city": {
+      "value": 0.338,
+      "unit": "share",
+      "receipt": "seattle.arguments.compact_sponge.movers_share_of_city",
+      "formula": "seattle.smart_capacity.compact_sponge.transport.movers / seattle.residents_2025",
+      "meaning": "Residents who live in a block built after 2030 once the plan is complete"
+    },
+    "shelter_places_over_river_flood_today": {
+      "value": 3.3,
+      "unit": "times",
+      "receipt": "seattle.arguments.compact_sponge.shelter_places_over_river_flood_today",
+      "formula": "seattle.smart_capacity.compact_sponge.shelters.capacity_all_sites / seattle.flood_river.residents",
+      "meaning": "Estimated shelter places against today's river-flood residents"
+    },
+    "river_flood_cut_by_2036": {
+      "value": 0.784,
+      "unit": "share",
+      "receipt": "seattle.arguments.compact_sponge.river_flood_cut_by_2036",
+      "formula": "data/phasing/seattle.json flood_river 2026 vs 2036",
+      "meaning": "Worst-exposed districts move first"
+    },
+    "landslide_cut_by_2036": {
+      "value": 0.272,
+      "unit": "share",
+      "receipt": "seattle.arguments.compact_sponge.landslide_cut_by_2036",
+      "formula": "data/phasing/seattle.json landslide 2026 vs 2036",
+      "meaning": "Same ordering rule, largest zone"
+    }
+  }
+}

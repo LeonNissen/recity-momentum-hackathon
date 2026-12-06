@@ -1,0 +1,4715 @@
+{
+ "city": "seattle",
+ "kind": "own model: probabilistic loss estimate on toolkit hazard maps",
+ "label": "Seattle Fault M7.2 planning loss estimate · toolkit PGA proxy · assumed building types · no safety claim",
+ "use": "Conditional damage-state distributions and facility screening, not wave propagation or an event-specific ShakeMap",
+ "model": {
+  "governing_model": "Lognormal equivalent-PGA structural fragilities + class-conditioned liquefaction settlement + Monte Carlo",
+  "exceedance": "P[D>=ds|PGA] = Phi(ln(PGA/median_ds)/beta)",
+  "combination": "max(shaking damage, settlement damage), independent failure modes assumed",
+  "building_types": [
+   "W1",
+   "W2",
+   "C1L",
+   "C1M",
+   "C1H"
+  ],
+  "damage_states": [
+   "none",
+   "slight",
+   "moderate",
+   "extensive",
+   "complete"
+  ],
+  "beta": 0.64,
+  "fragility_medians_g": {
+   "moderate_code": {
+    "W1": [
+     0.24,
+     0.43,
+     0.91,
+     1.34
+    ],
+    "W2": [
+     0.2,
+     0.35,
+     0.64,
+     1.13
+    ],
+    "C1L": [
+     0.16,
+     0.23,
+     0.41,
+     0.77
+    ],
+    "C1M": [
+     0.13,
+     0.21,
+     0.49,
+     0.89
+    ],
+    "C1H": [
+     0.11,
+     0.18,
+     0.41,
+     0.74
+    ]
+   },
+   "high_code": {
+    "W1": [
+     0.26,
+     0.55,
+     1.28,
+     2.01
+    ],
+    "W2": [
+     0.26,
+     0.56,
+     1.15,
+     2.08
+    ],
+    "C1L": [
+     0.21,
+     0.35,
+     0.7,
+     1.37
+    ],
+    "C1M": [
+     0.15,
+     0.27,
+     0.73,
+     1.61
+    ],
+    "C1H": [
+     0.11,
+     0.22,
+     0.62,
+     1.35
+    ]
+   }
+  },
+  "central_code": "moderate_code for BOTH cities, assumed",
+  "liq_classes": [
+   "very low",
+   "low",
+   "moderate",
+   "high",
+   "very high"
+  ],
+  "liq_conditional_a": [
+   4.16,
+   5.57,
+   6.67,
+   7.67,
+   9.09
+  ],
+  "liq_conditional_b": [
+   1.08,
+   1.18,
+   1.0,
+   0.92,
+   0.82
+  ],
+  "liq_map_proportion": [
+   0.02,
+   0.05,
+   0.1,
+   0.2,
+   0.25
+  ],
+  "settlement_characteristic_inches": [
+   0.0,
+   1.0,
+   2.0,
+   6.0,
+   12.0
+  ],
+  "settlement_severe_median_inches": 10,
+  "settlement_beta": 1.2,
+  "settlement_complete_share": 0.2,
+  "magnitude": 7.2,
+  "groundwater_depth_ft": 5.0
+ },
+ "data": {
+  "toolkit_pga": "GEM 2023 475-year rock PGA, native 5km; NOT DNR event shaking",
+  "toolkit_liquefaction": "Native 1km susceptibility class shares; categorical transfer to Hazus is assumed",
+  "buildings": "Toolkit footprints and heights; no construction, vintage, foundation or occupancy data",
+  "plan": "data/rehousing/seattle-plan-compact_sponge.tif",
+  "plan_sha256": "d3461518a1c6ff99e71cd8ccb37fd061092981692f673f227e4ee3b1e790622d",
+  "residents_today": 709946.10634958,
+  "residents_plan": 709946.1062354848,
+  "source_sha256": {
+   "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif": "53b88e3520e482cfa50c0eb98a316011a7aa2fd35a17687139f6c66b1847bcf1",
+   "data/rehousing/seattle-plan-compact_sponge.tif": "d3461518a1c6ff99e71cd8ccb37fd061092981692f673f227e4ee3b1e790622d",
+   "data/toolkit/20261206T024832Z-export_features-a93409/buildings_fcd05e8e.geojson": "fcd05e8e2cd475fe89d9740eed4f98960672602374a7d2cb7ad50ef74e9b44be",
+   "data/toolkit/20261206T024833Z-export_features-7e30f9/buildings_45212d2b.geojson": "45212d2b8c8257ba4801ff15ec44948b2fbbece2dbca2e21e21148f0cd258177",
+   "data/toolkit/20261206T024833Z-export_features-4e7b80/buildings_fbaa13a0.geojson": "fbaa13a0731e9a871bec12350259a28b4a88d4bd7079ab2a72b3b84cb21459c5",
+   "data/toolkit/20261206T024834Z-export_features-48cd2b/buildings_25d49a9b.geojson": "25d49a9bebfee33952c544860fefc15fee43230eba8f1953a43ea4141e99afdc",
+   "data/toolkit/20261206T024800Z-export_features-ea847c/substations_fc315b3e.geojson": "fc315b3e1341a4b4da150a0b72416f58a6738f93cecc19fcc792be3b20ee62f4",
+   "data/siting/seattle-shelters.geojson": "f3fd5cb15729d9a1711c3e1265d539390dafd318d1b73815dc601347dd32f879",
+   "data/siting/seattle-stops.geojson": "01d319fac8f60439c1b601380e4a8cf1b4005964b9451f640ceedcf5b23f4adb",
+   "tools/hazards/earthquake_loss.py": "49e3f2a610baecfc582d894eb5259600a4799a886146e958c2b49c84f42fbe0b",
+   "tools/hazards/cities.json": "8ed3f066d284fd4b6d05690fd7a94a1e130799a5fac25d568e41c5057f5edfa7"
+  },
+  "call_ids": [
+   "8057e9fd01d762ba",
+   "9a3189f8c2b1a511",
+   "f7f7bae6c1351f45",
+   "c8da7baf8f53693d",
+   "2b08578da35d5e94",
+   "dc92b3a3510442c8"
+  ]
+ },
+ "assumptions": [
+  "M7.2 names DNR's published Seattle Fault event and enters liquefaction duration correction; no rupture or event shaking is computed",
+  "0.75x/1x/1.5x toolkit PGA are assumed demand sensitivities, not time steps, event ShakeMaps or exceedance probabilities",
+  "Hazus equivalent-PGA reference spectrum is Mw~7 WUS soil D and distance>15km; toolkit PGA is on rock; using its numbers directly is an uncalibrated proxy with no site amplification or near-fault spectral correction",
+  "All construction types and moderate-code vintage are assumed from height/footprint: <=2 storeys small W1/large W2; other heights C1L/M/H; 3m/storey, missing height6m",
+  "Resident vulnerability uses today's local proxy floor-area mix in both cities, even where the plan replaces buildings; no code/retrofit improvement assumed",
+  "Cells with residents and no buildings use one virtual C1M resident proxy; virtual proxies never add buildings",
+  "Plan building numbers are retained equivalents of today's stock from buildings_kept; new physical buildings are unplaced and excluded, so this is not a total future-building loss estimate",
+  "Toolkit liquefaction classes transferred to Hazus categories; groundwater5ft, all shallow foundations, characteristic settlement; missing class is unmodelled ground failure",
+  "Ground-failure severe damage split80% extensive/20% complete; shaking and ground-failure states independent; no lateral spreading/surface rupture/landslide loss",
+  "Conditional independent multinomial draws by 100m cell/type; residents proportional to proxy floor area and equal damage fraction within each group; percentiles exclude inventory/epistemic uncertainty",
+  "Facility usable means none/slight damage proxy; shelter/stop support structures assumed C1L moderate code, substations unanchored; no access, network, capacity, utilities or inspection clearance model"
+ ],
+ "sources": [
+  {
+   "url": "https://dnr.wa.gov/sites/default/files/2025-03/ger_seismic_scenario_seattle.pdf",
+   "title": "Washington DNR: Modeling a Magnitude 7.2 Earthquake on the Seattle Fault Zone (2012)",
+   "document_sha256": "dd49013c3ebe7ba33d712b3259b6d1fef71a872cf76bcf65a694dc384ee83294",
+   "use": "Named event magnitude only; its event-specific shaking and regional loss totals are not imported"
+  },
+  {
+   "url": "https://www.fema.gov/sites/default/files/documents/fema_hazus-earthquake-model-technical-manual-5-1.pdf",
+   "title": "FEMA Hazus Earthquake Model Technical Manual 5.1",
+   "document_sha256": "f92baffc2793e060b5167e26f90c0d96615c228acbbab6d14d3c1662c3276ea9",
+   "use": "5.4.3 Tables 5-28/29 equivalent-PGA; 4.2.2 Tables 4-10/11/13 and Eqs4-9/10/11; 5.5 Table5-32; 8.5 Table8-29"
+  }
+ ],
+ "library_docs": {
+  "context7": "Unavailable: monthly quota exceeded; official NumPy2.5/SciPy1.18 documentation fetched instead",
+  "urls": [
+   "https://numpy.org/doc/stable/reference/random/generated/numpy.random.Generator.multinomial.html",
+   "https://docs.scipy.org/doc/scipy/reference/generated/scipy.special.ndtr.html",
+   "https://numpy.org/doc/stable/reference/generated/numpy.savez_compressed.html"
+  ]
+ },
+ "bounds": [
+  -122.46013616174142,
+  47.480454342137314,
+  -122.22387924201799,
+  47.73467756754314
+ ],
+ "crs": "EPSG:4326",
+ "grid": {
+  "rows": 283,
+  "cols": 263,
+  "nominal_cell_m": 100,
+  "row0": "north",
+  "pga_native_m": 5000,
+  "liquefaction_native_m": 1000
+ },
+ "frame_axis": "Assumed PGA intensity multiplier, NOT elapsed time; central estimate is frame1 (1x)",
+ "affected_definition": "Expected moderate-or-worse structural/settlement damage; residents are assigned to proxy buildings, not casualties",
+ "overlay_definition": "Cell resident-weighted probability of moderate-or-worse damage; stock-weighted where no residents; orange-to-red0..1",
+ "frames": [
+  {
+   "label": "0.75× toolkit PGA proxy; assumed intensity sensitivity",
+   "pga_scale": 0.75,
+   "overlay": "earthquake_loss/quake_000.png",
+   "overlay_plan": "earthquake_loss/quake_plan_000.png",
+   "pga_proxy_g_min": 0.212,
+   "pga_proxy_g_max": 0.2666,
+   "distributions": {
+    "today": {
+     "buildings": {
+      "none": {
+       "mean": 129295.76,
+       "p05": 128918.55,
+       "p50": 129296.0,
+       "p95": 129702.8
+      },
+      "slight": {
+       "mean": 83743.926,
+       "p05": 83338.55,
+       "p50": 83731.0,
+       "p95": 84143.9
+      },
+      "moderate": {
+       "mean": 64195.064,
+       "p05": 63853.0,
+       "p50": 64200.0,
+       "p95": 64518.9
+      },
+      "extensive": {
+       "mean": 19332.416,
+       "p05": 19124.0,
+       "p50": 19330.5,
+       "p95": 19551.9
+      },
+      "complete": {
+       "mean": 4009.834,
+       "p05": 3897.1,
+       "p50": 4012.0,
+       "p95": 4113.0
+      }
+     },
+     "residents": {
+      "none": {
+       "mean": 233611.717,
+       "p05": 230492.845,
+       "p50": 233702.962,
+       "p95": 236434.224
+      },
+      "slight": {
+       "mean": 181706.476,
+       "p05": 178589.478,
+       "p50": 181628.898,
+       "p95": 185198.531
+      },
+      "moderate": {
+       "mean": 208863.692,
+       "p05": 205430.425,
+       "p50": 208888.025,
+       "p95": 212546.227
+      },
+      "extensive": {
+       "mean": 71465.307,
+       "p05": 69097.89,
+       "p50": 71273.74,
+       "p95": 74079.055
+      },
+      "complete": {
+       "mean": 14298.914,
+       "p05": 13244.61,
+       "p50": 14225.635,
+       "p95": 15611.792
+      }
+     }
+    },
+    "plan": {
+     "buildings": {
+      "none": {
+       "mean": 87112.645,
+       "p05": 86770.55,
+       "p50": 87109.0,
+       "p95": 87477.8
+      },
+      "slight": {
+       "mean": 55574.434,
+       "p05": 55225.1,
+       "p50": 55580.0,
+       "p95": 55911.35
+      },
+      "moderate": {
+       "mean": 42298.342,
+       "p05": 41993.75,
+       "p50": 42304.0,
+       "p95": 42569.45
+      },
+      "extensive": {
+       "mean": 11606.229,
+       "p05": 11443.2,
+       "p50": 11605.5,
+       "p95": 11768.0
+      },
+      "complete": {
+       "mean": 2310.352,
+       "p05": 2229.0,
+       "p50": 2312.0,
+       "p95": 2389.9
+      }
+     },
+     "residents": {
+      "none": {
+       "mean": 237438.104,
+       "p05": 234146.202,
+       "p50": 237334.546,
+       "p95": 240909.855
+      },
+      "slight": {
+       "mean": 184277.589,
+       "p05": 180978.188,
+       "p50": 184186.996,
+       "p95": 187531.489
+      },
+      "moderate": {
+       "mean": 208919.457,
+       "p05": 205133.397,
+       "p50": 208971.326,
+       "p95": 212655.365
+      },
+      "extensive": {
+       "mean": 66427.359,
+       "p05": 63946.491,
+       "p50": 66314.757,
+       "p95": 69034.682
+      },
+      "complete": {
+       "mean": 12883.597,
+       "p05": 11748.511,
+       "p50": 12867.407,
+       "p95": 14101.937
+      }
+     }
+    }
+   },
+   "expectation": {
+    "today": {
+     "buildings": {
+      "none": 129302.26093316906,
+      "slight": 83741.0673540979,
+      "moderate": 64192.5074651037,
+      "extensive": 19331.14697471765,
+      "complete": 4010.017272911679
+     },
+     "residents": {
+      "none": 233655.25940895872,
+      "slight": 181708.77473270686,
+      "moderate": 208747.02299015102,
+      "extensive": 71539.13805392475,
+      "complete": 14295.91116383873
+     }
+    },
+    "plan": {
+     "buildings": {
+      "none": 87115.37740242465,
+      "slight": 55580.39375855522,
+      "moderate": 42292.42411836542,
+      "extensive": 11600.475571939678,
+      "complete": 2313.329148715018
+     },
+     "residents": {
+      "none": 237485.47444491345,
+      "slight": 184189.44034635156,
+      "moderate": 208868.206183202,
+      "extensive": 66494.10919884096,
+      "complete": 12908.876062176947
+     }
+    }
+   },
+   "facility_counts": {
+    "shelter": {
+     "total": 86,
+     "mean_usable_proxy": 42.727,
+     "p05": 35.0,
+     "p50": 42.5,
+     "p95": 50.0
+    },
+    "substation": {
+     "total": 30,
+     "mean_usable_proxy": 12.547,
+     "p05": 8.0,
+     "p50": 13.0,
+     "p95": 16.44999999999999
+    },
+    "transit_stop": {
+     "total": 22,
+     "mean_usable_proxy": 11.134,
+     "p05": 8.0,
+     "p50": 11.0,
+     "p95": 15.0
+    }
+   },
+   "residents_affected_today": 294582.072,
+   "buildings_affected_today": 87533.672,
+   "residents_affected_plan": 288271.191,
+   "buildings_affected_plan": 56206.229
+  },
+  {
+   "label": "1× toolkit PGA proxy; assumed intensity sensitivity",
+   "pga_scale": 1.0,
+   "overlay": "earthquake_loss/quake_001.png",
+   "overlay_plan": "earthquake_loss/quake_plan_001.png",
+   "pga_proxy_g_min": 0.2827,
+   "pga_proxy_g_max": 0.3554,
+   "distributions": {
+    "today": {
+     "buildings": {
+      "none": {
+       "mean": 82408.674,
+       "p05": 82029.1,
+       "p50": 82413.0,
+       "p95": 82769.9
+      },
+      "slight": {
+       "mean": 86440.229,
+       "p05": 85995.5,
+       "p50": 86440.5,
+       "p95": 86832.0
+      },
+      "moderate": {
+       "mean": 88427.307,
+       "p05": 88044.55,
+       "p50": 88424.0,
+       "p95": 88833.45
+      },
+      "extensive": {
+       "mean": 33290.539,
+       "p05": 33001.75,
+       "p50": 33296.0,
+       "p95": 33555.9
+      },
+      "complete": {
+       "mean": 10010.252,
+       "p05": 9841.75,
+       "p50": 10011.0,
+       "p95": 10166.45
+      }
+     },
+     "residents": {
+      "none": {
+       "mean": 139181.083,
+       "p05": 137061.944,
+       "p50": 139050.682,
+       "p95": 141655.472
+      },
+      "slight": {
+       "mean": 164915.455,
+       "p05": 162064.003,
+       "p50": 165001.467,
+       "p95": 167744.436
+      },
+      "moderate": {
+       "mean": 250665.42,
+       "p05": 247249.258,
+       "p50": 250553.39,
+       "p95": 254878.124
+      },
+      "extensive": {
+       "mean": 119729.755,
+       "p05": 116848.117,
+       "p50": 119671.86,
+       "p95": 122535.359
+      },
+      "complete": {
+       "mean": 35454.394,
+       "p05": 33711.294,
+       "p50": 35391.568,
+       "p95": 37333.534
+      }
+     }
+    },
+    "plan": {
+     "buildings": {
+      "none": {
+       "mean": 55753.748,
+       "p05": 55447.65,
+       "p50": 55751.5,
+       "p95": 56072.6
+      },
+      "slight": {
+       "mean": 57673.174,
+       "p05": 57330.4,
+       "p50": 57680.0,
+       "p95": 58015.85
+      },
+      "moderate": {
+       "mean": 58502.477,
+       "p05": 58180.0,
+       "p50": 58509.5,
+       "p95": 58852.9
+      },
+      "extensive": {
+       "mean": 20805.316,
+       "p05": 20578.55,
+       "p50": 20805.5,
+       "p95": 21021.35
+      },
+      "complete": {
+       "mean": 6167.285,
+       "p05": 6046.0,
+       "p50": 6171.0,
+       "p95": 6286.0
+      }
+     },
+     "residents": {
+      "none": {
+       "mean": 141775.444,
+       "p05": 139174.379,
+       "p50": 141744.926,
+       "p95": 144626.078
+      },
+      "slight": {
+       "mean": 167878.944,
+       "p05": 164526.226,
+       "p50": 167887.361,
+       "p95": 170902.989
+      },
+      "moderate": {
+       "mean": 251687.887,
+       "p05": 247920.484,
+       "p50": 251471.814,
+       "p95": 255871.3
+      },
+      "extensive": {
+       "mean": 114827.668,
+       "p05": 111633.371,
+       "p50": 114762.466,
+       "p95": 117947.629
+      },
+      "complete": {
+       "mean": 33776.163,
+       "p05": 31955.541,
+       "p50": 33757.365,
+       "p95": 35700.149
+      }
+     }
+    }
+   },
+   "expectation": {
+    "today": {
+     "buildings": {
+      "none": 82412.75562343704,
+      "slight": 86445.05340743525,
+      "moderate": 88424.03973042058,
+      "extensive": 33278.5141334986,
+      "complete": 10016.637105208463
+     },
+     "residents": {
+      "none": 139295.20605408604,
+      "slight": 164826.42313492193,
+      "moderate": 250691.6097253516,
+      "extensive": 119641.65399148052,
+      "complete": 35491.21344373997
+     }
+    },
+    "plan": {
+     "buildings": {
+      "none": 55755.319135886326,
+      "slight": 57664.82039507458,
+      "moderate": 58506.53125028366,
+      "extensive": 20803.675184154417,
+      "complete": 6171.654034601044
+     },
+     "residents": {
+      "none": 141829.1407878434,
+      "slight": 167743.62664885566,
+      "moderate": 251798.7610528126,
+      "extensive": 114723.97308265514,
+      "complete": 33850.60466331815
+     }
+    }
+   },
+   "facility_counts": {
+    "shelter": {
+     "total": 86,
+     "mean_usable_proxy": 27.826,
+     "p05": 21.0,
+     "p50": 28.0,
+     "p95": 35.0
+    },
+    "substation": {
+     "total": 30,
+     "mean_usable_proxy": 6.687,
+     "p05": 3.0,
+     "p50": 7.0,
+     "p95": 11.0
+    },
+    "transit_stop": {
+     "total": 22,
+     "mean_usable_proxy": 7.299,
+     "p05": 4.0,
+     "p50": 7.0,
+     "p95": 11.0
+    }
+   },
+   "residents_affected_today": 405824.477,
+   "buildings_affected_today": 131719.191,
+   "residents_affected_plan": 400373.339,
+   "buildings_affected_plan": 85481.86
+  },
+  {
+   "label": "1.5× toolkit PGA proxy; assumed intensity sensitivity",
+   "pga_scale": 1.5,
+   "overlay": "earthquake_loss/quake_002.png",
+   "overlay_plan": "earthquake_loss/quake_plan_002.png",
+   "pga_proxy_g_min": 0.424,
+   "pga_proxy_g_max": 0.5332,
+   "distributions": {
+    "today": {
+     "buildings": {
+      "none": {
+       "mean": 34580.996,
+       "p05": 34318.85,
+       "p50": 34579.0,
+       "p95": 34864.45
+      },
+      "slight": {
+       "mean": 68369.758,
+       "p05": 67970.55,
+       "p50": 68384.0,
+       "p95": 68737.9
+      },
+      "moderate": {
+       "mean": 110725.834,
+       "p05": 110260.1,
+       "p50": 110725.5,
+       "p95": 111146.0
+      },
+      "extensive": {
+       "mean": 56556.949,
+       "p05": 56222.0,
+       "p50": 56558.5,
+       "p95": 56880.6
+      },
+      "complete": {
+       "mean": 30343.463,
+       "p05": 30066.2,
+       "p50": 30349.0,
+       "p95": 30597.35
+      }
+     },
+     "residents": {
+      "none": {
+       "mean": 53531.446,
+       "p05": 52270.407,
+       "p50": 53471.485,
+       "p95": 54918.467
+      },
+      "slight": {
+       "mean": 111810.161,
+       "p05": 109763.584,
+       "p50": 111753.844,
+       "p95": 114060.983
+      },
+      "moderate": {
+       "mean": 255108.755,
+       "p05": 251591.935,
+       "p50": 255015.928,
+       "p95": 258612.027
+      },
+      "extensive": {
+       "mean": 187221.292,
+       "p05": 183952.786,
+       "p50": 187239.444,
+       "p95": 190538.877
+      },
+      "complete": {
+       "mean": 102274.453,
+       "p05": 99716.68,
+       "p50": 102248.226,
+       "p95": 105092.187
+      }
+     }
+    },
+    "plan": {
+     "buildings": {
+      "none": {
+       "mean": 23535.201,
+       "p05": 23313.55,
+       "p50": 23535.5,
+       "p95": 23762.9
+      },
+      "slight": {
+       "mean": 45916.191,
+       "p05": 45621.1,
+       "p50": 45917.5,
+       "p95": 46203.9
+      },
+      "moderate": {
+       "mean": 73675.244,
+       "p05": 73289.1,
+       "p50": 73690.5,
+       "p95": 74031.7
+      },
+      "extensive": {
+       "mean": 36419.754,
+       "p05": 36164.0,
+       "p50": 36420.5,
+       "p95": 36674.45
+      },
+      "complete": {
+       "mean": 19355.609,
+       "p05": 19149.55,
+       "p50": 19353.0,
+       "p95": 19568.8
+      }
+     },
+     "residents": {
+      "none": {
+       "mean": 54617.677,
+       "p05": 52941.438,
+       "p50": 54569.163,
+       "p95": 56275.553
+      },
+      "slight": {
+       "mean": 114109.896,
+       "p05": 111503.85,
+       "p50": 114087.199,
+       "p95": 116591.696
+      },
+      "moderate": {
+       "mean": 257740.372,
+       "p05": 253665.145,
+       "p50": 257837.025,
+       "p95": 261943.596
+      },
+      "extensive": {
+       "mean": 183389.642,
+       "p05": 179741.887,
+       "p50": 183411.659,
+       "p95": 187119.438
+      },
+      "complete": {
+       "mean": 100088.519,
+       "p05": 97057.444,
+       "p50": 100059.735,
+       "p95": 103138.091
+      }
+     }
+    }
+   },
+   "expectation": {
+    "today": {
+     "buildings": {
+      "none": 34576.36945752741,
+      "slight": 68386.59935150018,
+      "moderate": 110701.29734635937,
+      "extensive": 56560.67871126757,
+      "complete": 30352.0551333456
+     },
+     "residents": {
+      "none": 53585.617763744405,
+      "slight": 111776.32905142177,
+      "moderate": 255045.1362523168,
+      "extensive": 187241.0723360482,
+      "complete": 102297.95094604879
+     }
+    },
+    "plan": {
+     "buildings": {
+      "none": 23536.054602794196,
+      "slight": 45938.50154150398,
+      "moderate": 73652.37656611219,
+      "extensive": 36414.54871773591,
+      "complete": 19360.518571853714
+     },
+     "residents": {
+      "none": 54644.46992010239,
+      "slight": 114222.2360354606,
+      "moderate": 257592.84587751774,
+      "extensive": 183372.98430268464,
+      "complete": 100113.57009971948
+     }
+    }
+   },
+   "facility_counts": {
+    "shelter": {
+     "total": 86,
+     "mean_usable_proxy": 11.895,
+     "p05": 7.0,
+     "p50": 12.0,
+     "p95": 17.0
+    },
+    "substation": {
+     "total": 30,
+     "mean_usable_proxy": 1.847,
+     "p05": 0.0,
+     "p50": 2.0,
+     "p95": 4.0
+    },
+    "transit_stop": {
+     "total": 22,
+     "mean_usable_proxy": 3.151,
+     "p05": 1.0,
+     "p50": 3.0,
+     "p95": 6.0
+    }
+   },
+   "residents_affected_today": 544584.16,
+   "buildings_affected_today": 197614.031,
+   "residents_affected_plan": 541079.4,
+   "buildings_affected_plan": 129427.444
+  }
+ ],
+ "central_frame": 1,
+ "distributions": {
+  "today": {
+   "buildings": {
+    "none": {
+     "mean": 82408.674,
+     "p05": 82029.1,
+     "p50": 82413.0,
+     "p95": 82769.9
+    },
+    "slight": {
+     "mean": 86440.229,
+     "p05": 85995.5,
+     "p50": 86440.5,
+     "p95": 86832.0
+    },
+    "moderate": {
+     "mean": 88427.307,
+     "p05": 88044.55,
+     "p50": 88424.0,
+     "p95": 88833.45
+    },
+    "extensive": {
+     "mean": 33290.539,
+     "p05": 33001.75,
+     "p50": 33296.0,
+     "p95": 33555.9
+    },
+    "complete": {
+     "mean": 10010.252,
+     "p05": 9841.75,
+     "p50": 10011.0,
+     "p95": 10166.45
+    }
+   },
+   "residents": {
+    "none": {
+     "mean": 139181.083,
+     "p05": 137061.944,
+     "p50": 139050.682,
+     "p95": 141655.472
+    },
+    "slight": {
+     "mean": 164915.455,
+     "p05": 162064.003,
+     "p50": 165001.467,
+     "p95": 167744.436
+    },
+    "moderate": {
+     "mean": 250665.42,
+     "p05": 247249.258,
+     "p50": 250553.39,
+     "p95": 254878.124
+    },
+    "extensive": {
+     "mean": 119729.755,
+     "p05": 116848.117,
+     "p50": 119671.86,
+     "p95": 122535.359
+    },
+    "complete": {
+     "mean": 35454.394,
+     "p05": 33711.294,
+     "p50": 35391.568,
+     "p95": 37333.534
+    }
+   }
+  },
+  "plan": {
+   "buildings": {
+    "none": {
+     "mean": 55753.748,
+     "p05": 55447.65,
+     "p50": 55751.5,
+     "p95": 56072.6
+    },
+    "slight": {
+     "mean": 57673.174,
+     "p05": 57330.4,
+     "p50": 57680.0,
+     "p95": 58015.85
+    },
+    "moderate": {
+     "mean": 58502.477,
+     "p05": 58180.0,
+     "p50": 58509.5,
+     "p95": 58852.9
+    },
+    "extensive": {
+     "mean": 20805.316,
+     "p05": 20578.55,
+     "p50": 20805.5,
+     "p95": 21021.35
+    },
+    "complete": {
+     "mean": 6167.285,
+     "p05": 6046.0,
+     "p50": 6171.0,
+     "p95": 6286.0
+    }
+   },
+   "residents": {
+    "none": {
+     "mean": 141775.444,
+     "p05": 139174.379,
+     "p50": 141744.926,
+     "p95": 144626.078
+    },
+    "slight": {
+     "mean": 167878.944,
+     "p05": 164526.226,
+     "p50": 167887.361,
+     "p95": 170902.989
+    },
+    "moderate": {
+     "mean": 251687.887,
+     "p05": 247920.484,
+     "p50": 251471.814,
+     "p95": 255871.3
+    },
+    "extensive": {
+     "mean": 114827.668,
+     "p05": 111633.371,
+     "p50": 114762.466,
+     "p95": 117947.629
+    },
+    "complete": {
+     "mean": 33776.163,
+     "p05": 31955.541,
+     "p50": 33757.365,
+     "p95": 35700.149
+    }
+   }
+  }
+ },
+ "expectation": {
+  "today": {
+   "buildings": {
+    "none": 82412.75562343704,
+    "slight": 86445.05340743525,
+    "moderate": 88424.03973042058,
+    "extensive": 33278.5141334986,
+    "complete": 10016.637105208463
+   },
+   "residents": {
+    "none": 139295.20605408604,
+    "slight": 164826.42313492193,
+    "moderate": 250691.6097253516,
+    "extensive": 119641.65399148052,
+    "complete": 35491.21344373997
+   }
+  },
+  "plan": {
+   "buildings": {
+    "none": 55755.319135886326,
+    "slight": 57664.82039507458,
+    "moderate": 58506.53125028366,
+    "extensive": 20803.675184154417,
+    "complete": 6171.654034601044
+   },
+   "residents": {
+    "none": 141829.1407878434,
+    "slight": 167743.62664885566,
+    "moderate": 251798.7610528126,
+    "extensive": 114723.97308265514,
+    "complete": 33850.60466331815
+   }
+  }
+ },
+ "monte_carlo": {
+  "trials": 512,
+  "seed": 138072,
+  "paired_today_plan": true,
+  "percentiles": [
+   5,
+   50,
+   95
+  ],
+  "interval_scope": "Sampling variability conditional on assumed inventory and fixed demand"
+ },
+ "inventory": {
+  "valid_buildings": 300577,
+  "outside_buildings": 4,
+  "missing_height_buildings": 98617,
+  "virtual_cells": 2331,
+  "virtual_residents_today": 20942.476276362504,
+  "virtual_residents_plan": 19715.62504923693,
+  "type_counts": {
+   "W1": 199628,
+   "W2": 2036,
+   "C1L": 73281,
+   "C1M": 23246,
+   "C1H": 2386
+  }
+ },
+ "by_assumed_type": {
+  "W1": {
+   "today": {
+    "residents": {
+     "none": 79819.43057523252,
+     "slight": 79764.24849709458,
+     "moderate": 58239.30409757811,
+     "extensive": 10278.169559405378,
+     "complete": 3126.534125636149
+    },
+    "buildings": {
+     "none": 68613.72716348166,
+     "slight": 68835.93983170792,
+     "moderate": 50422.210786483236,
+     "extensive": 9012.314122170874,
+     "complete": 2743.8080961561127
+    }
+   },
+   "plan": {
+    "residents": {
+     "none": 81296.17734208326,
+     "slight": 81496.14418120078,
+     "moderate": 59655.342352179265,
+     "extensive": 9212.660479424994,
+     "complete": 2859.1824994375447
+    },
+    "buildings": {
+     "none": 46297.579782881294,
+     "slight": 45713.4999184191,
+     "moderate": 33038.811844280855,
+     "extensive": 5172.501350899992,
+     "complete": 1585.607103518703
+    }
+   }
+  },
+  "W2": {
+   "today": {
+    "residents": {
+     "none": 3834.9290038668687,
+     "slight": 4954.942226915041,
+     "moderate": 4378.181023086188,
+     "extensive": 1750.0667480726868,
+     "complete": 364.1426667935439
+    },
+    "buildings": {
+     "none": 494.3748375005404,
+     "slight": 648.2287597147472,
+     "moderate": 579.8151616365585,
+     "extensive": 257.6595553399424,
+     "complete": 55.92168580821719
+    }
+   },
+   "plan": {
+    "residents": {
+     "none": 5312.830069564428,
+     "slight": 6892.643510596945,
+     "moderate": 6110.284759014672,
+     "extensive": 2286.139426196587,
+     "complete": 465.46921940828247
+    },
+    "buildings": {
+     "none": 361.15770216611804,
+     "slight": 469.76456902576285,
+     "moderate": 417.42873400620357,
+     "extensive": 180.05661673728918,
+     "complete": 38.592378064631156
+    }
+   }
+  },
+  "C1L": {
+   "today": {
+    "residents": {
+     "none": 37677.28053564322,
+     "slight": 41713.19674169573,
+     "moderate": 84607.65194177035,
+     "extensive": 63469.85855535622,
+     "complete": 19418.01247239084
+    },
+    "buildings": {
+     "none": 11116.41241862492,
+     "slight": 12343.66385057138,
+     "moderate": 25101.42478309931,
+     "extensive": 18911.65508818599,
+     "complete": 5807.843859518289
+    }
+   },
+   "plan": {
+    "residents": {
+     "none": 37464.201104342486,
+     "slight": 41417.76968698557,
+     "moderate": 83895.10387630513,
+     "extensive": 61416.15217530704,
+     "complete": 18667.94116470333
+    },
+    "buildings": {
+     "none": 7563.047124329621,
+     "slight": 8287.203131108648,
+     "moderate": 16652.631185805734,
+     "extensive": 12103.965857773539,
+     "complete": 3638.152700982397
+    }
+   }
+  },
+  "C1M": {
+   "today": {
+    "residents": {
+     "none": 15754.764816078787,
+     "slight": 32442.923472520404,
+     "moderate": 84569.43971577208,
+     "extensive": 33705.152177171076,
+     "complete": 8916.887353784303
+    },
+    "buildings": {
+     "none": 2056.0270700832734,
+     "slight": 4265.5361507045145,
+     "moderate": 11217.512451232344,
+     "extensive": 4504.4471259175,
+     "complete": 1202.4772020624362
+    }
+   },
+   "plan": {
+    "residents": {
+     "none": 15404.711254756266,
+     "slight": 31600.976225542752,
+     "moderate": 82013.94532403175,
+     "extensive": 31356.852062490438,
+     "complete": 8195.812424606698
+    },
+    "buildings": {
+     "none": 1439.3051039835677,
+     "slight": 2945.216615492155,
+     "moderate": 7622.022728332395,
+     "extensive": 2938.4503007089857,
+     "complete": 768.0052514829246
+    }
+   }
+  },
+  "C1H": {
+   "today": {
+    "residents": {
+     "none": 2208.8011232646236,
+     "slight": 5951.112196696128,
+     "moderate": 18897.032947144937,
+     "extensive": 10438.406951475086,
+     "complete": 3665.6368251351473
+    },
+    "buildings": {
+     "none": 132.21413374661478,
+     "slight": 351.68481473673137,
+     "moderate": 1103.0765479689862,
+     "extensive": 592.4382418842757,
+     "complete": 206.58626166340505
+    }
+   },
+   "plan": {
+    "residents": {
+     "none": 2351.2210170970147,
+     "slight": 6336.093044529505,
+     "moderate": 20124.08474128183,
+     "extensive": 10452.16893923597,
+     "complete": 3662.1993551623
+    },
+    "buildings": {
+     "none": 94.22942252565667,
+     "slight": 249.13616102898357,
+     "moderate": 775.6367578584067,
+     "extensive": 408.70105803456914,
+     "complete": 141.29660055238918
+    }
+   }
+  }
+ },
+ "facilities": {
+  "definition": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled",
+  "same_sites_today_and_plan": true,
+  "no_retrofit_or_network_improvement_assumed": true,
+  "sources": [
+   "data/siting/seattle-shelters.geojson",
+   "data/siting/seattle-stops.geojson"
+  ],
+  "counts": {
+   "shelter": {
+    "total": 86,
+    "mean_usable_proxy": 27.826,
+    "p05": 21.0,
+    "p50": 28.0,
+    "p95": 35.0
+   },
+   "substation": {
+    "total": 30,
+    "mean_usable_proxy": 6.687,
+    "p05": 3.0,
+    "p50": 7.0,
+    "p95": 11.0
+   },
+   "transit_stop": {
+    "total": 22,
+    "mean_usable_proxy": 7.299,
+    "p05": 4.0,
+    "p50": 7.0,
+    "p95": 11.0
+   }
+  },
+  "points": [
+   {
+    "id": "S01",
+    "kind": "shelter",
+    "lon": -122.322245,
+    "lat": 47.611159,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3056,
+    "probability_usable_proxy": 0.32576,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S02",
+    "kind": "shelter",
+    "lon": -122.316855,
+    "lat": 47.66416,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.2916,
+    "probability_usable_proxy": 0.35264,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S03",
+    "kind": "shelter",
+    "lon": -122.344703,
+    "lat": 47.620142,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3056,
+    "probability_usable_proxy": 0.32576,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S04",
+    "kind": "shelter",
+    "lon": -122.277329,
+    "lat": 47.532107,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3189,
+    "probability_usable_proxy": 0.30483,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S05",
+    "kind": "shelter",
+    "lon": -122.352787,
+    "lat": 47.65877,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.306,
+    "probability_usable_proxy": 0.32515,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S06",
+    "kind": "shelter",
+    "lon": -122.316855,
+    "lat": 47.621939,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3056,
+    "probability_usable_proxy": 0.32576,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S07",
+    "kind": "shelter",
+    "lon": -122.384229,
+    "lat": 47.554565,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3242,
+    "probability_usable_proxy": 0.29337,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S08",
+    "kind": "shelter",
+    "lon": -122.301584,
+    "lat": 47.607566,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3056,
+    "probability_usable_proxy": 0.32576,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S09",
+    "kind": "shelter",
+    "lon": -122.386025,
+    "lat": 47.576125,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3242,
+    "probability_usable_proxy": 0.29337,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S10",
+    "kind": "shelter",
+    "lon": -122.297092,
+    "lat": 47.553667,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3145,
+    "probability_usable_proxy": 0.30988,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S11",
+    "kind": "shelter",
+    "lon": -122.38333,
+    "lat": 47.674041,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.306,
+    "probability_usable_proxy": 0.32515,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S12",
+    "kind": "shelter",
+    "lon": -122.302482,
+    "lat": 47.57882,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.323,
+    "probability_usable_proxy": 0.2955,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S13",
+    "kind": "shelter",
+    "lon": -122.354584,
+    "lat": 47.524023,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3363,
+    "probability_usable_proxy": 0.27539,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S14",
+    "kind": "shelter",
+    "lon": -122.281821,
+    "lat": 47.665956,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.2933,
+    "probability_usable_proxy": 0.3521,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S15",
+    "kind": "shelter",
+    "lon": -122.398602,
+    "lat": 47.641702,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3233,
+    "probability_usable_proxy": 0.29493,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S16",
+    "kind": "shelter",
+    "lon": -122.302482,
+    "lat": 47.718059,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.2916,
+    "probability_usable_proxy": 0.35266,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S17",
+    "kind": "shelter",
+    "lon": -122.350093,
+    "lat": 47.695601,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.2925,
+    "probability_usable_proxy": 0.35349,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S18",
+    "kind": "shelter",
+    "lon": -122.335719,
+    "lat": 47.654278,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.2916,
+    "probability_usable_proxy": 0.35264,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S19",
+    "kind": "shelter",
+    "lon": -122.377042,
+    "lat": 47.540192,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3363,
+    "probability_usable_proxy": 0.27418,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S20",
+    "kind": "shelter",
+    "lon": -122.316855,
+    "lat": 47.648888,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.2916,
+    "probability_usable_proxy": 0.35264,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S21",
+    "kind": "shelter",
+    "lon": -122.363567,
+    "lat": 47.671346,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.306,
+    "probability_usable_proxy": 0.32515,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S22",
+    "kind": "shelter",
+    "lon": -122.311465,
+    "lat": 47.601278,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3056,
+    "probability_usable_proxy": 0.32576,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S23",
+    "kind": "shelter",
+    "lon": -122.363567,
+    "lat": 47.684821,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.306,
+    "probability_usable_proxy": 0.3276,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S24",
+    "kind": "shelter",
+    "lon": -122.280024,
+    "lat": 47.545582,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3145,
+    "probability_usable_proxy": 0.31242,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S25",
+    "kind": "shelter",
+    "lon": -122.316855,
+    "lat": 47.677635,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.2916,
+    "probability_usable_proxy": 0.35264,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S26",
+    "kind": "shelter",
+    "lon": -122.382432,
+    "lat": 47.687516,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.306,
+    "probability_usable_proxy": 0.32515,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S27",
+    "kind": "shelter",
+    "lon": -122.354584,
+    "lat": 47.723449,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.293,
+    "probability_usable_proxy": 0.35091,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S28",
+    "kind": "shelter",
+    "lon": -122.350991,
+    "lat": 47.632719,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3233,
+    "probability_usable_proxy": 0.29493,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S29",
+    "kind": "shelter",
+    "lon": -122.318652,
+    "lat": 47.712669,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.2916,
+    "probability_usable_proxy": 0.35266,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S30",
+    "kind": "shelter",
+    "lon": -122.278227,
+    "lat": 47.559057,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3145,
+    "probability_usable_proxy": 0.31242,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S31",
+    "kind": "shelter",
+    "lon": -122.382432,
+    "lat": 47.520429,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3363,
+    "probability_usable_proxy": 0.27418,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S32",
+    "kind": "shelter",
+    "lon": -122.305177,
+    "lat": 47.63182,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3056,
+    "probability_usable_proxy": 0.32576,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S33",
+    "kind": "shelter",
+    "lon": -122.315058,
+    "lat": 47.691109,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.2916,
+    "probability_usable_proxy": 0.35517,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S34",
+    "kind": "shelter",
+    "lon": -122.368059,
+    "lat": 47.649787,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.306,
+    "probability_usable_proxy": 0.32515,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S35",
+    "kind": "shelter",
+    "lon": -122.332126,
+    "lat": 47.667753,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.2916,
+    "probability_usable_proxy": 0.35264,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S36",
+    "kind": "shelter",
+    "lon": -122.370754,
+    "lat": 47.697397,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.293,
+    "probability_usable_proxy": 0.34981,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S37",
+    "kind": "shelter",
+    "lon": -122.398602,
+    "lat": 47.651583,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.306,
+    "probability_usable_proxy": 0.32515,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S38",
+    "kind": "shelter",
+    "lon": -122.270142,
+    "lat": 47.676736,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.2933,
+    "probability_usable_proxy": 0.34936,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S39",
+    "kind": "shelter",
+    "lon": -122.295295,
+    "lat": 47.684821,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.2933,
+    "probability_usable_proxy": 0.34936,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S40",
+    "kind": "shelter",
+    "lon": -122.285414,
+    "lat": 47.702787,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.2827,
+    "probability_usable_proxy": 0.37083,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S41",
+    "kind": "shelter",
+    "lon": -122.33033,
+    "lat": 47.700092,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.2916,
+    "probability_usable_proxy": 0.35539,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S42",
+    "kind": "shelter",
+    "lon": -122.395008,
+    "lat": 47.675838,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.306,
+    "probability_usable_proxy": 0.32515,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S43",
+    "kind": "shelter",
+    "lon": -122.342906,
+    "lat": 47.684821,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.2916,
+    "probability_usable_proxy": 0.35537,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S44",
+    "kind": "shelter",
+    "lon": -122.350093,
+    "lat": 47.709076,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.2925,
+    "probability_usable_proxy": 0.35095,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S45",
+    "kind": "shelter",
+    "lon": -122.302482,
+    "lat": 47.731533,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.2916,
+    "probability_usable_proxy": 0.35266,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S46",
+    "kind": "shelter",
+    "lon": -122.306075,
+    "lat": 47.702787,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.2916,
+    "probability_usable_proxy": 0.35266,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S47",
+    "kind": "shelter",
+    "lon": -122.357279,
+    "lat": 47.536599,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3363,
+    "probability_usable_proxy": 0.27418,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S48",
+    "kind": "shelter",
+    "lon": -122.378839,
+    "lat": 47.566243,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3242,
+    "probability_usable_proxy": 0.29337,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S49",
+    "kind": "shelter",
+    "lon": -122.302482,
+    "lat": 47.615651,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3056,
+    "probability_usable_proxy": 0.32576,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S50",
+    "kind": "shelter",
+    "lon": -122.374347,
+    "lat": 47.508751,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3363,
+    "probability_usable_proxy": 0.27418,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S51",
+    "kind": "shelter",
+    "lon": -122.266549,
+    "lat": 47.524921,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3189,
+    "probability_usable_proxy": 0.30235,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S52",
+    "kind": "shelter",
+    "lon": -122.280922,
+    "lat": 47.635414,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3098,
+    "probability_usable_proxy": 0.31905,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S53",
+    "kind": "shelter",
+    "lon": -122.335719,
+    "lat": 47.621939,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3056,
+    "probability_usable_proxy": 0.32576,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S54",
+    "kind": "shelter",
+    "lon": -122.338414,
+    "lat": 47.72794,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.2916,
+    "probability_usable_proxy": 0.35266,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S55",
+    "kind": "shelter",
+    "lon": -122.306075,
+    "lat": 47.673143,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.2916,
+    "probability_usable_proxy": 0.35264,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S56",
+    "kind": "shelter",
+    "lon": -122.290804,
+    "lat": 47.541989,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3189,
+    "probability_usable_proxy": 0.3046,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S57",
+    "kind": "shelter",
+    "lon": -122.354584,
+    "lat": 47.624634,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3233,
+    "probability_usable_proxy": 0.29493,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S58",
+    "kind": "shelter",
+    "lon": -122.350991,
+    "lat": 47.646194,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.306,
+    "probability_usable_proxy": 0.32515,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S59",
+    "kind": "shelter",
+    "lon": -122.300685,
+    "lat": 47.591396,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.323,
+    "probability_usable_proxy": 0.2955,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S60",
+    "kind": "shelter",
+    "lon": -122.286312,
+    "lat": 47.56804,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3145,
+    "probability_usable_proxy": 0.30988,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S61",
+    "kind": "shelter",
+    "lon": -122.251278,
+    "lat": 47.505158,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3189,
+    "probability_usable_proxy": 0.30235,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S62",
+    "kind": "shelter",
+    "lon": -122.265651,
+    "lat": 47.542887,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3163,
+    "probability_usable_proxy": 0.30936,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S63",
+    "kind": "shelter",
+    "lon": -122.371652,
+    "lat": 47.526718,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3363,
+    "probability_usable_proxy": 0.27418,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S64",
+    "kind": "shelter",
+    "lon": -122.333923,
+    "lat": 47.714465,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.2916,
+    "probability_usable_proxy": 0.35266,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S65",
+    "kind": "shelter",
+    "lon": -122.294397,
+    "lat": 47.692906,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.2869,
+    "probability_usable_proxy": 0.3621,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S66",
+    "kind": "shelter",
+    "lon": -122.322245,
+    "lat": 47.6426,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3014,
+    "probability_usable_proxy": 0.33356,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S67",
+    "kind": "shelter",
+    "lon": -122.315957,
+    "lat": 47.632719,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3056,
+    "probability_usable_proxy": 0.32576,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S68",
+    "kind": "shelter",
+    "lon": -122.3995,
+    "lat": 47.570735,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3242,
+    "probability_usable_proxy": 0.29337,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S69",
+    "kind": "shelter",
+    "lon": -122.341109,
+    "lat": 47.634515,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3056,
+    "probability_usable_proxy": 0.32576,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S70",
+    "kind": "shelter",
+    "lon": -122.256668,
+    "lat": 47.517734,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3189,
+    "probability_usable_proxy": 0.30483,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S71",
+    "kind": "shelter",
+    "lon": -122.296194,
+    "lat": 47.606668,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3098,
+    "probability_usable_proxy": 0.31827,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S72",
+    "kind": "shelter",
+    "lon": -122.315957,
+    "lat": 47.565345,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.323,
+    "probability_usable_proxy": 0.2955,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S73",
+    "kind": "shelter",
+    "lon": -122.390517,
+    "lat": 47.582413,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3242,
+    "probability_usable_proxy": 0.29337,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S74",
+    "kind": "shelter",
+    "lon": -122.390517,
+    "lat": 47.698296,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.293,
+    "probability_usable_proxy": 0.34981,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S75",
+    "kind": "shelter",
+    "lon": -122.385127,
+    "lat": 47.547379,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3242,
+    "probability_usable_proxy": 0.29337,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S76",
+    "kind": "shelter",
+    "lon": -122.357279,
+    "lat": 47.549175,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3242,
+    "probability_usable_proxy": 0.29337,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S77",
+    "kind": "shelter",
+    "lon": -122.251278,
+    "lat": 47.507853,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3189,
+    "probability_usable_proxy": 0.30235,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S78",
+    "kind": "shelter",
+    "lon": -122.284516,
+    "lat": 47.711771,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.2827,
+    "probability_usable_proxy": 0.37334,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S79",
+    "kind": "shelter",
+    "lon": -122.275532,
+    "lat": 47.662363,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.2933,
+    "probability_usable_proxy": 0.34936,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S80",
+    "kind": "shelter",
+    "lon": -122.357279,
+    "lat": 47.707279,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.293,
+    "probability_usable_proxy": 0.34981,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S81",
+    "kind": "shelter",
+    "lon": -122.396805,
+    "lat": 47.639905,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3233,
+    "probability_usable_proxy": 0.29493,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S82",
+    "kind": "shelter",
+    "lon": -122.390517,
+    "lat": 47.560854,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3242,
+    "probability_usable_proxy": 0.29337,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S83",
+    "kind": "shelter",
+    "lon": -122.300685,
+    "lat": 47.629126,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3056,
+    "probability_usable_proxy": 0.32576,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S84",
+    "kind": "shelter",
+    "lon": -122.387822,
+    "lat": 47.656075,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.306,
+    "probability_usable_proxy": 0.32515,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S85",
+    "kind": "shelter",
+    "lon": -122.275532,
+    "lat": 47.687516,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.2933,
+    "probability_usable_proxy": 0.34936,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "S86",
+    "kind": "shelter",
+    "lon": -122.390517,
+    "lat": 47.686618,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.306,
+    "probability_usable_proxy": 0.32515,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "T01",
+    "kind": "transit_stop",
+    "lon": -122.320448,
+    "lat": 47.606668,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3056,
+    "probability_usable_proxy": 0.32576,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "T02",
+    "kind": "transit_stop",
+    "lon": -122.346499,
+    "lat": 47.617447,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3056,
+    "probability_usable_proxy": 0.32576,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "T03",
+    "kind": "transit_stop",
+    "lon": -122.31416,
+    "lat": 47.666855,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.2916,
+    "probability_usable_proxy": 0.35264,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "T04",
+    "kind": "transit_stop",
+    "lon": -122.320448,
+    "lat": 47.620142,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3056,
+    "probability_usable_proxy": 0.32576,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "T05",
+    "kind": "transit_stop",
+    "lon": -122.280024,
+    "lat": 47.528514,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3189,
+    "probability_usable_proxy": 0.30235,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "T06",
+    "kind": "transit_stop",
+    "lon": -122.326736,
+    "lat": 47.612956,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3056,
+    "probability_usable_proxy": 0.32576,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "T07",
+    "kind": "transit_stop",
+    "lon": -122.305177,
+    "lat": 47.57882,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.323,
+    "probability_usable_proxy": 0.2955,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "T08",
+    "kind": "transit_stop",
+    "lon": -122.31416,
+    "lat": 47.657872,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.2916,
+    "probability_usable_proxy": 0.35264,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "T09",
+    "kind": "transit_stop",
+    "lon": -122.281821,
+    "lat": 47.537497,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3189,
+    "probability_usable_proxy": 0.3046,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "T10",
+    "kind": "transit_stop",
+    "lon": -122.333923,
+    "lat": 47.621041,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3056,
+    "probability_usable_proxy": 0.32576,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "T11",
+    "kind": "transit_stop",
+    "lon": -122.290804,
+    "lat": 47.556362,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3145,
+    "probability_usable_proxy": 0.30988,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "T12",
+    "kind": "transit_stop",
+    "lon": -122.31416,
+    "lat": 47.628227,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3056,
+    "probability_usable_proxy": 0.32576,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "T13",
+    "kind": "transit_stop",
+    "lon": -122.329431,
+    "lat": 47.709076,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.2916,
+    "probability_usable_proxy": 0.35533,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "T14",
+    "kind": "transit_stop",
+    "lon": -122.320448,
+    "lat": 47.682126,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.2916,
+    "probability_usable_proxy": 0.35264,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "T15",
+    "kind": "transit_stop",
+    "lon": -122.286312,
+    "lat": 47.547379,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3145,
+    "probability_usable_proxy": 0.31242,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "T16",
+    "kind": "transit_stop",
+    "lon": -122.315957,
+    "lat": 47.67494,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.2916,
+    "probability_usable_proxy": 0.35264,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "T17",
+    "kind": "transit_stop",
+    "lon": -122.305177,
+    "lat": 47.639905,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3056,
+    "probability_usable_proxy": 0.32576,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "T18",
+    "kind": "transit_stop",
+    "lon": -122.327635,
+    "lat": 47.688414,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.2916,
+    "probability_usable_proxy": 0.35531,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "T19",
+    "kind": "transit_stop",
+    "lon": -122.324041,
+    "lat": 47.716262,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.2916,
+    "probability_usable_proxy": 0.35519,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "T20",
+    "kind": "transit_stop",
+    "lon": -122.304278,
+    "lat": 47.652482,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.2916,
+    "probability_usable_proxy": 0.35264,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "T21",
+    "kind": "transit_stop",
+    "lon": -122.328533,
+    "lat": 47.700991,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.2916,
+    "probability_usable_proxy": 0.35539,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "T22",
+    "kind": "transit_stop",
+    "lon": -122.298889,
+    "lat": 47.590498,
+    "name": null,
+    "proxy": "C1L moderate-code support building (assumed)",
+    "pga_proxy_g": 0.3145,
+    "probability_usable_proxy": 0.30988,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "823057",
+    "kind": "substation",
+    "lon": -122.39785643426222,
+    "lat": 47.651658850000004,
+    "name": null,
+    "voltage": null,
+    "voltage_class": "medium",
+    "proxy": "Hazus medium-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+    "pga_proxy_g": 0.306,
+    "probability_usable_proxy": 0.19596,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "823058",
+    "kind": "substation",
+    "lon": -122.3877677,
+    "lat": 47.6382423,
+    "name": null,
+    "voltage": null,
+    "voltage_class": "medium",
+    "proxy": "Hazus medium-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+    "pga_proxy_g": 0.3233,
+    "probability_usable_proxy": 0.16702,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "823101",
+    "kind": "substation",
+    "lon": -122.34567251538633,
+    "lat": 47.62136815,
+    "name": "Broad Street Substation",
+    "voltage": "115000",
+    "voltage_class": "low",
+    "proxy": "Hazus low-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+    "pga_proxy_g": 0.3056,
+    "probability_usable_proxy": 0.37015,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "823102",
+    "kind": "substation",
+    "lon": -122.33185788978159,
+    "lat": 47.61904495,
+    "name": "Denny Substation",
+    "voltage": null,
+    "voltage_class": "medium",
+    "proxy": "Hazus medium-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+    "pga_proxy_g": 0.3056,
+    "probability_usable_proxy": 0.19656,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "823103",
+    "kind": "substation",
+    "lon": -122.33241047504472,
+    "lat": 47.619111000000004,
+    "name": "Denny Substation",
+    "voltage": null,
+    "voltage_class": "medium",
+    "proxy": "Hazus medium-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+    "pga_proxy_g": 0.3056,
+    "probability_usable_proxy": 0.19656,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "823104",
+    "kind": "substation",
+    "lon": -122.34664976187112,
+    "lat": 47.621192750000006,
+    "name": "Broad Street Substation Annex",
+    "voltage": null,
+    "voltage_class": "medium",
+    "proxy": "Hazus medium-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+    "pga_proxy_g": 0.3056,
+    "probability_usable_proxy": 0.19656,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "823105",
+    "kind": "substation",
+    "lon": -122.3394622912634,
+    "lat": 47.6070905,
+    "name": "Union Street Substation",
+    "voltage": null,
+    "voltage_class": "medium",
+    "proxy": "Hazus medium-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+    "pga_proxy_g": 0.3056,
+    "probability_usable_proxy": 0.18616,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "823106",
+    "kind": "substation",
+    "lon": -122.3443909142996,
+    "lat": 47.609748499999995,
+    "name": "Waterfront Streetcar Rectifier Sub. No. 20",
+    "voltage": null,
+    "voltage_class": "medium",
+    "proxy": "Hazus medium-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+    "pga_proxy_g": 0.3056,
+    "probability_usable_proxy": 0.18616,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "823107",
+    "kind": "substation",
+    "lon": -122.3210103368705,
+    "lat": 47.606393749999995,
+    "name": "Broadway and Minor Traction Substation",
+    "voltage": null,
+    "voltage_class": "medium",
+    "proxy": "Hazus medium-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+    "pga_proxy_g": 0.3056,
+    "probability_usable_proxy": 0.19656,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "823108",
+    "kind": "substation",
+    "lon": -122.3031587315905,
+    "lat": 47.614704200000006,
+    "name": "East Pine Substation",
+    "voltage": "230000;115000",
+    "voltage_class": "medium",
+    "proxy": "Hazus medium-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+    "pga_proxy_g": 0.3056,
+    "probability_usable_proxy": 0.19656,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "823109",
+    "kind": "substation",
+    "lon": -122.3124862,
+    "lat": 47.6212704,
+    "name": "Capitol Rectifier Sub. No. 6",
+    "voltage": null,
+    "voltage_class": "medium",
+    "proxy": "Hazus medium-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+    "pga_proxy_g": 0.3056,
+    "probability_usable_proxy": 0.19656,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "823110",
+    "kind": "substation",
+    "lon": -122.3202242,
+    "lat": 47.6175286,
+    "name": "TPSS #66",
+    "voltage": null,
+    "voltage_class": "medium",
+    "proxy": "Hazus medium-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+    "pga_proxy_g": 0.3056,
+    "probability_usable_proxy": 0.19656,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "823111",
+    "kind": "substation",
+    "lon": -122.3263295,
+    "lat": 47.62021755,
+    "name": "Bellevue Rectifier Sub. No. 5",
+    "voltage": null,
+    "voltage_class": "medium",
+    "proxy": "Hazus medium-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+    "pga_proxy_g": 0.3056,
+    "probability_usable_proxy": 0.19656,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "823112",
+    "kind": "substation",
+    "lon": -122.3248437,
+    "lat": 47.6323284,
+    "name": null,
+    "voltage": null,
+    "voltage_class": "medium",
+    "proxy": "Hazus medium-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+    "pga_proxy_g": 0.3056,
+    "probability_usable_proxy": 0.19818,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "823113",
+    "kind": "substation",
+    "lon": -122.32034684999999,
+    "lat": 47.634000900000004,
+    "name": "North Broadway Rectifier Sub. No. 13",
+    "voltage": null,
+    "voltage_class": "medium",
+    "proxy": "Hazus medium-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+    "pga_proxy_g": 0.3056,
+    "probability_usable_proxy": 0.19656,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "823124",
+    "kind": "substation",
+    "lon": -122.31455164144627,
+    "lat": 47.5610707,
+    "name": null,
+    "voltage": null,
+    "voltage_class": "medium",
+    "proxy": "Hazus medium-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+    "pga_proxy_g": 0.323,
+    "probability_usable_proxy": 0.16755,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "823125",
+    "kind": "substation",
+    "lon": -122.2931969,
+    "lat": 47.5902693,
+    "name": null,
+    "voltage": null,
+    "voltage_class": "medium",
+    "proxy": "Hazus medium-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+    "pga_proxy_g": 0.3145,
+    "probability_usable_proxy": 0.18113,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "823126",
+    "kind": "substation",
+    "lon": -122.33591799363737,
+    "lat": 47.588726550000004,
+    "name": "Massachusetts Substation",
+    "voltage": "230000;115000",
+    "voltage_class": "medium",
+    "proxy": "Hazus medium-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+    "pga_proxy_g": 0.323,
+    "probability_usable_proxy": 0.15868,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "823127",
+    "kind": "substation",
+    "lon": -122.33015484023619,
+    "lat": 47.56843655,
+    "name": "South Substation",
+    "voltage": "230000",
+    "voltage_class": "medium",
+    "proxy": "Hazus medium-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+    "pga_proxy_g": 0.323,
+    "probability_usable_proxy": 0.14752,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "823128",
+    "kind": "substation",
+    "lon": -122.35655579362307,
+    "lat": 47.5562657,
+    "name": null,
+    "voltage": null,
+    "voltage_class": "medium",
+    "proxy": "Hazus medium-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+    "pga_proxy_g": 0.3242,
+    "probability_usable_proxy": 0.16558,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "823129",
+    "kind": "substation",
+    "lon": -122.36619584818611,
+    "lat": 47.5493781,
+    "name": "Delridge Substation",
+    "voltage": null,
+    "voltage_class": "medium",
+    "proxy": "Hazus medium-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+    "pga_proxy_g": 0.3242,
+    "probability_usable_proxy": 0.16558,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "823131",
+    "kind": "substation",
+    "lon": -122.26703371974557,
+    "lat": 47.5064839,
+    "name": "Creston-Nelson Substation",
+    "voltage": "230000",
+    "voltage_class": "medium",
+    "proxy": "Hazus medium-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+    "pga_proxy_g": 0.3189,
+    "probability_usable_proxy": 0.15317,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "823184",
+    "kind": "substation",
+    "lon": -122.31253639631399,
+    "lat": 47.653675899999996,
+    "name": "West Receiving Station",
+    "voltage": null,
+    "voltage_class": "medium",
+    "proxy": "Hazus medium-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+    "pga_proxy_g": 0.2916,
+    "probability_usable_proxy": 0.22362,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "823185",
+    "kind": "substation",
+    "lon": -122.3651182256352,
+    "lat": 47.66193535,
+    "name": "Canal Substation",
+    "voltage": "115000",
+    "voltage_class": "low",
+    "proxy": "Hazus low-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+    "pga_proxy_g": 0.306,
+    "probability_usable_proxy": 0.36932,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "823186",
+    "kind": "substation",
+    "lon": -122.32346165007593,
+    "lat": 47.65485785,
+    "name": "University Receiving Substation",
+    "voltage": "115000",
+    "voltage_class": "low",
+    "proxy": "Hazus low-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+    "pga_proxy_g": 0.2916,
+    "probability_usable_proxy": 0.40609,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "823187",
+    "kind": "substation",
+    "lon": -122.29086674843624,
+    "lat": 47.68523665,
+    "name": null,
+    "voltage": null,
+    "voltage_class": "medium",
+    "proxy": "Hazus medium-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+    "pga_proxy_g": 0.2933,
+    "probability_usable_proxy": 0.22027,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "823188",
+    "kind": "substation",
+    "lon": -122.31950093012595,
+    "lat": 47.6843616,
+    "name": "North Substation",
+    "voltage": "115000",
+    "voltage_class": "low",
+    "proxy": "Hazus low-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+    "pga_proxy_g": 0.2916,
+    "probability_usable_proxy": 0.40609,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "823189",
+    "kind": "substation",
+    "lon": -122.33068879999999,
+    "lat": 47.6962111,
+    "name": null,
+    "voltage": null,
+    "voltage_class": "medium",
+    "proxy": "Hazus medium-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+    "pga_proxy_g": 0.2916,
+    "probability_usable_proxy": 0.22538,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "823190",
+    "kind": "substation",
+    "lon": -122.35048459127955,
+    "lat": 47.7060413,
+    "name": "Viewland/Hoffman Substation",
+    "voltage": "115000",
+    "voltage_class": "low",
+    "proxy": "Hazus low-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+    "pga_proxy_g": 0.2925,
+    "probability_usable_proxy": 0.40384,
+    "status": "inspection priority; usability uncertain"
+   },
+   {
+    "id": "823191",
+    "kind": "substation",
+    "lon": -122.2634396,
+    "lat": 47.681229900000005,
+    "name": "Building 42",
+    "voltage": null,
+    "voltage_class": "medium",
+    "proxy": "Hazus medium-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+    "pga_proxy_g": 0.2933,
+    "probability_usable_proxy": 0.22027,
+    "status": "inspection priority; usability uncertain"
+   }
+  ]
+ },
+ "infrastructure": [
+  {
+   "id": "S01",
+   "kind": "shelter",
+   "lon": -122.322245,
+   "lat": 47.611159,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3056,
+   "probability_usable_proxy": 0.32576,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.32576,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S02",
+   "kind": "shelter",
+   "lon": -122.316855,
+   "lat": 47.66416,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.2916,
+   "probability_usable_proxy": 0.35264,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.35264,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S03",
+   "kind": "shelter",
+   "lon": -122.344703,
+   "lat": 47.620142,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3056,
+   "probability_usable_proxy": 0.32576,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.32576,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S04",
+   "kind": "shelter",
+   "lon": -122.277329,
+   "lat": 47.532107,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3189,
+   "probability_usable_proxy": 0.30483,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.30483,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S05",
+   "kind": "shelter",
+   "lon": -122.352787,
+   "lat": 47.65877,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.306,
+   "probability_usable_proxy": 0.32515,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.32515,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S06",
+   "kind": "shelter",
+   "lon": -122.316855,
+   "lat": 47.621939,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3056,
+   "probability_usable_proxy": 0.32576,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.32576,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S07",
+   "kind": "shelter",
+   "lon": -122.384229,
+   "lat": 47.554565,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3242,
+   "probability_usable_proxy": 0.29337,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.29337,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S08",
+   "kind": "shelter",
+   "lon": -122.301584,
+   "lat": 47.607566,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3056,
+   "probability_usable_proxy": 0.32576,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.32576,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S09",
+   "kind": "shelter",
+   "lon": -122.386025,
+   "lat": 47.576125,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3242,
+   "probability_usable_proxy": 0.29337,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.29337,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S10",
+   "kind": "shelter",
+   "lon": -122.297092,
+   "lat": 47.553667,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3145,
+   "probability_usable_proxy": 0.30988,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.30988,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S11",
+   "kind": "shelter",
+   "lon": -122.38333,
+   "lat": 47.674041,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.306,
+   "probability_usable_proxy": 0.32515,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.32515,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S12",
+   "kind": "shelter",
+   "lon": -122.302482,
+   "lat": 47.57882,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.323,
+   "probability_usable_proxy": 0.2955,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.2955,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S13",
+   "kind": "shelter",
+   "lon": -122.354584,
+   "lat": 47.524023,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3363,
+   "probability_usable_proxy": 0.27539,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.27539,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S14",
+   "kind": "shelter",
+   "lon": -122.281821,
+   "lat": 47.665956,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.2933,
+   "probability_usable_proxy": 0.3521,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.3521,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S15",
+   "kind": "shelter",
+   "lon": -122.398602,
+   "lat": 47.641702,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3233,
+   "probability_usable_proxy": 0.29493,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.29493,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S16",
+   "kind": "shelter",
+   "lon": -122.302482,
+   "lat": 47.718059,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.2916,
+   "probability_usable_proxy": 0.35266,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.35266,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S17",
+   "kind": "shelter",
+   "lon": -122.350093,
+   "lat": 47.695601,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.2925,
+   "probability_usable_proxy": 0.35349,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.35349,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S18",
+   "kind": "shelter",
+   "lon": -122.335719,
+   "lat": 47.654278,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.2916,
+   "probability_usable_proxy": 0.35264,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.35264,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S19",
+   "kind": "shelter",
+   "lon": -122.377042,
+   "lat": 47.540192,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3363,
+   "probability_usable_proxy": 0.27418,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.27418,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S20",
+   "kind": "shelter",
+   "lon": -122.316855,
+   "lat": 47.648888,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.2916,
+   "probability_usable_proxy": 0.35264,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.35264,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S21",
+   "kind": "shelter",
+   "lon": -122.363567,
+   "lat": 47.671346,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.306,
+   "probability_usable_proxy": 0.32515,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.32515,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S22",
+   "kind": "shelter",
+   "lon": -122.311465,
+   "lat": 47.601278,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3056,
+   "probability_usable_proxy": 0.32576,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.32576,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S23",
+   "kind": "shelter",
+   "lon": -122.363567,
+   "lat": 47.684821,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.306,
+   "probability_usable_proxy": 0.3276,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.3276,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S24",
+   "kind": "shelter",
+   "lon": -122.280024,
+   "lat": 47.545582,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3145,
+   "probability_usable_proxy": 0.31242,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.31242,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S25",
+   "kind": "shelter",
+   "lon": -122.316855,
+   "lat": 47.677635,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.2916,
+   "probability_usable_proxy": 0.35264,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.35264,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S26",
+   "kind": "shelter",
+   "lon": -122.382432,
+   "lat": 47.687516,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.306,
+   "probability_usable_proxy": 0.32515,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.32515,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S27",
+   "kind": "shelter",
+   "lon": -122.354584,
+   "lat": 47.723449,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.293,
+   "probability_usable_proxy": 0.35091,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.35091,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S28",
+   "kind": "shelter",
+   "lon": -122.350991,
+   "lat": 47.632719,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3233,
+   "probability_usable_proxy": 0.29493,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.29493,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S29",
+   "kind": "shelter",
+   "lon": -122.318652,
+   "lat": 47.712669,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.2916,
+   "probability_usable_proxy": 0.35266,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.35266,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S30",
+   "kind": "shelter",
+   "lon": -122.278227,
+   "lat": 47.559057,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3145,
+   "probability_usable_proxy": 0.31242,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.31242,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S31",
+   "kind": "shelter",
+   "lon": -122.382432,
+   "lat": 47.520429,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3363,
+   "probability_usable_proxy": 0.27418,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.27418,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S32",
+   "kind": "shelter",
+   "lon": -122.305177,
+   "lat": 47.63182,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3056,
+   "probability_usable_proxy": 0.32576,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.32576,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S33",
+   "kind": "shelter",
+   "lon": -122.315058,
+   "lat": 47.691109,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.2916,
+   "probability_usable_proxy": 0.35517,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.35517,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S34",
+   "kind": "shelter",
+   "lon": -122.368059,
+   "lat": 47.649787,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.306,
+   "probability_usable_proxy": 0.32515,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.32515,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S35",
+   "kind": "shelter",
+   "lon": -122.332126,
+   "lat": 47.667753,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.2916,
+   "probability_usable_proxy": 0.35264,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.35264,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S36",
+   "kind": "shelter",
+   "lon": -122.370754,
+   "lat": 47.697397,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.293,
+   "probability_usable_proxy": 0.34981,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.34981,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S37",
+   "kind": "shelter",
+   "lon": -122.398602,
+   "lat": 47.651583,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.306,
+   "probability_usable_proxy": 0.32515,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.32515,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S38",
+   "kind": "shelter",
+   "lon": -122.270142,
+   "lat": 47.676736,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.2933,
+   "probability_usable_proxy": 0.34936,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.34936,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S39",
+   "kind": "shelter",
+   "lon": -122.295295,
+   "lat": 47.684821,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.2933,
+   "probability_usable_proxy": 0.34936,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.34936,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S40",
+   "kind": "shelter",
+   "lon": -122.285414,
+   "lat": 47.702787,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.2827,
+   "probability_usable_proxy": 0.37083,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.37083,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S41",
+   "kind": "shelter",
+   "lon": -122.33033,
+   "lat": 47.700092,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.2916,
+   "probability_usable_proxy": 0.35539,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.35539,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S42",
+   "kind": "shelter",
+   "lon": -122.395008,
+   "lat": 47.675838,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.306,
+   "probability_usable_proxy": 0.32515,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.32515,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S43",
+   "kind": "shelter",
+   "lon": -122.342906,
+   "lat": 47.684821,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.2916,
+   "probability_usable_proxy": 0.35537,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.35537,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S44",
+   "kind": "shelter",
+   "lon": -122.350093,
+   "lat": 47.709076,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.2925,
+   "probability_usable_proxy": 0.35095,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.35095,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S45",
+   "kind": "shelter",
+   "lon": -122.302482,
+   "lat": 47.731533,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.2916,
+   "probability_usable_proxy": 0.35266,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.35266,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S46",
+   "kind": "shelter",
+   "lon": -122.306075,
+   "lat": 47.702787,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.2916,
+   "probability_usable_proxy": 0.35266,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.35266,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S47",
+   "kind": "shelter",
+   "lon": -122.357279,
+   "lat": 47.536599,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3363,
+   "probability_usable_proxy": 0.27418,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.27418,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S48",
+   "kind": "shelter",
+   "lon": -122.378839,
+   "lat": 47.566243,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3242,
+   "probability_usable_proxy": 0.29337,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.29337,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S49",
+   "kind": "shelter",
+   "lon": -122.302482,
+   "lat": 47.615651,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3056,
+   "probability_usable_proxy": 0.32576,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.32576,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S50",
+   "kind": "shelter",
+   "lon": -122.374347,
+   "lat": 47.508751,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3363,
+   "probability_usable_proxy": 0.27418,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.27418,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S51",
+   "kind": "shelter",
+   "lon": -122.266549,
+   "lat": 47.524921,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3189,
+   "probability_usable_proxy": 0.30235,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.30235,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S52",
+   "kind": "shelter",
+   "lon": -122.280922,
+   "lat": 47.635414,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3098,
+   "probability_usable_proxy": 0.31905,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.31905,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S53",
+   "kind": "shelter",
+   "lon": -122.335719,
+   "lat": 47.621939,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3056,
+   "probability_usable_proxy": 0.32576,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.32576,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S54",
+   "kind": "shelter",
+   "lon": -122.338414,
+   "lat": 47.72794,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.2916,
+   "probability_usable_proxy": 0.35266,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.35266,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S55",
+   "kind": "shelter",
+   "lon": -122.306075,
+   "lat": 47.673143,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.2916,
+   "probability_usable_proxy": 0.35264,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.35264,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S56",
+   "kind": "shelter",
+   "lon": -122.290804,
+   "lat": 47.541989,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3189,
+   "probability_usable_proxy": 0.3046,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.3046,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S57",
+   "kind": "shelter",
+   "lon": -122.354584,
+   "lat": 47.624634,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3233,
+   "probability_usable_proxy": 0.29493,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.29493,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S58",
+   "kind": "shelter",
+   "lon": -122.350991,
+   "lat": 47.646194,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.306,
+   "probability_usable_proxy": 0.32515,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.32515,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S59",
+   "kind": "shelter",
+   "lon": -122.300685,
+   "lat": 47.591396,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.323,
+   "probability_usable_proxy": 0.2955,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.2955,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S60",
+   "kind": "shelter",
+   "lon": -122.286312,
+   "lat": 47.56804,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3145,
+   "probability_usable_proxy": 0.30988,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.30988,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S61",
+   "kind": "shelter",
+   "lon": -122.251278,
+   "lat": 47.505158,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3189,
+   "probability_usable_proxy": 0.30235,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.30235,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S62",
+   "kind": "shelter",
+   "lon": -122.265651,
+   "lat": 47.542887,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3163,
+   "probability_usable_proxy": 0.30936,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.30936,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S63",
+   "kind": "shelter",
+   "lon": -122.371652,
+   "lat": 47.526718,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3363,
+   "probability_usable_proxy": 0.27418,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.27418,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S64",
+   "kind": "shelter",
+   "lon": -122.333923,
+   "lat": 47.714465,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.2916,
+   "probability_usable_proxy": 0.35266,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.35266,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S65",
+   "kind": "shelter",
+   "lon": -122.294397,
+   "lat": 47.692906,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.2869,
+   "probability_usable_proxy": 0.3621,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.3621,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S66",
+   "kind": "shelter",
+   "lon": -122.322245,
+   "lat": 47.6426,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3014,
+   "probability_usable_proxy": 0.33356,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.33356,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S67",
+   "kind": "shelter",
+   "lon": -122.315957,
+   "lat": 47.632719,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3056,
+   "probability_usable_proxy": 0.32576,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.32576,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S68",
+   "kind": "shelter",
+   "lon": -122.3995,
+   "lat": 47.570735,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3242,
+   "probability_usable_proxy": 0.29337,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.29337,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S69",
+   "kind": "shelter",
+   "lon": -122.341109,
+   "lat": 47.634515,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3056,
+   "probability_usable_proxy": 0.32576,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.32576,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S70",
+   "kind": "shelter",
+   "lon": -122.256668,
+   "lat": 47.517734,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3189,
+   "probability_usable_proxy": 0.30483,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.30483,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S71",
+   "kind": "shelter",
+   "lon": -122.296194,
+   "lat": 47.606668,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3098,
+   "probability_usable_proxy": 0.31827,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.31827,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S72",
+   "kind": "shelter",
+   "lon": -122.315957,
+   "lat": 47.565345,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.323,
+   "probability_usable_proxy": 0.2955,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.2955,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S73",
+   "kind": "shelter",
+   "lon": -122.390517,
+   "lat": 47.582413,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3242,
+   "probability_usable_proxy": 0.29337,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.29337,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S74",
+   "kind": "shelter",
+   "lon": -122.390517,
+   "lat": 47.698296,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.293,
+   "probability_usable_proxy": 0.34981,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.34981,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S75",
+   "kind": "shelter",
+   "lon": -122.385127,
+   "lat": 47.547379,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3242,
+   "probability_usable_proxy": 0.29337,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.29337,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S76",
+   "kind": "shelter",
+   "lon": -122.357279,
+   "lat": 47.549175,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3242,
+   "probability_usable_proxy": 0.29337,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.29337,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S77",
+   "kind": "shelter",
+   "lon": -122.251278,
+   "lat": 47.507853,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3189,
+   "probability_usable_proxy": 0.30235,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.30235,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S78",
+   "kind": "shelter",
+   "lon": -122.284516,
+   "lat": 47.711771,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.2827,
+   "probability_usable_proxy": 0.37334,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.37334,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S79",
+   "kind": "shelter",
+   "lon": -122.275532,
+   "lat": 47.662363,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.2933,
+   "probability_usable_proxy": 0.34936,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.34936,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S80",
+   "kind": "shelter",
+   "lon": -122.357279,
+   "lat": 47.707279,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.293,
+   "probability_usable_proxy": 0.34981,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.34981,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S81",
+   "kind": "shelter",
+   "lon": -122.396805,
+   "lat": 47.639905,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3233,
+   "probability_usable_proxy": 0.29493,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.29493,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S82",
+   "kind": "shelter",
+   "lon": -122.390517,
+   "lat": 47.560854,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3242,
+   "probability_usable_proxy": 0.29337,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.29337,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S83",
+   "kind": "shelter",
+   "lon": -122.300685,
+   "lat": 47.629126,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3056,
+   "probability_usable_proxy": 0.32576,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.32576,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S84",
+   "kind": "shelter",
+   "lon": -122.387822,
+   "lat": 47.656075,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.306,
+   "probability_usable_proxy": 0.32515,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.32515,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S85",
+   "kind": "shelter",
+   "lon": -122.275532,
+   "lat": 47.687516,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.2933,
+   "probability_usable_proxy": 0.34936,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.34936,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "S86",
+   "kind": "shelter",
+   "lon": -122.390517,
+   "lat": 47.686618,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.306,
+   "probability_usable_proxy": 0.32515,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.32515,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "T01",
+   "kind": "transit_stop",
+   "lon": -122.320448,
+   "lat": 47.606668,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3056,
+   "probability_usable_proxy": 0.32576,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.32576,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "T02",
+   "kind": "transit_stop",
+   "lon": -122.346499,
+   "lat": 47.617447,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3056,
+   "probability_usable_proxy": 0.32576,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.32576,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "T03",
+   "kind": "transit_stop",
+   "lon": -122.31416,
+   "lat": 47.666855,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.2916,
+   "probability_usable_proxy": 0.35264,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.35264,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "T04",
+   "kind": "transit_stop",
+   "lon": -122.320448,
+   "lat": 47.620142,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3056,
+   "probability_usable_proxy": 0.32576,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.32576,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "T05",
+   "kind": "transit_stop",
+   "lon": -122.280024,
+   "lat": 47.528514,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3189,
+   "probability_usable_proxy": 0.30235,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.30235,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "T06",
+   "kind": "transit_stop",
+   "lon": -122.326736,
+   "lat": 47.612956,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3056,
+   "probability_usable_proxy": 0.32576,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.32576,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "T07",
+   "kind": "transit_stop",
+   "lon": -122.305177,
+   "lat": 47.57882,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.323,
+   "probability_usable_proxy": 0.2955,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.2955,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "T08",
+   "kind": "transit_stop",
+   "lon": -122.31416,
+   "lat": 47.657872,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.2916,
+   "probability_usable_proxy": 0.35264,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.35264,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "T09",
+   "kind": "transit_stop",
+   "lon": -122.281821,
+   "lat": 47.537497,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3189,
+   "probability_usable_proxy": 0.3046,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.3046,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "T10",
+   "kind": "transit_stop",
+   "lon": -122.333923,
+   "lat": 47.621041,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3056,
+   "probability_usable_proxy": 0.32576,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.32576,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "T11",
+   "kind": "transit_stop",
+   "lon": -122.290804,
+   "lat": 47.556362,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3145,
+   "probability_usable_proxy": 0.30988,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.30988,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "T12",
+   "kind": "transit_stop",
+   "lon": -122.31416,
+   "lat": 47.628227,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3056,
+   "probability_usable_proxy": 0.32576,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.32576,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "T13",
+   "kind": "transit_stop",
+   "lon": -122.329431,
+   "lat": 47.709076,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.2916,
+   "probability_usable_proxy": 0.35533,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.35533,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "T14",
+   "kind": "transit_stop",
+   "lon": -122.320448,
+   "lat": 47.682126,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.2916,
+   "probability_usable_proxy": 0.35264,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.35264,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "T15",
+   "kind": "transit_stop",
+   "lon": -122.286312,
+   "lat": 47.547379,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3145,
+   "probability_usable_proxy": 0.31242,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.31242,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "T16",
+   "kind": "transit_stop",
+   "lon": -122.315957,
+   "lat": 47.67494,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.2916,
+   "probability_usable_proxy": 0.35264,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.35264,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "T17",
+   "kind": "transit_stop",
+   "lon": -122.305177,
+   "lat": 47.639905,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3056,
+   "probability_usable_proxy": 0.32576,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.32576,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "T18",
+   "kind": "transit_stop",
+   "lon": -122.327635,
+   "lat": 47.688414,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.2916,
+   "probability_usable_proxy": 0.35531,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.35531,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "T19",
+   "kind": "transit_stop",
+   "lon": -122.324041,
+   "lat": 47.716262,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.2916,
+   "probability_usable_proxy": 0.35519,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.35519,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "T20",
+   "kind": "transit_stop",
+   "lon": -122.304278,
+   "lat": 47.652482,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.2916,
+   "probability_usable_proxy": 0.35264,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.35264,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "T21",
+   "kind": "transit_stop",
+   "lon": -122.328533,
+   "lat": 47.700991,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.2916,
+   "probability_usable_proxy": 0.35539,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.35539,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "T22",
+   "kind": "transit_stop",
+   "lon": -122.298889,
+   "lat": 47.590498,
+   "name": null,
+   "proxy": "C1L moderate-code support building (assumed)",
+   "pga_proxy_g": 0.3145,
+   "probability_usable_proxy": 0.30988,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.30988,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "823057",
+   "kind": "substation",
+   "lon": -122.39785643426222,
+   "lat": 47.651658850000004,
+   "name": null,
+   "voltage": null,
+   "voltage_class": "medium",
+   "proxy": "Hazus medium-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+   "pga_proxy_g": 0.306,
+   "probability_usable_proxy": 0.19596,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.19596,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "823058",
+   "kind": "substation",
+   "lon": -122.3877677,
+   "lat": 47.6382423,
+   "name": null,
+   "voltage": null,
+   "voltage_class": "medium",
+   "proxy": "Hazus medium-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+   "pga_proxy_g": 0.3233,
+   "probability_usable_proxy": 0.16702,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.16702,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "823101",
+   "kind": "substation",
+   "lon": -122.34567251538633,
+   "lat": 47.62136815,
+   "name": "Broad Street Substation",
+   "voltage": "115000",
+   "voltage_class": "low",
+   "proxy": "Hazus low-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+   "pga_proxy_g": 0.3056,
+   "probability_usable_proxy": 0.37015,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.37015,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "823102",
+   "kind": "substation",
+   "lon": -122.33185788978159,
+   "lat": 47.61904495,
+   "name": "Denny Substation",
+   "voltage": null,
+   "voltage_class": "medium",
+   "proxy": "Hazus medium-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+   "pga_proxy_g": 0.3056,
+   "probability_usable_proxy": 0.19656,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.19656,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "823103",
+   "kind": "substation",
+   "lon": -122.33241047504472,
+   "lat": 47.619111000000004,
+   "name": "Denny Substation",
+   "voltage": null,
+   "voltage_class": "medium",
+   "proxy": "Hazus medium-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+   "pga_proxy_g": 0.3056,
+   "probability_usable_proxy": 0.19656,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.19656,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "823104",
+   "kind": "substation",
+   "lon": -122.34664976187112,
+   "lat": 47.621192750000006,
+   "name": "Broad Street Substation Annex",
+   "voltage": null,
+   "voltage_class": "medium",
+   "proxy": "Hazus medium-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+   "pga_proxy_g": 0.3056,
+   "probability_usable_proxy": 0.19656,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.19656,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "823105",
+   "kind": "substation",
+   "lon": -122.3394622912634,
+   "lat": 47.6070905,
+   "name": "Union Street Substation",
+   "voltage": null,
+   "voltage_class": "medium",
+   "proxy": "Hazus medium-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+   "pga_proxy_g": 0.3056,
+   "probability_usable_proxy": 0.18616,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.18616,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "823106",
+   "kind": "substation",
+   "lon": -122.3443909142996,
+   "lat": 47.609748499999995,
+   "name": "Waterfront Streetcar Rectifier Sub. No. 20",
+   "voltage": null,
+   "voltage_class": "medium",
+   "proxy": "Hazus medium-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+   "pga_proxy_g": 0.3056,
+   "probability_usable_proxy": 0.18616,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.18616,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "823107",
+   "kind": "substation",
+   "lon": -122.3210103368705,
+   "lat": 47.606393749999995,
+   "name": "Broadway and Minor Traction Substation",
+   "voltage": null,
+   "voltage_class": "medium",
+   "proxy": "Hazus medium-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+   "pga_proxy_g": 0.3056,
+   "probability_usable_proxy": 0.19656,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.19656,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "823108",
+   "kind": "substation",
+   "lon": -122.3031587315905,
+   "lat": 47.614704200000006,
+   "name": "East Pine Substation",
+   "voltage": "230000;115000",
+   "voltage_class": "medium",
+   "proxy": "Hazus medium-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+   "pga_proxy_g": 0.3056,
+   "probability_usable_proxy": 0.19656,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.19656,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "823109",
+   "kind": "substation",
+   "lon": -122.3124862,
+   "lat": 47.6212704,
+   "name": "Capitol Rectifier Sub. No. 6",
+   "voltage": null,
+   "voltage_class": "medium",
+   "proxy": "Hazus medium-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+   "pga_proxy_g": 0.3056,
+   "probability_usable_proxy": 0.19656,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.19656,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "823110",
+   "kind": "substation",
+   "lon": -122.3202242,
+   "lat": 47.6175286,
+   "name": "TPSS #66",
+   "voltage": null,
+   "voltage_class": "medium",
+   "proxy": "Hazus medium-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+   "pga_proxy_g": 0.3056,
+   "probability_usable_proxy": 0.19656,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.19656,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "823111",
+   "kind": "substation",
+   "lon": -122.3263295,
+   "lat": 47.62021755,
+   "name": "Bellevue Rectifier Sub. No. 5",
+   "voltage": null,
+   "voltage_class": "medium",
+   "proxy": "Hazus medium-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+   "pga_proxy_g": 0.3056,
+   "probability_usable_proxy": 0.19656,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.19656,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "823112",
+   "kind": "substation",
+   "lon": -122.3248437,
+   "lat": 47.6323284,
+   "name": null,
+   "voltage": null,
+   "voltage_class": "medium",
+   "proxy": "Hazus medium-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+   "pga_proxy_g": 0.3056,
+   "probability_usable_proxy": 0.19818,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.19818,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "823113",
+   "kind": "substation",
+   "lon": -122.32034684999999,
+   "lat": 47.634000900000004,
+   "name": "North Broadway Rectifier Sub. No. 13",
+   "voltage": null,
+   "voltage_class": "medium",
+   "proxy": "Hazus medium-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+   "pga_proxy_g": 0.3056,
+   "probability_usable_proxy": 0.19656,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.19656,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "823124",
+   "kind": "substation",
+   "lon": -122.31455164144627,
+   "lat": 47.5610707,
+   "name": null,
+   "voltage": null,
+   "voltage_class": "medium",
+   "proxy": "Hazus medium-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+   "pga_proxy_g": 0.323,
+   "probability_usable_proxy": 0.16755,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.16755,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "823125",
+   "kind": "substation",
+   "lon": -122.2931969,
+   "lat": 47.5902693,
+   "name": null,
+   "voltage": null,
+   "voltage_class": "medium",
+   "proxy": "Hazus medium-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+   "pga_proxy_g": 0.3145,
+   "probability_usable_proxy": 0.18113,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.18113,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "823126",
+   "kind": "substation",
+   "lon": -122.33591799363737,
+   "lat": 47.588726550000004,
+   "name": "Massachusetts Substation",
+   "voltage": "230000;115000",
+   "voltage_class": "medium",
+   "proxy": "Hazus medium-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+   "pga_proxy_g": 0.323,
+   "probability_usable_proxy": 0.15868,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.15868,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "823127",
+   "kind": "substation",
+   "lon": -122.33015484023619,
+   "lat": 47.56843655,
+   "name": "South Substation",
+   "voltage": "230000",
+   "voltage_class": "medium",
+   "proxy": "Hazus medium-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+   "pga_proxy_g": 0.323,
+   "probability_usable_proxy": 0.14752,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.14752,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "823128",
+   "kind": "substation",
+   "lon": -122.35655579362307,
+   "lat": 47.5562657,
+   "name": null,
+   "voltage": null,
+   "voltage_class": "medium",
+   "proxy": "Hazus medium-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+   "pga_proxy_g": 0.3242,
+   "probability_usable_proxy": 0.16558,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.16558,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "823129",
+   "kind": "substation",
+   "lon": -122.36619584818611,
+   "lat": 47.5493781,
+   "name": "Delridge Substation",
+   "voltage": null,
+   "voltage_class": "medium",
+   "proxy": "Hazus medium-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+   "pga_proxy_g": 0.3242,
+   "probability_usable_proxy": 0.16558,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.16558,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "823131",
+   "kind": "substation",
+   "lon": -122.26703371974557,
+   "lat": 47.5064839,
+   "name": "Creston-Nelson Substation",
+   "voltage": "230000",
+   "voltage_class": "medium",
+   "proxy": "Hazus medium-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+   "pga_proxy_g": 0.3189,
+   "probability_usable_proxy": 0.15317,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.15317,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "823184",
+   "kind": "substation",
+   "lon": -122.31253639631399,
+   "lat": 47.653675899999996,
+   "name": "West Receiving Station",
+   "voltage": null,
+   "voltage_class": "medium",
+   "proxy": "Hazus medium-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+   "pga_proxy_g": 0.2916,
+   "probability_usable_proxy": 0.22362,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.22362,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "823185",
+   "kind": "substation",
+   "lon": -122.3651182256352,
+   "lat": 47.66193535,
+   "name": "Canal Substation",
+   "voltage": "115000",
+   "voltage_class": "low",
+   "proxy": "Hazus low-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+   "pga_proxy_g": 0.306,
+   "probability_usable_proxy": 0.36932,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.36932,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "823186",
+   "kind": "substation",
+   "lon": -122.32346165007593,
+   "lat": 47.65485785,
+   "name": "University Receiving Substation",
+   "voltage": "115000",
+   "voltage_class": "low",
+   "proxy": "Hazus low-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+   "pga_proxy_g": 0.2916,
+   "probability_usable_proxy": 0.40609,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.40609,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "823187",
+   "kind": "substation",
+   "lon": -122.29086674843624,
+   "lat": 47.68523665,
+   "name": null,
+   "voltage": null,
+   "voltage_class": "medium",
+   "proxy": "Hazus medium-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+   "pga_proxy_g": 0.2933,
+   "probability_usable_proxy": 0.22027,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.22027,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "823188",
+   "kind": "substation",
+   "lon": -122.31950093012595,
+   "lat": 47.6843616,
+   "name": "North Substation",
+   "voltage": "115000",
+   "voltage_class": "low",
+   "proxy": "Hazus low-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+   "pga_proxy_g": 0.2916,
+   "probability_usable_proxy": 0.40609,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.40609,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "823189",
+   "kind": "substation",
+   "lon": -122.33068879999999,
+   "lat": 47.6962111,
+   "name": null,
+   "voltage": null,
+   "voltage_class": "medium",
+   "proxy": "Hazus medium-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+   "pga_proxy_g": 0.2916,
+   "probability_usable_proxy": 0.22538,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.22538,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "823190",
+   "kind": "substation",
+   "lon": -122.35048459127955,
+   "lat": 47.7060413,
+   "name": "Viewland/Hoffman Substation",
+   "voltage": "115000",
+   "voltage_class": "low",
+   "proxy": "Hazus low-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+   "pga_proxy_g": 0.2925,
+   "probability_usable_proxy": 0.40384,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.40384,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  },
+  {
+   "id": "823191",
+   "kind": "substation",
+   "lon": -122.2634396,
+   "lat": 47.681229900000005,
+   "name": "Building 42",
+   "voltage": null,
+   "voltage_class": "medium",
+   "proxy": "Hazus medium-voltage unanchored components (anchoring unknown; medium if voltage missing/outside taxonomy)",
+   "pga_proxy_g": 0.2933,
+   "probability_usable_proxy": 0.22027,
+   "status": "inspection priority; usability uncertain",
+   "p_usable": 0.22027,
+   "usability_rule": "usable proxy = none/slight structural damage; actual operation, access, utilities, rails and capacity unmodelled"
+  }
+ ],
+ "sensitivity": {
+  "pga_multipliers": [
+   0.75,
+   1.0,
+   1.5
+  ],
+  "settlement_factor_extensive_or_complete_residents": {
+   "0.5": {
+    "today": 150593.14,
+    "plan": 146090.491
+   },
+   "1": {
+    "today": 155132.867,
+    "plan": 148574.578
+   },
+   "2": {
+    "today": 162341.184,
+    "plan": 153876.449
+   }
+  },
+  "all_high_code_assumption_moderate_or_worse_residents": {
+   "today": 284369.147,
+   "plan": 277789.771
+  }
+ },
+ "state_stack": {
+  "file": "earthquake_loss.npz",
+  "probability": "[sensitivity, today/plan, row, col, damage_state] float32; cell-weighted",
+  "monte_carlo": "{today|plan}_{buildings|residents}_scale{0|1|2}: [trial, state] float64",
+  "other": "pga_g,row/col; liquefaction_class_shares,row/col/class; bounds;pga_scales; row0north"
+ },
+ "check": {
+  "probability_sum_max_error": 0.0,
+  "probability_min": 0.007526064093756446,
+  "pga_missing_residents": 0.0,
+  "toolkit_liquefaction_zone_residents": 81020.4018939476,
+  "check_city_liquefaction_zone_residents": 81020.40165786896,
+  "toolkit_zone_absolute_error": 0.0002360786311328411,
+  "resident_inventory_today_absolute_error": 0.0,
+  "resident_inventory_plan_absolute_error": 0.0,
+  "residents_without_liquefaction_class_today": 20818.44126914188,
+  "residents_without_liquefaction_class_plan": 11263.72374457309,
+  "today_buildings_max_mc_mean_error_se": 1.622487598998897,
+  "today_buildings_max_total_error": 0.0,
+  "today_residents_max_mc_mean_error_se": 1.835932759968273,
+  "today_residents_max_total_error": 2.3283064365386963e-10,
+  "plan_buildings_max_mc_mean_error_se": 1.2883705274094632,
+  "plan_buildings_max_total_error": 0.0,
+  "plan_residents_max_mc_mean_error_se": 1.560928438465302,
+  "plan_residents_max_total_error": 2.3283064365386963e-10,
+  "validation_scope": "Formula/unit/ledger checks and sensitivity only; no observed event damage or local construction inventory available"
+ },
+ "receipt_record": "20261206T110348Z-own-fdbd12"
+}

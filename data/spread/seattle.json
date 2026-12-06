@@ -1,0 +1,445 @@
+{
+ "city": "seattle",
+ "style": "compact_sponge",
+ "selected_cap": 80,
+ "block_limit": 8000,
+ "baseline_shapes": 21990,
+ "grid_call_ids": [
+  "8057e9fd01d762ba",
+  "708d7abb87db6deb",
+  "9ea99f75ea2cd102",
+  "965543ae744133ee"
+ ],
+ "building_call_ids": [
+  "9a3189f8c2b1a511",
+  "f7f7bae6c1351f45",
+  "c8da7baf8f53693d",
+  "2b08578da35d5e94"
+ ],
+ "mean_building_m2": 142.75857487296554,
+ "sources_sha256": {
+  "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif": "53b88e3520e482cfa50c0eb98a316011a7aa2fd35a17687139f6c66b1847bcf1",
+  "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif": "3040dc4dc5e13a989b45c3f509decaa4c77c3c34d442c805960bea1badc1374d",
+  "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif": "072491dc4340cd1618e49ed9daef813c0a7cc67931beef5b3b3bfebb07605245",
+  "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif": "2428dfe45d2b036b7a4f7bc0ee4a1ba8b339cbaf8cca44620268ed138d07e058",
+  "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson": "451870225d71c5cecbfd0e2f52e8825977ed2397d2d069c583a4947ed704d5f2",
+  "data/toolkit/20261206T024800Z-export_features-ea847c/substations_fc315b3e.geojson": "fc315b3e1341a4b4da150a0b72416f58a6738f93cecc19fcc792be3b20ee62f4",
+  "data/toolkit/20261206T024759Z-export_features-6f56dd/railways_e69b56d7.geojson": "e69b56d771da8073217f573885bd796d6cbe42d1d877f90355120a6869cffe70",
+  "data/toolkit/20261206T024832Z-export_features-a93409/buildings_fcd05e8e.geojson": "fcd05e8e2cd475fe89d9740eed4f98960672602374a7d2cb7ad50ef74e9b44be",
+  "data/toolkit/20261206T024833Z-export_features-7e30f9/buildings_45212d2b.geojson": "45212d2b8c8257ba4801ff15ec44948b2fbbece2dbca2e21e21148f0cd258177",
+  "data/toolkit/20261206T024833Z-export_features-4e7b80/buildings_fbaa13a0.geojson": "fbaa13a0731e9a871bec12350259a28b4a88d4bd7079ab2a72b3b84cb21459c5",
+  "data/toolkit/20261206T024834Z-export_features-48cd2b/buildings_25d49a9b.geojson": "25d49a9bebfee33952c544860fefc15fee43230eba8f1953a43ea4141e99afdc",
+  "tools/styles.json": "1603f2b58d229a766099b6434f79b51805c089947ca75f6ece2ff78937342196",
+  "tools/energy_constants.json": "d87b950988eb39d69be1028ecfdedb17073ea3e015a1a3d49a0ae6242f308976",
+  "tools/scorecard_constants.json": "504786cca345a45803549ca24f85658b9e07c6ef644fb19b8c98137ffc191590",
+  "data/heritage/seattle-districts.geojson": "7647fb699fbec6227dbd6050fdbcf61566d61038e69d329ddd65043698fe23fb",
+  "data/styles/seattle.json": "fb8f1e118be87eddf64ab1e1dde63cec158fc0f4bbbc9f3c4266f67115c59621",
+  "data/shapes/seattle-compact_sponge.geojson": "884bfc16816a31dddc5b460bfdcde738726ba2de67ce4871df66b89567d05780",
+  "data/exposure/seattle--compact_sponge-buildings.json": "9b2f657565b0ef2749aba32b0fa8a80656ae38760e0d5e565b2d01455271ede3"
+ },
+ "baseline": {
+  "peak_block": 12479.01758418334,
+  "effective_blocks": 40.472624416605534,
+  "block_hhi": 0.02470805919839756,
+  "residents": 709946.10634958,
+  "moved": 220858.37737005777,
+  "mean_km": 0.4638808676398507,
+  "within_3km": 0.9937574405047638,
+  "near_rail": 225579.87283093756,
+  "receiving_cells": 2523,
+  "positive_cells": 2524,
+  "ground_ha": 921.5783210838969,
+  "new_footprint_ha": 229.10066415270333,
+  "estimated_buildings": 224303.8586542106,
+  "built_ha": 4088.1466372119203,
+  "median_floors": 8.0,
+  "max_floors": 8,
+  "eight_storey_cells": 2472,
+  "held_cells": 378,
+  "leaving_held": 7781.784516102169,
+  "peak": 194.11103833158802,
+  "top_100_share": 0.0870170780581544,
+  "hhi": 0.0005374229772575304,
+  "effective_cells": 1860.7317556517592,
+  "hazards": {
+   "flood_river": {
+    "residents_today": 11079.263701835867,
+    "residents": 3.09738216808329,
+    "built_m2_today": 6632921.548200963,
+    "built_m2": 4807057.794721877,
+    "buildings_today": 8356.679318236187,
+    "buildings": 3280.813802720979
+   },
+   "flood_coast": {
+    "residents_today": 2871.886722202278,
+    "residents": 0.0,
+    "built_m2_today": 1944458.4720357207,
+    "built_m2": 1472256.5252795466,
+    "buildings_today": 2021.6494164578617,
+    "buildings": 1108.4242886472493
+   },
+   "liquefaction": {
+    "residents_today": 81020.4018939476,
+    "residents": 653.7076199854414,
+    "built_m2_today": 9613132.89396527,
+    "built_m2": 4629965.311601331,
+    "buildings_today": 30329.960022956133,
+    "buildings": 3514.0000063329935
+   },
+   "landslide": {
+    "residents_today": 149575.2204117124,
+    "residents": 6052.160455342792,
+    "built_m2_today": 12553120.159986539,
+    "built_m2": 2297624.624441172,
+    "buildings_today": 70240.68917709216,
+    "buildings": 5494.123470426343
+   },
+   "wildfire": {
+    "residents_today": 15836.355398649404,
+    "residents": 18.840225939730438,
+    "built_m2_today": 1650794.3671105674,
+    "built_m2": 180569.1786445073,
+    "buildings_today": 9104.140883091837,
+    "buildings": 665.3499985728413
+   }
+  }
+ },
+ "variants": {
+  "cell_only": {
+   "peak_block": 15525.175219513672,
+   "effective_blocks": 37.402683460809335,
+   "block_hhi": 0.026736049595152807,
+   "residents": 709946.10634958,
+   "moved": 220858.3773700578,
+   "mean_km": 0.5787022126400712,
+   "within_3km": 0.9838596937745312,
+   "near_rail": 225579.87283093756,
+   "receiving_cells": 3069,
+   "positive_cells": 3069,
+   "ground_ha": 1250.9543110001264,
+   "new_footprint_ha": 312.3521370015014,
+   "estimated_buildings": 230135.48543550062,
+   "built_ha": 4171.398110060719,
+   "median_floors": 7.0,
+   "max_floors": 8,
+   "eight_storey_cells": 1236,
+   "held_cells": 378,
+   "leaving_held": 7781.784516102169,
+   "peak": 80.0,
+   "top_100_share": 0.036222307232637384,
+   "hhi": 0.0003447346836294588,
+   "effective_cells": 2900.781521231728,
+   "hazards": {
+    "flood_river": {
+     "residents_today": 11079.263701835867,
+     "residents": 3.09738216808329,
+     "built_m2_today": 6632921.548200963,
+     "built_m2": 4807057.794721877,
+     "buildings_today": 8356.679318236187,
+     "buildings": 3280.813802720979
+    },
+    "flood_coast": {
+     "residents_today": 2871.886722202278,
+     "residents": 0.0,
+     "built_m2_today": 1944458.4720357207,
+     "built_m2": 1472256.5252795466,
+     "buildings_today": 2021.6494164578617,
+     "buildings": 1108.4242886472493
+    },
+    "liquefaction": {
+     "residents_today": 81020.4018939476,
+     "residents": 653.7076199854414,
+     "built_m2_today": 9613132.89396527,
+     "built_m2": 4629965.311601331,
+     "buildings_today": 30329.960022956133,
+     "buildings": 3514.0000063329935
+    },
+    "landslide": {
+     "residents_today": 149575.2204117124,
+     "residents": 6052.160455342792,
+     "built_m2_today": 12553120.159986539,
+     "built_m2": 2297624.624441172,
+     "buildings_today": 70240.68917709216,
+     "buildings": 5494.123470426343
+    },
+    "wildfire": {
+     "residents_today": 15836.355398649404,
+     "residents": 18.840225939730438,
+     "built_m2_today": 1650794.3671105674,
+     "built_m2": 180569.1786445073,
+     "buildings_today": 9104.140883091837,
+     "buildings": 665.3499985728413
+    }
+   }
+  },
+  "60": {
+   "peak_block": 8000.000000000012,
+   "effective_blocks": 44.12287415086484,
+   "block_hhi": 0.022663981421083362,
+   "residents": 709946.1063495799,
+   "moved": 220858.37737005777,
+   "mean_km": 0.7514046023368895,
+   "within_3km": 0.9706784172863556,
+   "near_rail": 225579.87283093753,
+   "receiving_cells": 3933,
+   "positive_cells": 3933,
+   "ground_ha": 1534.7166033910582,
+   "new_footprint_ha": 383.30741171715937,
+   "estimated_buildings": 235105.78405180425,
+   "built_ha": 4242.3533847763765,
+   "median_floors": 6.0,
+   "max_floors": 8,
+   "eight_storey_cells": 1113,
+   "held_cells": 378,
+   "leaving_held": 7781.784516102169,
+   "peak": 60.0,
+   "top_100_share": 0.027166730424478036,
+   "hhi": 0.0002630120148793315,
+   "effective_cells": 3802.10767351748,
+   "hazards": {
+    "flood_river": {
+     "residents_today": 11079.263701835867,
+     "residents": 3.09738216808329,
+     "built_m2_today": 6632921.548200963,
+     "built_m2": 4807057.794721877,
+     "buildings_today": 8356.679318236187,
+     "buildings": 3280.813802720979
+    },
+    "flood_coast": {
+     "residents_today": 2871.886722202278,
+     "residents": 0.0,
+     "built_m2_today": 1944458.4720357207,
+     "built_m2": 1472256.5252795466,
+     "buildings_today": 2021.6494164578617,
+     "buildings": 1108.4242886472493
+    },
+    "liquefaction": {
+     "residents_today": 81020.4018939476,
+     "residents": 653.7076199854414,
+     "built_m2_today": 9613132.89396527,
+     "built_m2": 4629965.311601331,
+     "buildings_today": 30329.960022956133,
+     "buildings": 3514.0000063329935
+    },
+    "landslide": {
+     "residents_today": 149575.2204117124,
+     "residents": 6052.160455342792,
+     "built_m2_today": 12553120.159986539,
+     "built_m2": 2297624.624441172,
+     "buildings_today": 70240.68917709216,
+     "buildings": 5494.123470426343
+    },
+    "wildfire": {
+     "residents_today": 15836.355398649404,
+     "residents": 18.840225939730438,
+     "built_m2_today": 1650794.3671105674,
+     "built_m2": 180569.1786445073,
+     "buildings_today": 9104.140883091837,
+     "buildings": 665.3499985728413
+    }
+   }
+  },
+  "80": {
+   "peak_block": 8000.000000000004,
+   "effective_blocks": 43.808899512250704,
+   "block_hhi": 0.022826412238918722,
+   "residents": 709946.10634958,
+   "moved": 220858.37737005774,
+   "mean_km": 0.633134063452635,
+   "within_3km": 0.9750285767507403,
+   "near_rail": 225579.87283093756,
+   "receiving_cells": 3055,
+   "positive_cells": 3055,
+   "ground_ha": 1237.6459061390206,
+   "new_footprint_ha": 309.06301025186383,
+   "estimated_buildings": 229905.08759407047,
+   "built_ha": 4168.108983311081,
+   "median_floors": 7.0,
+   "max_floors": 8,
+   "eight_storey_cells": 1234,
+   "held_cells": 378,
+   "leaving_held": 7781.784516102169,
+   "peak": 80.0,
+   "top_100_share": 0.03622230723263739,
+   "hhi": 0.00034519741229540343,
+   "effective_cells": 2896.8930947380563,
+   "hazards": {
+    "flood_river": {
+     "residents_today": 11079.263701835867,
+     "residents": 3.09738216808329,
+     "built_m2_today": 6632921.548200963,
+     "built_m2": 4807057.794721877,
+     "buildings_today": 8356.679318236187,
+     "buildings": 3280.813802720979
+    },
+    "flood_coast": {
+     "residents_today": 2871.886722202278,
+     "residents": 0.0,
+     "built_m2_today": 1944458.4720357207,
+     "built_m2": 1472256.5252795466,
+     "buildings_today": 2021.6494164578617,
+     "buildings": 1108.4242886472493
+    },
+    "liquefaction": {
+     "residents_today": 81020.4018939476,
+     "residents": 653.7076199854414,
+     "built_m2_today": 9613132.89396527,
+     "built_m2": 4629965.311601331,
+     "buildings_today": 30329.960022956133,
+     "buildings": 3514.0000063329935
+    },
+    "landslide": {
+     "residents_today": 149575.2204117124,
+     "residents": 6052.160455342792,
+     "built_m2_today": 12553120.159986539,
+     "built_m2": 2297624.624441172,
+     "buildings_today": 70240.68917709216,
+     "buildings": 5494.123470426343
+    },
+    "wildfire": {
+     "residents_today": 15836.355398649404,
+     "residents": 18.840225939730438,
+     "built_m2_today": 1650794.3671105674,
+     "built_m2": 180569.1786445073,
+     "buildings_today": 9104.140883091837,
+     "buildings": 665.3499985728413
+    }
+   }
+  },
+  "100": {
+   "peak_block": 8000.000000000009,
+   "effective_blocks": 43.39905571013682,
+   "block_hhi": 0.023041975997796366,
+   "residents": 709946.1063495799,
+   "moved": 220858.37737005774,
+   "mean_km": 0.5638413885439668,
+   "within_3km": 0.9787019911388127,
+   "near_rail": 225579.87283093753,
+   "receiving_cells": 2523,
+   "positive_cells": 2523,
+   "ground_ha": 1078.3319428023492,
+   "new_footprint_ha": 269.3541769734571,
+   "estimated_buildings": 227123.55007075588,
+   "built_ha": 4128.400150032675,
+   "median_floors": 8.0,
+   "max_floors": 8,
+   "eight_storey_cells": 1271,
+   "held_cells": 378,
+   "leaving_held": 7781.784516102169,
+   "peak": 100.0,
+   "top_100_share": 0.045277884040796725,
+   "hhi": 0.0004233427202342008,
+   "effective_cells": 2362.1523465592654,
+   "hazards": {
+    "flood_river": {
+     "residents_today": 11079.263701835867,
+     "residents": 3.09738216808329,
+     "built_m2_today": 6632921.548200963,
+     "built_m2": 4807057.794721877,
+     "buildings_today": 8356.679318236187,
+     "buildings": 3280.813802720979
+    },
+    "flood_coast": {
+     "residents_today": 2871.886722202278,
+     "residents": 0.0,
+     "built_m2_today": 1944458.4720357207,
+     "built_m2": 1472256.5252795466,
+     "buildings_today": 2021.6494164578617,
+     "buildings": 1108.4242886472493
+    },
+    "liquefaction": {
+     "residents_today": 81020.4018939476,
+     "residents": 653.7076199854414,
+     "built_m2_today": 9613132.89396527,
+     "built_m2": 4629965.311601331,
+     "buildings_today": 30329.960022956133,
+     "buildings": 3514.0000063329935
+    },
+    "landslide": {
+     "residents_today": 149575.2204117124,
+     "residents": 6052.160455342792,
+     "built_m2_today": 12553120.159986539,
+     "built_m2": 2297624.624441172,
+     "buildings_today": 70240.68917709216,
+     "buildings": 5494.123470426343
+    },
+    "wildfire": {
+     "residents_today": 15836.355398649404,
+     "residents": 18.840225939730438,
+     "built_m2_today": 1650794.3671105674,
+     "built_m2": 180569.1786445073,
+     "buildings_today": 9104.140883091837,
+     "buildings": 665.3499985728413
+    }
+   }
+  },
+  "120": {
+   "peak_block": 8000.000000000012,
+   "effective_blocks": 43.87637107229784,
+   "block_hhi": 0.02279131057471087,
+   "residents": 709946.10634958,
+   "moved": 220858.3773700578,
+   "mean_km": 0.5307491574183124,
+   "within_3km": 0.9835708351514313,
+   "near_rail": 225579.87283093753,
+   "receiving_cells": 2190,
+   "positive_cells": 2190,
+   "ground_ha": 973.220449574806,
+   "new_footprint_ha": 243.0681645484961,
+   "estimated_buildings": 225282.25875439524,
+   "built_ha": 4102.114137607713,
+   "median_floors": 8.0,
+   "max_floors": 8,
+   "eight_storey_cells": 1314,
+   "held_cells": 378,
+   "leaving_held": 7781.784516102169,
+   "peak": 120.0,
+   "top_100_share": 0.054333460848956065,
+   "hhi": 0.0004967649260016349,
+   "effective_cells": 2013.0245668686944,
+   "hazards": {
+    "flood_river": {
+     "residents_today": 11079.263701835867,
+     "residents": 3.09738216808329,
+     "built_m2_today": 6632921.548200963,
+     "built_m2": 4807057.794721877,
+     "buildings_today": 8356.679318236187,
+     "buildings": 3280.813802720979
+    },
+    "flood_coast": {
+     "residents_today": 2871.886722202278,
+     "residents": 0.0,
+     "built_m2_today": 1944458.4720357207,
+     "built_m2": 1472256.5252795466,
+     "buildings_today": 2021.6494164578617,
+     "buildings": 1108.4242886472493
+    },
+    "liquefaction": {
+     "residents_today": 81020.4018939476,
+     "residents": 653.7076199854414,
+     "built_m2_today": 9613132.89396527,
+     "built_m2": 4629965.311601331,
+     "buildings_today": 30329.960022956133,
+     "buildings": 3514.0000063329935
+    },
+    "landslide": {
+     "residents_today": 149575.2204117124,
+     "residents": 6052.160455342792,
+     "built_m2_today": 12553120.159986539,
+     "built_m2": 2297624.624441172,
+     "buildings_today": 70240.68917709216,
+     "buildings": 5494.123470426343
+    },
+    "wildfire": {
+     "residents_today": 15836.355398649404,
+     "residents": 18.840225939730438,
+     "built_m2_today": 1650794.3671105674,
+     "built_m2": 180569.1786445073,
+     "buildings_today": 9104.140883091837,
+     "buildings": 665.3499985728413
+    }
+   }
+  }
+ },
+ "geojson_sha256": "07b0311f90fc0b065f6277c1498202389567cd90d3f6353cfa8c2a6e12ab50a1"
+}

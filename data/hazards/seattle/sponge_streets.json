@@ -1,0 +1,63 @@
+{
+  "kind": "own model, not scored exposure",
+  "rain": {
+    "mm": 22.6,
+    "hours": 1.0,
+    "source": "City of Seattle Stormwater Manual, July 2021, Appendix F, Table F.18 (page F-66): 100-year, 60-minute intensity 0.89 in/hr = 22.6 mm in one hour. https://www.seattle.gov/documents/Departments/SDCI/Codes/StormwaterCode/2021SWManualApxFHydrologicAnalysisClean.pdf"
+  },
+  "box": [
+    -122.37479620975006,
+    47.522675160490934,
+    -122.3081412156684,
+    47.567770587753735
+  ],
+  "experiments": [
+    {
+      "mode": "control",
+      "residents_today_over_30cm": 975,
+      "residents_plan_over_30cm": 619,
+      "installed_m3": 117279.16,
+      "initial_storage_m3": 0.0,
+      "final_storage_m3": 0.0,
+      "additional_captured_m3": 0.0,
+      "infiltrated_m3": 0.0,
+      "balance_error": 3.4e-05
+    },
+    {
+      "mode": "storage",
+      "residents_today_over_30cm": 779,
+      "residents_plan_over_30cm": 441,
+      "installed_m3": 117279.16,
+      "initial_storage_m3": 0.0,
+      "final_storage_m3": 76412.77,
+      "additional_captured_m3": 76412.77,
+      "infiltrated_m3": 0.0,
+      "balance_error": 3e-06
+    },
+    {
+      "mode": "infiltration",
+      "residents_today_over_30cm": 778,
+      "residents_plan_over_30cm": 441,
+      "installed_m3": 117279.16,
+      "initial_storage_m3": 0.0,
+      "final_storage_m3": 76133.07,
+      "additional_captured_m3": 77263.16,
+      "infiltrated_m3": 1130.09,
+      "balance_error": 2e-06
+    },
+    {
+      "mode": "full",
+      "residents_today_over_30cm": 975,
+      "residents_plan_over_30cm": 619,
+      "installed_m3": 117279.16,
+      "initial_storage_m3": 117279.16,
+      "final_storage_m3": 117279.16,
+      "additional_captured_m3": 0.0,
+      "infiltrated_m3": 0.0,
+      "balance_error": 3.4e-05
+    }
+  ],
+  "control_matches_saved_baseline": true,
+  "plan_residents_reduction_storage": 178,
+  "shown_plan_sha256": "0287c9ea82e50ef9c5dbb66a6598958c146211b3bcfe113b2b82891c5e61adde"
+}

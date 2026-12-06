@@ -1,0 +1,269 @@
+{
+ "city": "seattle",
+ "settings": {
+  "rules": "v2",
+  "cap": 150.0,
+  "receive_outside": [
+   "flood_river",
+   "flood_coast"
+  ],
+  "sweep": [
+   100.0,
+   150.0,
+   200.0,
+   300.0
+  ],
+  "tolerance": 0.01,
+  "slope_limit_deg": 15.0,
+  "zones": [
+   "flood_river",
+   "flood_coast",
+   "liquefaction",
+   "landslide",
+   "wildfire"
+  ]
+ },
+ "sources": [
+  "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+  "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+  "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+  "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+  "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+  "data/toolkit/20261206T024759Z-export_features-6f56dd/railways_e69b56d7.geojson"
+ ],
+ "plan_grid": "data/rehousing/seattle-plan-v2.tif",
+ "results": [
+  {
+   "cap_residents_per_ha": 100.0,
+   "receive_outside": [
+    "flood_river",
+    "flood_coast"
+   ],
+   "rules": "v2",
+   "edge_m": null,
+   "green_reserve": 0.0,
+   "near_rail_today": 225579.8728309375,
+   "near_rail_plan": 225579.87283093744,
+   "arrived_in_flood_zone": 0.0,
+   "receiving_cells_over_300m_from_town": 150,
+   "mean_move_km": 1.611700720855886,
+   "share_moved_within_3km": 0.8368710635873113,
+   "longest_move_km": 10.356081476155593,
+   "residents_today": 709946.10634958,
+   "residents_plan": 709946.1063495807,
+   "moved": 220858.37737005774,
+   "cells_emptied_or_thinned": 9555,
+   "cells_receiving": 8274,
+   "receiving_ha": 3739.7383301407644,
+   "densest_receiving_per_homes_ha": 100.00000000000001,
+   "hazards": {
+    "flood_river": {
+     "residents_today": 11079.263701835867,
+     "residents_plan": 1.8728587655829159,
+     "built_m2_today": 6632921.548200963,
+     "built_m2_plan": 4780799.627853744
+    },
+    "flood_coast": {
+     "residents_today": 2871.886722202278,
+     "residents_plan": 0.0,
+     "built_m2_today": 1944458.4720357207,
+     "built_m2_plan": 1471515.4292961652
+    },
+    "liquefaction": {
+     "residents_today": 81020.4018939476,
+     "residents_plan": 1015.076360954112,
+     "built_m2_today": 9613132.89396527,
+     "built_m2_plan": 4476007.199469729
+    },
+    "landslide": {
+     "residents_today": 149575.2204117124,
+     "residents_plan": 5329.550554344012,
+     "built_m2_today": 12553120.159986539,
+     "built_m2_plan": 2194472.243631873
+    },
+    "wildfire": {
+     "residents_today": 15836.355398649404,
+     "residents_plan": 26.463612050193454,
+     "built_m2_today": 1650794.3671105674,
+     "built_m2_plan": 179732.80947930086
+    }
+   },
+   "union_low_today": 216101.15658341296,
+   "union_low_plan": 6365.189780249546
+  },
+  {
+   "cap_residents_per_ha": 150.0,
+   "receive_outside": [
+    "flood_river",
+    "flood_coast"
+   ],
+   "rules": "v2",
+   "edge_m": null,
+   "green_reserve": 0.0,
+   "near_rail_today": 225579.8728309375,
+   "near_rail_plan": 225579.87283093744,
+   "arrived_in_flood_zone": 0.0,
+   "receiving_cells_over_300m_from_town": 90,
+   "mean_move_km": 0.7286113483795732,
+   "share_moved_within_3km": 0.9799112966805679,
+   "longest_move_km": 4.506545569140517,
+   "residents_today": 709946.10634958,
+   "residents_plan": 709946.1063495795,
+   "moved": 220858.3773700577,
+   "cells_emptied_or_thinned": 9504,
+   "cells_receiving": 5131,
+   "receiving_ha": 2227.4722954877843,
+   "densest_receiving_per_homes_ha": 150.00000000000003,
+   "hazards": {
+    "flood_river": {
+     "residents_today": 11079.263701835867,
+     "residents_plan": 3.5841322640151008,
+     "built_m2_today": 6632921.548200963,
+     "built_m2_plan": 4780925.408690776
+    },
+    "flood_coast": {
+     "residents_today": 2871.886722202278,
+     "residents_plan": 0.0,
+     "built_m2_today": 1944458.4720357207,
+     "built_m2_plan": 1471515.4292961652
+    },
+    "liquefaction": {
+     "residents_today": 81020.4018939476,
+     "residents_plan": 717.6008978860029,
+     "built_m2_today": 9613132.89396527,
+     "built_m2_plan": 4474297.255395198
+    },
+    "landslide": {
+     "residents_today": 149575.2204117124,
+     "residents_plan": 5905.73277218083,
+     "built_m2_today": 12553120.159986539,
+     "built_m2_plan": 2211176.3354366506
+    },
+    "wildfire": {
+     "residents_today": 15836.355398649404,
+     "residents_plan": 21.158923715212733,
+     "built_m2_today": 1650794.3671105674,
+     "built_m2_plan": 176185.72280657687
+    }
+   },
+   "union_low_today": 216101.15658341296,
+   "union_low_plan": 6640.501794130716
+  },
+  {
+   "cap_residents_per_ha": 200.0,
+   "receive_outside": [
+    "flood_river",
+    "flood_coast"
+   ],
+   "rules": "v2",
+   "edge_m": null,
+   "green_reserve": 0.0,
+   "near_rail_today": 225579.8728309375,
+   "near_rail_plan": 225579.87283093765,
+   "arrived_in_flood_zone": 0.0,
+   "receiving_cells_over_300m_from_town": 53,
+   "mean_move_km": 0.5509899385325702,
+   "share_moved_within_3km": 0.9859611322458853,
+   "longest_move_km": 3.3651583446441395,
+   "residents_today": 709946.10634958,
+   "residents_plan": 709946.1063495801,
+   "moved": 220858.37737005786,
+   "cells_emptied_or_thinned": 9504,
+   "cells_receiving": 3741,
+   "receiving_ha": 1566.5819236435332,
+   "densest_receiving_per_homes_ha": 200.00000000000003,
+   "hazards": {
+    "flood_river": {
+     "residents_today": 11079.263701835867,
+     "residents_plan": 3.5841322640151008,
+     "built_m2_today": 6632921.548200963,
+     "built_m2_plan": 4780925.408690776
+    },
+    "flood_coast": {
+     "residents_today": 2871.886722202278,
+     "residents_plan": 0.0,
+     "built_m2_today": 1944458.4720357207,
+     "built_m2_plan": 1471515.4292961652
+    },
+    "liquefaction": {
+     "residents_today": 81020.4018939476,
+     "residents_plan": 717.909192255246,
+     "built_m2_today": 9613132.89396527,
+     "built_m2_plan": 4478952.986567971
+    },
+    "landslide": {
+     "residents_today": 149575.2204117124,
+     "residents_plan": 5938.987943933365,
+     "built_m2_today": 12553120.159986539,
+     "built_m2_plan": 2222985.559774219
+    },
+    "wildfire": {
+     "residents_today": 15836.355398649404,
+     "residents_plan": 17.577755228712327,
+     "built_m2_today": 1650794.3671105674,
+     "built_m2_plan": 175849.17790352035
+    }
+   },
+   "union_low_today": 216101.15658341296,
+   "union_low_plan": 6670.484091765993
+  },
+  {
+   "cap_residents_per_ha": 300.0,
+   "receive_outside": [
+    "flood_river",
+    "flood_coast"
+   ],
+   "rules": "v2",
+   "edge_m": null,
+   "green_reserve": 0.0,
+   "near_rail_today": 225579.8728309375,
+   "near_rail_plan": 225579.87283093733,
+   "arrived_in_flood_zone": 0.0,
+   "receiving_cells_over_300m_from_town": 37,
+   "mean_move_km": 0.36109061918553376,
+   "share_moved_within_3km": 0.9969625036438491,
+   "longest_move_km": 3.3651583446441395,
+   "residents_today": 709946.10634958,
+   "residents_plan": 709946.1063495796,
+   "moved": 220858.37737005757,
+   "cells_emptied_or_thinned": 9519,
+   "cells_receiving": 2461,
+   "receiving_ha": 973.1417227298757,
+   "densest_receiving_per_homes_ha": 300.00000000000006,
+   "hazards": {
+    "flood_river": {
+     "residents_today": 11079.263701835867,
+     "residents_plan": 3.09738216808329,
+     "built_m2_today": 6632921.548200963,
+     "built_m2_plan": 4780848.949229594
+    },
+    "flood_coast": {
+     "residents_today": 2871.886722202278,
+     "residents_plan": 0.0,
+     "built_m2_today": 1944458.4720357207,
+     "built_m2_plan": 1471515.4292961652
+    },
+    "liquefaction": {
+     "residents_today": 81020.4018939476,
+     "residents_plan": 674.1727782745369,
+     "built_m2_today": 9613132.89396527,
+     "built_m2_plan": 4481489.365699831
+    },
+    "landslide": {
+     "residents_today": 149575.2204117124,
+     "residents_plan": 6029.351688688226,
+     "built_m2_today": 12553120.159986539,
+     "built_m2_plan": 2226310.3945178096
+    },
+    "wildfire": {
+     "residents_today": 15836.355398649404,
+     "residents_plan": 17.254969117039945,
+     "built_m2_today": 1650794.3671105674,
+     "built_m2_plan": 175824.5858099609
+    }
+   },
+   "union_low_today": 216101.15658341296,
+   "union_low_plan": 6716.3018863325415
+  }
+ ]
+}

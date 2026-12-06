@@ -1,0 +1,353 @@
+{
+ "name": "Kōchi",
+ "sources": [
+  "data/toolkit/20261205T233555Z-export_grid-d9524d/grid_100m_887c6bed.tif",
+  "data/toolkit/20261205T232920Z-export_grid-533b13/grid_100m_8c102908.tif",
+  "data/toolkit/20261206T000232Z-export_grid-49f460/grid_100m_07702885.tif",
+  "data/toolkit/20261205T235536Z-export_features-2fd164/protected_areas_ad37fe62.geojson",
+  "data/toolkit/20261205T235527Z-export_features-d08a88/substations_1ab55758.geojson",
+  "data/toolkit/20261205T235529Z-export_features-c9b39a/railways_6ea22897.geojson"
+ ],
+ "receive_outside": [
+  "flood_river",
+  "flood_coast"
+ ],
+ "rules": "v1",
+ "designs": [
+  {
+   "design": "today",
+   "residents": 293206.88644445455,
+   "moved": 0.0,
+   "mean_move_km": null,
+   "share_moved_within_3km": null,
+   "hazards": {
+    "flood_river": {
+     "residents_today": 190121.69364277125,
+     "residents": 190121.69364277125,
+     "built_m2_today": 17105952.26154054,
+     "built_m2": 17105952.26154054
+    },
+    "flood_coast": {
+     "residents_today": 35445.985391076574,
+     "residents": 35445.985391076574,
+     "built_m2_today": 3647544.150792159,
+     "built_m2": 3647544.150792159
+    },
+    "liquefaction": {
+     "residents_today": 190797.7443269058,
+     "residents": 190797.7443269058,
+     "built_m2_today": 16696842.289408736,
+     "built_m2": 16696842.289408736
+    },
+    "landslide": {
+     "residents_today": 127373.59395126018,
+     "residents": 127373.59395126018,
+     "built_m2_today": 13093058.749015749,
+     "built_m2": 13093058.749015749
+    },
+    "wildfire": {
+     "residents_today": 228002.75996054374,
+     "residents": 228002.75996054374,
+     "built_m2_today": 20572518.581321623,
+     "built_m2": 20572518.581321623
+    }
+   },
+   "power": {
+    "cooling_electricity_gwh_per_year": 229.11643335951416,
+    "peak_cooling_mw": 119.42708084233237,
+    "rooftop_mwp": 1739.3902448682663,
+    "rooftop_gwh_per_year": 2509.2415050902246,
+    "rooftop_mwp_outside_flood_zones": 622.630529995186,
+    "rooftop_gwh_outside_flood_zones": 893.3896285837092,
+    "clean_over_cooling": 10.951818114036765,
+    "battery_mwh_for_cut": 991.1872024977879,
+    "cooling_served_in_cut_without_battery": null
+   },
+   "shade": {
+    "covered_roof_m2": 8696951.224341331,
+    "thermal_gwh_per_year": 51.39898173585727,
+    "electricity_gwh_per_year": 12.23785279425173,
+    "share_of_cooling_electricity": 0.05341324764360708
+   },
+   "green": {
+    "built_land_freed_ha": 0.0,
+    "of_it_in_a_flood_zone_ha": 0.0,
+    "new_park_cells": 0,
+    "biomass_mgc": 1248872.1612928277,
+    "tree_cover_ha": 21855.315650816083
+   },
+   "life": {
+    "share_within_300m_of_green": 0.616276523712316,
+    "share_within_500m_of_rail": 0.3783801028114148
+   }
+  },
+  {
+   "design": "cap100",
+   "residents": 293206.88644445466,
+   "moved": 84107.76716556464,
+   "mean_move_km": null,
+   "share_moved_within_3km": null,
+   "hazards": {
+    "flood_river": {
+     "residents_today": 190121.69364277125,
+     "residents": 122395.30985941982,
+     "built_m2_today": 17105952.26154054,
+     "built_m2": 10592752.210237943
+    },
+    "flood_coast": {
+     "residents_today": 35445.985391076574,
+     "residents": 10723.585154495135,
+     "built_m2_today": 3647544.150792159,
+     "built_m2": 1015687.2772381203
+    },
+    "liquefaction": {
+     "residents_today": 190797.7443269058,
+     "residents": 140288.29867064458,
+     "built_m2_today": 16696842.289408736,
+     "built_m2": 11847343.016127901
+    },
+    "landslide": {
+     "residents_today": 127373.59395126018,
+     "residents": 127373.59395126015,
+     "built_m2_today": 13093058.749015749,
+     "built_m2": 12678218.074859262
+    },
+    "wildfire": {
+     "residents_today": 228002.75996054374,
+     "residents": 228002.75996054383,
+     "built_m2_today": 20572518.581321623,
+     "built_m2": 20431396.534928467
+    }
+   },
+   "power": {
+    "cooling_electricity_gwh_per_year": 226.88982280702967,
+    "peak_cooling_mw": 119.4270808423324,
+    "rooftop_mwp": 1714.6028907273849,
+    "rooftop_gwh_per_year": 2469.600433239284,
+    "rooftop_mwp_outside_flood_zones": 1027.0987928546303,
+    "rooftop_gwh_outside_flood_zones": 1473.7408267390565,
+    "clean_over_cooling": 10.88458002516792,
+    "battery_mwh_for_cut": 924.3191798799512,
+    "cooling_served_in_cut_without_battery": null
+   },
+   "shade": {
+    "covered_roof_m2": 8573014.453636926,
+    "thermal_gwh_per_year": 50.66651542099423,
+    "electricity_gwh_per_year": 12.063456052617674,
+    "share_of_cooling_electricity": 0.05316878431730132
+   },
+   "green": {
+    "built_land_freed_ha": 818.3430995945947,
+    "of_it_in_a_flood_zone_ha": 670.7119015630083,
+    "new_park_cells": 5043,
+    "biomass_mgc": 1248872.1612928277,
+    "tree_cover_ha": 21855.315650816083
+   },
+   "life": {
+    "share_within_300m_of_green": 0.9015727585895656,
+    "share_within_500m_of_rail": 0.29387799190670455
+   }
+  },
+  {
+   "design": "cap150",
+   "residents": 293206.8864444546,
+   "moved": 105703.97729971702,
+   "mean_move_km": null,
+   "share_moved_within_3km": null,
+   "hazards": {
+    "flood_river": {
+     "residents_today": 190121.69364277125,
+     "residents": 103411.68936401312,
+     "built_m2_today": 17105952.26154054,
+     "built_m2": 8541414.14155621
+    },
+    "flood_coast": {
+     "residents_today": 35445.985391076574,
+     "residents": 4864.951757180203,
+     "built_m2_today": 3647544.150792159,
+     "built_m2": 461589.53204000375
+    },
+    "liquefaction": {
+     "residents_today": 190797.7443269058,
+     "residents": 131938.73774444353,
+     "built_m2_today": 16696842.289408736,
+     "built_m2": 10791534.192268295
+    },
+    "landslide": {
+     "residents_today": 127373.59395126018,
+     "residents": 123930.04676950003,
+     "built_m2_today": 13093058.749015749,
+     "built_m2": 12346775.044393986
+    },
+    "wildfire": {
+     "residents_today": 228002.75996054374,
+     "residents": 228002.7599605438,
+     "built_m2_today": 20572518.581321623,
+     "built_m2": 20114622.600474358
+    }
+   },
+   "power": {
+    "cooling_electricity_gwh_per_year": 225.32711985815797,
+    "peak_cooling_mw": 119.4270808423324,
+    "rooftop_mwp": 1694.1004973192653,
+    "rooftop_gwh_per_year": 2439.931602746539,
+    "rooftop_mwp_outside_flood_zones": 1143.807420827486,
+    "rooftop_gwh_outside_flood_zones": 1643.7336198483204,
+    "clean_over_cooling": 10.828397417418998,
+    "battery_mwh_for_cut": 912.6321881409551,
+    "cooling_served_in_cut_without_battery": null
+   },
+   "shade": {
+    "covered_roof_m2": 8470502.486596325,
+    "thermal_gwh_per_year": 50.060669695784284,
+    "electricity_gwh_per_year": 11.919207070424829,
+    "share_of_cooling_electricity": 0.05289734798868372
+   },
+   "green": {
+    "built_land_freed_ha": 1050.5579738433519,
+    "of_it_in_a_flood_zone_ha": 885.1041224707828,
+    "new_park_cells": 6457,
+    "biomass_mgc": 1248872.1612928277,
+    "tree_cover_ha": 21855.315650816083
+   },
+   "life": {
+    "share_within_300m_of_green": 0.9253047904731615,
+    "share_within_500m_of_rail": 0.29280424182516485
+   }
+  },
+  {
+   "design": "cap200",
+   "residents": 293206.8864444543,
+   "moved": 128781.37883376013,
+   "mean_move_km": null,
+   "share_moved_within_3km": null,
+   "hazards": {
+    "flood_river": {
+     "residents_today": 190121.69364277125,
+     "residents": 81033.00640436406,
+     "built_m2_today": 17105952.26154054,
+     "built_m2": 6711351.880960542
+    },
+    "flood_coast": {
+     "residents_today": 35445.985391076574,
+     "residents": 1321.1174851524224,
+     "built_m2_today": 3647544.150792159,
+     "built_m2": 131461.3372725956
+    },
+    "liquefaction": {
+     "residents_today": 190797.7443269058,
+     "residents": 121133.13214065645,
+     "built_m2_today": 16696842.289408736,
+     "built_m2": 10045938.745545873
+    },
+    "landslide": {
+     "residents_today": 127373.59395126018,
+     "residents": 122912.89455605984,
+     "built_m2_today": 13093058.749015749,
+     "built_m2": 12212836.023954058
+    },
+    "wildfire": {
+     "residents_today": 228002.75996054374,
+     "residents": 228002.75996054363,
+     "built_m2_today": 20572518.581321623,
+     "built_m2": 20342440.394932866
+    }
+   },
+   "power": {
+    "cooling_electricity_gwh_per_year": 225.8280049907363,
+    "peak_cooling_mw": 119.4270808423323,
+    "rooftop_mwp": 1708.3470627246222,
+    "rooftop_gwh_per_year": 2461.899304472029,
+    "rooftop_mwp_outside_flood_zones": 1277.0339532052672,
+    "rooftop_gwh_outside_flood_zones": 1837.400600495316,
+    "clean_over_cooling": 10.901656349366496,
+    "battery_mwh_for_cut": 899.3175977895684,
+    "cooling_served_in_cut_without_battery": null
+   },
+   "shade": {
+    "covered_roof_m2": 8541735.313623112,
+    "thermal_gwh_per_year": 50.481655703512594,
+    "electricity_gwh_per_year": 12.019441834169665,
+    "share_of_cooling_electricity": 0.05322387643934026
+   },
+   "green": {
+    "built_land_freed_ha": 1242.2070794048343,
+    "of_it_in_a_flood_zone_ha": 1071.0103208651954,
+    "new_park_cells": 7154,
+    "biomass_mgc": 1248872.1612928277,
+    "tree_cover_ha": 21855.315650816083
+   },
+   "life": {
+    "share_within_300m_of_green": 0.9353796951406004,
+    "share_within_500m_of_rail": 0.2620566717234392
+   }
+  },
+  {
+   "design": "cap300",
+   "residents": 293206.8864444542,
+   "moved": 171362.1247472466,
+   "mean_move_km": null,
+   "share_moved_within_3km": null,
+   "hazards": {
+    "flood_river": {
+     "residents_today": 190121.69364277125,
+     "residents": 39903.48012744907,
+     "built_m2_today": 17105952.26154054,
+     "built_m2": 3520621.9933695393
+    },
+    "flood_coast": {
+     "residents_today": 35445.985391076574,
+     "residents": 400.7737845189147,
+     "built_m2_today": 3647544.150792159,
+     "built_m2": 47827.256870605255
+    },
+    "liquefaction": {
+     "residents_today": 190797.7443269058,
+     "residents": 99487.74457967682,
+     "built_m2_today": 16696842.289408736,
+     "built_m2": 8657973.451047836
+    },
+    "landslide": {
+     "residents_today": 127373.59395126018,
+     "residents": 111548.95865184811,
+     "built_m2_today": 13093058.749015749,
+     "built_m2": 11085790.103397463
+    },
+    "wildfire": {
+     "residents_today": 228002.75996054374,
+     "residents": 228002.75996054374,
+     "built_m2_today": 20572518.581321623,
+     "built_m2": 20977951.63220247
+    }
+   },
+   "power": {
+    "cooling_electricity_gwh_per_year": 225.27518667181977,
+    "peak_cooling_mw": 119.42708084233223,
+    "rooftop_mwp": 1746.5953536360203,
+    "rooftop_gwh_per_year": 2517.6143756880724,
+    "rooftop_mwp_outside_flood_zones": 1520.4971435860762,
+    "rooftop_gwh_outside_flood_zones": 2189.935098053951,
+    "clean_over_cooling": 11.175728729306195,
+    "battery_mwh_for_cut": 875.3320120276039,
+    "cooling_served_in_cut_without_battery": null
+   },
+   "shade": {
+    "covered_roof_m2": 8732976.768180104,
+    "thermal_gwh_per_year": 51.61189269994441,
+    "electricity_gwh_per_year": 12.288545880939145,
+    "share_of_cooling_electricity": 0.0545490431613361
+   },
+   "green": {
+    "built_land_freed_ha": 1577.134153708294,
+    "of_it_in_a_flood_zone_ha": 1391.6586012861492,
+    "new_park_cells": 8400,
+    "biomass_mgc": 1248872.1612928277,
+    "tree_cover_ha": 21855.315650816083
+   },
+   "life": {
+    "share_within_300m_of_green": 0.9490176998914708,
+    "share_within_500m_of_rail": 0.2023940032293836
+   }
+  }
+ ]
+}

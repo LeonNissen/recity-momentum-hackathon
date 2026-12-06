@@ -1,0 +1,1028 @@
+{
+ "city": "seattle",
+ "plan": "data/rehousing/seattle-plan-compact_sponge.tif",
+ "plan_style": "compact_sponge",
+ "note": "Lined up from the result files; nothing is computed here. Scored numbers: group 'Zone read-out (scored)'.",
+ "rows": [
+  {
+   "key": "river.rp10.residents",
+   "group": "River flood",
+   "scenario": "River flood, 1 in 10 years",
+   "measure": "residents in water",
+   "today": 5494,
+   "new_city": 1,
+   "unit": "residents",
+   "basis": "Water: toolkit depth map (JRC, 90 m source), no model of ours. Residents: toolkit population on 20 m cells; new city: our plan",
+   "source": "river_flood.json",
+   "today_receipt": {
+    "value": 5494,
+    "unit": "residents",
+    "receipt": "seattle.compare.river.rp10.residents.today"
+   },
+   "new_city_receipt": {
+    "value": 1,
+    "unit": "residents",
+    "receipt": "seattle.compare.river.rp10.residents.new_city"
+   }
+  },
+  {
+   "key": "river.rp10.buildings",
+   "group": "River flood",
+   "scenario": "River flood, 1 in 10 years",
+   "measure": "buildings in water",
+   "today": 5193,
+   "new_city": 2397,
+   "unit": "buildings",
+   "basis": "Water: toolkit depth map. Buildings: toolkit footprints, depth at the centre; new city: buildings of today still standing after the plan (our rule); new buildings are not placed, so not counted",
+   "source": "river_flood.json",
+   "today_receipt": {
+    "value": 5193,
+    "unit": "buildings",
+    "receipt": "seattle.compare.river.rp10.buildings.today"
+   },
+   "new_city_receipt": {
+    "value": 2397,
+    "unit": "buildings",
+    "receipt": "seattle.compare.river.rp10.buildings.new_city"
+   }
+  },
+  {
+   "key": "river.rp100.residents",
+   "group": "River flood",
+   "scenario": "River flood, 1 in 100 years",
+   "measure": "residents in water",
+   "today": 9303,
+   "new_city": 1,
+   "unit": "residents",
+   "basis": "Water: toolkit depth map (JRC, 90 m source), no model of ours. Residents: toolkit population on 20 m cells; new city: our plan",
+   "source": "river_flood.json",
+   "today_receipt": {
+    "value": 9303,
+    "unit": "residents",
+    "receipt": "seattle.compare.river.rp100.residents.today"
+   },
+   "new_city_receipt": {
+    "value": 1,
+    "unit": "residents",
+    "receipt": "seattle.compare.river.rp100.residents.new_city"
+   }
+  },
+  {
+   "key": "river.rp100.buildings",
+   "group": "River flood",
+   "scenario": "River flood, 1 in 100 years",
+   "measure": "buildings in water",
+   "today": 7635,
+   "new_city": 3267,
+   "unit": "buildings",
+   "basis": "Water: toolkit depth map. Buildings: toolkit footprints, depth at the centre; new city: buildings of today still standing after the plan (our rule); new buildings are not placed, so not counted",
+   "source": "river_flood.json",
+   "today_receipt": {
+    "value": 7635,
+    "unit": "buildings",
+    "receipt": "seattle.compare.river.rp100.buildings.today"
+   },
+   "new_city_receipt": {
+    "value": 3267,
+    "unit": "buildings",
+    "receipt": "seattle.compare.river.rp100.buildings.new_city"
+   }
+  },
+  {
+   "key": "river.rp500.residents",
+   "group": "River flood",
+   "scenario": "River flood, 1 in 500 years",
+   "measure": "residents in water",
+   "today": 11872,
+   "new_city": 1,
+   "unit": "residents",
+   "basis": "Water: toolkit depth map (JRC, 90 m source), no model of ours. Residents: toolkit population on 20 m cells; new city: our plan",
+   "source": "river_flood.json",
+   "today_receipt": {
+    "value": 11872,
+    "unit": "residents",
+    "receipt": "seattle.compare.river.rp500.residents.today"
+   },
+   "new_city_receipt": {
+    "value": 1,
+    "unit": "residents",
+    "receipt": "seattle.compare.river.rp500.residents.new_city"
+   }
+  },
+  {
+   "key": "river.rp500.buildings",
+   "group": "River flood",
+   "scenario": "River flood, 1 in 500 years",
+   "measure": "buildings in water",
+   "today": 8883,
+   "new_city": 3464,
+   "unit": "buildings",
+   "basis": "Water: toolkit depth map. Buildings: toolkit footprints, depth at the centre; new city: buildings of today still standing after the plan (our rule); new buildings are not placed, so not counted",
+   "source": "river_flood.json",
+   "today_receipt": {
+    "value": 8883,
+    "unit": "buildings",
+    "receipt": "seattle.compare.river.rp500.buildings.today"
+   },
+   "new_city_receipt": {
+    "value": 3464,
+    "unit": "buildings",
+    "receipt": "seattle.compare.river.rp500.buildings.new_city"
+   }
+  },
+  {
+   "key": "coast.level098cm.residents",
+   "group": "Coastal flood",
+   "scenario": "Coastal flood, +0.976 m (sea-level rise 2100)",
+   "measure": "residents in water",
+   "today": 954,
+   "new_city": 0,
+   "unit": "residents",
+   "basis": "Water: our bathtub model on toolkit elevation (still water; floods more than the toolkit's zone, overlap 0.714 at the top level). Level: toolkit (check_city)",
+   "source": "coast_flood.json",
+   "today_receipt": {
+    "value": 954,
+    "unit": "residents",
+    "receipt": "seattle.compare.coast.level098cm.residents.today"
+   },
+   "new_city_receipt": {
+    "value": 0,
+    "unit": "residents",
+    "receipt": "seattle.compare.coast.level098cm.residents.new_city"
+   }
+  },
+  {
+   "key": "coast.level098cm.buildings",
+   "group": "Coastal flood",
+   "scenario": "Coastal flood, +0.976 m (sea-level rise 2100)",
+   "measure": "buildings in water",
+   "today": 144,
+   "new_city": 54,
+   "unit": "buildings",
+   "basis": "Water: our bathtub model on toolkit elevation (still water; floods more than the toolkit's zone, overlap 0.714 at the top level). Level: toolkit (check_city). New city: buildings of today still standing after the plan (our rule); new buildings are not placed, so not counted",
+   "source": "coast_flood.json",
+   "today_receipt": {
+    "value": 144,
+    "unit": "buildings",
+    "receipt": "seattle.compare.coast.level098cm.buildings.today"
+   },
+   "new_city_receipt": {
+    "value": 54,
+    "unit": "buildings",
+    "receipt": "seattle.compare.coast.level098cm.buildings.new_city"
+   }
+  },
+  {
+   "key": "coast.level352cm.residents",
+   "group": "Coastal flood",
+   "scenario": "Coastal flood, +3.517 m (sea-level rise 2100 plus 1-in-1000-year storm tide)",
+   "measure": "residents in water",
+   "today": 2727,
+   "new_city": 814,
+   "unit": "residents",
+   "basis": "Water: our bathtub model on toolkit elevation (still water; floods more than the toolkit's zone, overlap 0.714 at the top level). Level: toolkit (check_city)",
+   "source": "coast_flood.json",
+   "today_receipt": {
+    "value": 2727,
+    "unit": "residents",
+    "receipt": "seattle.compare.coast.level352cm.residents.today"
+   },
+   "new_city_receipt": {
+    "value": 814,
+    "unit": "residents",
+    "receipt": "seattle.compare.coast.level352cm.residents.new_city"
+   }
+  },
+  {
+   "key": "coast.level352cm.buildings",
+   "group": "Coastal flood",
+   "scenario": "Coastal flood, +3.517 m (sea-level rise 2100 plus 1-in-1000-year storm tide)",
+   "measure": "buildings in water",
+   "today": 2183,
+   "new_city": 1412,
+   "unit": "buildings",
+   "basis": "Water: our bathtub model on toolkit elevation (still water; floods more than the toolkit's zone, overlap 0.714 at the top level). Level: toolkit (check_city). New city: buildings of today still standing after the plan (our rule); new buildings are not placed, so not counted",
+   "source": "coast_flood.json",
+   "today_receipt": {
+    "value": 2183,
+    "unit": "buildings",
+    "receipt": "seattle.compare.coast.level352cm.buildings.today"
+   },
+   "new_city_receipt": {
+    "value": 1412,
+    "unit": "buildings",
+    "receipt": "seattle.compare.coast.level352cm.buildings.new_city"
+   }
+  },
+  {
+   "key": "physical_river.residents_in_water",
+   "group": "Physical water scenario",
+   "scenario": "Physical river, 12-hour forcing",
+   "measure": "peak residents in water",
+   "today": 5448.353,
+   "new_city": 0.0,
+   "unit": "residents",
+   "basis": "Our conservative shallow-water scenario, not toolkit score or a validated prediction; closed-locks boundary for coast. Peak cohorts may occur at different times",
+   "source": "physical_river.json",
+   "today_receipt": {
+    "value": 5448.353,
+    "unit": "residents",
+    "receipt": "seattle.compare.physical_river.residents_in_water.today"
+   },
+   "new_city_receipt": {
+    "value": 0.0,
+    "unit": "residents",
+    "receipt": "seattle.compare.physical_river.residents_in_water.new_city"
+   }
+  },
+  {
+   "key": "physical_river.buildings_in_water",
+   "group": "Physical water scenario",
+   "scenario": "Physical river, 12-hour forcing",
+   "measure": "buildings in water at 12 hours",
+   "today": 5548,
+   "new_city": 2611.0,
+   "unit": "buildings",
+   "basis": "Our conservative shallow-water scenario, not toolkit score or a validated prediction; closed-locks boundary for coast. Peak cohorts may occur at different times",
+   "source": "physical_river.json",
+   "today_receipt": {
+    "value": 5548,
+    "unit": "buildings",
+    "receipt": "seattle.compare.physical_river.buildings_in_water.today"
+   },
+   "new_city_receipt": {
+    "value": 2611.0,
+    "unit": "buildings",
+    "receipt": "seattle.compare.physical_river.buildings_in_water.new_city"
+   }
+  },
+  {
+   "key": "physical_coast.residents_in_water",
+   "group": "Physical water scenario",
+   "scenario": "Physical coast, 12-hour forcing",
+   "measure": "peak residents in water",
+   "today": 2126.574,
+   "new_city": 2.357,
+   "unit": "residents",
+   "basis": "Our conservative shallow-water scenario, not toolkit score or a validated prediction; closed-locks boundary for coast. Peak cohorts may occur at different times",
+   "source": "physical_coast.json",
+   "today_receipt": {
+    "value": 2126.574,
+    "unit": "residents",
+    "receipt": "seattle.compare.physical_coast.residents_in_water.today"
+   },
+   "new_city_receipt": {
+    "value": 2.357,
+    "unit": "residents",
+    "receipt": "seattle.compare.physical_coast.residents_in_water.new_city"
+   }
+  },
+  {
+   "key": "physical_coast.buildings_in_water",
+   "group": "Physical water scenario",
+   "scenario": "Physical coast, 12-hour forcing",
+   "measure": "buildings in water at 12 hours",
+   "today": 1147,
+   "new_city": 557.0,
+   "unit": "buildings",
+   "basis": "Our conservative shallow-water scenario, not toolkit score or a validated prediction; closed-locks boundary for coast. Peak cohorts may occur at different times",
+   "source": "physical_coast.json",
+   "today_receipt": {
+    "value": 1147,
+    "unit": "buildings",
+    "receipt": "seattle.compare.physical_coast.buildings_in_water.today"
+   },
+   "new_city_receipt": {
+    "value": 557.0,
+    "unit": "buildings",
+    "receipt": "seattle.compare.physical_coast.buildings_in_water.new_city"
+   }
+  },
+  {
+   "key": "runout.r162c87.residents_reached",
+   "group": "Physical runout scenario",
+   "scenario": "Runout r162c87, high mobility",
+   "measure": "residents reached",
+   "today": 41.9390921741724,
+   "new_city": 0.0,
+   "unit": "residents",
+   "basis": "Our local Voellmy scenario with assumed release/friction; not a failure forecast or score. Retained building equivalents only; new buildings not located",
+   "source": "landslide_runout.json",
+   "today_receipt": {
+    "value": 41.9390921741724,
+    "unit": "residents",
+    "receipt": "seattle.compare.runout.r162c87.residents_reached.today"
+   },
+   "new_city_receipt": {
+    "value": 0.0,
+    "unit": "residents",
+    "receipt": "seattle.compare.runout.r162c87.residents_reached.new_city"
+   }
+  },
+  {
+   "key": "runout.r162c87.buildings_reached",
+   "group": "Physical runout scenario",
+   "scenario": "Runout r162c87, high mobility",
+   "measure": "buildings reached",
+   "today": 7,
+   "new_city": 5.0,
+   "unit": "buildings",
+   "basis": "Our local Voellmy scenario with assumed release/friction; not a failure forecast or score. Retained building equivalents only; new buildings not located",
+   "source": "landslide_runout.json",
+   "today_receipt": {
+    "value": 7,
+    "unit": "buildings",
+    "receipt": "seattle.compare.runout.r162c87.buildings_reached.today"
+   },
+   "new_city_receipt": {
+    "value": 5.0,
+    "unit": "buildings",
+    "receipt": "seattle.compare.runout.r162c87.buildings_reached.new_city"
+   }
+  },
+  {
+   "key": "runout.r255c84.residents_reached",
+   "group": "Physical runout scenario",
+   "scenario": "Runout r255c84, high mobility",
+   "measure": "residents reached",
+   "today": 79.89754310436547,
+   "new_city": 0.0,
+   "unit": "residents",
+   "basis": "Our local Voellmy scenario with assumed release/friction; not a failure forecast or score. Retained building equivalents only; new buildings not located",
+   "source": "landslide_runout.json",
+   "today_receipt": {
+    "value": 79.89754310436547,
+    "unit": "residents",
+    "receipt": "seattle.compare.runout.r255c84.residents_reached.today"
+   },
+   "new_city_receipt": {
+    "value": 0.0,
+    "unit": "residents",
+    "receipt": "seattle.compare.runout.r255c84.residents_reached.new_city"
+   }
+  },
+  {
+   "key": "runout.r255c84.buildings_reached",
+   "group": "Physical runout scenario",
+   "scenario": "Runout r255c84, high mobility",
+   "measure": "buildings reached",
+   "today": 63,
+   "new_city": 0.0,
+   "unit": "buildings",
+   "basis": "Our local Voellmy scenario with assumed release/friction; not a failure forecast or score. Retained building equivalents only; new buildings not located",
+   "source": "landslide_runout.json",
+   "today_receipt": {
+    "value": 63,
+    "unit": "buildings",
+    "receipt": "seattle.compare.runout.r255c84.buildings_reached.today"
+   },
+   "new_city_receipt": {
+    "value": 0.0,
+    "unit": "buildings",
+    "receipt": "seattle.compare.runout.r255c84.buildings_reached.new_city"
+   }
+  },
+  {
+   "key": "runout.r117c150.residents_reached",
+   "group": "Physical runout scenario",
+   "scenario": "Runout r117c150, high mobility",
+   "measure": "residents reached",
+   "today": 56.809514194726944,
+   "new_city": 0.0,
+   "unit": "residents",
+   "basis": "Our local Voellmy scenario with assumed release/friction; not a failure forecast or score. Retained building equivalents only; new buildings not located",
+   "source": "landslide_runout.json",
+   "today_receipt": {
+    "value": 56.809514194726944,
+    "unit": "residents",
+    "receipt": "seattle.compare.runout.r117c150.residents_reached.today"
+   },
+   "new_city_receipt": {
+    "value": 0.0,
+    "unit": "residents",
+    "receipt": "seattle.compare.runout.r117c150.residents_reached.new_city"
+   }
+  },
+  {
+   "key": "runout.r117c150.buildings_reached",
+   "group": "Physical runout scenario",
+   "scenario": "Runout r117c150, high mobility",
+   "measure": "buildings reached",
+   "today": 19,
+   "new_city": 6.0,
+   "unit": "buildings",
+   "basis": "Our local Voellmy scenario with assumed release/friction; not a failure forecast or score. Retained building equivalents only; new buildings not located",
+   "source": "landslide_runout.json",
+   "today_receipt": {
+    "value": 19,
+    "unit": "buildings",
+    "receipt": "seattle.compare.runout.r117c150.buildings_reached.today"
+   },
+   "new_city_receipt": {
+    "value": 6.0,
+    "unit": "buildings",
+    "receipt": "seattle.compare.runout.r117c150.buildings_reached.new_city"
+   }
+  },
+  {
+   "key": "cloudburst.residents",
+   "group": "Cloudburst",
+   "scenario": "Cloudburst, 22.6 mm in 1 h, one 26 km² box",
+   "measure": "residents in cells over 30 cm after 120 min",
+   "today": 975,
+   "new_city": 619,
+   "unit": "residents",
+   "basis": "Water: our model (landlab OverlandFlow) on toolkit elevation; rain from a cited source, not toolkit data; no drains. The plan does not change the ground here, so the water is the same on both sides",
+   "source": "cloudburst.json",
+   "today_receipt": {
+    "value": 975,
+    "unit": "residents",
+    "receipt": "seattle.compare.cloudburst.residents.today"
+   },
+   "new_city_receipt": {
+    "value": 619,
+    "unit": "residents",
+    "receipt": "seattle.compare.cloudburst.residents.new_city"
+   }
+  },
+  {
+   "key": "cloudburst.buildings",
+   "group": "Cloudburst",
+   "scenario": "Cloudburst, 22.6 mm in 1 h, one 26 km² box",
+   "measure": "buildings in cells over 30 cm after 120 min",
+   "today": 389,
+   "new_city": 171,
+   "unit": "buildings",
+   "basis": "Water: our model (landlab OverlandFlow) on toolkit elevation; rain from a cited source, not toolkit data; no drains. The plan does not change the ground here, so the water is the same on both sides. New city: buildings of today still standing after the plan (our rule); new buildings are not placed, so not counted",
+   "source": "cloudburst.json",
+   "today_receipt": {
+    "value": 389,
+    "unit": "buildings",
+    "receipt": "seattle.compare.cloudburst.buildings.today"
+   },
+   "new_city_receipt": {
+    "value": 171,
+    "unit": "buildings",
+    "receipt": "seattle.compare.cloudburst.buildings.new_city"
+   }
+  },
+  {
+   "key": "cloudburst.residents_in_box",
+   "group": "Cloudburst",
+   "scenario": "Cloudburst, 22.6 mm in 1 h, one 26 km² box",
+   "measure": "residents living in the box",
+   "today": 37547,
+   "new_city": 24316,
+   "unit": "residents",
+   "basis": "Toolkit population; new city: our plan",
+   "source": "cloudburst.json",
+   "today_receipt": {
+    "value": 37547,
+    "unit": "residents",
+    "receipt": "seattle.compare.cloudburst.residents_in_box.today"
+   },
+   "new_city_receipt": {
+    "value": 24316,
+    "unit": "residents",
+    "receipt": "seattle.compare.cloudburst.residents_in_box.new_city"
+   }
+  },
+  {
+   "key": "evacuation.residents",
+   "group": "Evacuation",
+   "scenario": "Evacuation of the river flood zone, densest box",
+   "measure": "residents to evacuate",
+   "today": 4937,
+   "new_city": 0,
+   "unit": "residents",
+   "basis": "Toolkit zone and population; new city: our plan",
+   "source": "evacuation.json",
+   "today_receipt": {
+    "value": 4937,
+    "unit": "residents",
+    "receipt": "seattle.compare.evacuation.residents.today"
+   },
+   "new_city_receipt": {
+    "value": 0,
+    "unit": "residents",
+    "receipt": "seattle.compare.evacuation.residents.new_city"
+   }
+  },
+  {
+   "key": "evacuation.cars",
+   "group": "Evacuation",
+   "scenario": "Evacuation of the river flood zone, densest box",
+   "measure": "cars on the road",
+   "today": 1975,
+   "new_city": 0,
+   "unit": "cars",
+   "basis": "Our assumption: 2.5 residents per car, everyone drives",
+   "source": "evacuation.json",
+   "today_receipt": {
+    "value": 1975,
+    "unit": "cars",
+    "receipt": "seattle.compare.evacuation.cars.today"
+   },
+   "new_city_receipt": {
+    "value": 0,
+    "unit": "cars",
+    "receipt": "seattle.compare.evacuation.cars.new_city"
+   }
+  },
+  {
+   "key": "evacuation.shelters3.minutes95",
+   "group": "Evacuation",
+   "scenario": "Evacuation of the river flood zone, densest box",
+   "measure": "minutes until 95% have arrived, 3 shelters",
+   "today": 62.6,
+   "new_city": null,
+   "unit": "minutes",
+   "basis": "Our model (SUMO, car by car) on toolkit roads; shelter sites assumed. New city: nobody is left to evacuate, so no run",
+   "source": "evacuation.json",
+   "today_receipt": {
+    "value": 62.6,
+    "unit": "minutes",
+    "receipt": "seattle.compare.evacuation.shelters3.minutes95.today"
+   }
+  },
+  {
+   "key": "evacuation.shelters8.minutes95",
+   "group": "Evacuation",
+   "scenario": "Evacuation of the river flood zone, densest box",
+   "measure": "minutes until 95% have arrived, 8 shelters",
+   "today": 49.0,
+   "new_city": null,
+   "unit": "minutes",
+   "basis": "Our model (SUMO, car by car) on toolkit roads; shelter sites assumed. New city: nobody is left to evacuate, so no run",
+   "source": "evacuation.json",
+   "today_receipt": {
+    "value": 49.0,
+    "unit": "minutes",
+    "receipt": "seattle.compare.evacuation.shelters8.minutes95.today"
+   }
+  },
+  {
+   "key": "grid.worst_single_loss.dark",
+   "group": "Grid loss",
+   "scenario": "Grid loss: worst single loss (1 off)",
+   "measure": "residents dark",
+   "today": 95939,
+   "new_city": 104034,
+   "unit": "residents",
+   "basis": "Our model (graph of the toolkit's substations and lines; nearest connected substation serves a cell). New city: the same grid, residents where the plan puts them; 41,883 residents on cells empty today are hung on no substation and can never go dark here, so the new-city side is a lower bound",
+   "source": "grid_design.json",
+   "today_receipt": {
+    "value": 95939,
+    "unit": "residents",
+    "receipt": "seattle.compare.grid.worst_single_loss.dark.today"
+   },
+   "new_city_receipt": {
+    "value": 104034,
+    "unit": "residents",
+    "receipt": "seattle.compare.grid.worst_single_loss.dark.new_city"
+   }
+  },
+  {
+   "key": "grid.worst_single_loss.dark_microgrids",
+   "group": "Grid loss",
+   "scenario": "Grid loss: worst single loss (1 off)",
+   "measure": "residents dark, with microgrids in seven districts",
+   "today": 0,
+   "new_city": 0,
+   "unit": "residents",
+   "basis": "Our model (graph of the toolkit's substations and lines; nearest connected substation serves a cell). New city: the same grid, residents where the plan puts them; 41,883 residents on cells empty today are hung on no substation and can never go dark here, so the new-city side is a lower bound. Microgrids: our design (PyPSA sizing), critical load only",
+   "source": "grid_design.json",
+   "today_receipt": {
+    "value": 0,
+    "unit": "residents",
+    "receipt": "seattle.compare.grid.worst_single_loss.dark_microgrids.today"
+   },
+   "new_city_receipt": {
+    "value": 0,
+    "unit": "residents",
+    "receipt": "seattle.compare.grid.worst_single_loss.dark_microgrids.new_city"
+   }
+  },
+  {
+   "key": "grid.worst_double_loss.dark",
+   "group": "Grid loss",
+   "scenario": "Grid loss: worst double loss (2 off)",
+   "measure": "residents dark",
+   "today": 188778,
+   "new_city": 194758,
+   "unit": "residents",
+   "basis": "Our model (graph of the toolkit's substations and lines; nearest connected substation serves a cell). New city: the same grid, residents where the plan puts them; 41,883 residents on cells empty today are hung on no substation and can never go dark here, so the new-city side is a lower bound",
+   "source": "grid_design.json",
+   "today_receipt": {
+    "value": 188778,
+    "unit": "residents",
+    "receipt": "seattle.compare.grid.worst_double_loss.dark.today"
+   },
+   "new_city_receipt": {
+    "value": 194758,
+    "unit": "residents",
+    "receipt": "seattle.compare.grid.worst_double_loss.dark.new_city"
+   }
+  },
+  {
+   "key": "grid.worst_double_loss.dark_microgrids",
+   "group": "Grid loss",
+   "scenario": "Grid loss: worst double loss (2 off)",
+   "measure": "residents dark, with microgrids in seven districts",
+   "today": 0,
+   "new_city": 0,
+   "unit": "residents",
+   "basis": "Our model (graph of the toolkit's substations and lines; nearest connected substation serves a cell). New city: the same grid, residents where the plan puts them; 41,883 residents on cells empty today are hung on no substation and can never go dark here, so the new-city side is a lower bound. Microgrids: our design (PyPSA sizing), critical load only",
+   "source": "grid_design.json",
+   "today_receipt": {
+    "value": 0,
+    "unit": "residents",
+    "receipt": "seattle.compare.grid.worst_double_loss.dark_microgrids.today"
+   },
+   "new_city_receipt": {
+    "value": 0,
+    "unit": "residents",
+    "receipt": "seattle.compare.grid.worst_double_loss.dark_microgrids.new_city"
+   }
+  },
+  {
+   "key": "grid.liquefaction_zone.dark",
+   "group": "Grid loss",
+   "scenario": "Grid loss: all substations in the liquefaction zone lost (5 off)",
+   "measure": "residents dark",
+   "today": 75006,
+   "new_city": 46331,
+   "unit": "residents",
+   "basis": "Our model (graph of the toolkit's substations and lines; nearest connected substation serves a cell). New city: the same grid, residents where the plan puts them; 41,883 residents on cells empty today are hung on no substation and can never go dark here, so the new-city side is a lower bound",
+   "source": "grid_design.json",
+   "today_receipt": {
+    "value": 75006,
+    "unit": "residents",
+    "receipt": "seattle.compare.grid.liquefaction_zone.dark.today"
+   },
+   "new_city_receipt": {
+    "value": 46331,
+    "unit": "residents",
+    "receipt": "seattle.compare.grid.liquefaction_zone.dark.new_city"
+   }
+  },
+  {
+   "key": "grid.liquefaction_zone.dark_microgrids",
+   "group": "Grid loss",
+   "scenario": "Grid loss: all substations in the liquefaction zone lost (5 off)",
+   "measure": "residents dark, with microgrids in seven districts",
+   "today": 75006,
+   "new_city": 46331,
+   "unit": "residents",
+   "basis": "Our model (graph of the toolkit's substations and lines; nearest connected substation serves a cell). New city: the same grid, residents where the plan puts them; 41,883 residents on cells empty today are hung on no substation and can never go dark here, so the new-city side is a lower bound. Microgrids: our design (PyPSA sizing), critical load only",
+   "source": "grid_design.json",
+   "today_receipt": {
+    "value": 75006,
+    "unit": "residents",
+    "receipt": "seattle.compare.grid.liquefaction_zone.dark_microgrids.today"
+   },
+   "new_city_receipt": {
+    "value": 46331,
+    "unit": "residents",
+    "receipt": "seattle.compare.grid.liquefaction_zone.dark_microgrids.new_city"
+   }
+  },
+  {
+   "key": "grid.landslide_zone.dark",
+   "group": "Grid loss",
+   "scenario": "Grid loss: all substations in the landslide zone lost (6 off)",
+   "measure": "residents dark",
+   "today": 146005,
+   "new_city": 142487,
+   "unit": "residents",
+   "basis": "Our model (graph of the toolkit's substations and lines; nearest connected substation serves a cell). New city: the same grid, residents where the plan puts them; 41,883 residents on cells empty today are hung on no substation and can never go dark here, so the new-city side is a lower bound",
+   "source": "grid_design.json",
+   "today_receipt": {
+    "value": 146005,
+    "unit": "residents",
+    "receipt": "seattle.compare.grid.landslide_zone.dark.today"
+   },
+   "new_city_receipt": {
+    "value": 142487,
+    "unit": "residents",
+    "receipt": "seattle.compare.grid.landslide_zone.dark.new_city"
+   }
+  },
+  {
+   "key": "grid.landslide_zone.dark_microgrids",
+   "group": "Grid loss",
+   "scenario": "Grid loss: all substations in the landslide zone lost (6 off)",
+   "measure": "residents dark, with microgrids in seven districts",
+   "today": 69655,
+   "new_city": 62343,
+   "unit": "residents",
+   "basis": "Our model (graph of the toolkit's substations and lines; nearest connected substation serves a cell). New city: the same grid, residents where the plan puts them; 41,883 residents on cells empty today are hung on no substation and can never go dark here, so the new-city side is a lower bound. Microgrids: our design (PyPSA sizing), critical load only",
+   "source": "grid_design.json",
+   "today_receipt": {
+    "value": 69655,
+    "unit": "residents",
+    "receipt": "seattle.compare.grid.landslide_zone.dark_microgrids.today"
+   },
+   "new_city_receipt": {
+    "value": 62343,
+    "unit": "residents",
+    "receipt": "seattle.compare.grid.landslide_zone.dark_microgrids.new_city"
+   }
+  },
+  {
+   "key": "grid.flood_river_zone.dark",
+   "group": "Grid loss",
+   "scenario": "Grid loss: all substations in the flood_river zone lost (2 off)",
+   "measure": "residents dark",
+   "today": 16488,
+   "new_city": 4168,
+   "unit": "residents",
+   "basis": "Our model (graph of the toolkit's substations and lines; nearest connected substation serves a cell). New city: the same grid, residents where the plan puts them; 41,883 residents on cells empty today are hung on no substation and can never go dark here, so the new-city side is a lower bound",
+   "source": "grid_design.json",
+   "today_receipt": {
+    "value": 16488,
+    "unit": "residents",
+    "receipt": "seattle.compare.grid.flood_river_zone.dark.today"
+   },
+   "new_city_receipt": {
+    "value": 4168,
+    "unit": "residents",
+    "receipt": "seattle.compare.grid.flood_river_zone.dark.new_city"
+   }
+  },
+  {
+   "key": "grid.flood_river_zone.dark_microgrids",
+   "group": "Grid loss",
+   "scenario": "Grid loss: all substations in the flood_river zone lost (2 off)",
+   "measure": "residents dark, with microgrids in seven districts",
+   "today": 16488,
+   "new_city": 4168,
+   "unit": "residents",
+   "basis": "Our model (graph of the toolkit's substations and lines; nearest connected substation serves a cell). New city: the same grid, residents where the plan puts them; 41,883 residents on cells empty today are hung on no substation and can never go dark here, so the new-city side is a lower bound. Microgrids: our design (PyPSA sizing), critical load only",
+   "source": "grid_design.json",
+   "today_receipt": {
+    "value": 16488,
+    "unit": "residents",
+    "receipt": "seattle.compare.grid.flood_river_zone.dark_microgrids.today"
+   },
+   "new_city_receipt": {
+    "value": 4168,
+    "unit": "residents",
+    "receipt": "seattle.compare.grid.flood_river_zone.dark_microgrids.new_city"
+   }
+  },
+  {
+   "key": "grid.wildfire_zone.dark",
+   "group": "Grid loss",
+   "scenario": "Grid loss: all substations in the wildfire zone lost (1 off)",
+   "measure": "residents dark",
+   "today": 18013,
+   "new_city": 17870,
+   "unit": "residents",
+   "basis": "Our model (graph of the toolkit's substations and lines; nearest connected substation serves a cell). New city: the same grid, residents where the plan puts them; 41,883 residents on cells empty today are hung on no substation and can never go dark here, so the new-city side is a lower bound",
+   "source": "grid_design.json",
+   "today_receipt": {
+    "value": 18013,
+    "unit": "residents",
+    "receipt": "seattle.compare.grid.wildfire_zone.dark.today"
+   },
+   "new_city_receipt": {
+    "value": 17870,
+    "unit": "residents",
+    "receipt": "seattle.compare.grid.wildfire_zone.dark.new_city"
+   }
+  },
+  {
+   "key": "grid.wildfire_zone.dark_microgrids",
+   "group": "Grid loss",
+   "scenario": "Grid loss: all substations in the wildfire zone lost (1 off)",
+   "measure": "residents dark, with microgrids in seven districts",
+   "today": 18013,
+   "new_city": 17870,
+   "unit": "residents",
+   "basis": "Our model (graph of the toolkit's substations and lines; nearest connected substation serves a cell). New city: the same grid, residents where the plan puts them; 41,883 residents on cells empty today are hung on no substation and can never go dark here, so the new-city side is a lower bound. Microgrids: our design (PyPSA sizing), critical load only",
+   "source": "grid_design.json",
+   "today_receipt": {
+    "value": 18013,
+    "unit": "residents",
+    "receipt": "seattle.compare.grid.wildfire_zone.dark_microgrids.today"
+   },
+   "new_city_receipt": {
+    "value": 17870,
+    "unit": "residents",
+    "receipt": "seattle.compare.grid.wildfire_zone.dark_microgrids.new_city"
+   }
+  },
+  {
+   "key": "zone.flood_river.residents",
+   "group": "Zone read-out (scored)",
+   "scenario": "River flood zone, 1 in 500 years",
+   "measure": "residents in the zone",
+   "today": 11079,
+   "new_city": 0,
+   "unit": "residents",
+   "basis": "Scored count. Today: toolkit zone and population (check_city). New city: our plan on the toolkit's 100 m zone shares",
+   "source": "results/exposure.csv",
+   "today_receipt": {
+    "value": 11079,
+    "unit": "residents",
+    "receipt": "seattle.compare.zone.flood_river.residents.today"
+   },
+   "new_city_receipt": {
+    "value": 0,
+    "unit": "residents",
+    "receipt": "seattle.compare.zone.flood_river.residents.new_city"
+   }
+  },
+  {
+   "key": "zone.flood_river.buildings",
+   "group": "Zone read-out (scored)",
+   "scenario": "River flood zone, 1 in 500 years",
+   "measure": "buildings in the zone",
+   "today": 8357,
+   "new_city": 3279,
+   "unit": "buildings",
+   "basis": "Our count on toolkit footprints by the zone's share of the cell (the toolkit counts no buildings)",
+   "source": "results/exposure.csv",
+   "today_receipt": {
+    "value": 8357,
+    "unit": "buildings",
+    "receipt": "seattle.compare.zone.flood_river.buildings.today"
+   },
+   "new_city_receipt": {
+    "value": 3279,
+    "unit": "buildings",
+    "receipt": "seattle.compare.zone.flood_river.buildings.new_city"
+   }
+  },
+  {
+   "key": "zone.flood_coast.residents",
+   "group": "Zone read-out (scored)",
+   "scenario": "Coastal flood zone, storm tide 2100",
+   "measure": "residents in the zone",
+   "today": 2872,
+   "new_city": 0,
+   "unit": "residents",
+   "basis": "Scored count. Today: toolkit zone and population (check_city). New city: our plan on the toolkit's 100 m zone shares",
+   "source": "results/exposure.csv",
+   "today_receipt": {
+    "value": 2872,
+    "unit": "residents",
+    "receipt": "seattle.compare.zone.flood_coast.residents.today"
+   },
+   "new_city_receipt": {
+    "value": 0,
+    "unit": "residents",
+    "receipt": "seattle.compare.zone.flood_coast.residents.new_city"
+   }
+  },
+  {
+   "key": "zone.flood_coast.buildings",
+   "group": "Zone read-out (scored)",
+   "scenario": "Coastal flood zone, storm tide 2100",
+   "measure": "buildings in the zone",
+   "today": 2022,
+   "new_city": 1108,
+   "unit": "buildings",
+   "basis": "Our count on toolkit footprints by the zone's share of the cell (the toolkit counts no buildings)",
+   "source": "results/exposure.csv",
+   "today_receipt": {
+    "value": 2022,
+    "unit": "buildings",
+    "receipt": "seattle.compare.zone.flood_coast.buildings.today"
+   },
+   "new_city_receipt": {
+    "value": 1108,
+    "unit": "buildings",
+    "receipt": "seattle.compare.zone.flood_coast.buildings.new_city"
+   }
+  },
+  {
+   "key": "zone.liquefaction.residents",
+   "group": "Zone read-out (scored)",
+   "scenario": "Liquefaction zone",
+   "measure": "residents in the zone",
+   "today": 81020,
+   "new_city": 0,
+   "unit": "residents",
+   "basis": "Scored count. Today: toolkit zone and population (check_city). New city: our plan on the toolkit's 100 m zone shares",
+   "source": "results/exposure.csv",
+   "today_receipt": {
+    "value": 81020,
+    "unit": "residents",
+    "receipt": "seattle.compare.zone.liquefaction.residents.today"
+   },
+   "new_city_receipt": {
+    "value": 0,
+    "unit": "residents",
+    "receipt": "seattle.compare.zone.liquefaction.residents.new_city"
+   }
+  },
+  {
+   "key": "zone.liquefaction.buildings",
+   "group": "Zone read-out (scored)",
+   "scenario": "Liquefaction zone",
+   "measure": "buildings in the zone",
+   "today": 30330,
+   "new_city": 3250,
+   "unit": "buildings",
+   "basis": "Our count on toolkit footprints by the zone's share of the cell (the toolkit counts no buildings)",
+   "source": "results/exposure.csv",
+   "today_receipt": {
+    "value": 30330,
+    "unit": "buildings",
+    "receipt": "seattle.compare.zone.liquefaction.buildings.today"
+   },
+   "new_city_receipt": {
+    "value": 3250,
+    "unit": "buildings",
+    "receipt": "seattle.compare.zone.liquefaction.buildings.new_city"
+   }
+  },
+  {
+   "key": "zone.landslide.residents",
+   "group": "Zone read-out (scored)",
+   "scenario": "Landslide zone",
+   "measure": "residents in the zone",
+   "today": 149575,
+   "new_city": 0,
+   "unit": "residents",
+   "basis": "Scored count. Today: toolkit zone and population (check_city). New city: our plan on the toolkit's 100 m zone shares",
+   "source": "results/exposure.csv",
+   "today_receipt": {
+    "value": 149575,
+    "unit": "residents",
+    "receipt": "seattle.compare.zone.landslide.residents.today"
+   },
+   "new_city_receipt": {
+    "value": 0,
+    "unit": "residents",
+    "receipt": "seattle.compare.zone.landslide.residents.new_city"
+   }
+  },
+  {
+   "key": "zone.landslide.buildings",
+   "group": "Zone read-out (scored)",
+   "scenario": "Landslide zone",
+   "measure": "buildings in the zone",
+   "today": 70241,
+   "new_city": 2638,
+   "unit": "buildings",
+   "basis": "Our count on toolkit footprints by the zone's share of the cell (the toolkit counts no buildings)",
+   "source": "results/exposure.csv",
+   "today_receipt": {
+    "value": 70241,
+    "unit": "buildings",
+    "receipt": "seattle.compare.zone.landslide.buildings.today"
+   },
+   "new_city_receipt": {
+    "value": 2638,
+    "unit": "buildings",
+    "receipt": "seattle.compare.zone.landslide.buildings.new_city"
+   }
+  },
+  {
+   "key": "zone.wildfire.residents",
+   "group": "Zone read-out (scored)",
+   "scenario": "Wildfire edge",
+   "measure": "residents in the zone",
+   "today": 15836,
+   "new_city": 0,
+   "unit": "residents",
+   "basis": "Scored count. Today: toolkit zone and population (check_city). New city: our plan on the toolkit's 100 m zone shares",
+   "source": "results/exposure.csv",
+   "today_receipt": {
+    "value": 15836,
+    "unit": "residents",
+    "receipt": "seattle.compare.zone.wildfire.residents.today"
+   },
+   "new_city_receipt": {
+    "value": 0,
+    "unit": "residents",
+    "receipt": "seattle.compare.zone.wildfire.residents.new_city"
+   }
+  },
+  {
+   "key": "zone.wildfire.buildings",
+   "group": "Zone read-out (scored)",
+   "scenario": "Wildfire edge",
+   "measure": "buildings in the zone",
+   "today": 9104,
+   "new_city": 654,
+   "unit": "buildings",
+   "basis": "Our count on toolkit footprints by the zone's share of the cell (the toolkit counts no buildings)",
+   "source": "results/exposure.csv",
+   "today_receipt": {
+    "value": 9104,
+    "unit": "buildings",
+    "receipt": "seattle.compare.zone.wildfire.buildings.today"
+   },
+   "new_city_receipt": {
+    "value": 654,
+    "unit": "buildings",
+    "receipt": "seattle.compare.zone.wildfire.buildings.new_city"
+   }
+  }
+ ],
+ "receipt_record": "20261206T113116Z-own-bf6872"
+}

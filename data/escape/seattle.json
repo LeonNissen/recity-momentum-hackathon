@@ -1,0 +1,363 @@
+{
+ "city": "seattle",
+ "ticket": "#i78",
+ "kind": "own model (street graph) on toolkit roads and zone bands, for the new-home cells of our styles",
+ "inputs": {
+  "roads": "bf1b94835716bc61",
+  "grid_100m": "8057e9fd01d762ba",
+  "styles": "data/styles/seattle.json"
+ },
+ "rule": "two ways out by road and a refuge within 400 m on foot",
+ "graph": {
+  "road_features": 130568,
+  "car_features": 53996,
+  "car_classes": [
+   "motorway",
+   "trunk",
+   "primary",
+   "secondary",
+   "tertiary",
+   "unclassified",
+   "residential",
+   "living_street",
+   "service"
+  ],
+  "car_nodes": 216508,
+  "car_segments": 236017,
+  "car_nodes_with_two_ways_out": 163803,
+  "share_of_car_nodes": 0.7566,
+  "car_nodes_joined_outside_the_boundary": 1096,
+  "walk_nodes": 488501,
+  "walk_segments": 591617,
+  "refuge_cells": 17272,
+  "city_cells": 55996
+ },
+ "today": {
+  "residents": 709299,
+  "cells": 24236,
+  "two_ways_and_refuge": {
+   "residents": 629366,
+   "cells": 20178,
+   "share": 0.8873
+  },
+  "one_way_out_only": {
+   "residents": 1670,
+   "cells": 192,
+   "share": 0.0024
+  },
+  "no_road_in_reach": {
+   "residents": 35,
+   "cells": 5,
+   "share": 0.0
+  },
+  "refuge_out_of_reach": {
+   "residents": 78228,
+   "cells": 3861,
+   "share": 0.1103
+  },
+  "share_with_two_ways_out": 0.9953,
+  "share_with_refuge_in_reach": 0.8897,
+  "with_a_node_within_75_m": {
+   "share_with_two_ways_out": 0.9341,
+   "share_with_refuge_in_reach": 0.8741,
+   "two_ways_and_refuge_share": 0.825
+  }
+ },
+ "styles": {
+  "garden": {
+   "residents": 100785,
+   "cells": 5912,
+   "two_ways_and_refuge": {
+    "residents": 100416,
+    "cells": 5886,
+    "share": 0.9963
+   },
+   "one_way_out_only": {
+    "residents": 340,
+    "cells": 23,
+    "share": 0.0034
+   },
+   "no_road_in_reach": {
+    "residents": 29,
+    "cells": 3,
+    "share": 0.0003
+   },
+   "refuge_out_of_reach": {
+    "residents": 0,
+    "cells": 0,
+    "share": 0.0
+   },
+   "share_with_two_ways_out": 0.9963,
+   "share_with_refuge_in_reach": 1.0,
+   "all_residents_of_the_new_home_cells": {
+    "residents": 183001,
+    "cells": 5912,
+    "two_ways_and_refuge": {
+     "residents": 182541,
+     "cells": 5886,
+     "share": 0.9975
+    },
+    "one_way_out_only": {
+     "residents": 432,
+     "cells": 23,
+     "share": 0.0024
+    },
+    "no_road_in_reach": {
+     "residents": 29,
+     "cells": 3,
+     "share": 0.0002
+    },
+    "refuge_out_of_reach": {
+     "residents": 0,
+     "cells": 0,
+     "share": 0.0
+    },
+    "share_with_two_ways_out": 0.9975,
+    "share_with_refuge_in_reach": 1.0
+   },
+   "with_a_node_within_75_m": {
+    "share_with_two_ways_out": 0.9562,
+    "share_with_refuge_in_reach": 0.9999,
+    "two_ways_and_refuge_share": 0.9562,
+    "no_road_in_reach_cells": 148
+   },
+   "arriving_on_ground_touched_by_a_zone": {
+    "residents": 417,
+    "cells": 27,
+    "of_them_refuge_within_reach": 417,
+    "median_walk_m": 60.0
+   },
+   "rule": {
+    "cells_barred": 26,
+    "arriving_residents_to_place_elsewhere": 369,
+    "file": "data/escape/seattle-garden-fail.geojson"
+   },
+   "source": "data/styles/seattle-garden.geojson"
+  },
+  "sponge": {
+   "residents": 220842,
+   "cells": 5811,
+   "two_ways_and_refuge": {
+    "residents": 220245,
+    "cells": 5791,
+    "share": 0.9973
+   },
+   "one_way_out_only": {
+    "residents": 585,
+    "cells": 19,
+    "share": 0.0026
+   },
+   "no_road_in_reach": {
+    "residents": 12,
+    "cells": 1,
+    "share": 0.0001
+   },
+   "refuge_out_of_reach": {
+    "residents": 0,
+    "cells": 0,
+    "share": 0.0
+   },
+   "share_with_two_ways_out": 0.9973,
+   "share_with_refuge_in_reach": 1.0,
+   "all_residents_of_the_new_home_cells": {
+    "residents": 353257,
+    "cells": 5811,
+    "two_ways_and_refuge": {
+     "residents": 352563,
+     "cells": 5791,
+     "share": 0.998
+    },
+    "one_way_out_only": {
+     "residents": 683,
+     "cells": 19,
+     "share": 0.0019
+    },
+    "no_road_in_reach": {
+     "residents": 12,
+     "cells": 1,
+     "share": 0.0
+    },
+    "refuge_out_of_reach": {
+     "residents": 0,
+     "cells": 0,
+     "share": 0.0
+    },
+    "share_with_two_ways_out": 0.998,
+    "share_with_refuge_in_reach": 1.0
+   },
+   "with_a_node_within_75_m": {
+    "share_with_two_ways_out": 0.9545,
+    "share_with_refuge_in_reach": 0.9999,
+    "two_ways_and_refuge_share": 0.9545,
+    "no_road_in_reach_cells": 175
+   },
+   "arriving_on_ground_touched_by_a_zone": {
+    "residents": 252,
+    "cells": 14,
+    "of_them_refuge_within_reach": 252,
+    "median_walk_m": 91.0
+   },
+   "rule": {
+    "cells_barred": 20,
+    "arriving_residents_to_place_elsewhere": 597,
+    "file": "data/escape/seattle-sponge-fail.geojson"
+   },
+   "source": "data/styles/seattle-sponge.geojson"
+  },
+  "compact": {
+   "residents": 220858,
+   "cells": 2340,
+   "two_ways_and_refuge": {
+    "residents": 220364,
+    "cells": 2331,
+    "share": 0.9978
+   },
+   "one_way_out_only": {
+    "residents": 468,
+    "cells": 8,
+    "share": 0.0021
+   },
+   "no_road_in_reach": {
+    "residents": 25,
+    "cells": 1,
+    "share": 0.0001
+   },
+   "refuge_out_of_reach": {
+    "residents": 0,
+    "cells": 0,
+    "share": 0.0
+   },
+   "share_with_two_ways_out": 0.9978,
+   "share_with_refuge_in_reach": 1.0,
+   "all_residents_of_the_new_home_cells": {
+    "residents": 286385,
+    "cells": 2340,
+    "two_ways_and_refuge": {
+     "residents": 285834,
+     "cells": 2331,
+     "share": 0.9981
+    },
+    "one_way_out_only": {
+     "residents": 502,
+     "cells": 8,
+     "share": 0.0018
+    },
+    "no_road_in_reach": {
+     "residents": 50,
+     "cells": 1,
+     "share": 0.0002
+    },
+    "refuge_out_of_reach": {
+     "residents": 0,
+     "cells": 0,
+     "share": 0.0
+    },
+    "share_with_two_ways_out": 0.9981,
+    "share_with_refuge_in_reach": 1.0
+   },
+   "with_a_node_within_75_m": {
+    "share_with_two_ways_out": 0.9542,
+    "share_with_refuge_in_reach": 1.0,
+    "two_ways_and_refuge_share": 0.9542,
+    "no_road_in_reach_cells": 78
+   },
+   "arriving_on_ground_touched_by_a_zone": {
+    "residents": 0,
+    "cells": 0,
+    "of_them_refuge_within_reach": 0,
+    "median_walk_m": null
+   },
+   "rule": {
+    "cells_barred": 9,
+    "arriving_residents_to_place_elsewhere": 494,
+    "file": "data/escape/seattle-compact-fail.geojson"
+   },
+   "source": "data/styles/seattle-compact.geojson"
+  },
+  "compact_sponge": {
+   "residents": 240211,
+   "cells": 2859,
+   "two_ways_and_refuge": {
+    "residents": 239481,
+    "cells": 2846,
+    "share": 0.997
+   },
+   "one_way_out_only": {
+    "residents": 710,
+    "cells": 12,
+    "share": 0.003
+   },
+   "no_road_in_reach": {
+    "residents": 20,
+    "cells": 1,
+    "share": 0.0001
+   },
+   "refuge_out_of_reach": {
+    "residents": 0,
+    "cells": 0,
+    "share": 0.0
+   },
+   "share_with_two_ways_out": 0.997,
+   "share_with_refuge_in_reach": 1.0,
+   "all_residents_of_the_new_home_cells": {
+    "residents": 320043,
+    "cells": 2859,
+    "two_ways_and_refuge": {
+     "residents": 319188,
+     "cells": 2846,
+     "share": 0.9973
+    },
+    "one_way_out_only": {
+     "residents": 810,
+     "cells": 12,
+     "share": 0.0025
+    },
+    "no_road_in_reach": {
+     "residents": 44,
+     "cells": 1,
+     "share": 0.0001
+    },
+    "refuge_out_of_reach": {
+     "residents": 0,
+     "cells": 0,
+     "share": 0.0
+    },
+    "share_with_two_ways_out": 0.9973,
+    "share_with_refuge_in_reach": 1.0
+   },
+   "with_a_node_within_75_m": {
+    "share_with_two_ways_out": 0.9531,
+    "share_with_refuge_in_reach": 1.0,
+    "two_ways_and_refuge_share": 0.9531,
+    "no_road_in_reach_cells": 92
+   },
+   "arriving_on_ground_touched_by_a_zone": {
+    "residents": 8,
+    "cells": 2,
+    "of_them_refuge_within_reach": 8,
+    "median_walk_m": 69.0
+   },
+   "rule": {
+    "cells_barred": 13,
+    "arriving_residents_to_place_elsewhere": 730,
+    "file": "data/escape/seattle-compact_sponge-fail.geojson"
+   },
+   "source": "data/styles/seattle-compact_sponge.geojson"
+  }
+ },
+ "check": {
+  "grid_population": 709946,
+  "residents_in_settled_cells_today": 709299,
+  "residents_in_cells_under_one_resident": 648
+ },
+ "assumptions": [
+  "A road node within 150 m of the centre of a 100 m cell serves the cell; the new blocks' own streets are not designed yet.",
+  "Two ways out means two road-disjoint routes inside the car graph (no bridge between the cell and the rest). One-way streets, lanes, traffic and a road closed by the hazard itself are not modelled.",
+  "Car classes: motorway, trunk, primary, secondary, tertiary, unclassified, residential, living_street, service. Service roads count, so a block reached through a parking aisle counts as reached.",
+  "A road end within 150 m of the boundary, or outside it, continues outside the city.",
+  "A refuge is any land cell (residents or built surface) outside the river flood, coastal flood, landslide and liquefaction zones, as in tools/protect.py: safe ground, not a shelter with a roof and beds (#i17).",
+  "Walking uses every road class, footways and steps included, at their mapped length; slopes are not counted."
+ ],
+ "use": "A test of a style's new blocks and a list of cells a solver rule would bar. No exposure count comes from it.",
+ "receipt_record": "20261206T105632Z-own-b529a9"
+}

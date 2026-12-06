@@ -1,0 +1,4092 @@
+{
+  "city": "Seattle",
+  "style": "compact_sponge",
+  "sources": [
+    "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+    "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+    "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+    "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+    "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+    "data/toolkit/20261206T024800Z-export_features-ea847c/substations_fc315b3e.geojson",
+    "data/functional-exposure/sources/seattle-osm-selected.geojson",
+    "data/functional-exposure/sources/manifest.json",
+    "data/functional-exposure/sources/bbbike-CHECKSUM.txt",
+    "data/calls/20261206T021012Z-export_grid-2dc372.json",
+    "data/calls/20261206T021014Z-export_grid-bb0e24.json",
+    "data/calls/20261206T025003Z-export_grid-b5bea0.json",
+    "data/calls/20261206T025009Z-export_grid-315799.json",
+    "data/calls/20261206T024800Z-export_features-ea847c.json",
+    "data/styles/seattle-compact_sponge.geojson",
+    "data/styles/seattle.json",
+    "tools/functional_exposure.py"
+  ],
+  "toolkit_receipts": [
+    {
+      "call_id": "8057e9fd01d762ba",
+      "record": "data/calls/20261206T021012Z-export_grid-2dc372.json",
+      "data_version": "2026-12-02b",
+      "sources": [
+        {
+          "layer": "flood_river",
+          "dataset_id": "tiff/jrc_glofas_floodhazard_global_90m/jrc_glofas_floodhazard_global_90m.vrt",
+          "licence": "JRC global river flood hazard v2.1; reported CC BY 4.0, terms not read"
+        },
+        {
+          "layer": "flood_river",
+          "dataset_id": "tiff/jrc_surfacewater_global_30m/jrc_surfacewater_global_30m.vrt",
+          "licence": "JRC global river flood hazard v2.1; reported CC BY 4.0, terms not read"
+        },
+        {
+          "layer": "flood_coast",
+          "dataset_id": "tiff/dem_glo30_global_30m/dem_glo30_global_30m.vrt",
+          "licence": "Derived from Copernicus GLO-30 DEM, COAST-RP (CC BY 4.0) and IPCC AR6 sea level (CC BY 4.0)"
+        },
+        {
+          "layer": "flood_coast",
+          "dataset_id": "tiff/jrc_surfacewater_global_30m/jrc_surfacewater_global_30m.vrt",
+          "licence": "Derived from Copernicus GLO-30 DEM, COAST-RP (CC BY 4.0) and IPCC AR6 sea level (CC BY 4.0)"
+        },
+        {
+          "layer": "flood_coast",
+          "dataset_id": "tiff/esa_worldcover_2021_v200_global_10m/esa_worldcover_2021_v200_global_10m.vrt",
+          "licence": "Derived from Copernicus GLO-30 DEM, COAST-RP (CC BY 4.0) and IPCC AR6 sea level (CC BY 4.0)"
+        },
+        {
+          "layer": "quake_pga",
+          "dataset_id": "tiff/gem_seismic_hazard_2023_global_5km/gem_gshm_2023_pga_475y_rock.tif",
+          "licence": "GEM Global Seismic Hazard Map 2023, CC BY-NC-SA 4.0 (non-commercial)"
+        },
+        {
+          "layer": "liquefaction",
+          "dataset_id": "tiff/liquefaction_susceptibility_global_1km/liquefaction_susceptibility_global_1km.tif",
+          "licence": "Zorn and Koks global liquefaction susceptibility (Zenodo 2583746), ODbL 1.0 (share-alike)"
+        },
+        {
+          "layer": "landslide",
+          "dataset_id": "tiff/nasa_landslide_susceptibility_global_1km/nasa_landslide_susceptibility_global_1km.tif",
+          "licence": "NASA global landslide susceptibility (Stanley and Kirschbaum); licence not stated by the publisher"
+        },
+        {
+          "layer": "wildfire",
+          "dataset_id": "tiff/global_wui_2020_10m/global_wui_2020_10m.vrt",
+          "licence": "Global WUI 2020 (Schug et al., Zenodo 7941460), CC BY 4.0; NASA MODIS MCD64A1, CC0"
+        },
+        {
+          "layer": "wildfire",
+          "dataset_id": "tiff/burned_area_2017_global_500m/burned_area_2017_global_500m.vrt",
+          "licence": "Global WUI 2020 (Schug et al., Zenodo 7941460), CC BY 4.0; NASA MODIS MCD64A1, CC0"
+        },
+        {
+          "layer": "wildfire",
+          "dataset_id": "tiff/burned_area_2018_global_500m/burned_area_2018_global_500m.vrt",
+          "licence": "Global WUI 2020 (Schug et al., Zenodo 7941460), CC BY 4.0; NASA MODIS MCD64A1, CC0"
+        },
+        {
+          "layer": "wildfire",
+          "dataset_id": "tiff/burned_area_2019_global_500m/burned_area_2019_global_500m.vrt",
+          "licence": "Global WUI 2020 (Schug et al., Zenodo 7941460), CC BY 4.0; NASA MODIS MCD64A1, CC0"
+        },
+        {
+          "layer": "wildfire",
+          "dataset_id": "tiff/burned_area_2020_global_500m/burned_area_2020_global_500m.vrt",
+          "licence": "Global WUI 2020 (Schug et al., Zenodo 7941460), CC BY 4.0; NASA MODIS MCD64A1, CC0"
+        },
+        {
+          "layer": "wildfire",
+          "dataset_id": "tiff/burned_area_2021_global_500m/burned_area_2021_global_500m.vrt",
+          "licence": "Global WUI 2020 (Schug et al., Zenodo 7941460), CC BY 4.0; NASA MODIS MCD64A1, CC0"
+        },
+        {
+          "layer": "wildfire",
+          "dataset_id": "tiff/burned_area_2022_global_500m/burned_area_2022_global_500m.vrt",
+          "licence": "Global WUI 2020 (Schug et al., Zenodo 7941460), CC BY 4.0; NASA MODIS MCD64A1, CC0"
+        },
+        {
+          "layer": "wildfire",
+          "dataset_id": "tiff/burned_area_2023_global_500m/burned_area_2023_global_500m.vrt",
+          "licence": "Global WUI 2020 (Schug et al., Zenodo 7941460), CC BY 4.0; NASA MODIS MCD64A1, CC0"
+        },
+        {
+          "layer": "wildfire",
+          "dataset_id": "tiff/burned_area_2024_global_500m/burned_area_2024_global_500m.vrt",
+          "licence": "Global WUI 2020 (Schug et al., Zenodo 7941460), CC BY 4.0; NASA MODIS MCD64A1, CC0"
+        },
+        {
+          "layer": "hot_days",
+          "dataset_id": "tiff/nexgddp_hd35_ssp585_2041_2060/nexgddp_hd35_ssp585_2041_2060.vrt",
+          "licence": "NASA NEX-GDDP-CMIP6, processed by PangeAI; CC0 since Sept 2022 (earlier copies CC BY-SA 4.0)"
+        },
+        {
+          "layer": "population",
+          "dataset_id": "tiff/ghsl_pop_2025_global_100m/ghsl_pop_2025_global_100m.vrt",
+          "licence": "JRC GHSL R2023A; licence ambiguous, publisher terms not read"
+        },
+        {
+          "layer": "built_surface",
+          "dataset_id": "tiff/ghsl_built_2025_global_100m/ghsl_built_2025_global_100m.vrt",
+          "licence": "JRC GHSL R2023A; licence ambiguous, publisher terms not read"
+        },
+        {
+          "layer": "sea_level_2100",
+          "dataset_id": "geopackage/ipcc_ar6_global_sea_level.fgb",
+          "licence": "IPCC AR6 sea-level projections (Garner et al.), CC BY 4.0 with the required acknowledgement"
+        },
+        {
+          "layer": "storm_tide_rp1000",
+          "dataset_id": "geopackage/coast_rp_storm_tide.fgb",
+          "licence": "COAST-RP (4TU.ResearchData), CC BY 4.0"
+        }
+      ]
+    },
+    {
+      "call_id": "708d7abb87db6deb",
+      "record": "data/calls/20261206T021014Z-export_grid-bb0e24.json",
+      "data_version": "2026-12-02b",
+      "sources": [
+        {
+          "layer": "slope",
+          "dataset_id": "tiff/dem_glo30_global_30m/dem_glo30_global_30m.vrt",
+          "licence": "Derived from Copernicus DEM GLO-30"
+        },
+        {
+          "layer": "land_cover",
+          "dataset_id": "tiff/esa_worldcover_2021_v200_global_10m/esa_worldcover_2021_v200_global_10m.vrt",
+          "licence": "ESA WorldCover 2021 v200, CC BY 4.0"
+        }
+      ]
+    },
+    {
+      "call_id": "9ea99f75ea2cd102",
+      "record": "data/calls/20261206T025003Z-export_grid-b5bea0.json",
+      "data_version": "2026-12-02b",
+      "sources": [
+        {
+          "layer": "solar_pvout",
+          "dataset_id": "tiff/gsa_pvout_global_1km/gsa_pvout_global_1km.tif",
+          "licence": "Global Solar Atlas 2.0 (Solargis, World Bank/ESMAP), CC BY 4.0 with a WIPO/UNCITRAL dispute clause"
+        },
+        {
+          "layer": "solar_ghi",
+          "dataset_id": "tiff/gsa_ghi_global_250m/gsa_ghi_global_250m.tif",
+          "licence": "Global Solar Atlas 2.0 (Solargis, World Bank/ESMAP), CC BY 4.0 with a WIPO/UNCITRAL dispute clause"
+        },
+        {
+          "layer": "wind_speed_100m",
+          "dataset_id": "tiff/gwa_windspeed_100m_global_1km/gwa_windspeed_100m_global_1km.tif",
+          "licence": "Global Wind Atlas 3 (DTU, World Bank/ESMAP), CC BY 4.0"
+        },
+        {
+          "layer": "wind_power_100m",
+          "dataset_id": "tiff/gwa_powerdensity_100m_global_1km/gwa_powerdensity_100m_global_1km.tif",
+          "licence": "Global Wind Atlas 3 (DTU, World Bank/ESMAP), CC BY 4.0"
+        },
+        {
+          "layer": "elevation",
+          "dataset_id": "tiff/dem_glo30_global_30m/dem_glo30_global_30m.vrt",
+          "licence": "Copernicus DEM GLO-30 (free use with attribution; excludes Armenia and Azerbaijan)"
+        },
+        {
+          "layer": "slope",
+          "dataset_id": "tiff/dem_glo30_global_30m/dem_glo30_global_30m.vrt",
+          "licence": "Derived from Copernicus DEM GLO-30"
+        },
+        {
+          "layer": "tree_height",
+          "dataset_id": "tiff/eth_canopyheight_2020_global_10m/eth_canopyheight_2020_global_10m.vrt",
+          "licence": "ETH Zurich global canopy height; reported CC BY 4.0, terms not read"
+        },
+        {
+          "layer": "greenness",
+          "dataset_id": "tiff/ndvi_2024_global/ndvi_2024_global.vrt",
+          "licence": "NASA MODIS MOD13Q1 (CC0), 2024 annual median by PangeAI"
+        },
+        {
+          "layer": "biomass",
+          "dataset_id": "tiff/biomass_carbon_2010_global_300m/biomass_carbon_2010_global_300m.vrt",
+          "licence": "NASA ORNL DAAC (Spawn and Gibbs 2020), openly shared, no named licence"
+        },
+        {
+          "layer": "cooling_degree_days",
+          "dataset_id": "tiff/nexgddp_cdd18_ssp585_2041_2060/nexgddp_cdd18_ssp585_2041_2060.vrt",
+          "licence": "NASA NEX-GDDP-CMIP6, processed by PangeAI; CC0 since Sept 2022 (earlier copies CC BY-SA 4.0)"
+        }
+      ]
+    },
+    {
+      "call_id": "965543ae744133ee",
+      "record": "data/calls/20261206T025009Z-export_grid-315799.json",
+      "data_version": "2026-12-02b",
+      "sources": [
+        {
+          "layer": "flood_river_rp100",
+          "dataset_id": "tiff/jrc_glofas_floodhazard_global_90m/jrc_glofas_floodhazard_global_90m.vrt",
+          "licence": "JRC global river flood hazard v2.1; reported CC BY 4.0, terms not read"
+        },
+        {
+          "layer": "flood_river_rp10",
+          "dataset_id": "tiff/jrc_glofas_floodhazard_global_90m/jrc_glofas_floodhazard_global_90m.vrt",
+          "licence": "JRC global river flood hazard v2.1; reported CC BY 4.0, terms not read"
+        },
+        {
+          "layer": "land_cover",
+          "dataset_id": "tiff/esa_worldcover_2021_v200_global_10m/esa_worldcover_2021_v200_global_10m.vrt",
+          "licence": "ESA WorldCover 2021 v200, CC BY 4.0"
+        },
+        {
+          "layer": "water_occurrence",
+          "dataset_id": "tiff/jrc_surfacewater_global_30m/jrc_surfacewater_global_30m.vrt",
+          "licence": "JRC Global Surface Water v1.4, credit EC JRC/Google"
+        }
+      ]
+    },
+    {
+      "call_id": "dc92b3a3510442c8",
+      "record": "data/calls/20261206T024800Z-export_features-ea847c.json",
+      "data_version": "2026-12-02b",
+      "sources": [
+        {
+          "dataset_id": "geopackage/overture_substations_global/overture_substations_global.fgb",
+          "layer": "substations",
+          "licence": "ODbL 1.0, (c) OpenStreetMap contributors, Overture Maps Foundation"
+        }
+      ]
+    }
+  ],
+  "source_sha256": {
+    "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif": "53b88e3520e482cfa50c0eb98a316011a7aa2fd35a17687139f6c66b1847bcf1",
+    "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif": "3040dc4dc5e13a989b45c3f509decaa4c77c3c34d442c805960bea1badc1374d",
+    "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif": "072491dc4340cd1618e49ed9daef813c0a7cc67931beef5b3b3bfebb07605245",
+    "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif": "2428dfe45d2b036b7a4f7bc0ee4a1ba8b339cbaf8cca44620268ed138d07e058",
+    "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson": "451870225d71c5cecbfd0e2f52e8825977ed2397d2d069c583a4947ed704d5f2",
+    "data/toolkit/20261206T024800Z-export_features-ea847c/substations_fc315b3e.geojson": "fc315b3e1341a4b4da150a0b72416f58a6738f93cecc19fcc792be3b20ee62f4",
+    "data/functional-exposure/sources/seattle-osm-selected.geojson": "8eef39f2a0e2e4d88b8ccbdd24b104aa15bc1f0ac92890662c7130a7c9fb6a84",
+    "data/functional-exposure/sources/manifest.json": "dd9b87d4dd7193d6e2a7a8a89e2d9ded25eedd807d14eaae643530d0d962b247",
+    "data/functional-exposure/sources/bbbike-CHECKSUM.txt": "fcc42efa196b79e90705e57b8fb0df57ffea202eb1cac20a4b9c88973b964bc1",
+    "data/calls/20261206T021012Z-export_grid-2dc372.json": "7931619126239f9a2a1798e196a3c37d2ba6b8d76bb8594fe721cad4d60892a7",
+    "data/calls/20261206T021014Z-export_grid-bb0e24.json": "fe09996b9ca28c5b3bf718408f09d175526f24c3f8db7726884987ce27ef0ac5",
+    "data/calls/20261206T025003Z-export_grid-b5bea0.json": "248d36afe5e543b4ab4520ddcf90381214c14a8885e3ffef834d607f3ba8f069",
+    "data/calls/20261206T025009Z-export_grid-315799.json": "015676e244ec19db933fb9fa9ab7d703630a4ebea52f06bf536208e22d6882ea",
+    "data/calls/20261206T024800Z-export_features-ea847c.json": "827aae3d3186478e8fcb3118adf3e922cbcbf45bb196ff1cc6e20cd6527d22b6",
+    "data/styles/seattle-compact_sponge.geojson": "0287c9ea82e50ef9c5dbb66a6598958c146211b3bcfe113b2b82891c5e61adde",
+    "data/styles/seattle.json": "5d5d34c2435cb9340101e6b3ac2bef25d56fb7e410f6ac1b14840a4a83ec6aaa",
+    "tools/functional_exposure.py": "a9dabffd96aef7ed9f6c87e4c0d2566f6bb938587fd3b273f2001da2a96ff29e"
+  },
+  "method": "Any mapped geometry touches a city 100 m cell with toolkit zone share > 0.001; unknown reported separately",
+  "after_rule": "Existing facility remains exposed unless an explicit sourced facility destination is provided",
+  "plan": {
+    "residents": 709946.10634958,
+    "moved": 240211.59569634937,
+    "residents_in_zones": {
+      "flood_river": 0.0,
+      "flood_coast": 0.0,
+      "liquefaction": 0.0,
+      "landslide": 0.0,
+      "wildfire": 0.0
+    }
+  },
+  "outside_city_groups_excluded": 1136,
+  "rows": {
+    "flood_river": {
+      "hospital": {
+        "inventory": 13,
+        "today": 0,
+        "after": 0,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 13
+      },
+      "fire": {
+        "inventory": 34,
+        "today": 4,
+        "after": 4,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 34
+      },
+      "police": {
+        "inventory": 8,
+        "today": 0,
+        "after": 0,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 8
+      },
+      "school": {
+        "inventory": 218,
+        "today": 6,
+        "after": 6,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 218
+      },
+      "substation": {
+        "inventory": 30,
+        "today": 3,
+        "after": 3,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 30
+      },
+      "water": {
+        "inventory": 0,
+        "today": 0,
+        "after": 0,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 0
+      },
+      "wastewater": {
+        "inventory": 2,
+        "today": 1,
+        "after": 1,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 2
+      },
+      "water_aux": {
+        "inventory": 2,
+        "today": 0,
+        "after": 0,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 2
+      },
+      "wastewater_aux": {
+        "inventory": 9,
+        "today": 4,
+        "after": 4,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 9
+      },
+      "water_unspecified": {
+        "inventory": 0,
+        "today": 0,
+        "after": 0,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 0
+      },
+      "wastewater_unspecified": {
+        "inventory": 5,
+        "today": 1,
+        "after": 1,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 5
+      },
+      "bridge": {
+        "inventory": 302,
+        "today": 137,
+        "after": 137,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 302
+      },
+      "port": {
+        "inventory": 11,
+        "today": 10,
+        "after": 10,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 11
+      },
+      "ferry": {
+        "inventory": 14,
+        "today": 2,
+        "after": 2,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 14
+      },
+      "hazmat": {
+        "inventory": 5,
+        "today": 5,
+        "after": 5,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 5
+      }
+    },
+    "flood_coast": {
+      "hospital": {
+        "inventory": 13,
+        "today": 0,
+        "after": 0,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 13
+      },
+      "fire": {
+        "inventory": 34,
+        "today": 2,
+        "after": 2,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 34
+      },
+      "police": {
+        "inventory": 8,
+        "today": 0,
+        "after": 0,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 8
+      },
+      "school": {
+        "inventory": 218,
+        "today": 0,
+        "after": 0,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 218
+      },
+      "substation": {
+        "inventory": 30,
+        "today": 2,
+        "after": 2,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 30
+      },
+      "water": {
+        "inventory": 0,
+        "today": 0,
+        "after": 0,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 0
+      },
+      "wastewater": {
+        "inventory": 2,
+        "today": 2,
+        "after": 2,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 2
+      },
+      "water_aux": {
+        "inventory": 2,
+        "today": 0,
+        "after": 0,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 2
+      },
+      "wastewater_aux": {
+        "inventory": 9,
+        "today": 5,
+        "after": 5,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 9
+      },
+      "water_unspecified": {
+        "inventory": 0,
+        "today": 0,
+        "after": 0,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 0
+      },
+      "wastewater_unspecified": {
+        "inventory": 5,
+        "today": 3,
+        "after": 3,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 5
+      },
+      "bridge": {
+        "inventory": 302,
+        "today": 47,
+        "after": 47,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 302
+      },
+      "port": {
+        "inventory": 11,
+        "today": 11,
+        "after": 11,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 11
+      },
+      "ferry": {
+        "inventory": 14,
+        "today": 14,
+        "after": 14,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 14
+      },
+      "hazmat": {
+        "inventory": 5,
+        "today": 5,
+        "after": 5,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 5
+      }
+    },
+    "liquefaction": {
+      "hospital": {
+        "inventory": 13,
+        "today": 1,
+        "after": 1,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 13
+      },
+      "fire": {
+        "inventory": 34,
+        "today": 9,
+        "after": 9,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 34
+      },
+      "police": {
+        "inventory": 8,
+        "today": 2,
+        "after": 2,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 8
+      },
+      "school": {
+        "inventory": 218,
+        "today": 27,
+        "after": 27,
+        "unknown_today": 3,
+        "unknown_after": 3,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 218
+      },
+      "substation": {
+        "inventory": 30,
+        "today": 5,
+        "after": 5,
+        "unknown_today": 1,
+        "unknown_after": 1,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 30
+      },
+      "water": {
+        "inventory": 0,
+        "today": 0,
+        "after": 0,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 0
+      },
+      "wastewater": {
+        "inventory": 2,
+        "today": 0,
+        "after": 0,
+        "unknown_today": 1,
+        "unknown_after": 1,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 2
+      },
+      "water_aux": {
+        "inventory": 2,
+        "today": 0,
+        "after": 0,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 2
+      },
+      "wastewater_aux": {
+        "inventory": 9,
+        "today": 2,
+        "after": 2,
+        "unknown_today": 1,
+        "unknown_after": 1,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 9
+      },
+      "water_unspecified": {
+        "inventory": 0,
+        "today": 0,
+        "after": 0,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 0
+      },
+      "wastewater_unspecified": {
+        "inventory": 5,
+        "today": 0,
+        "after": 0,
+        "unknown_today": 1,
+        "unknown_after": 1,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 5
+      },
+      "bridge": {
+        "inventory": 302,
+        "today": 118,
+        "after": 118,
+        "unknown_today": 17,
+        "unknown_after": 17,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 302
+      },
+      "port": {
+        "inventory": 11,
+        "today": 8,
+        "after": 8,
+        "unknown_today": 2,
+        "unknown_after": 2,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 11
+      },
+      "ferry": {
+        "inventory": 14,
+        "today": 2,
+        "after": 2,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 14
+      },
+      "hazmat": {
+        "inventory": 5,
+        "today": 4,
+        "after": 4,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 5
+      }
+    },
+    "landslide": {
+      "hospital": {
+        "inventory": 13,
+        "today": 1,
+        "after": 1,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 13
+      },
+      "fire": {
+        "inventory": 34,
+        "today": 5,
+        "after": 5,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 34
+      },
+      "police": {
+        "inventory": 8,
+        "today": 2,
+        "after": 2,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 8
+      },
+      "school": {
+        "inventory": 218,
+        "today": 58,
+        "after": 58,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 218
+      },
+      "substation": {
+        "inventory": 30,
+        "today": 6,
+        "after": 6,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 30
+      },
+      "water": {
+        "inventory": 0,
+        "today": 0,
+        "after": 0,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 0
+      },
+      "wastewater": {
+        "inventory": 2,
+        "today": 1,
+        "after": 1,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 2
+      },
+      "water_aux": {
+        "inventory": 2,
+        "today": 1,
+        "after": 1,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 2
+      },
+      "wastewater_aux": {
+        "inventory": 9,
+        "today": 3,
+        "after": 3,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 9
+      },
+      "water_unspecified": {
+        "inventory": 0,
+        "today": 0,
+        "after": 0,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 0
+      },
+      "wastewater_unspecified": {
+        "inventory": 5,
+        "today": 3,
+        "after": 3,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 5
+      },
+      "bridge": {
+        "inventory": 302,
+        "today": 132,
+        "after": 132,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 302
+      },
+      "port": {
+        "inventory": 11,
+        "today": 6,
+        "after": 6,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 11
+      },
+      "ferry": {
+        "inventory": 14,
+        "today": 2,
+        "after": 2,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 14
+      },
+      "hazmat": {
+        "inventory": 5,
+        "today": 0,
+        "after": 0,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 5
+      }
+    },
+    "wildfire": {
+      "hospital": {
+        "inventory": 13,
+        "today": 2,
+        "after": 2,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 13
+      },
+      "fire": {
+        "inventory": 34,
+        "today": 1,
+        "after": 1,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 34
+      },
+      "police": {
+        "inventory": 8,
+        "today": 0,
+        "after": 0,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 8
+      },
+      "school": {
+        "inventory": 218,
+        "today": 7,
+        "after": 7,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 218
+      },
+      "substation": {
+        "inventory": 30,
+        "today": 1,
+        "after": 1,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 30
+      },
+      "water": {
+        "inventory": 0,
+        "today": 0,
+        "after": 0,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 0
+      },
+      "wastewater": {
+        "inventory": 2,
+        "today": 1,
+        "after": 1,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 2
+      },
+      "water_aux": {
+        "inventory": 2,
+        "today": 0,
+        "after": 0,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 2
+      },
+      "wastewater_aux": {
+        "inventory": 9,
+        "today": 0,
+        "after": 0,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 9
+      },
+      "water_unspecified": {
+        "inventory": 0,
+        "today": 0,
+        "after": 0,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 0
+      },
+      "wastewater_unspecified": {
+        "inventory": 5,
+        "today": 1,
+        "after": 1,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 5
+      },
+      "bridge": {
+        "inventory": 302,
+        "today": 15,
+        "after": 15,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 302
+      },
+      "port": {
+        "inventory": 11,
+        "today": 0,
+        "after": 0,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 11
+      },
+      "ferry": {
+        "inventory": 14,
+        "today": 0,
+        "after": 0,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 14
+      },
+      "hazmat": {
+        "inventory": 5,
+        "today": 0,
+        "after": 0,
+        "unknown_today": 0,
+        "unknown_after": 0,
+        "moved": 0,
+        "stays": 0,
+        "undecided": 5
+      }
+    }
+  },
+  "used_numbers": [
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.hospital.inventory",
+      "value": 13,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.hospital.today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.hospital.after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.hospital.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.hospital.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.hospital.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.hospital.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.hospital.undecided",
+      "value": 13,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.fire.inventory",
+      "value": 34,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.fire.today",
+      "value": 4,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.fire.after",
+      "value": 4,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.fire.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.fire.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.fire.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.fire.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.fire.undecided",
+      "value": 34,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.police.inventory",
+      "value": 8,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.police.today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.police.after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.police.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.police.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.police.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.police.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.police.undecided",
+      "value": 8,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.school.inventory",
+      "value": 218,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.school.today",
+      "value": 6,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.school.after",
+      "value": 6,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.school.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.school.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.school.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.school.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.school.undecided",
+      "value": 218,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.substation.inventory",
+      "value": 30,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.substation.today",
+      "value": 3,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.substation.after",
+      "value": 3,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.substation.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.substation.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.substation.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.substation.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.substation.undecided",
+      "value": 30,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.water.inventory",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.water.today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.water.after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.water.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.water.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.water.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.water.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.water.undecided",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.wastewater.inventory",
+      "value": 2,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.wastewater.today",
+      "value": 1,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.wastewater.after",
+      "value": 1,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.wastewater.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.wastewater.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.wastewater.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.wastewater.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.wastewater.undecided",
+      "value": 2,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.water_aux.inventory",
+      "value": 2,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.water_aux.today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.water_aux.after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.water_aux.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.water_aux.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.water_aux.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.water_aux.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.water_aux.undecided",
+      "value": 2,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.wastewater_aux.inventory",
+      "value": 9,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.wastewater_aux.today",
+      "value": 4,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.wastewater_aux.after",
+      "value": 4,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.wastewater_aux.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.wastewater_aux.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.wastewater_aux.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.wastewater_aux.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.wastewater_aux.undecided",
+      "value": 9,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.water_unspecified.inventory",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.water_unspecified.today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.water_unspecified.after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.water_unspecified.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.water_unspecified.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.water_unspecified.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.water_unspecified.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.water_unspecified.undecided",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.wastewater_unspecified.inventory",
+      "value": 5,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.wastewater_unspecified.today",
+      "value": 1,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.wastewater_unspecified.after",
+      "value": 1,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.wastewater_unspecified.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.wastewater_unspecified.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.wastewater_unspecified.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.wastewater_unspecified.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.wastewater_unspecified.undecided",
+      "value": 5,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.bridge.inventory",
+      "value": 302,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.bridge.today",
+      "value": 137,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.bridge.after",
+      "value": 137,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.bridge.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.bridge.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.bridge.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.bridge.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.bridge.undecided",
+      "value": 302,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.port.inventory",
+      "value": 11,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.port.today",
+      "value": 10,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.port.after",
+      "value": 10,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.port.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.port.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.port.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.port.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.port.undecided",
+      "value": 11,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.ferry.inventory",
+      "value": 14,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.ferry.today",
+      "value": 2,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.ferry.after",
+      "value": 2,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.ferry.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.ferry.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.ferry.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.ferry.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.ferry.undecided",
+      "value": 14,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.hazmat.inventory",
+      "value": 5,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.hazmat.today",
+      "value": 5,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.hazmat.after",
+      "value": 5,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.hazmat.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.hazmat.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.hazmat.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.hazmat.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_river.hazmat.undecided",
+      "value": 5,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.hospital.inventory",
+      "value": 13,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.hospital.today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.hospital.after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.hospital.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.hospital.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.hospital.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.hospital.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.hospital.undecided",
+      "value": 13,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.fire.inventory",
+      "value": 34,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.fire.today",
+      "value": 2,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.fire.after",
+      "value": 2,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.fire.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.fire.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.fire.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.fire.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.fire.undecided",
+      "value": 34,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.police.inventory",
+      "value": 8,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.police.today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.police.after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.police.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.police.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.police.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.police.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.police.undecided",
+      "value": 8,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.school.inventory",
+      "value": 218,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.school.today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.school.after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.school.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.school.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.school.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.school.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.school.undecided",
+      "value": 218,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.substation.inventory",
+      "value": 30,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.substation.today",
+      "value": 2,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.substation.after",
+      "value": 2,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.substation.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.substation.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.substation.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.substation.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.substation.undecided",
+      "value": 30,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.water.inventory",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.water.today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.water.after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.water.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.water.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.water.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.water.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.water.undecided",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.wastewater.inventory",
+      "value": 2,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.wastewater.today",
+      "value": 2,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.wastewater.after",
+      "value": 2,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.wastewater.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.wastewater.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.wastewater.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.wastewater.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.wastewater.undecided",
+      "value": 2,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.water_aux.inventory",
+      "value": 2,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.water_aux.today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.water_aux.after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.water_aux.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.water_aux.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.water_aux.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.water_aux.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.water_aux.undecided",
+      "value": 2,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.wastewater_aux.inventory",
+      "value": 9,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.wastewater_aux.today",
+      "value": 5,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.wastewater_aux.after",
+      "value": 5,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.wastewater_aux.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.wastewater_aux.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.wastewater_aux.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.wastewater_aux.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.wastewater_aux.undecided",
+      "value": 9,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.water_unspecified.inventory",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.water_unspecified.today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.water_unspecified.after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.water_unspecified.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.water_unspecified.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.water_unspecified.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.water_unspecified.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.water_unspecified.undecided",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.wastewater_unspecified.inventory",
+      "value": 5,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.wastewater_unspecified.today",
+      "value": 3,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.wastewater_unspecified.after",
+      "value": 3,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.wastewater_unspecified.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.wastewater_unspecified.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.wastewater_unspecified.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.wastewater_unspecified.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.wastewater_unspecified.undecided",
+      "value": 5,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.bridge.inventory",
+      "value": 302,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.bridge.today",
+      "value": 47,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.bridge.after",
+      "value": 47,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.bridge.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.bridge.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.bridge.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.bridge.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.bridge.undecided",
+      "value": 302,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.port.inventory",
+      "value": 11,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.port.today",
+      "value": 11,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.port.after",
+      "value": 11,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.port.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.port.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.port.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.port.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.port.undecided",
+      "value": 11,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.ferry.inventory",
+      "value": 14,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.ferry.today",
+      "value": 14,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.ferry.after",
+      "value": 14,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.ferry.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.ferry.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.ferry.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.ferry.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.ferry.undecided",
+      "value": 14,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.hazmat.inventory",
+      "value": 5,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.hazmat.today",
+      "value": 5,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.hazmat.after",
+      "value": 5,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.hazmat.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.hazmat.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.hazmat.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.hazmat.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.flood_coast.hazmat.undecided",
+      "value": 5,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.hospital.inventory",
+      "value": 13,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.hospital.today",
+      "value": 1,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.hospital.after",
+      "value": 1,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.hospital.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.hospital.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.hospital.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.hospital.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.hospital.undecided",
+      "value": 13,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.fire.inventory",
+      "value": 34,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.fire.today",
+      "value": 9,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.fire.after",
+      "value": 9,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.fire.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.fire.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.fire.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.fire.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.fire.undecided",
+      "value": 34,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.police.inventory",
+      "value": 8,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.police.today",
+      "value": 2,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.police.after",
+      "value": 2,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.police.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.police.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.police.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.police.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.police.undecided",
+      "value": 8,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.school.inventory",
+      "value": 218,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.school.today",
+      "value": 27,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.school.after",
+      "value": 27,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.school.unknown_today",
+      "value": 3,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.school.unknown_after",
+      "value": 3,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.school.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.school.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.school.undecided",
+      "value": 218,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.substation.inventory",
+      "value": 30,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.substation.today",
+      "value": 5,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.substation.after",
+      "value": 5,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.substation.unknown_today",
+      "value": 1,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.substation.unknown_after",
+      "value": 1,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.substation.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.substation.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.substation.undecided",
+      "value": 30,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.water.inventory",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.water.today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.water.after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.water.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.water.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.water.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.water.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.water.undecided",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.wastewater.inventory",
+      "value": 2,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.wastewater.today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.wastewater.after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.wastewater.unknown_today",
+      "value": 1,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.wastewater.unknown_after",
+      "value": 1,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.wastewater.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.wastewater.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.wastewater.undecided",
+      "value": 2,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.water_aux.inventory",
+      "value": 2,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.water_aux.today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.water_aux.after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.water_aux.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.water_aux.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.water_aux.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.water_aux.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.water_aux.undecided",
+      "value": 2,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.wastewater_aux.inventory",
+      "value": 9,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.wastewater_aux.today",
+      "value": 2,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.wastewater_aux.after",
+      "value": 2,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.wastewater_aux.unknown_today",
+      "value": 1,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.wastewater_aux.unknown_after",
+      "value": 1,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.wastewater_aux.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.wastewater_aux.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.wastewater_aux.undecided",
+      "value": 9,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.water_unspecified.inventory",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.water_unspecified.today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.water_unspecified.after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.water_unspecified.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.water_unspecified.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.water_unspecified.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.water_unspecified.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.water_unspecified.undecided",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.wastewater_unspecified.inventory",
+      "value": 5,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.wastewater_unspecified.today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.wastewater_unspecified.after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.wastewater_unspecified.unknown_today",
+      "value": 1,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.wastewater_unspecified.unknown_after",
+      "value": 1,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.wastewater_unspecified.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.wastewater_unspecified.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.wastewater_unspecified.undecided",
+      "value": 5,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.bridge.inventory",
+      "value": 302,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.bridge.today",
+      "value": 118,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.bridge.after",
+      "value": 118,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.bridge.unknown_today",
+      "value": 17,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.bridge.unknown_after",
+      "value": 17,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.bridge.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.bridge.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.bridge.undecided",
+      "value": 302,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.port.inventory",
+      "value": 11,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.port.today",
+      "value": 8,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.port.after",
+      "value": 8,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.port.unknown_today",
+      "value": 2,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.port.unknown_after",
+      "value": 2,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.port.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.port.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.port.undecided",
+      "value": 11,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.ferry.inventory",
+      "value": 14,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.ferry.today",
+      "value": 2,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.ferry.after",
+      "value": 2,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.ferry.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.ferry.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.ferry.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.ferry.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.ferry.undecided",
+      "value": 14,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.hazmat.inventory",
+      "value": 5,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.hazmat.today",
+      "value": 4,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.hazmat.after",
+      "value": 4,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.hazmat.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.hazmat.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.hazmat.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.hazmat.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.liquefaction.hazmat.undecided",
+      "value": 5,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.hospital.inventory",
+      "value": 13,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.hospital.today",
+      "value": 1,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.hospital.after",
+      "value": 1,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.hospital.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.hospital.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.hospital.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.hospital.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.hospital.undecided",
+      "value": 13,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.fire.inventory",
+      "value": 34,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.fire.today",
+      "value": 5,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.fire.after",
+      "value": 5,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.fire.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.fire.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.fire.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.fire.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.fire.undecided",
+      "value": 34,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.police.inventory",
+      "value": 8,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.police.today",
+      "value": 2,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.police.after",
+      "value": 2,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.police.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.police.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.police.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.police.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.police.undecided",
+      "value": 8,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.school.inventory",
+      "value": 218,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.school.today",
+      "value": 58,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.school.after",
+      "value": 58,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.school.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.school.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.school.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.school.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.school.undecided",
+      "value": 218,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.substation.inventory",
+      "value": 30,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.substation.today",
+      "value": 6,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.substation.after",
+      "value": 6,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.substation.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.substation.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.substation.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.substation.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.substation.undecided",
+      "value": 30,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.water.inventory",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.water.today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.water.after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.water.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.water.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.water.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.water.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.water.undecided",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.wastewater.inventory",
+      "value": 2,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.wastewater.today",
+      "value": 1,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.wastewater.after",
+      "value": 1,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.wastewater.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.wastewater.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.wastewater.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.wastewater.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.wastewater.undecided",
+      "value": 2,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.water_aux.inventory",
+      "value": 2,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.water_aux.today",
+      "value": 1,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.water_aux.after",
+      "value": 1,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.water_aux.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.water_aux.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.water_aux.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.water_aux.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.water_aux.undecided",
+      "value": 2,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.wastewater_aux.inventory",
+      "value": 9,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.wastewater_aux.today",
+      "value": 3,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.wastewater_aux.after",
+      "value": 3,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.wastewater_aux.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.wastewater_aux.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.wastewater_aux.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.wastewater_aux.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.wastewater_aux.undecided",
+      "value": 9,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.water_unspecified.inventory",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.water_unspecified.today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.water_unspecified.after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.water_unspecified.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.water_unspecified.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.water_unspecified.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.water_unspecified.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.water_unspecified.undecided",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.wastewater_unspecified.inventory",
+      "value": 5,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.wastewater_unspecified.today",
+      "value": 3,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.wastewater_unspecified.after",
+      "value": 3,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.wastewater_unspecified.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.wastewater_unspecified.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.wastewater_unspecified.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.wastewater_unspecified.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.wastewater_unspecified.undecided",
+      "value": 5,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.bridge.inventory",
+      "value": 302,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.bridge.today",
+      "value": 132,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.bridge.after",
+      "value": 132,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.bridge.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.bridge.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.bridge.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.bridge.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.bridge.undecided",
+      "value": 302,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.port.inventory",
+      "value": 11,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.port.today",
+      "value": 6,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.port.after",
+      "value": 6,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.port.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.port.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.port.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.port.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.port.undecided",
+      "value": 11,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.ferry.inventory",
+      "value": 14,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.ferry.today",
+      "value": 2,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.ferry.after",
+      "value": 2,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.ferry.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.ferry.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.ferry.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.ferry.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.ferry.undecided",
+      "value": 14,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.hazmat.inventory",
+      "value": 5,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.hazmat.today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.hazmat.after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.hazmat.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.hazmat.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.hazmat.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.hazmat.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.landslide.hazmat.undecided",
+      "value": 5,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.hospital.inventory",
+      "value": 13,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.hospital.today",
+      "value": 2,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.hospital.after",
+      "value": 2,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.hospital.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.hospital.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.hospital.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.hospital.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.hospital.undecided",
+      "value": 13,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.fire.inventory",
+      "value": 34,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.fire.today",
+      "value": 1,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.fire.after",
+      "value": 1,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.fire.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.fire.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.fire.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.fire.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.fire.undecided",
+      "value": 34,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.police.inventory",
+      "value": 8,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.police.today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.police.after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.police.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.police.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.police.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.police.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.police.undecided",
+      "value": 8,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.school.inventory",
+      "value": 218,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.school.today",
+      "value": 7,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.school.after",
+      "value": 7,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.school.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.school.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.school.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.school.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.school.undecided",
+      "value": 218,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.substation.inventory",
+      "value": 30,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.substation.today",
+      "value": 1,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.substation.after",
+      "value": 1,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.substation.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.substation.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.substation.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.substation.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.substation.undecided",
+      "value": 30,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.water.inventory",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.water.today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.water.after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.water.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.water.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.water.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.water.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.water.undecided",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.wastewater.inventory",
+      "value": 2,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.wastewater.today",
+      "value": 1,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.wastewater.after",
+      "value": 1,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.wastewater.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.wastewater.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.wastewater.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.wastewater.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.wastewater.undecided",
+      "value": 2,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.water_aux.inventory",
+      "value": 2,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.water_aux.today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.water_aux.after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.water_aux.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.water_aux.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.water_aux.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.water_aux.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.water_aux.undecided",
+      "value": 2,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.wastewater_aux.inventory",
+      "value": 9,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.wastewater_aux.today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.wastewater_aux.after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.wastewater_aux.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.wastewater_aux.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.wastewater_aux.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.wastewater_aux.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.wastewater_aux.undecided",
+      "value": 9,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.water_unspecified.inventory",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.water_unspecified.today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.water_unspecified.after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.water_unspecified.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.water_unspecified.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.water_unspecified.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.water_unspecified.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.water_unspecified.undecided",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.wastewater_unspecified.inventory",
+      "value": 5,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.wastewater_unspecified.today",
+      "value": 1,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.wastewater_unspecified.after",
+      "value": 1,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.wastewater_unspecified.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.wastewater_unspecified.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.wastewater_unspecified.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.wastewater_unspecified.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.wastewater_unspecified.undecided",
+      "value": 5,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.bridge.inventory",
+      "value": 302,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.bridge.today",
+      "value": 15,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.bridge.after",
+      "value": 15,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.bridge.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.bridge.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.bridge.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.bridge.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.bridge.undecided",
+      "value": 302,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.port.inventory",
+      "value": 11,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.port.today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.port.after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.port.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.port.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.port.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.port.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.port.undecided",
+      "value": 11,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.ferry.inventory",
+      "value": 14,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.ferry.today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.ferry.after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.ferry.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.ferry.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.ferry.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.ferry.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.ferry.undecided",
+      "value": 14,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.hazmat.inventory",
+      "value": 5,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.hazmat.today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.hazmat.after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.hazmat.unknown_today",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.hazmat.unknown_after",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.hazmat.moved",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.hazmat.stays",
+      "value": 0,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.wildfire.hazmat.undecided",
+      "value": 5,
+      "unit": "sites"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.plan.residents",
+      "value": 709946.10634958,
+      "unit": "residents"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.plan.moved",
+      "value": 240211.59569634937,
+      "unit": "residents"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.plan.flood_river",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.plan.flood_coast",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.plan.liquefaction",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.plan.landslide",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.plan.wildfire",
+      "value": 0.0,
+      "unit": "residents"
+    },
+    {
+      "receipt": "seattle.functional.compact_sponge.outside_city_groups_excluded",
+      "value": 1136,
+      "unit": "sites"
+    }
+  ]
+}

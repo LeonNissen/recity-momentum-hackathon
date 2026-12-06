@@ -1,0 +1,1846 @@
+{
+  "audit": "#i216 visible numeric claims",
+  "snapshot_head": "9880d588",
+  "method": "Read-only source trace and existing semantic integration tests; no toolkit calls, model exports, receipt edits or experimental training",
+  "receipts": {
+    "total": 1023,
+    "by_tool": {
+      "check_city": 109,
+      "find_place": 102,
+      "export_features": 241,
+      "export_grid": 166,
+      "find_scenes": 43,
+      "read_sites": 44,
+      "save_shapes": 91,
+      "own": 224,
+      "list_layers": 3
+    },
+    "toolkit_finished": 662,
+    "toolkit_unfinished_without_call_id": 137,
+    "finished_without_call_id": [],
+    "own_without_sources_or_step": [],
+    "own_with_literal_uv_run_in_step": 1,
+    "number_key_city_counts": {
+      "hamburg": 37,
+      "lisbon": 38,
+      "wellington_region": 1,
+      "san_francisco": 121,
+      "kochi": 801,
+      "rotterdam": 25,
+      "miami": 16,
+      "new_orleans": 17,
+      "playground": 7,
+      "kochi_box": 2,
+      "venice": 11,
+      "new_york": 11,
+      "copenhagen": 11,
+      "phoenix": 10,
+      "paris": 10,
+      "nijmegen": 10,
+      "singapore": 11,
+      "jakarta": 11,
+      "christchurch": 11,
+      "los_angeles": 11,
+      "mexico_city": 10,
+      "tokyo": 11,
+      "rio_de_janeiro": 11,
+      "bangkok": 11,
+      "medellin": 10,
+      "athens": 11,
+      "hong_kong": 11,
+      "kochi_centre_box": 1,
+      "charleston": 11,
+      "norfolk": 11,
+      "portland": 10,
+      "honolulu": 11,
+      "mae_6h": 1,
+      "mae_24h": 1,
+      "residents_ordered_in_time_10_storms": 1,
+      "residents_ordered_late_10_storms": 1,
+      "residents_late_without_forecast": 1,
+      "seattle": 3106,
+      "kumamoto": 11,
+      "wakayama": 10,
+      "antakya": 11,
+      "nagoya": 11,
+      "valencia": 11,
+      "maputo": 11,
+      "malaga": 11,
+      "vancouver": 11,
+      "tacoma": 19,
+      "oakland": 123,
+      "seattle_us": 123
+    },
+    "source_coverage": {
+      "hazard_ml": [],
+      "plan-explanations": [],
+      "relocation-proof": [
+        "20261206T122313Z-own-2687d1"
+      ],
+      "model3d/seattle-study": []
+    }
+  },
+  "readme_results": {
+    "used_receipt_values": 147,
+    "mismatches": [],
+    "unique_keys": 147,
+    "toolkit_values": 16,
+    "own_values": 131,
+    "entries": [
+      {
+        "where": "/hazards/0/residents_today",
+        "value": 11079.263685180005,
+        "unit": "residents",
+        "receipt": "seattle.flood_river.residents",
+        "call_id": "91365d9e4bb2bf67",
+        "ours": false,
+        "record": "20261206T031634Z-check_city-3daacd"
+      },
+      {
+        "where": "/hazards/0/built_m2_today",
+        "value": 6632921.537123787,
+        "unit": "m2",
+        "receipt": "seattle.flood_river.built_m2",
+        "call_id": "91365d9e4bb2bf67",
+        "ours": false,
+        "record": "20261206T031634Z-check_city-3daacd"
+      },
+      {
+        "where": "/hazards/0/buildings_today",
+        "value": 8356.7,
+        "unit": "buildings",
+        "receipt": "seattle.exposure.flood_river.buildings_today",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T052621Z-own-99d753"
+      },
+      {
+        "where": "/hazards/0/residents_after",
+        "value": 0.0,
+        "unit": "residents",
+        "receipt": "seattle.styles.compact_sponge.flood_river.residents",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T105407Z-own-c189ad"
+      },
+      {
+        "where": "/hazards/0/built_m2_after",
+        "value": 4806645.0,
+        "unit": "m2",
+        "receipt": "seattle.styles.compact_sponge.flood_river.built_m2",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T105407Z-own-c189ad"
+      },
+      {
+        "where": "/hazards/0/buildings_after",
+        "value": 3279.0,
+        "unit": "buildings",
+        "receipt": "seattle.exposure.compact_sponge.flood_river.buildings_after",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T111138Z-own-cadf69"
+      },
+      {
+        "where": "/hazards/0/buildings_stay_empty",
+        "value": 3279.0,
+        "unit": "buildings",
+        "receipt": "seattle.exposure.compact_sponge.flood_river.buildings_stay_empty",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T111138Z-own-cadf69"
+      },
+      {
+        "where": "/hazards/1/residents_today",
+        "value": 2871.886704864644,
+        "unit": "residents",
+        "receipt": "seattle.flood_coast.residents",
+        "call_id": "91365d9e4bb2bf67",
+        "ours": false,
+        "record": "20261206T031634Z-check_city-3daacd"
+      },
+      {
+        "where": "/hazards/1/built_m2_today",
+        "value": 1944458.4647028635,
+        "unit": "m2",
+        "receipt": "seattle.flood_coast.built_m2",
+        "call_id": "91365d9e4bb2bf67",
+        "ours": false,
+        "record": "20261206T031634Z-check_city-3daacd"
+      },
+      {
+        "where": "/hazards/1/buildings_today",
+        "value": 2021.6,
+        "unit": "buildings",
+        "receipt": "seattle.exposure.flood_coast.buildings_today",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T052621Z-own-99d753"
+      },
+      {
+        "where": "/hazards/1/residents_after",
+        "value": 0.0,
+        "unit": "residents",
+        "receipt": "seattle.styles.compact_sponge.flood_coast.residents",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T105407Z-own-c189ad"
+      },
+      {
+        "where": "/hazards/1/built_m2_after",
+        "value": 1472256.5,
+        "unit": "m2",
+        "receipt": "seattle.styles.compact_sponge.flood_coast.built_m2",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T105407Z-own-c189ad"
+      },
+      {
+        "where": "/hazards/1/buildings_after",
+        "value": 1108.4,
+        "unit": "buildings",
+        "receipt": "seattle.exposure.compact_sponge.flood_coast.buildings_after",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T111138Z-own-cadf69"
+      },
+      {
+        "where": "/hazards/1/buildings_stay_empty",
+        "value": 1108.4,
+        "unit": "buildings",
+        "receipt": "seattle.exposure.compact_sponge.flood_coast.buildings_stay_empty",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T111138Z-own-cadf69"
+      },
+      {
+        "where": "/hazards/2/residents_today",
+        "value": 149575.2203088627,
+        "unit": "residents",
+        "receipt": "seattle.landslide.residents",
+        "call_id": "91365d9e4bb2bf67",
+        "ours": false,
+        "record": "20261206T031634Z-check_city-3daacd"
+      },
+      {
+        "where": "/hazards/2/built_m2_today",
+        "value": 12553120.152831024,
+        "unit": "m2",
+        "receipt": "seattle.landslide.built_m2",
+        "call_id": "91365d9e4bb2bf67",
+        "ours": false,
+        "record": "20261206T031634Z-check_city-3daacd"
+      },
+      {
+        "where": "/hazards/2/buildings_today",
+        "value": 70240.7,
+        "unit": "buildings",
+        "receipt": "seattle.exposure.landslide.buildings_today",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T052621Z-own-99d753"
+      },
+      {
+        "where": "/hazards/2/residents_after",
+        "value": 0.0,
+        "unit": "residents",
+        "receipt": "seattle.styles.compact_sponge.landslide.residents",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T105407Z-own-c189ad"
+      },
+      {
+        "where": "/hazards/2/built_m2_after",
+        "value": 1910315.8,
+        "unit": "m2",
+        "receipt": "seattle.styles.compact_sponge.landslide.built_m2",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T105407Z-own-c189ad"
+      },
+      {
+        "where": "/hazards/2/buildings_after",
+        "value": 2638.3,
+        "unit": "buildings",
+        "receipt": "seattle.exposure.compact_sponge.landslide.buildings_after",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T111138Z-own-cadf69"
+      },
+      {
+        "where": "/hazards/2/buildings_stay_empty",
+        "value": 2638.3,
+        "unit": "buildings",
+        "receipt": "seattle.exposure.compact_sponge.landslide.buildings_stay_empty",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T111138Z-own-cadf69"
+      },
+      {
+        "where": "/hazards/3/residents_today",
+        "value": 81020.40165786896,
+        "unit": "residents",
+        "receipt": "seattle.liquefaction.residents",
+        "call_id": "91365d9e4bb2bf67",
+        "ours": false,
+        "record": "20261206T031634Z-check_city-3daacd"
+      },
+      {
+        "where": "/hazards/3/built_m2_today",
+        "value": 9613132.885209339,
+        "unit": "m2",
+        "receipt": "seattle.liquefaction.built_m2",
+        "call_id": "91365d9e4bb2bf67",
+        "ours": false,
+        "record": "20261206T031634Z-check_city-3daacd"
+      },
+      {
+        "where": "/hazards/3/buildings_today",
+        "value": 30330.0,
+        "unit": "buildings",
+        "receipt": "seattle.exposure.liquefaction.buildings_today",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T052621Z-own-99d753"
+      },
+      {
+        "where": "/hazards/3/residents_after",
+        "value": 0.0,
+        "unit": "residents",
+        "receipt": "seattle.styles.compact_sponge.liquefaction.residents",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T105407Z-own-c189ad"
+      },
+      {
+        "where": "/hazards/3/built_m2_after",
+        "value": 4585901.1,
+        "unit": "m2",
+        "receipt": "seattle.styles.compact_sponge.liquefaction.built_m2",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T105407Z-own-c189ad"
+      },
+      {
+        "where": "/hazards/3/buildings_after",
+        "value": 3250.0,
+        "unit": "buildings",
+        "receipt": "seattle.exposure.compact_sponge.liquefaction.buildings_after",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T111138Z-own-cadf69"
+      },
+      {
+        "where": "/hazards/3/buildings_stay_empty",
+        "value": 3250.0,
+        "unit": "buildings",
+        "receipt": "seattle.exposure.compact_sponge.liquefaction.buildings_stay_empty",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T111138Z-own-cadf69"
+      },
+      {
+        "where": "/hazards/4/residents_today",
+        "value": 15836.355390386485,
+        "unit": "residents",
+        "receipt": "seattle.wildfire.residents",
+        "call_id": "91365d9e4bb2bf67",
+        "ours": false,
+        "record": "20261206T031634Z-check_city-3daacd"
+      },
+      {
+        "where": "/hazards/4/built_m2_today",
+        "value": 1650794.3663595945,
+        "unit": "m2",
+        "receipt": "seattle.wildfire.built_m2",
+        "call_id": "91365d9e4bb2bf67",
+        "ours": false,
+        "record": "20261206T015839Z-check_city-3daacd"
+      },
+      {
+        "where": "/hazards/4/buildings_today",
+        "value": 9104.1,
+        "unit": "buildings",
+        "receipt": "seattle.exposure.wildfire.buildings_today",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T052621Z-own-99d753"
+      },
+      {
+        "where": "/hazards/4/residents_after",
+        "value": 0.0,
+        "unit": "residents",
+        "receipt": "seattle.styles.compact_sponge.wildfire.residents",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T105407Z-own-c189ad"
+      },
+      {
+        "where": "/hazards/4/built_m2_after",
+        "value": 178317.5,
+        "unit": "m2",
+        "receipt": "seattle.styles.compact_sponge.wildfire.built_m2",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T105407Z-own-c189ad"
+      },
+      {
+        "where": "/hazards/4/buildings_after",
+        "value": 653.7,
+        "unit": "buildings",
+        "receipt": "seattle.exposure.compact_sponge.wildfire.buildings_after",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T111138Z-own-cadf69"
+      },
+      {
+        "where": "/hazards/4/buildings_stay_empty",
+        "value": 653.7,
+        "unit": "buildings",
+        "receipt": "seattle.exposure.compact_sponge.wildfire.buildings_stay_empty",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T111138Z-own-cadf69"
+      },
+      {
+        "where": "/hazards/5/residents_today",
+        "value": 0,
+        "unit": "residents",
+        "receipt": "seattle.hot_days.residents",
+        "call_id": "91365d9e4bb2bf67",
+        "ours": false,
+        "record": "20261206T015839Z-check_city-3daacd"
+      },
+      {
+        "where": "/hazards/5/built_m2_today",
+        "value": 0,
+        "unit": "m2",
+        "receipt": "seattle.hot_days.built_m2",
+        "call_id": "91365d9e4bb2bf67",
+        "ours": false,
+        "record": "20261206T015839Z-check_city-3daacd"
+      },
+      {
+        "where": "/hazards/5/buildings_today",
+        "value": 0.0,
+        "unit": "buildings",
+        "receipt": "seattle.exposure.hot_days.buildings_today",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T052621Z-own-99d753"
+      },
+      {
+        "where": "/hazards/6/residents_today",
+        "value": 709946.1059659275,
+        "unit": "residents",
+        "receipt": "seattle.quake_pga.residents",
+        "call_id": "91365d9e4bb2bf67",
+        "ours": false,
+        "record": "20261206T031634Z-check_city-3daacd"
+      },
+      {
+        "where": "/hazards/6/built_m2_today",
+        "value": 54088637.73932706,
+        "unit": "m2",
+        "receipt": "seattle.quake_pga.built_m2",
+        "call_id": "91365d9e4bb2bf67",
+        "ours": false,
+        "record": "20261206T015839Z-check_city-3daacd"
+      },
+      {
+        "where": "/hazards/6/buildings_today",
+        "value": 300577.0,
+        "unit": "buildings",
+        "receipt": "seattle.exposure.quake_pga.buildings_today",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T052621Z-own-99d753"
+      },
+      {
+        "where": "/sponge/control",
+        "value": 619,
+        "unit": "residents",
+        "receipt": "seattle.sim.sponge_control.residents_over_30cm_plan",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T105906Z-own-7bb8b1"
+      },
+      {
+        "where": "/sponge/storage",
+        "value": 441,
+        "unit": "residents",
+        "receipt": "seattle.sim.sponge_storage.residents_over_30cm_plan",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T105917Z-own-2c029c"
+      },
+      {
+        "where": "/sponge/full",
+        "value": 619,
+        "unit": "residents",
+        "receipt": "seattle.sim.sponge_full.residents_over_30cm_plan",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T105940Z-own-7439f8"
+      },
+      {
+        "where": "/building_uses/unique",
+        "value": 7154,
+        "unit": "buildings",
+        "receipt": "seattle.building_uses.compact_sponge.unique_retained_footprints",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T112151Z-own-31da9e"
+      },
+      {
+        "where": "/building_uses/classes/nonoccupied_heritage_preservation",
+        "value": 837,
+        "unit": "buildings",
+        "receipt": "seattle.building_uses.compact_sponge.nonoccupied_heritage_preservation.unique_footprints",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T112151Z-own-31da9e"
+      },
+      {
+        "where": "/building_uses/classes/flood_tolerant_nonoccupied_storage",
+        "value": 1136,
+        "unit": "buildings",
+        "receipt": "seattle.building_uses.compact_sponge.flood_tolerant_nonoccupied_storage.unique_footprints",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T112151Z-own-31da9e"
+      },
+      {
+        "where": "/building_uses/classes/nonoccupied_restricted_asset",
+        "value": 5181,
+        "unit": "buildings",
+        "receipt": "seattle.building_uses.compact_sponge.nonoccupied_restricted_asset.unique_footprints",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T112151Z-own-31da9e"
+      },
+      {
+        "where": "/building_uses/resident_cell_touch_excluded/flood_river",
+        "value": 21.0,
+        "unit": "buildings",
+        "receipt": "seattle.building_uses.compact_sponge.flood_river.occupied_cell_touch_excluded",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T112151Z-own-31da9e"
+      },
+      {
+        "where": "/building_uses/resident_cell_touch_excluded/flood_coast",
+        "value": 3.0,
+        "unit": "buildings",
+        "receipt": "seattle.building_uses.compact_sponge.flood_coast.occupied_cell_touch_excluded",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T112151Z-own-31da9e"
+      },
+      {
+        "where": "/building_uses/resident_cell_touch_excluded/landslide",
+        "value": 0.0,
+        "unit": "buildings",
+        "receipt": "seattle.building_uses.compact_sponge.landslide.occupied_cell_touch_excluded",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T112151Z-own-31da9e"
+      },
+      {
+        "where": "/building_uses/resident_cell_touch_excluded/liquefaction",
+        "value": 0.0,
+        "unit": "buildings",
+        "receipt": "seattle.building_uses.compact_sponge.liquefaction.occupied_cell_touch_excluded",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T112151Z-own-31da9e"
+      },
+      {
+        "where": "/building_uses/resident_cell_touch_excluded/wildfire",
+        "value": 6.0,
+        "unit": "buildings",
+        "receipt": "seattle.building_uses.compact_sponge.wildfire.occupied_cell_touch_excluded",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T112151Z-own-31da9e"
+      },
+      {
+        "where": "/residents",
+        "value": 709946.1059659275,
+        "unit": "residents",
+        "receipt": "seattle.residents_2025",
+        "call_id": "91365d9e4bb2bf67",
+        "ours": false,
+        "record": "20261206T031634Z-check_city-3daacd"
+      },
+      {
+        "where": "/moved",
+        "value": 240212,
+        "unit": "residents",
+        "receipt": "seattle.why.compact_sponge.moved.plan",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T111527Z-own-981935"
+      },
+      {
+        "where": "/mean_move_km",
+        "value": 0.51,
+        "unit": "km",
+        "receipt": "seattle.why.compact_sponge.mean_move_km.plan",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T111527Z-own-981935"
+      },
+      {
+        "where": "/within_3km",
+        "value": 0.9866,
+        "unit": "share",
+        "receipt": "seattle.why.compact_sponge.within_3km.plan",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T111527Z-own-981935"
+      },
+      {
+        "where": "/floors",
+        "value": 8,
+        "unit": "floors",
+        "receipt": "seattle.why.compact_sponge.floors.plan",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T111527Z-own-981935"
+      },
+      {
+        "where": "/density_cap",
+        "value": 320,
+        "unit": "residents/ha",
+        "receipt": "seattle.why.compact_sponge.density_cap.plan",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T111527Z-own-981935"
+      },
+      {
+        "where": "/new_ground_ha",
+        "value": 1011.8,
+        "unit": "ha",
+        "receipt": "seattle.why.compact_sponge.new_ground_ha.plan",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T111527Z-own-981935"
+      },
+      {
+        "where": "/freed_ha",
+        "value": 1680.8,
+        "unit": "ha",
+        "receipt": "seattle.why.compact_sponge.freed_ha.plan",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T111527Z-own-981935"
+      },
+      {
+        "where": "/freed_in_flood_ha",
+        "value": 212.5,
+        "unit": "ha",
+        "receipt": "seattle.why.compact_sponge.freed_in_flood_ha.plan",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T111527Z-own-981935"
+      },
+      {
+        "where": "/trees_ha",
+        "value": 112.4,
+        "unit": "ha",
+        "receipt": "seattle.why.compact_sponge.trees_ha.plan",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T111527Z-own-981935"
+      },
+      {
+        "where": "/arrived_in_flood",
+        "value": 0,
+        "unit": "residents",
+        "receipt": "seattle.why.compact_sponge.arrived_in_flood.plan",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T111527Z-own-981935"
+      },
+      {
+        "where": "/largest_rise",
+        "value": 0,
+        "unit": "m2",
+        "receipt": "seattle.why.compact_sponge.largest_rise.plan",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T111527Z-own-981935"
+      },
+      {
+        "where": "/power/rooftop_mwp_today",
+        "value": 2997.4,
+        "unit": "MWp",
+        "receipt": "seattle.why.compact_sponge.dry_rooftop_mwp.today",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T111527Z-own-981935"
+      },
+      {
+        "where": "/power/rooftop_mwp_plan",
+        "value": 2218.6,
+        "unit": "MWp",
+        "receipt": "seattle.why.compact_sponge.dry_rooftop_mwp.plan",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T111527Z-own-981935"
+      },
+      {
+        "where": "/power/battery_mwh",
+        "value": 5858.6,
+        "unit": "MWh",
+        "receipt": "seattle.why.compact_sponge.battery_mwh.plan",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T111527Z-own-981935"
+      },
+      {
+        "where": "/power/peak_cooling_mw",
+        "value": 451.1,
+        "unit": "MW",
+        "receipt": "seattle.energy.peak_cooling_mw",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T105603Z-own-d1c4a1"
+      },
+      {
+        "where": "/power/cooling_gwh",
+        "value": 489.7,
+        "unit": "GWh per year",
+        "receipt": "seattle.energy.cooling_gwh",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T105603Z-own-d1c4a1"
+      },
+      {
+        "where": "/power/substations",
+        "value": 30,
+        "unit": "substations",
+        "receipt": "seattle.energy.substations",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T105603Z-own-d1c4a1"
+      },
+      {
+        "where": "/power/substations_in_flood",
+        "value": 4,
+        "unit": "substations",
+        "receipt": "seattle.energy.substations_on_a_flood_zone_cell",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T105603Z-own-d1c4a1"
+      },
+      {
+        "where": "/power/microgrids",
+        "value": 7,
+        "unit": "districts",
+        "receipt": "seattle.sim.grid_design.microgrids",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T105744Z-own-4492b8"
+      },
+      {
+        "where": "/power/microgrid_residents",
+        "value": 520882,
+        "unit": "residents",
+        "receipt": "seattle.sim.grid_design.residents_in_microgrid_districts",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T105744Z-own-4492b8"
+      },
+      {
+        "where": "/power/n1_dark_today",
+        "value": 95939,
+        "unit": "residents",
+        "receipt": "seattle.sim.grid_design.n1_today.today.residents_dark",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T105744Z-own-4492b8"
+      },
+      {
+        "where": "/power/n1_dark_plan",
+        "value": 104034,
+        "unit": "residents",
+        "receipt": "seattle.compare.grid.worst_single_loss.dark.new_city",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T113116Z-own-bf6872"
+      },
+      {
+        "where": "/power/n1_dark_design",
+        "value": 0,
+        "unit": "residents",
+        "receipt": "seattle.sim.grid_design.n1_today.design.residents_dark",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T105744Z-own-4492b8"
+      },
+      {
+        "where": "/power/n1_reselected_dark",
+        "value": 32275,
+        "unit": "residents",
+        "receipt": "seattle.sim.grid_design.n1_against_design.design.residents_dark",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T105744Z-own-4492b8"
+      },
+      {
+        "where": "/power/n1_critical_only",
+        "value": 95939,
+        "unit": "residents",
+        "receipt": "seattle.sim.grid_design.n1_today.design.residents_on_critical_supply_only",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T105744Z-own-4492b8"
+      },
+      {
+        "where": "/transport/rail_today",
+        "value": 0.3177,
+        "unit": "share",
+        "receipt": "seattle.why.compact_sponge.rail_500m.today",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T111527Z-own-981935"
+      },
+      {
+        "where": "/transport/rail_plan",
+        "value": 0.3177,
+        "unit": "share",
+        "receipt": "seattle.why.compact_sponge.rail_500m.plan",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T111527Z-own-981935"
+      },
+      {
+        "where": "/transport/rail_without_rule",
+        "value": 0.3076,
+        "unit": "share",
+        "receipt": "seattle.why.compact_sponge.rail_500m.without",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T111527Z-own-981935"
+      },
+      {
+        "where": "/transport/stops",
+        "value": 22,
+        "unit": "stops",
+        "receipt": "seattle.siting.compact_sponge.stops.count",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T105618Z-own-af7282"
+      },
+      {
+        "where": "/transport/stops_reach_plan",
+        "value": 146176.2,
+        "unit": "residents",
+        "receipt": "seattle.siting.compact_sponge.stops.residents_within_reach_plan",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T105618Z-own-af7282"
+      },
+      {
+        "where": "/transport/stops_reach_today",
+        "value": 97433.7,
+        "unit": "residents",
+        "receipt": "seattle.siting.compact_sponge.stops.residents_within_reach_today",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T105618Z-own-af7282"
+      },
+      {
+        "where": "/transport/movers",
+        "value": 240211.59569634937,
+        "unit": "residents",
+        "receipt": "seattle.smart_capacity.compact_sponge.transport.movers",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T105850Z-own-e6384b"
+      },
+      {
+        "where": "/transport/movers_near_old",
+        "value": 28765.118495147675,
+        "unit": "residents",
+        "receipt": "seattle.smart_capacity.compact_sponge.transport.old_home_near_existing",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T105850Z-own-e6384b"
+      },
+      {
+        "where": "/transport/movers_near_new",
+        "value": 71461.03018739104,
+        "unit": "residents",
+        "receipt": "seattle.smart_capacity.compact_sponge.transport.new_home_near_existing_plus_sited",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T105850Z-own-e6384b"
+      },
+      {
+        "where": "/transport/mover_share_old",
+        "value": 0.11974908376825222,
+        "unit": "share",
+        "receipt": "seattle.smart_capacity.compact_sponge.transport.share_old",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T105850Z-own-e6384b"
+      },
+      {
+        "where": "/transport/mover_share_new",
+        "value": 0.29749200899412315,
+        "unit": "share",
+        "receipt": "seattle.smart_capacity.compact_sponge.transport.share_new",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T105850Z-own-e6384b"
+      },
+      {
+        "where": "/shade/green_today",
+        "value": 0.9371,
+        "unit": "share",
+        "receipt": "seattle.why.compact_sponge.green_300m.today",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T111527Z-own-981935"
+      },
+      {
+        "where": "/shade/green_plan",
+        "value": 0.9675,
+        "unit": "share",
+        "receipt": "seattle.why.compact_sponge.green_300m.plan",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T111527Z-own-981935"
+      },
+      {
+        "where": "/shade/panel_shade_gwh_today",
+        "value": 24.36,
+        "unit": "GWh/a",
+        "receipt": "seattle.why.compact_sponge.shade_gwh.today",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T111527Z-own-981935"
+      },
+      {
+        "where": "/shade/panel_shade_gwh_plan",
+        "value": 17.92,
+        "unit": "GWh/a",
+        "receipt": "seattle.why.compact_sponge.shade_gwh.plan",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T111527Z-own-981935"
+      },
+      {
+        "where": "/shelters/stay",
+        "value": 0,
+        "unit": "residents",
+        "receipt": "seattle.why.compact_sponge.stay_ground.plan",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T111527Z-own-981935"
+      },
+      {
+        "where": "/shelters/stay_today",
+        "value": 211573,
+        "unit": "residents",
+        "receipt": "seattle.why.compact_sponge.stay_ground.today",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T111527Z-own-981935"
+      },
+      {
+        "where": "/shelters/in_reach_today",
+        "value": 0.6672,
+        "unit": "share",
+        "receipt": "seattle.why.compact_sponge.stay_in_reach.today",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T111527Z-own-981935"
+      },
+      {
+        "where": "/shelters/evac_95_3",
+        "value": 62.6,
+        "unit": "minutes",
+        "receipt": "seattle.sim.evacuation.shelters3.minutes_95_percent",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T105817Z-own-5c9208"
+      },
+      {
+        "where": "/shelters/evac_95_8",
+        "value": 49.0,
+        "unit": "minutes",
+        "receipt": "seattle.sim.evacuation.shelters8.minutes_95_percent",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T105817Z-own-5c9208"
+      },
+      {
+        "where": "/shelters/evac_cars",
+        "value": 1974,
+        "unit": "cars",
+        "receipt": "seattle.sim.evacuation.cars_simulated",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T105817Z-own-5c9208"
+      },
+      {
+        "where": "/shelters/sites",
+        "value": 86,
+        "unit": "sites",
+        "receipt": "seattle.siting.compact_sponge.shelters.count",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T105618Z-own-af7282"
+      },
+      {
+        "where": "/shelters/sites_for_zone",
+        "value": 0,
+        "unit": "sites",
+        "receipt": "seattle.siting.compact_sponge.shelters.sites_for_zone_residents",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T105618Z-own-af7282"
+      },
+      {
+        "where": "/shelters/covered_plan",
+        "value": 660842.4,
+        "unit": "residents",
+        "receipt": "seattle.siting.compact_sponge.shelters.residents_covered_plan",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T105618Z-own-af7282"
+      },
+      {
+        "where": "/shelters/covered_today",
+        "value": 551516.0,
+        "unit": "residents",
+        "receipt": "seattle.siting.compact_sponge.shelters.residents_covered_today",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T105618Z-own-af7282"
+      },
+      {
+        "where": "/shelters/zone_covered",
+        "value": 0.0,
+        "unit": "residents",
+        "receipt": "seattle.siting.compact_sponge.shelters.zone_residents_covered",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T105618Z-own-af7282"
+      },
+      {
+        "where": "/shelters/capacity_all",
+        "value": 36572,
+        "unit": "persons",
+        "receipt": "seattle.smart_capacity.compact_sponge.shelters.capacity_all_sites",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T105850Z-own-e6384b"
+      },
+      {
+        "where": "/shelters/capacity_near_zone",
+        "value": 0,
+        "unit": "persons",
+        "receipt": "seattle.smart_capacity.compact_sponge.shelters.capacity_within_800m_of_zone",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T105850Z-own-e6384b"
+      },
+      {
+        "where": "/shelters/empty_sites",
+        "value": 2,
+        "unit": "count",
+        "receipt": "seattle.smart_capacity.compact_sponge.shelters.empty_sites",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T105850Z-own-e6384b"
+      },
+      {
+        "where": "/shelters/zone_with_capacity",
+        "value": 0.0,
+        "unit": "persons",
+        "receipt": "seattle.smart_capacity.compact_sponge.shelters.zone_residents_with_nonzero_capacity_in_reach",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T105850Z-own-e6384b"
+      },
+      {
+        "where": "/sustainable/biomass_today",
+        "value": 823117.6913368448,
+        "unit": "t",
+        "receipt": "seattle.biomass_carbon_t",
+        "call_id": "91365d9e4bb2bf67",
+        "ours": false,
+        "record": "20261206T031634Z-check_city-3daacd"
+      },
+      {
+        "where": "/sustainable/biomass_after",
+        "value": 823117.7,
+        "unit": "Mg C",
+        "receipt": "seattle.landcarbon.compact_sponge.biomass.after_mgc",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T123157Z-own-f89e93"
+      },
+      {
+        "where": "/sustainable/biomass_lost",
+        "value": 0.0,
+        "unit": "Mg C",
+        "receipt": "seattle.landcarbon.compact_sponge.biomass.lost_upper_bound_mgc",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T123157Z-own-f89e93"
+      },
+      {
+        "where": "/sustainable/biomass_planting",
+        "value": 46198.4,
+        "unit": "Mg C",
+        "receipt": "seattle.landcarbon.compact_sponge.biomass.planting_potential_mgc",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T123157Z-own-f89e93"
+      },
+      {
+        "where": "/sustainable/biomass_grown",
+        "value": 869316.1,
+        "unit": "Mg C",
+        "receipt": "seattle.landcarbon.compact_sponge.biomass.with_planting_at_maturity_mgc",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T123157Z-own-f89e93"
+      },
+      {
+        "where": "/sustainable/biomass_per_tree_ha",
+        "value": 83.6,
+        "unit": "Mg C per ha",
+        "receipt": "seattle.landcarbon.compact_sponge.biomass.mgc_per_ha_of_tree_cover_today",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T123157Z-own-f89e93"
+      },
+      {
+        "where": "/sustainable/tree_today_ha",
+        "value": 9735.2,
+        "unit": "ha",
+        "receipt": "seattle.landcarbon.compact_sponge.tree_cover.today_ha",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T123157Z-own-f89e93"
+      },
+      {
+        "where": "/sustainable/tree_after_ha",
+        "value": 9735.2,
+        "unit": "ha",
+        "receipt": "seattle.landcarbon.compact_sponge.tree_cover.after_ha",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T123157Z-own-f89e93"
+      },
+      {
+        "where": "/sustainable/tree_cleared_ha",
+        "value": 0.0,
+        "unit": "ha",
+        "receipt": "seattle.landcarbon.compact_sponge.tree_cover.cleared_ha",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T123157Z-own-f89e93"
+      },
+      {
+        "where": "/sustainable/tree_planted_ha",
+        "value": 552.5,
+        "unit": "ha",
+        "receipt": "seattle.landcarbon.compact_sponge.tree_cover.planted_potential_ha",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T123157Z-own-f89e93"
+      },
+      {
+        "where": "/sustainable/tree_grown_ha",
+        "value": 10287.7,
+        "unit": "ha",
+        "receipt": "seattle.landcarbon.compact_sponge.tree_cover.with_planting_at_maturity_ha",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T123157Z-own-f89e93"
+      },
+      {
+        "where": "/sustainable/tree_in_new_cells_ha",
+        "value": 748.0,
+        "unit": "ha",
+        "receipt": "seattle.landcarbon.compact_sponge.new_homes.tree_cover_inside_cells_ha",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T123157Z-own-f89e93"
+      },
+      {
+        "where": "/sustainable/tree_in_emptied_cells_ha",
+        "value": 3954.9,
+        "unit": "ha",
+        "receipt": "seattle.landcarbon.compact_sponge.emptied.tree_cover_inside_cells_ha",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T123157Z-own-f89e93"
+      },
+      {
+        "where": "/sustainable/built_on_ha",
+        "value": 1011.8,
+        "unit": "ha",
+        "receipt": "seattle.landcarbon.compact_sponge.new_homes.built_on_ha",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T123157Z-own-f89e93"
+      },
+      {
+        "where": "/sustainable/built_on_built_up_ha",
+        "value": 1011.8,
+        "unit": "ha",
+        "receipt": "seattle.landcarbon.compact_sponge.new_homes.built_on.built-up_ha",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T123157Z-own-f89e93"
+      },
+      {
+        "where": "/sustainable/built_on_open_ha",
+        "value": 0.0,
+        "unit": "ha",
+        "receipt": "seattle.landcarbon.compact_sponge.new_homes.built_on_open_ha",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T123157Z-own-f89e93"
+      },
+      {
+        "where": "/sustainable/reserve_ha",
+        "value": 112.4,
+        "unit": "ha",
+        "receipt": "seattle.landcarbon.compact_sponge.new_homes.reserved_for_trees_ha",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T123157Z-own-f89e93"
+      },
+      {
+        "where": "/sustainable/freed_ha",
+        "value": 1680.8,
+        "unit": "ha",
+        "receipt": "seattle.landcarbon.compact_sponge.emptied.freed_built_ha",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T123157Z-own-f89e93"
+      },
+      {
+        "where": "/sustainable/park_ha",
+        "value": 1467.0,
+        "unit": "ha",
+        "receipt": "seattle.landcarbon.compact_sponge.emptied.becomes.park_ha",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T123157Z-own-f89e93"
+      },
+      {
+        "where": "/sustainable/wetland_ha",
+        "value": 213.7,
+        "unit": "ha",
+        "receipt": "seattle.landcarbon.compact_sponge.emptied.becomes.wetland_ha",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T123157Z-own-f89e93"
+      },
+      {
+        "where": "/sustainable/sealed_ha",
+        "value": 0.0,
+        "unit": "ha",
+        "receipt": "seattle.landcarbon.compact_sponge.soil.newly_sealed_ha",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T123157Z-own-f89e93"
+      },
+      {
+        "where": "/sustainable/unsealed_ha",
+        "value": 1680.8,
+        "unit": "ha",
+        "receipt": "seattle.landcarbon.compact_sponge.soil.unsealed_ha",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T123157Z-own-f89e93"
+      },
+      {
+        "where": "/sustainable/soil_today",
+        "value": 1897936.3,
+        "unit": "t C",
+        "receipt": "seattle.landcarbon_commitments.compact_sponge.soil.today_t_c",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T123246Z-own-7c6304"
+      },
+      {
+        "where": "/sustainable/soil_after",
+        "value": 1910701.6,
+        "unit": "t C",
+        "receipt": "seattle.landcarbon_commitments.compact_sponge.soil.after_t_c",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T123246Z-own-7c6304"
+      },
+      {
+        "where": "/sustainable/soil_change",
+        "value": 12765.3,
+        "unit": "t C",
+        "receipt": "seattle.landcarbon_commitments.compact_sponge.soil.change_t_c",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T123246Z-own-7c6304"
+      },
+      {
+        "where": "/sustainable/planted_ha",
+        "value": 552.5,
+        "unit": "ha",
+        "receipt": "seattle.landcarbon_commitments.compact_sponge.planting.canopy_ha",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T123246Z-own-7c6304"
+      },
+      {
+        "where": "/sustainable/planted_biomass",
+        "value": 46198.4,
+        "unit": "t C",
+        "receipt": "seattle.landcarbon_commitments.compact_sponge.planting.biomass_t_c",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T123246Z-own-7c6304"
+      },
+      {
+        "where": "/sustainable/planted_cells",
+        "value": 12719,
+        "unit": "cells",
+        "receipt": "seattle.landcarbon_commitments.compact_sponge.planting.cells",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T123246Z-own-7c6304"
+      },
+      {
+        "where": "/sustainable/planting_year",
+        "value": 2050,
+        "unit": "year",
+        "receipt": "seattle.landcarbon_commitments.compact_sponge.planting.target_year",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T123246Z-own-7c6304"
+      },
+      {
+        "where": "/sustainable/wind_mw",
+        "value": 0.0,
+        "unit": "MW",
+        "receipt": "seattle.energy.wind_mw",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T105603Z-own-d1c4a1"
+      },
+      {
+        "where": "/sustainable/wind_median_ms",
+        "value": 5.29,
+        "unit": "m/s",
+        "receipt": "seattle.energy.wind_median_ms",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T105603Z-own-d1c4a1"
+      },
+      {
+        "where": "/sustainable/wind_open_ha",
+        "value": 59.0,
+        "unit": "ha",
+        "receipt": "seattle.energy.wind_open_ground_windy_enough_ha",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T105603Z-own-d1c4a1"
+      },
+      {
+        "where": "/sustainable/wind_eligible_ha",
+        "value": 0.0,
+        "unit": "ha",
+        "receipt": "seattle.energy.wind_eligible_windy_ha",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T105603Z-own-d1c4a1"
+      },
+      {
+        "where": "/sustainable/clean_gwh",
+        "value": 4331.8,
+        "unit": "GWh per year",
+        "receipt": "seattle.energy.clean_gwh",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T105603Z-own-d1c4a1"
+      },
+      {
+        "where": "/sustainable/clean_share",
+        "value": 0.467,
+        "unit": "share",
+        "receipt": "seattle.energy.clean_share_of_electricity",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T105603Z-own-d1c4a1"
+      },
+      {
+        "where": "/stress/flood_margin_today",
+        "value": 46032,
+        "unit": "residents",
+        "receipt": "seattle.why.compact_sponge.stress_flood_margin_all.today",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T111527Z-own-981935"
+      },
+      {
+        "where": "/stress/flood_margin_plan",
+        "value": 10949,
+        "unit": "residents",
+        "receipt": "seattle.why.compact_sponge.stress_flood_margin_all.plan",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T111527Z-own-981935"
+      },
+      {
+        "where": "/stress/arriving_in_flood_margin",
+        "value": 0,
+        "unit": "residents",
+        "receipt": "seattle.why.compact_sponge.stress_flood_margin.plan",
+        "call_id": null,
+        "ours": true,
+        "record": "20261206T111527Z-own-981935"
+      }
+    ],
+    "tests": "PYTHONPATH=tools uv run python -m unittest tools.test_plan_explanations tools.test_results: 13 tests, 0 errors, 0 failures, 1.714s"
+  },
+  "pitch_number_card": [
+    {
+      "line": 126,
+      "claim": "Population stays in Seattle",
+      "text": "709,946 rounded; [`results/numbers.json`](../results/numbers.json), `residents.value` = 709,946.1059659275"
+    },
+    {
+      "line": 127,
+      "claim": "Movers",
+      "text": "240,212 rounded, or “about 240 thousand”; [`data/relocation-proof/summary.json`](../data/relocation-proof/summary.json), `distance.residents_moving` = 240,211.59569634934"
+    },
+    {
+      "line": 128,
+      "claim": "Mean move, with caveat",
+      "text": "0.507 km ≈ 507 m ≈ half a kilometre; same file, `distance.solver_distance_km.mean` = 0.5070081210334098. 69.7% internal moves count as 0; median 0, p90 1.904 km, max 3.457 km. Districts are 20×20 nominal 100 m cells, roughly 2 km; **not household routes**"
+    },
+    {
+      "line": 129,
+      "claim": "River / coast residents",
+      "text": "11,079 → 0 / 2,872 → 0; [`results/exposure.csv`](../results/exposure.csv), `flood_river`, `flood_coast`, `residents_today/after`"
+    },
+    {
+      "line": 130,
+      "claim": "Landslide / liquefaction / wildfire residents",
+      "text": "149,575 → 0 / 81,020 → 0 / 15,836 → 0; same CSV, named rows, same fields"
+    },
+    {
+      "line": 131,
+      "claim": "Retained buildings still exposed",
+      "text": "River 3,279.0; coast 1,108.4; landslide 2,638.3; liquefaction 3,250.0; wildfire 653.7. Same CSV, `buildings_after`; **zone-weighted estimates**, not a zero-building result"
+    },
+    {
+      "line": 132,
+      "claim": "Receiving land / height / restoration",
+      "text": "1,011.8 ha after reserve, 2,859 receiving cells, 8-storey ceiling; 1,680.8 ha freed built footprint. [`results/numbers.json`](../results/numbers.json), `new_ground_ha`, `floors`, `freed_ha`; [relocation summary](../data/relocation-proof/summary.json), `receiving_land.{receiving_cells,height_limit_storeys}`"
+    },
+    {
+      "line": 133,
+      "claim": "Housing assumption, not survey",
+      "text": "62.4 m² residential floor/person; half of post-reserve buildable land for residential plots, half for combined streets/services. [Relocation proof](research/seattle-relocation-proof.md#receiving-land-and-eight-storeys); 0 receiver capacity shortfalls under those assumptions, summary `receiving_land`"
+    },
+    {
+      "line": 134,
+      "claim": "Solver / hazard resolution",
+      "text": "LP on nominal 100 m cells, 3 stages, 5 scored zones; landslide/liquefaction source classes about 1 km. [`tools/rehousing.py`](../tools/rehousing.py), [brief](challenge-brief.md#the-worst-cases). River scored return period 500 years; physical film water can be a separate model"
+    },
+    {
+      "line": 135,
+      "claim": "Main Chronos-2 local training",
+      "text": "9 years, 2016–2024; validation 2025; test January–October 2026; 2,424 origins/horizon. [Protocol](../hazard_ml/timeseries_scale/protocol.json), [water metrics](../hazard_ml/timeseries_scale/results/final/water/metrics.json). NOAA Seattle 9447130; regional weather Port Townsend 9444900, [data manifest](../hazard_ml/timeseries_scale/data/manifest.json)"
+    },
+    {
+      "line": 136,
+      "claim": "Main test MAE, centimetres",
+      "text": "At 1/6/24 h: Chronos-2 **1.881 / 2.866 / 4.496**; LightGBM **2.040 / 3.965 / 4.746**. “About 3 cm at 6 h” rounds 2.866. Same water metrics, `models.<model>.horizons.<h>.mae × 100`; saved predictions in sibling CSVs"
+    },
+    {
+      "line": 137,
+      "claim": "What we trained",
+      "text": "119,477,664 Chronos-2 parameters, about 119 million; 4 fine-tunes × 1,000 steps. Chronos-3-large's 1,507,479,406 parameters were **zero-shot only**. [Training/results summary](../hazard_ml/timeseries_scale/README.md#frozen-training-and-selection), [selection receipt](../hazard_ml/timeseries_scale/results/selection.json)"
+    },
+    {
+      "line": 138,
+      "claim": "Historical warning split",
+      "text": "Train 2016–2019 / select 2020 / margin 2021 / replay 2022–2024; 26,208 hourly origins/horizon; 9 covered minor episodes. [Historical protocol](../hazard_ml/extreme_water/HISTORICAL.md), [saved reports](../hazard_ml/extreme_water/results/review/data.json), dataset `historical-2022-24`"
+    },
+    {
+      "line": 139,
+      "claim": "Six-hour calibrated warning trade-off",
+      "text": "LightGBM **8/9**, 19 false-positive target pairs, 6 false / 13 alert episodes, 45 warning-hours; Chronos-2 **5/9**, 10 pairs, 3 false / 8 episodes, 30 warning-hours. Same reports: minor, horizon 6, `policy=development_q90`; these are counts, **not a general reliability percentage**"
+    },
+    {
+      "line": 140,
+      "claim": "Follow-up, same known replay",
+      "text": "At 6 h, native Chronos q0.9 + 2021 margin: **7/9**, 15 false-positive pairs, 4 false / 10 alert episodes, 39 warning-hours. [#i200 reports](../hazard_ml/extreme_water/iteration_results/replay.json): `chronos2_native_q90`, minor, 6, `development_q90`. Different policy; no fresh test or operational promotion"
+    },
+    {
+      "line": 141,
+      "claim": "Longer warnings / severity gaps",
+      "text": "At 24 h both medians 0/9; calibrated upper Chronos-2 2/9, LightGBM 3/9. Historical sample: 2 moderate episodes, **0 NOS-major**, so major-warning skill untested. Same reports and [experiment limits](../hazard_ml/extreme_water/README.md#historical-warning-comparison)"
+    },
+    {
+      "line": 142,
+      "claim": "Warning threshold / clock",
+      "text": "Current NOS minor 2.078 m MSL, retrospectively applied; exact-target forecast plus 2021-calibrated nonnegative margin. Hourly observations, 48-hour episode grouping. [Analysis protocol](../hazard_ml/extreme_water/analysis_protocol.json), [NOAA source](../hazard_ml/extreme_water/NOAA.md)"
+    },
+    {
+      "line": 143,
+      "claim": "Playback / film",
+      "text": "Route 174 authored seconds, 175.80 s previously measured, load excluded; [pitch draft](pitch-draft.md). Existing local full film drafts 60 s; film final/approval unverified, [film handover](../film/README.md). No inferred current-film claim"
+    }
+  ],
+  "missing_unified_own_receipts": [
+    {
+      "id": "forecast-card",
+      "scope": "docs/pitch-script.md forecast spoken module and number/source card, and /ml.html saved-result forecast panels",
+      "claims": [
+        {
+          "line": 135,
+          "claim": "Main Chronos-2 local training",
+          "text": "9 years, 2016–2024; validation 2025; test January–October 2026; 2,424 origins/horizon. [Protocol](../hazard_ml/timeseries_scale/protocol.json), [water metrics](../hazard_ml/timeseries_scale/results/final/water/metrics.json). NOAA Seattle 9447130; regional weather Port Townsend 9444900, [data manifest](../hazard_ml/timeseries_scale/data/manifest.json)"
+        },
+        {
+          "line": 136,
+          "claim": "Main test MAE, centimetres",
+          "text": "At 1/6/24 h: Chronos-2 **1.881 / 2.866 / 4.496**; LightGBM **2.040 / 3.965 / 4.746**. “About 3 cm at 6 h” rounds 2.866. Same water metrics, `models.<model>.horizons.<h>.mae × 100`; saved predictions in sibling CSVs"
+        },
+        {
+          "line": 137,
+          "claim": "What we trained",
+          "text": "119,477,664 Chronos-2 parameters, about 119 million; 4 fine-tunes × 1,000 steps. Chronos-3-large's 1,507,479,406 parameters were **zero-shot only**. [Training/results summary](../hazard_ml/timeseries_scale/README.md#frozen-training-and-selection), [selection receipt](../hazard_ml/timeseries_scale/results/selection.json)"
+        },
+        {
+          "line": 138,
+          "claim": "Historical warning split",
+          "text": "Train 2016–2019 / select 2020 / margin 2021 / replay 2022–2024; 26,208 hourly origins/horizon; 9 covered minor episodes. [Historical protocol](../hazard_ml/extreme_water/HISTORICAL.md), [saved reports](../hazard_ml/extreme_water/results/review/data.json), dataset `historical-2022-24`"
+        },
+        {
+          "line": 139,
+          "claim": "Six-hour calibrated warning trade-off",
+          "text": "LightGBM **8/9**, 19 false-positive target pairs, 6 false / 13 alert episodes, 45 warning-hours; Chronos-2 **5/9**, 10 pairs, 3 false / 8 episodes, 30 warning-hours. Same reports: minor, horizon 6, `policy=development_q90`; these are counts, **not a general reliability percentage**"
+        },
+        {
+          "line": 140,
+          "claim": "Follow-up, same known replay",
+          "text": "At 6 h, native Chronos q0.9 + 2021 margin: **7/9**, 15 false-positive pairs, 4 false / 10 alert episodes, 39 warning-hours. [#i200 reports](../hazard_ml/extreme_water/iteration_results/replay.json): `chronos2_native_q90`, minor, 6, `development_q90`. Different policy; no fresh test or operational promotion"
+        },
+        {
+          "line": 141,
+          "claim": "Longer warnings / severity gaps",
+          "text": "At 24 h both medians 0/9; calibrated upper Chronos-2 2/9, LightGBM 3/9. Historical sample: 2 moderate episodes, **0 NOS-major**, so major-warning skill untested. Same reports and [experiment limits](../hazard_ml/extreme_water/README.md#historical-warning-comparison)"
+        },
+        {
+          "line": 142,
+          "claim": "Warning threshold / clock",
+          "text": "Current NOS minor 2.078 m MSL, retrospectively applied; exact-target forecast plus 2021-calibrated nonnegative margin. Hourly observations, 48-hour episode grouping. [Analysis protocol](../hazard_ml/extreme_water/analysis_protocol.json), [NOAA source](../hazard_ml/extreme_water/NOAA.md)"
+        }
+      ],
+      "evidence": "No data/calls own record has a source path under hazard_ml; zero own keys seattle.forecast / seattle.extreme / seattle.model. Forecast-native manifests, CSV hashes, metrics, protocols, releases and replay reports do exist; this is a unified-log gap, not a proved numerical error",
+      "sources": [
+        "hazard_ml/timeseries_scale/results/final/water/metrics.json",
+        "hazard_ml/timeseries_scale/results/selection.json",
+        "hazard_ml/timeseries_scale/protocol.json",
+        "hazard_ml/extreme_water/results/review/data.json",
+        "hazard_ml/extreme_water/iteration_results/replay.json",
+        "hazard_ml/extreme_water/analysis_protocol.json"
+      ],
+      "commands": [
+        "uv run --project response_agent python -m unittest hazard_ml.timeseries_scale.test_scale",
+        "uv run --project response_agent python -m hazard_ml.extreme_water.evaluate --stage all",
+        "uv run python -m hazard_ml.extreme_water.iteration audit --output hazard_ml/extreme_water/iteration_results"
+      ],
+      "command_note": "Evaluation/audit commands may rewrite experiment-native reports; not invoked by this read-only audit"
+    },
+    {
+      "id": "cell-specific-values",
+      "scope": "Native Why this place and explorer explanation cards",
+      "counts": {
+        "cells": 54619,
+        "flows": 133,
+        "receiving_cells": 2859,
+        "hashed_sources": 23
+      },
+      "evidence": "The raw compact row arrays have no {value,receipt} wrappers or dedicated own receipt; bandSources attaches original export callIds and 23 source hashes. Existing tests compare every population, class/share/value, flow and receiving budget to raster/CSV. Relocation own receipt hashes OD/receiving CSV and logs summary numeric leaves, not every cell or OD row. Therefore source trace is present, strict per-value own-key coverage is incomplete",
+      "examples": {
+        "r121c125": {
+          "id": "r121c125",
+          "row": 121,
+          "col": 125,
+          "district": 90,
+          "today": 80.44194793701172,
+          "after": 0.0,
+          "kind": "park",
+          "measure": "root forest with terraces",
+          "held": false,
+          "margin": false,
+          "nearRail": true,
+          "townDistanceM": 0.0,
+          "buildableHa": 0.6728411812995143,
+          "zoneShares": [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          "layerValues": [
+            0.0,
+            0.0,
+            null,
+            null,
+            null
+          ],
+          "layerClasses": [
+            [],
+            [],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ]
+          ]
+        },
+        "r144c142": {
+          "id": "r144c142",
+          "row": 144,
+          "col": 142,
+          "district": 105,
+          "today": 20.477529525756836,
+          "after": 189.97775268554688,
+          "kind": "new homes",
+          "measure": "",
+          "held": false,
+          "margin": false,
+          "nearRail": true,
+          "townDistanceM": 0.0,
+          "buildableHa": 0.6596449615018299,
+          "zoneShares": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "layerValues": [
+            0.0,
+            0.0,
+            null,
+            null,
+            null
+          ],
+          "layerClasses": [
+            [],
+            [],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.05999999865889549,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.9399999976158142,
+              0.0
+            ]
+          ]
+        },
+        "r149c139": {
+          "id": "r149c139",
+          "row": 149,
+          "col": 139,
+          "district": 104,
+          "today": 161.40505981445312,
+          "after": 161.40505981445312,
+          "kind": "kept",
+          "measure": "",
+          "held": true,
+          "margin": true,
+          "nearRail": true,
+          "townDistanceM": 0.0,
+          "buildableHa": 0.6731648852337038,
+          "zoneShares": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "layerValues": [
+            0.0,
+            0.0,
+            null,
+            null,
+            null
+          ],
+          "layerClasses": [
+            [],
+            [],
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.10000000149011612,
+              0.8999999761581421,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ]
+          ]
+        }
+      },
+      "command": "uv run python tools/plan_explanations.py (exports evidence only; no solve/model); tests: PYTHONPATH=tools uv run python -m unittest tools.test_plan_explanations"
+    },
+    {
+      "id": "architectural-counts",
+      "scope": "docs/pitch-script.md continuous flight cues lines 40 and 44",
+      "values": {
+        "garden_bridges": 2,
+        "rain_collectors": 7
+      },
+      "evidence": "These are directly authored counts in future_cascade.py bridges/PAIR and future_grove.py TREES; no own receipt maps them. They are explicitly architectural/unscored design features, not measured resilience performance",
+      "sources": [
+        "tools/model3d/future_cascade.py",
+        "tools/model3d/future_grove.py"
+      ]
+    },
+    {
+      "id": "local-only-pitch-audit",
+      "scope": "docs/pitch-script.md verification section line 315",
+      "evidence": "The cited runs/pitch-prep/check_pitch.py and audit.json are ignored local files, not files available to judges from the repo. This does not invalidate public metric/CSV evidence but that exact convenient check command is not handed in"
+    }
+  ],
+  "numeric_scope_mismatches": [
+    {
+      "id": "rain-court-distance",
+      "source": "docs/pitch-script.md:42",
+      "shown_claim": "This rain-court study sits 135 metres from S01",
+      "shown": 135,
+      "unit": "m",
+      "actual_F03_to_S01_m": 134.90636251583598,
+      "actual_offset_court_centre_to_S01_m": 152.5175142463649,
+      "evidence": "future_court.py computes distance before applying study offset [17,-15]; seattle-plan.json study.shelterDistanceM therefore means F03 candidate distance, not roof centre distance. Model notes state the offset. Precise location semantics mismatch, no invented value",
+      "safe_wording": "The F03 candidate point is 135 metres from S01; the illustrative roof centre is offset 17 m east and 15 m south",
+      "source_files": [
+        "tools/model3d/future_court.py:31",
+        "data/model3d/seattle-study.json",
+        "data/flair/seattle-sites.json",
+        "data/siting/seattle-shelters.geojson",
+        "docs/research/seattle-2080-model.md:320"
+      ]
+    }
+  ],
+  "boundary": {
+    "ref": "c5eb1ec14f218590",
+    "call_id": "628e91e1a3a9bde0",
+    "file": "data/calls/20261206T015539Z-find_place-17fcdb.json",
+    "geometry_pointer": "/response/payload/candidates/0/preview",
+    "standalone_boundary_geojson_found": false,
+    "note": "Geometry is labelled preview by the toolkit; do not imply it is independently downloaded full-resolution geometry"
+  },
+  "identity_places": [
+    {
+      "path": "README.md:5",
+      "value": "Missing exact registered team/PangeAI organisation; narrative pending status only"
+    },
+    {
+      "path": "film/edit.json:3",
+      "value": "[TEAM NAME]"
+    },
+    {
+      "path": "film/edit.json:4",
+      "value": "[PANGEAI ORGANISATION]"
+    },
+    {
+      "path": "film/edit.json:17",
+      "value": "Team card expands placeholders"
+    },
+    {
+      "path": "film/README.md:546",
+      "value": "Replace bracketed exact spellings and render again"
+    },
+    {
+      "path": "docs/hand-in-checklist.md:19",
+      "value": "Names locate calls: pending Felix, #i195"
+    },
+    {
+      "path": "docs/hand-in-checklist.md:47",
+      "value": "Supply exact registered team and PangeAI organisation; confirm roster/track"
+    }
+  ],
+  "shapes": {
+    "status": "README accurately labels 100a3899a9ca918e stale; replacement belongs #i184",
+    "known_history": "README preserves 89 prior upload + 5 read_sites records and previous plan counts; not a claim of current revision saved"
+  },
+  "scope_limits": [
+    "No browser/runtime visual inspection in this source audit",
+    "No fresh PangeAI re-run; cached toolkit values only",
+    "Authored clocks, presentation budgets, parameter choices, model identifiers, dates and bibliographical counts are not empirical city/forecast observations",
+    "README research index descriptions refer to many historical/external studies; linked per-study evidence was not individually replayed",
+    "Log-check validates explicit {value,receipt} objects; raw arrays, minified numeric JSON, prose and incidental panel calculations require semantic checks like those cited above"
+  ]
+}

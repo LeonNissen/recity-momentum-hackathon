@@ -1,0 +1,116 @@
+{
+ "city": "Seattle",
+ "key": "seattle",
+ "cell_m": 10,
+ "fine_call_ids": [
+  "5b2cb42ea1e9f727",
+  "b35eb402f9a18571",
+  "05475587ecd4ea15",
+  "b2df7a4115d09095",
+  "9f89983dba92f204",
+  "cace55295cfca1f9",
+  "9c4ed1b953cb7e1f",
+  "f474146659378f8b"
+ ],
+ "buildings_call_ids": [
+  "9a3189f8c2b1a511",
+  "f7f7bae6c1351f45",
+  "c8da7baf8f53693d",
+  "2b08578da35d5e94"
+ ],
+ "sources": [
+  "data/toolkit/20261206T032509Z-export_grid-007ed6/grid_10m_f29e481a.tif",
+  "data/toolkit/20261206T032516Z-export_grid-1768f2/grid_10m_b32b81dc.tif",
+  "data/toolkit/20261206T032521Z-export_grid-ebb7fd/grid_10m_4f9ca1f4.tif",
+  "data/toolkit/20261206T032525Z-export_grid-0bd9db/grid_10m_7a0cb9ec.tif",
+  "data/toolkit/20261206T032530Z-export_grid-a164b5/grid_10m_d8decc74.tif",
+  "data/toolkit/20261206T032535Z-export_grid-5221f2/grid_10m_5f0f5af3.tif",
+  "data/toolkit/20261206T032540Z-export_grid-728623/grid_10m_9dce0328.tif",
+  "data/toolkit/20261206T032545Z-export_grid-f9a2de/grid_10m_87b00106.tif",
+  "data/toolkit/20261206T024832Z-export_features-a93409/buildings_fcd05e8e.geojson",
+  "data/toolkit/20261206T024833Z-export_features-7e30f9/buildings_45212d2b.geojson",
+  "data/toolkit/20261206T024833Z-export_features-4e7b80/buildings_fbaa13a0.geojson",
+  "data/toolkit/20261206T024834Z-export_features-48cd2b/buildings_25d49a9b.geojson",
+  "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+  "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+  "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+  "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+  "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson"
+ ],
+ "settings": {
+  "majority": 0.5,
+  "floor_height_m": 3.0
+ },
+ "buildings_inside_boundary": 300577,
+ "buildings_in_file": 300581,
+ "footprints_off_the_fine_grid": 0,
+ "residents_in_buildings": 689394.053660621,
+ "any_zone": {
+  "buildings_touch": 98649,
+  "buildings_majority": 98137,
+  "residents_touch": 208312.32926346498,
+  "residents_majority": 206765.9670454256
+ },
+ "rows": [
+  {
+   "hazard": "flood_river",
+   "label": "River flood, 1 in 500 years",
+   "rule": "footprint on the fine grid",
+   "buildings_touch": 9101,
+   "buildings_majority": 8587,
+   "buildings_cell_share": 8356.679318236187,
+   "residents_touch": 12343.028183566768,
+   "residents_majority": 10438.594601298792,
+   "residents_check_city": 11079.26370183587
+  },
+  {
+   "hazard": "flood_coast",
+   "label": "Storm tide 1 in 1000 years plus sea level 2100",
+   "rule": "footprint on the fine grid",
+   "buildings_touch": 2231,
+   "buildings_majority": 1730,
+   "buildings_cell_share": 2021.6494164578617,
+   "residents_touch": 1782.5872609174526,
+   "residents_majority": 923.1635633867883,
+   "residents_check_city": 2871.8867222022786
+  },
+  {
+   "hazard": "liquefaction",
+   "label": "Quake: liquefaction",
+   "rule": "100 m cell under the centre",
+   "buildings_touch": 30518,
+   "buildings_majority": 30518,
+   "buildings_cell_share": 30329.960022956133,
+   "residents_touch": 76766.25054853814,
+   "residents_majority": 76766.25054853814,
+   "residents_check_city": 81020.4018939476
+  },
+  {
+   "hazard": "landslide",
+   "label": "Landslide",
+   "rule": "100 m cell under the centre",
+   "buildings_touch": 70879,
+   "buildings_majority": 70879,
+   "buildings_cell_share": 70240.68917709216,
+   "residents_touch": 144925.37790966683,
+   "residents_majority": 144925.37790966683,
+   "residents_check_city": 149575.22041171236
+  },
+  {
+   "hazard": "wildfire",
+   "label": "Wildfire",
+   "rule": "footprint on the fine grid",
+   "buildings_touch": 9936,
+   "buildings_majority": 9239,
+   "buildings_cell_share": 9104.140883091837,
+   "residents_touch": 16427.331226366536,
+   "residents_majority": 14714.768384074,
+   "residents_check_city": 15836.355398649404
+  }
+ ],
+ "flags_file": {
+  "path": "data/exposure/seattle-building-flags.csv",
+  "rows": 98649,
+  "rule": "one row per building that touches at least one zone; a building not listed is outside all five"
+ }
+}

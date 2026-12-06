@@ -1,0 +1,56 @@
+{
+  "city": "seattle",
+  "style": "compact_sponge",
+  "soil": {
+    "status": "our assumption, using published class averages; not Seattle measurements",
+    "source_url": "https://www.unccd.int/sites/default/files/2024-01/cric2-SO1-amended.pdf#page=39",
+    "depth_cm": [
+      0,
+      30
+    ],
+    "today_t_c": 1897936.2935176683,
+    "after_t_c": 1910701.5888204926,
+    "change_t_c": 12765.29530282435,
+    "cover_today_ha": {
+      "artificial": 10918.500598759736,
+      "grassland": 960.537361525583,
+      "tree cover": 9735.186724328703,
+      "wetland": 1.849941440289342,
+      "cropland": 12.49508024758629,
+      "other": 148.46879400579735
+    },
+    "cover_after_ha": {
+      "artificial": 9237.740885110466,
+      "grassland": 2427.5852959427502,
+      "tree cover": 9735.186724328703,
+      "wetland": 215.56172067239197,
+      "cropland": 12.49508024758629,
+      "other": 148.46879400579735
+    },
+    "excluded_ha": {
+      "snow and ice": 0.0,
+      "water": 14977.546170716461
+    },
+    "transitions": [
+      {
+        "from": "artificial",
+        "to": "grassland",
+        "ha": 1467.0479344171672
+      },
+      {
+        "from": "artificial",
+        "to": "wetland",
+        "ha": 213.71177923210263
+      }
+    ],
+    "limits": "Global reported class averages are transferred to Seattle as our proxy. Artificial is used for built-up/sealed, not a measured sealing effect. Park uses grassland; shrubs use grassland; bare/moss use other. Water and ice are excluded, not assumed carbon-free. After is a class-stock scenario with no attainment date or sequestration rate. No construction stripping, imported soil, peat depth, methane, reserve-soil or future canopy-soil credit is modelled. Future canopy remains separate."
+  },
+  "planting": {
+    "canopy_ha": 552.5358015565376,
+    "biomass_t_c": 46198.35895239964,
+    "cells": 12719,
+    "target_year": 2050,
+    "status": "our design commitment; establishment and growth are assumptions",
+    "layer": "data/landcarbon/seattle-compact_sponge-planting.geojson"
+  }
+}

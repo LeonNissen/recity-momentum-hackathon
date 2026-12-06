@@ -1,0 +1,87 @@
+{
+  "aerial": {
+    "file": "central-naip.jpg",
+    "source": "USGS The National Map, USDA National Agriculture Imagery Program, natural-colour mosaic",
+    "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=546000%2C5269000%2C553200%2C5276200&bboxSR=32610&imageSR=32610&size=3600%2C3600&format=jpg&f=image",
+    "boundsUTM": [
+      546000,
+      5269000,
+      553200,
+      5276200
+    ],
+    "epsg": 32610,
+    "pixelMetres": 2,
+    "name": "Central Seattle NAIP"
+  },
+  "streetTrees": {
+    "file": "street-trees.npz",
+    "source": "City of Seattle, Seattle Department of Transportation, SDOT Trees",
+    "url": "https://services.arcgis.com/ZOyb2t4B0UYuYNYH/arcgis/rest/services/SDOT_Trees_CDL/FeatureServer/0",
+    "csv": "https://data-seattlecitygis.opendata.arcgis.com/api/download/v1/items/db783659194f47ef8fbd8e010c102809/csv?layers=0",
+    "selection": "In-service inventory records with coordinates and a named genus. Crown shapes and heights are illustrative."
+  },
+  "landscape": {
+    "file": "union-bay-naip.jpg",
+    "source": "USGS NAIP, Union Bay area, Seattle",
+    "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=552800%2C5278400%2C553440%2C5279040&bboxSR=32610&imageSR=32610&size=1024%2C1024&format=jpg&f=image",
+    "epsg": 32610,
+    "boundsUTM": [
+      552800,
+      5278400,
+      553440,
+      5279040
+    ],
+    "pixelMetres": 0.625,
+    "patches": {
+      "turf": [
+        266,
+        326,
+        338,
+        398
+      ],
+      "woodland": [
+        218,
+        812,
+        290,
+        884
+      ],
+      "meadow": [
+        424,
+        802,
+        466,
+        844
+      ]
+    },
+    "use": "Repeated surface samples illustrate future land cover."
+  },
+  "cityAerial": [
+    {
+      "name": "North Seattle NAIP",
+      "file": "north-naip.jpg",
+      "source": "USGS The National Map, USDA National Agriculture Imagery Program, natural-colour mosaic",
+      "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=540450%2C5272900%2C558500%2C5287300&bboxSR=32610&imageSR=32610&size=3610%2C2880&format=jpg&f=image",
+      "boundsUTM": [
+        540450,
+        5272900,
+        558500,
+        5287300
+      ],
+      "epsg": 32610,
+      "pixelMetres": 5
+    },
+    {
+      "name": "South Seattle NAIP",
+      "file": "south-naip.jpg",
+      "source": "USGS The National Map, USDA National Agriculture Imagery Program, natural-colour mosaic",
+      "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=540450%2C5258500%2C558500%2C5272900&bboxSR=32610&imageSR=32610&size=3610%2C2880&format=jpg&f=image",
+      "boundsUTM": [
+        540450,
+        5258500,
+        558500,
+        5272900
+      ],
+      "epsg": 32610,
+      "pixelMetres": 5
+    }
+  ]
+}

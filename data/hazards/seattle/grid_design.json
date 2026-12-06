@@ -1,0 +1,1200 @@
+{
+ "city": "seattle",
+ "scenario": "the grid attacked: today against a design with microgrids",
+ "kind": "own model (networkx outage study, PyPSA sizing) on toolkit features and sourced constants",
+ "inputs": {
+  "substations": "dc92b3a3510442c8",
+  "power_lines": "e1e473a6f8076274",
+  "power_plants": "60b40c8e8acb746e",
+  "grid_100m": "8057e9fd01d762ba",
+  "solar_grid_100m": "627fb6977138ed8e",
+  "buildings": [
+   "9a3189f8c2b1a511",
+   "f7f7bae6c1351f45",
+   "c8da7baf8f53693d",
+   "2b08578da35d5e94"
+  ],
+  "constants": "tools/energy_constants.json",
+  "grid_outage": "grid_outage.json"
+ },
+ "timestep": "outage: none (static connectivity); sizing: 1 hour",
+ "residents": 709946,
+ "design": {
+  "rule": "a microgrid in every district with 5% of the residents or more",
+  "microgrid_index": [
+   23,
+   26,
+   28,
+   20,
+   15,
+   24,
+   9
+  ],
+  "microgrids": [
+   "Canal Substation",
+   "North Substation",
+   "Viewland/Hoffman Substation",
+   "Delridge Substation",
+   "unnamed 823124",
+   "University Receiving Substation",
+   "East Pine Substation"
+  ],
+  "residents_in_microgrid_districts": 520882,
+  "share_of_residents": 0.7337,
+  "cut_hours": 72,
+  "load_carried": "critical load only, 20% of all load",
+  "battery_mwh_total": 2190.2,
+  "solar_mwp_total": 1978.6,
+  "microgrids_on_hazard_ground": [
+   "Delridge Substation"
+  ]
+ },
+ "districts": [
+  {
+   "index": 23,
+   "name": "Canal Substation",
+   "residents": 95939,
+   "share": 0.1351,
+   "zones": [],
+   "buildings": 47287,
+   "roof_m2": 5674679,
+   "solar_mwp_on_roofs": 363.2,
+   "solar_pvout_kwh_per_kwp_day": 3.454,
+   "critical_load_mw": 28.6,
+   "battery_mwh": 403.4,
+   "battery_mwh_without_solar": 2234.2,
+   "balance_error_mwh": 0.0
+  },
+  {
+   "index": 26,
+   "name": "North Substation",
+   "residents": 92839,
+   "share": 0.1308,
+   "zones": [],
+   "buildings": 46162,
+   "roof_m2": 5458736,
+   "solar_mwp_on_roofs": 349.4,
+   "solar_pvout_kwh_per_kwp_day": 3.393,
+   "critical_load_mw": 27.7,
+   "battery_mwh": 390.4,
+   "battery_mwh_without_solar": 2162.0,
+   "balance_error_mwh": -0.0
+  },
+  {
+   "index": 28,
+   "name": "Viewland/Hoffman Substation",
+   "residents": 89352,
+   "share": 0.1259,
+   "zones": [],
+   "buildings": 42991,
+   "roof_m2": 5445841,
+   "solar_mwp_on_roofs": 348.5,
+   "solar_pvout_kwh_per_kwp_day": 3.425,
+   "critical_load_mw": 26.6,
+   "battery_mwh": 375.7,
+   "battery_mwh_without_solar": 2080.8,
+   "balance_error_mwh": 0.0
+  },
+  {
+   "index": 20,
+   "name": "Delridge Substation",
+   "residents": 76349,
+   "share": 0.1075,
+   "zones": [
+    "landslide"
+   ],
+   "buildings": 44258,
+   "roof_m2": 4628359,
+   "solar_mwp_on_roofs": 296.2,
+   "solar_pvout_kwh_per_kwp_day": 3.438,
+   "critical_load_mw": 22.8,
+   "battery_mwh": 321.0,
+   "battery_mwh_without_solar": 1778.0,
+   "balance_error_mwh": 0.0
+  },
+  {
+   "index": 15,
+   "name": "unnamed 823124",
+   "residents": 60465,
+   "share": 0.0852,
+   "zones": [],
+   "buildings": 30160,
+   "roof_m2": 4308337,
+   "solar_mwp_on_roofs": 275.7,
+   "solar_pvout_kwh_per_kwp_day": 3.434,
+   "critical_load_mw": 18.0,
+   "battery_mwh": 254.2,
+   "battery_mwh_without_solar": 1408.1,
+   "balance_error_mwh": 0.0
+  },
+  {
+   "index": 24,
+   "name": "University Receiving Substation",
+   "residents": 59325,
+   "share": 0.0836,
+   "zones": [],
+   "buildings": 17443,
+   "roof_m2": 2924282,
+   "solar_mwp_on_roofs": 187.2,
+   "solar_pvout_kwh_per_kwp_day": 3.441,
+   "critical_load_mw": 17.7,
+   "battery_mwh": 249.5,
+   "battery_mwh_without_solar": 1381.5,
+   "balance_error_mwh": 0.0
+  },
+  {
+   "index": 9,
+   "name": "East Pine Substation",
+   "residents": 46611,
+   "share": 0.0657,
+   "zones": [],
+   "buildings": 20043,
+   "roof_m2": 2475415,
+   "solar_mwp_on_roofs": 158.4,
+   "solar_pvout_kwh_per_kwp_day": 3.385,
+   "critical_load_mw": 13.9,
+   "battery_mwh": 196.0,
+   "battery_mwh_without_solar": 1085.5,
+   "balance_error_mwh": -0.0
+  },
+  {
+   "index": 21,
+   "name": "Creston-Nelson Substation",
+   "residents": 32275,
+   "share": 0.0455,
+   "zones": [
+    "liquefaction",
+    "landslide"
+   ],
+   "buildings": 14669,
+   "roof_m2": 1909349,
+   "solar_mwp_on_roofs": 122.2,
+   "solar_pvout_kwh_per_kwp_day": 3.402,
+   "critical_load_mw": 9.6,
+   "battery_mwh": 135.7,
+   "battery_mwh_without_solar": 751.6,
+   "balance_error_mwh": 0.0
+  },
+  {
+   "index": 5,
+   "name": "Broad Street Substation Annex",
+   "residents": 29128,
+   "share": 0.041,
+   "zones": [],
+   "buildings": 5796,
+   "roof_m2": 1392564,
+   "solar_mwp_on_roofs": 89.1,
+   "solar_pvout_kwh_per_kwp_day": 3.484,
+   "critical_load_mw": 8.7,
+   "battery_mwh": 122.7,
+   "battery_mwh_without_solar": 678.3,
+   "balance_error_mwh": 0.0
+  },
+  {
+   "index": 11,
+   "name": "TPSS #66",
+   "residents": 21824,
+   "share": 0.0307,
+   "zones": [],
+   "buildings": 2435,
+   "roof_m2": 774351,
+   "solar_mwp_on_roofs": 49.6,
+   "solar_pvout_kwh_per_kwp_day": 3.443,
+   "critical_load_mw": 6.5,
+   "battery_mwh": 95.0,
+   "battery_mwh_without_solar": 508.2,
+   "balance_error_mwh": -0.0
+  },
+  {
+   "index": 13,
+   "name": "unnamed 823112",
+   "residents": 19367,
+   "share": 0.0273,
+   "zones": [
+    "landslide"
+   ],
+   "buildings": 7343,
+   "roof_m2": 1072203,
+   "solar_mwp_on_roofs": 68.6,
+   "solar_pvout_kwh_per_kwp_day": 3.417,
+   "critical_load_mw": 5.8,
+   "battery_mwh": 81.4,
+   "battery_mwh_without_solar": 451.0,
+   "balance_error_mwh": 0.0
+  },
+  {
+   "index": 6,
+   "name": "Union Street Substation",
+   "residents": 18063,
+   "share": 0.0254,
+   "zones": [
+    "liquefaction"
+   ],
+   "buildings": 778,
+   "roof_m2": 770553,
+   "solar_mwp_on_roofs": 49.3,
+   "solar_pvout_kwh_per_kwp_day": 3.444,
+   "critical_load_mw": 5.4,
+   "battery_mwh": 76.9,
+   "battery_mwh_without_solar": 420.6,
+   "balance_error_mwh": 0.0
+  },
+  {
+   "index": 19,
+   "name": "unnamed 823128",
+   "residents": 18013,
+   "share": 0.0254,
+   "zones": [
+    "landslide",
+    "wildfire"
+   ],
+   "buildings": 10823,
+   "roof_m2": 1669844,
+   "solar_mwp_on_roofs": 106.9,
+   "solar_pvout_kwh_per_kwp_day": 3.419,
+   "critical_load_mw": 5.4,
+   "battery_mwh": 75.7,
+   "battery_mwh_without_solar": 419.5,
+   "balance_error_mwh": 0.0
+  },
+  {
+   "index": 17,
+   "name": "Massachusetts Substation",
+   "residents": 13972,
+   "share": 0.0197,
+   "zones": [
+    "liquefaction",
+    "flood_river"
+   ],
+   "buildings": 5325,
+   "roof_m2": 1576328,
+   "solar_mwp_on_roofs": 100.9,
+   "solar_pvout_kwh_per_kwp_day": 3.423,
+   "critical_load_mw": 4.2,
+   "battery_mwh": 58.7,
+   "battery_mwh_without_solar": 325.4,
+   "balance_error_mwh": 0.0
+  },
+  {
+   "index": 12,
+   "name": "Bellevue Rectifier Sub. No. 5",
+   "residents": 10392,
+   "share": 0.0146,
+   "zones": [],
+   "buildings": 683,
+   "roof_m2": 249781,
+   "solar_mwp_on_roofs": 16.0,
+   "solar_pvout_kwh_per_kwp_day": 3.441,
+   "critical_load_mw": 3.1,
+   "battery_mwh": 93.9,
+   "battery_mwh_without_solar": 242.0,
+   "balance_error_mwh": -0.0
+  },
+  {
+   "index": 7,
+   "name": "Waterfront Streetcar Rectifier Sub. No. 20",
+   "residents": 8181,
+   "share": 0.0115,
+   "zones": [
+    "liquefaction"
+   ],
+   "buildings": 634,
+   "roof_m2": 341391,
+   "solar_mwp_on_roofs": 21.8,
+   "solar_pvout_kwh_per_kwp_day": 3.425,
+   "critical_load_mw": 2.4,
+   "battery_mwh": 34.9,
+   "battery_mwh_without_solar": 190.5,
+   "balance_error_mwh": 0.0
+  },
+  {
+   "index": 2,
+   "name": "Broad Street Substation",
+   "residents": 7007,
+   "share": 0.0099,
+   "zones": [],
+   "buildings": 1514,
+   "roof_m2": 466134,
+   "solar_mwp_on_roofs": 29.8,
+   "solar_pvout_kwh_per_kwp_day": 3.48,
+   "critical_load_mw": 2.1,
+   "battery_mwh": 29.5,
+   "battery_mwh_without_solar": 163.2,
+   "balance_error_mwh": -0.0
+  },
+  {
+   "index": 4,
+   "name": "Denny Substation",
+   "residents": 4619,
+   "share": 0.0065,
+   "zones": [],
+   "buildings": 237,
+   "roof_m2": 317074,
+   "solar_mwp_on_roofs": 20.3,
+   "solar_pvout_kwh_per_kwp_day": 3.443,
+   "critical_load_mw": 1.4,
+   "battery_mwh": 19.4,
+   "battery_mwh_without_solar": 107.6,
+   "balance_error_mwh": 0.0
+  },
+  {
+   "index": 3,
+   "name": "Denny Substation",
+   "residents": 3706,
+   "share": 0.0052,
+   "zones": [],
+   "buildings": 122,
+   "roof_m2": 157380,
+   "solar_mwp_on_roofs": 10.1,
+   "solar_pvout_kwh_per_kwp_day": 3.436,
+   "critical_load_mw": 1.1,
+   "battery_mwh": 15.8,
+   "battery_mwh_without_solar": 86.3,
+   "balance_error_mwh": 0.0
+  },
+  {
+   "index": 18,
+   "name": "South Substation",
+   "residents": 2516,
+   "share": 0.0035,
+   "zones": [
+    "liquefaction",
+    "flood_river"
+   ],
+   "buildings": 1878,
+   "roof_m2": 1186043,
+   "solar_mwp_on_roofs": 75.9,
+   "solar_pvout_kwh_per_kwp_day": 3.463,
+   "critical_load_mw": 0.8,
+   "battery_mwh": 10.6,
+   "battery_mwh_without_solar": 58.6,
+   "balance_error_mwh": 0.0
+  }
+ ],
+ "cases": [
+  {
+   "case": "worst single loss of today",
+   "kind": "the same loss, today against the design",
+   "off": [
+    "Canal Substation"
+   ],
+   "off_index": [
+    23
+   ],
+   "today": {
+    "dark_index": [
+     0,
+     1,
+     8,
+     10,
+     14,
+     16,
+     22,
+     23,
+     25,
+     27,
+     29
+    ],
+    "critical_only_index": [],
+    "residents_dark": 95939,
+    "residents_on_critical_supply_only": 0
+   },
+   "design": {
+    "dark_index": [
+     0,
+     1,
+     8,
+     10,
+     14,
+     16,
+     22,
+     25,
+     27,
+     29
+    ],
+    "critical_only_index": [
+     23
+    ],
+    "residents_dark": 0,
+    "residents_on_critical_supply_only": 95939
+   },
+   "residents_no_longer_dark": 95939,
+   "today_with_plan_residents_dark": 104034,
+   "design_with_plan_residents_dark": 0
+  },
+  {
+   "case": "worst double loss of today",
+   "kind": "the same loss, today against the design",
+   "off": [
+    "Canal Substation",
+    "North Substation"
+   ],
+   "off_index": [
+    23,
+    26
+   ],
+   "today": {
+    "dark_index": [
+     0,
+     1,
+     8,
+     10,
+     14,
+     16,
+     22,
+     23,
+     25,
+     26,
+     27,
+     29
+    ],
+    "critical_only_index": [],
+    "residents_dark": 188778,
+    "residents_on_critical_supply_only": 0
+   },
+   "design": {
+    "dark_index": [
+     0,
+     1,
+     8,
+     10,
+     14,
+     16,
+     22,
+     25,
+     27,
+     29
+    ],
+    "critical_only_index": [
+     23,
+     26
+    ],
+    "residents_dark": 0,
+    "residents_on_critical_supply_only": 188778
+   },
+   "residents_no_longer_dark": 188778,
+   "today_with_plan_residents_dark": 194758,
+   "design_with_plan_residents_dark": 0
+  },
+  {
+   "case": "worst single loss against the design",
+   "kind": "the attacker picks again",
+   "off": [
+    "Creston-Nelson Substation"
+   ],
+   "off_index": [
+    21
+   ],
+   "today": {
+    "dark_index": [
+     0,
+     1,
+     8,
+     10,
+     14,
+     16,
+     21,
+     22,
+     25,
+     27,
+     29
+    ],
+    "critical_only_index": [],
+    "residents_dark": 32275,
+    "residents_on_critical_supply_only": 0
+   },
+   "design": {
+    "dark_index": [
+     0,
+     1,
+     8,
+     10,
+     14,
+     16,
+     21,
+     22,
+     25,
+     27,
+     29
+    ],
+    "critical_only_index": [],
+    "residents_dark": 32275,
+    "residents_on_critical_supply_only": 0
+   },
+   "residents_no_longer_dark": 0,
+   "today_with_plan_residents_dark": 30970,
+   "design_with_plan_residents_dark": 30970
+  },
+  {
+   "case": "worst double loss against the design",
+   "kind": "the attacker picks again",
+   "off": [
+    "Broad Street Substation Annex",
+    "Creston-Nelson Substation"
+   ],
+   "off_index": [
+    5,
+    21
+   ],
+   "today": {
+    "dark_index": [
+     0,
+     1,
+     5,
+     8,
+     10,
+     14,
+     16,
+     21,
+     22,
+     25,
+     27,
+     29
+    ],
+    "critical_only_index": [],
+    "residents_dark": 61403,
+    "residents_on_critical_supply_only": 0
+   },
+   "design": {
+    "dark_index": [
+     0,
+     1,
+     5,
+     8,
+     10,
+     14,
+     16,
+     21,
+     22,
+     25,
+     27,
+     29
+    ],
+    "critical_only_index": [],
+    "residents_dark": 61403,
+    "residents_on_critical_supply_only": 0
+   },
+   "residents_no_longer_dark": 0,
+   "today_with_plan_residents_dark": 49735,
+   "design_with_plan_residents_dark": 49735
+  },
+  {
+   "case": "all substations in the liquefaction zone lost",
+   "kind": "hazard takes the grid with it",
+   "off": [
+    "Union Street Substation",
+    "Waterfront Streetcar Rectifier Sub. No. 20",
+    "Massachusetts Substation",
+    "South Substation",
+    "Creston-Nelson Substation"
+   ],
+   "off_index": [
+    6,
+    7,
+    17,
+    18,
+    21
+   ],
+   "today": {
+    "dark_index": [
+     0,
+     1,
+     6,
+     7,
+     8,
+     10,
+     14,
+     16,
+     17,
+     18,
+     21,
+     22,
+     25,
+     27,
+     29
+    ],
+    "critical_only_index": [],
+    "residents_dark": 75006,
+    "residents_on_critical_supply_only": 0
+   },
+   "design": {
+    "dark_index": [
+     0,
+     1,
+     6,
+     7,
+     8,
+     10,
+     14,
+     16,
+     17,
+     18,
+     21,
+     22,
+     25,
+     27,
+     29
+    ],
+    "critical_only_index": [],
+    "residents_dark": 75006,
+    "residents_on_critical_supply_only": 0
+   },
+   "residents_no_longer_dark": 0,
+   "today_with_plan_residents_dark": 46331,
+   "design_with_plan_residents_dark": 46331
+  },
+  {
+   "case": "all substations in the landslide zone lost",
+   "kind": "hazard takes the grid with it",
+   "off": [
+    "unnamed 823058",
+    "unnamed 823112",
+    "North Broadway Rectifier Sub. No. 13",
+    "unnamed 823128",
+    "Delridge Substation",
+    "Creston-Nelson Substation"
+   ],
+   "off_index": [
+    1,
+    13,
+    14,
+    19,
+    20,
+    21
+   ],
+   "today": {
+    "dark_index": [
+     0,
+     1,
+     8,
+     10,
+     13,
+     14,
+     16,
+     19,
+     20,
+     21,
+     22,
+     25,
+     27,
+     29
+    ],
+    "critical_only_index": [],
+    "residents_dark": 146005,
+    "residents_on_critical_supply_only": 0
+   },
+   "design": {
+    "dark_index": [
+     0,
+     1,
+     8,
+     10,
+     13,
+     14,
+     16,
+     19,
+     21,
+     22,
+     25,
+     27,
+     29
+    ],
+    "critical_only_index": [
+     20
+    ],
+    "residents_dark": 69655,
+    "residents_on_critical_supply_only": 76349
+   },
+   "residents_no_longer_dark": 76350,
+   "today_with_plan_residents_dark": 142487,
+   "design_with_plan_residents_dark": 62343
+  },
+  {
+   "case": "all substations in the flood_river zone lost",
+   "kind": "hazard takes the grid with it",
+   "off": [
+    "Massachusetts Substation",
+    "South Substation"
+   ],
+   "off_index": [
+    17,
+    18
+   ],
+   "today": {
+    "dark_index": [
+     0,
+     1,
+     8,
+     10,
+     14,
+     16,
+     17,
+     18,
+     22,
+     25,
+     27,
+     29
+    ],
+    "critical_only_index": [],
+    "residents_dark": 16488,
+    "residents_on_critical_supply_only": 0
+   },
+   "design": {
+    "dark_index": [
+     0,
+     1,
+     8,
+     10,
+     14,
+     16,
+     17,
+     18,
+     22,
+     25,
+     27,
+     29
+    ],
+    "critical_only_index": [],
+    "residents_dark": 16488,
+    "residents_on_critical_supply_only": 0
+   },
+   "residents_no_longer_dark": 0,
+   "today_with_plan_residents_dark": 4168,
+   "design_with_plan_residents_dark": 4168
+  },
+  {
+   "case": "all substations in the wildfire zone lost",
+   "kind": "hazard takes the grid with it",
+   "off": [
+    "unnamed 823128"
+   ],
+   "off_index": [
+    19
+   ],
+   "today": {
+    "dark_index": [
+     0,
+     1,
+     8,
+     10,
+     14,
+     16,
+     19,
+     22,
+     25,
+     27,
+     29
+    ],
+    "critical_only_index": [],
+    "residents_dark": 18013,
+    "residents_on_critical_supply_only": 0
+   },
+   "design": {
+    "dark_index": [
+     0,
+     1,
+     8,
+     10,
+     14,
+     16,
+     19,
+     22,
+     25,
+     27,
+     29
+    ],
+    "critical_only_index": [],
+    "residents_dark": 18013,
+    "residents_on_critical_supply_only": 0
+   },
+   "residents_no_longer_dark": 0,
+   "today_with_plan_residents_dark": 17870,
+   "design_with_plan_residents_dark": 17870
+  }
+ ],
+ "curve": [
+  {
+   "microgrids": 0,
+   "added": null,
+   "residents_in_microgrid_districts": 0,
+   "worst_single_loss": [
+    "Canal Substation"
+   ],
+   "worst_single_loss_residents_dark": 95939,
+   "worst_double_loss": [
+    "Canal Substation",
+    "North Substation"
+   ],
+   "worst_double_loss_residents_dark": 188778,
+   "battery_mwh_total": 0,
+   "solar_mwp_total": 0
+  },
+  {
+   "microgrids": 1,
+   "added": "Canal Substation",
+   "residents_in_microgrid_districts": 95939,
+   "worst_single_loss": [
+    "North Substation"
+   ],
+   "worst_single_loss_residents_dark": 92839,
+   "worst_double_loss": [
+    "North Substation",
+    "Viewland/Hoffman Substation"
+   ],
+   "worst_double_loss_residents_dark": 182192,
+   "battery_mwh_total": 403.4,
+   "solar_mwp_total": 363.2
+  },
+  {
+   "microgrids": 2,
+   "added": "North Substation",
+   "residents_in_microgrid_districts": 188778,
+   "worst_single_loss": [
+    "Viewland/Hoffman Substation"
+   ],
+   "worst_single_loss_residents_dark": 89352,
+   "worst_double_loss": [
+    "Delridge Substation",
+    "Viewland/Hoffman Substation"
+   ],
+   "worst_double_loss_residents_dark": 165702,
+   "battery_mwh_total": 793.8,
+   "solar_mwp_total": 712.6
+  },
+  {
+   "microgrids": 3,
+   "added": "Viewland/Hoffman Substation",
+   "residents_in_microgrid_districts": 278131,
+   "worst_single_loss": [
+    "Delridge Substation"
+   ],
+   "worst_single_loss_residents_dark": 76349,
+   "worst_double_loss": [
+    "unnamed 823124",
+    "Delridge Substation"
+   ],
+   "worst_double_loss_residents_dark": 136814,
+   "battery_mwh_total": 1169.5,
+   "solar_mwp_total": 1061.1
+  },
+  {
+   "microgrids": 4,
+   "added": "Delridge Substation",
+   "residents_in_microgrid_districts": 354480,
+   "worst_single_loss": [
+    "unnamed 823124"
+   ],
+   "worst_single_loss_residents_dark": 60465,
+   "worst_double_loss": [
+    "unnamed 823124",
+    "University Receiving Substation"
+   ],
+   "worst_double_loss_residents_dark": 119790,
+   "battery_mwh_total": 1490.5,
+   "solar_mwp_total": 1357.3
+  },
+  {
+   "microgrids": 5,
+   "added": "unnamed 823124",
+   "residents_in_microgrid_districts": 414945,
+   "worst_single_loss": [
+    "University Receiving Substation"
+   ],
+   "worst_single_loss_residents_dark": 59325,
+   "worst_double_loss": [
+    "East Pine Substation",
+    "University Receiving Substation"
+   ],
+   "worst_double_loss_residents_dark": 105937,
+   "battery_mwh_total": 1744.7,
+   "solar_mwp_total": 1633.0
+  },
+  {
+   "microgrids": 6,
+   "added": "University Receiving Substation",
+   "residents_in_microgrid_districts": 474270,
+   "worst_single_loss": [
+    "East Pine Substation"
+   ],
+   "worst_single_loss_residents_dark": 46611,
+   "worst_double_loss": [
+    "East Pine Substation",
+    "Creston-Nelson Substation"
+   ],
+   "worst_double_loss_residents_dark": 78886,
+   "battery_mwh_total": 1994.2,
+   "solar_mwp_total": 1820.2
+  },
+  {
+   "microgrids": 7,
+   "added": "East Pine Substation",
+   "residents_in_microgrid_districts": 520882,
+   "worst_single_loss": [
+    "Creston-Nelson Substation"
+   ],
+   "worst_single_loss_residents_dark": 32275,
+   "worst_double_loss": [
+    "Broad Street Substation Annex",
+    "Creston-Nelson Substation"
+   ],
+   "worst_double_loss_residents_dark": 61403,
+   "battery_mwh_total": 2190.2,
+   "solar_mwp_total": 1978.6
+  },
+  {
+   "microgrids": 8,
+   "added": "Creston-Nelson Substation",
+   "residents_in_microgrid_districts": 553156,
+   "worst_single_loss": [
+    "Broad Street Substation Annex"
+   ],
+   "worst_single_loss_residents_dark": 29128,
+   "worst_double_loss": [
+    "Broad Street Substation Annex",
+    "TPSS #66"
+   ],
+   "worst_double_loss_residents_dark": 50953,
+   "battery_mwh_total": 2325.9,
+   "solar_mwp_total": 2100.8
+  },
+  {
+   "microgrids": 9,
+   "added": "Broad Street Substation Annex",
+   "residents_in_microgrid_districts": 582284,
+   "worst_single_loss": [
+    "TPSS #66"
+   ],
+   "worst_single_loss_residents_dark": 21824,
+   "worst_double_loss": [
+    "TPSS #66",
+    "unnamed 823112"
+   ],
+   "worst_double_loss_residents_dark": 41192,
+   "battery_mwh_total": 2448.6,
+   "solar_mwp_total": 2189.9
+  },
+  {
+   "microgrids": 10,
+   "added": "TPSS #66",
+   "residents_in_microgrid_districts": 604109,
+   "worst_single_loss": [
+    "unnamed 823112"
+   ],
+   "worst_single_loss_residents_dark": 19367,
+   "worst_double_loss": [
+    "Union Street Substation",
+    "unnamed 823112"
+   ],
+   "worst_double_loss_residents_dark": 37430,
+   "battery_mwh_total": 2543.6,
+   "solar_mwp_total": 2239.5
+  },
+  {
+   "microgrids": 11,
+   "added": "unnamed 823112",
+   "residents_in_microgrid_districts": 623476,
+   "worst_single_loss": [
+    "Union Street Substation"
+   ],
+   "worst_single_loss_residents_dark": 18063,
+   "worst_double_loss": [
+    "Union Street Substation",
+    "unnamed 823128"
+   ],
+   "worst_double_loss_residents_dark": 36076,
+   "battery_mwh_total": 2625.0,
+   "solar_mwp_total": 2308.1
+  },
+  {
+   "microgrids": 12,
+   "added": "Union Street Substation",
+   "residents_in_microgrid_districts": 641539,
+   "worst_single_loss": [
+    "unnamed 823128"
+   ],
+   "worst_single_loss_residents_dark": 18013,
+   "worst_double_loss": [
+    "Massachusetts Substation",
+    "unnamed 823128"
+   ],
+   "worst_double_loss_residents_dark": 31985,
+   "battery_mwh_total": 2701.9,
+   "solar_mwp_total": 2357.4
+  },
+  {
+   "microgrids": 13,
+   "added": "unnamed 823128",
+   "residents_in_microgrid_districts": 659552,
+   "worst_single_loss": [
+    "Massachusetts Substation"
+   ],
+   "worst_single_loss_residents_dark": 13972,
+   "worst_double_loss": [
+    "Bellevue Rectifier Sub. No. 5",
+    "Massachusetts Substation"
+   ],
+   "worst_double_loss_residents_dark": 24364,
+   "battery_mwh_total": 2777.6,
+   "solar_mwp_total": 2464.3
+  },
+  {
+   "microgrids": 14,
+   "added": "Massachusetts Substation",
+   "residents_in_microgrid_districts": 673524,
+   "worst_single_loss": [
+    "Bellevue Rectifier Sub. No. 5"
+   ],
+   "worst_single_loss_residents_dark": 10392,
+   "worst_double_loss": [
+    "Waterfront Streetcar Rectifier Sub. No. 20",
+    "Bellevue Rectifier Sub. No. 5"
+   ],
+   "worst_double_loss_residents_dark": 18573,
+   "battery_mwh_total": 2836.3,
+   "solar_mwp_total": 2565.2
+  },
+  {
+   "microgrids": 15,
+   "added": "Bellevue Rectifier Sub. No. 5",
+   "residents_in_microgrid_districts": 683916,
+   "worst_single_loss": [
+    "Waterfront Streetcar Rectifier Sub. No. 20"
+   ],
+   "worst_single_loss_residents_dark": 8181,
+   "worst_double_loss": [
+    "Broad Street Substation",
+    "Waterfront Streetcar Rectifier Sub. No. 20"
+   ],
+   "worst_double_loss_residents_dark": 15188,
+   "battery_mwh_total": 2930.2,
+   "solar_mwp_total": 2581.2
+  },
+  {
+   "microgrids": 16,
+   "added": "Waterfront Streetcar Rectifier Sub. No. 20",
+   "residents_in_microgrid_districts": 692097,
+   "worst_single_loss": [
+    "Broad Street Substation"
+   ],
+   "worst_single_loss_residents_dark": 7007,
+   "worst_double_loss": [
+    "Broad Street Substation",
+    "Denny Substation"
+   ],
+   "worst_double_loss_residents_dark": 11626,
+   "battery_mwh_total": 2965.1,
+   "solar_mwp_total": 2603.0
+  },
+  {
+   "microgrids": 17,
+   "added": "Broad Street Substation",
+   "residents_in_microgrid_districts": 699104,
+   "worst_single_loss": [
+    "Denny Substation"
+   ],
+   "worst_single_loss_residents_dark": 4619,
+   "worst_double_loss": [
+    "Denny Substation",
+    "Denny Substation"
+   ],
+   "worst_double_loss_residents_dark": 8326,
+   "battery_mwh_total": 2994.6,
+   "solar_mwp_total": 2632.8
+  },
+  {
+   "microgrids": 18,
+   "added": "Denny Substation",
+   "residents_in_microgrid_districts": 703724,
+   "worst_single_loss": [
+    "Denny Substation"
+   ],
+   "worst_single_loss_residents_dark": 3706,
+   "worst_double_loss": [
+    "Denny Substation",
+    "South Substation"
+   ],
+   "worst_double_loss_residents_dark": 6222,
+   "battery_mwh_total": 3014.0,
+   "solar_mwp_total": 2653.1
+  },
+  {
+   "microgrids": 19,
+   "added": "Denny Substation",
+   "residents_in_microgrid_districts": 707430,
+   "worst_single_loss": [
+    "South Substation"
+   ],
+   "worst_single_loss_residents_dark": 2516,
+   "worst_double_loss": [
+    "unnamed 823057",
+    "South Substation"
+   ],
+   "worst_double_loss_residents_dark": 2516,
+   "battery_mwh_total": 3029.8,
+   "solar_mwp_total": 2663.2
+  },
+  {
+   "microgrids": 20,
+   "added": "South Substation",
+   "residents_in_microgrid_districts": 709946,
+   "worst_single_loss": [
+    "unnamed 823057"
+   ],
+   "worst_single_loss_residents_dark": 0,
+   "worst_double_loss": [
+    "unnamed 823057",
+    "unnamed 823058"
+   ],
+   "worst_double_loss_residents_dark": 0,
+   "battery_mwh_total": 3040.4,
+   "solar_mwp_total": 2739.1
+  }
+ ],
+ "cells_file": "grid_outage_cells.json",
+ "cells_note": "Per 100 m cell its residents and substation_index. In a case a cell is dark when its substation_index is in dark_index, on critical supply only when it is in critical_only_index, lit otherwise.",
+ "power_plants_in_the_boundary": [
+  {
+   "name": "University of Washington Power Plant",
+   "mw": 15.0,
+   "fuel": "Oil"
+  },
+  {
+   "name": "West Point Treatment Plant",
+   "mw": 4.6,
+   "fuel": "Biomass"
+  }
+ ],
+ "check": {
+  "no_microgrid_worst_single_loss": 95939,
+  "grid_outage_json_worst_single_loss": 95939,
+  "no_microgrid_worst_double_loss": 188778,
+  "grid_outage_json_worst_double_loss": 188778,
+  "states_sum_to_the_residents_in_every_case": true,
+  "largest_battery_balance_error_mwh": 0.0,
+  "pairs_tried": 435,
+  "singles_tried": 30,
+  "pairs_that_darken_more_than_their_two_singles": 0
+ },
+ "constants": {
+  "electricity_kwh_per_capita": 13061,
+  "roof_usable_share": 0.32,
+  "pv_kwp_per_m2": 0.2,
+  "battery_round_trip": 0.85
+ },
+ "assumptions": [
+  "Nearest connected substation serves each cell: the real feeder areas are not in the data.",
+  "A substation with no path to a source in the map (no mapped line) is left out as a supplier; it is listed under data_quality.",
+  "A line within 300 m of a substation is connected to it; line ends within 300 m are joined.",
+  "Power enters at the top-voltage substations and on every line that leaves the boundary.",
+  "A substation in a hazard zone (half or more of its 100 m cell) is lost when the hazard strikes: a worst case, not a fragility estimate.",
+  "No load flow: a substation with any path to a source counts as lit, however thin the path.",
+  "The design rule (5% of the residents) is ours; the curve gives every other choice.",
+  "A microgrid carries the critical load only (20% of all load) for 72 hours: its residents are neither dark nor fully supplied.",
+  "solar_mwp_on_roofs is what the usable roof share of a district can carry; the critical load uses only part of it.",
+  "A microgrid always islands and is never lost itself: an attack on it, or a quake under it, is not modelled. Microgrids whose substation stands on hazard ground are listed.",
+  "Sizing as in microgrid.py: national electricity use per person, solar at the long-term mean yield on the usable roof share, cut from 18:00, one bus per district. A December cut needs more battery and is not modelled.",
+  "Power plants inside the boundary are listed and not used as sources: power enters on the lines that leave the boundary and at the top-voltage substations."
+ ],
+ "use": "Scenario for the twin and the film: districts going dark, microgrid districts staying on critical supply. Residents per district are sums of the toolkit's population band; which cells a substation serves, and the design, are ours.",
+ "receipt_record": "20261206T105744Z-own-4492b8"
+}

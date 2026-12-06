@@ -1,0 +1,839 @@
+{
+  "label": "Our estimate, not toolkit output",
+  "input_snapshot": "data/lifecycle-carbon/seattle-compact_sponge-inputs-723fc4af77bbc76c.json",
+  "inputs": {
+    "city": "seattle",
+    "style": "compact_sponge",
+    "input_sha256": {
+      "data/styles/seattle.json": "5d5d34c2435cb9340101e6b3ac2bef25d56fb7e410f6ac1b14840a4a83ec6aaa",
+      "data/styles/seattle-compact_sponge.geojson": "0287c9ea82e50ef9c5dbb66a6598958c146211b3bcfe113b2b82891c5e61adde",
+      "data/landcarbon/seattle.json": "f86f4c172c87ce56998885b9f5a21199db209e9b5011d2f2626b71f3c4bb4578",
+      "data/energy/seattle.json": "87132ea10852a5dc6fd7d0c881fd247c796e4aec51988e64ac91562306fec84e"
+    },
+    "receiving_cells": 2859,
+    "receiving_residents": 320042.8,
+    "receiving_incumbents": 79831.9,
+    "movers": 240211.59569634937,
+    "floor_m2_per_person": 62.4,
+    "receiving_ha": 1011.7927910824876,
+    "maximum_storeys": 8,
+    "residential_share": 0.5,
+    "site_coverage": 0.5,
+    "new_floor_m2": [
+      19970670.72,
+      20235855.821649753
+    ],
+    "freed_footprint_m2": 16807597.1364927,
+    "receiving_existing_residential_floor_m2": 4981510.56,
+    "biomass_stock_loss_upper_tc": 0.0,
+    "dry_roof_potential_gwh_year": 2777.1963615649775,
+    "dry_roof_potential_mwp": 2218.6217296496734,
+    "today_all_roof_reference_gwh_year": 4331.8,
+    "today_all_roof_reference_mwp": 3461.7,
+    "plan_sustainable_scope": "Receiving blocks and freed footprint only; citywide illustrative 3D rebuild excluded"
+  },
+  "result": {
+    "demolition_floor_m2": [
+      21789107.696492698,
+      55404301.9694781
+    ],
+    "demolition_tco2e": [
+      381309.38468862226,
+      2908725.8533976004
+    ],
+    "biomass_release_tco2": [
+      0.0,
+      0.0
+    ],
+    "construction": {
+      "a1_a5.concrete": {
+        "construction_tco2e": [
+          4513371.582719999,
+          5694369.82821224
+        ],
+        "with_demolition_biomass_tco2e": [
+          4894680.967408622,
+          8603095.68160984
+        ]
+      },
+      "a1_a5.mass_timber": {
+        "construction_tco2e": [
+          2578213.5899519995,
+          3385458.678962004
+        ],
+        "with_demolition_biomass_tco2e": [
+          2959522.974640622,
+          6294184.532359604
+        ]
+      },
+      "a_c.concrete": {
+        "construction_tco2e": [
+          6130995.91104,
+          12505758.897779547
+        ],
+        "with_demolition_biomass_tco2e": [
+          6512305.295728622,
+          15414484.751177147
+        ]
+      },
+      "a_c.mass_timber": {
+        "construction_tco2e": [
+          3914251.46112,
+          11939154.934773354
+        ],
+        "with_demolition_biomass_tco2e": [
+          4295560.845808622,
+          14847880.788170954
+        ]
+      }
+    },
+    "solar": {
+      "seattle_low": {
+        "gross_avoided_first_year_tco2e": [
+          13740.471626052373,
+          54961.88650420949
+        ],
+        "payback": {
+          "a1_a5.concrete": {
+            "earliest_year": null,
+            "latest_year_if_all_corners_repay": null,
+            "corners_without_payback": 16,
+            "corners": 16,
+            "remaining_debt_after_pv_life_tco2e": [
+              4972443.819524333,
+              10694657.105293967
+            ]
+          },
+          "a1_a5.mass_timber": {
+            "earliest_year": null,
+            "latest_year_if_all_corners_repay": null,
+            "corners_without_payback": 16,
+            "corners": 16,
+            "remaining_debt_after_pv_life_tco2e": [
+              3037285.826756333,
+              8385745.9560437305
+            ]
+          },
+          "a_c.concrete": {
+            "earliest_year": null,
+            "latest_year_if_all_corners_repay": null,
+            "corners_without_payback": 16,
+            "corners": 16,
+            "remaining_debt_after_pv_life_tco2e": [
+              6590068.147844333,
+              17506046.174861275
+            ]
+          },
+          "a_c.mass_timber": {
+            "earliest_year": null,
+            "latest_year_if_all_corners_repay": null,
+            "corners_without_payback": 16,
+            "corners": 16,
+            "remaining_debt_after_pv_life_tco2e": [
+              4373323.697924334,
+              16939442.21185508
+            ]
+          }
+        }
+      },
+      "unspecified_supply_sensitivity": {
+        "gross_avoided_first_year_tco2e": [
+          303408.70250097377,
+          1213634.810003895
+        ],
+        "payback": {
+          "a1_a5.concrete": {
+            "earliest_year": 2035,
+            "latest_year_if_all_corners_repay": null,
+            "corners_without_payback": 2,
+            "corners": 16,
+            "remaining_debt_after_pv_life_tco2e": [
+              -26181821.98129398,
+              1840869.2302183975
+            ]
+          },
+          "a1_a5.mass_timber": {
+            "earliest_year": 2033,
+            "latest_year_if_all_corners_repay": 2058,
+            "corners_without_payback": 0,
+            "corners": 16,
+            "remaining_debt_after_pv_life_tco2e": [
+              -28116979.97406198,
+              -468041.9190318389
+            ]
+          },
+          "a_c.concrete": {
+            "earliest_year": 2036,
+            "latest_year_if_all_corners_repay": null,
+            "corners_without_payback": 5,
+            "corners": 16,
+            "remaining_debt_after_pv_life_tco2e": [
+              -24564197.65297398,
+              8652258.299785705
+            ]
+          },
+          "a_c.mass_timber": {
+            "earliest_year": 2034,
+            "latest_year_if_all_corners_repay": null,
+            "corners_without_payback": 4,
+            "corners": 16,
+            "remaining_debt_after_pv_life_tco2e": [
+              -26780942.10289398,
+              8085654.336779512
+            ]
+          }
+        }
+      },
+      "zero_carbon_supply": {
+        "gross_avoided_first_year_tco2e": [
+          0.0,
+          0.0
+        ],
+        "payback": {
+          "a1_a5.concrete": {
+            "earliest_year": null,
+            "latest_year_if_all_corners_repay": null,
+            "corners_without_payback": 16,
+            "corners": 16,
+            "remaining_debt_after_pv_life_tco2e": [
+              5713192.644884816,
+              11435405.93065445
+            ]
+          },
+          "a1_a5.mass_timber": {
+            "earliest_year": null,
+            "latest_year_if_all_corners_repay": null,
+            "corners_without_payback": 16,
+            "corners": 16,
+            "remaining_debt_after_pv_life_tco2e": [
+              3778034.6521168165,
+              9126494.781404214
+            ]
+          },
+          "a_c.concrete": {
+            "earliest_year": null,
+            "latest_year_if_all_corners_repay": null,
+            "corners_without_payback": 16,
+            "corners": 16,
+            "remaining_debt_after_pv_life_tco2e": [
+              7330816.973204817,
+              18246795.00022176
+            ]
+          },
+          "a_c.mass_timber": {
+            "earliest_year": null,
+            "latest_year_if_all_corners_repay": null,
+            "corners_without_payback": 16,
+            "corners": 16,
+            "remaining_debt_after_pv_life_tco2e": [
+              5114072.523284817,
+              17680191.037215564
+            ]
+          }
+        }
+      },
+      "no_deployment": {
+        "gross_avoided_first_year_tco2e": [
+          0.0,
+          0.0
+        ],
+        "payback": "none: no PV installed"
+      }
+    },
+    "clf_crosscheck": {
+      "a1_a5": [
+        5791494.508799999,
+        9915569.352608379
+      ],
+      "a_c": [
+        8187974.9952,
+        12546230.609422846
+      ]
+    },
+    "pv_lifecycle_debt_tco2e": [
+      818511.6774761947,
+      2832310.2490446107
+    ],
+    "today_roof_reference_gross_avoided_tco2e_year": {
+      "seattle_low": [
+        21432.036932452633,
+        85728.14772981053
+      ],
+      "unspecified_supply_sensitivity": [
+        473249.15,
+        1892996.6
+      ],
+      "zero_carbon_supply": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "numbers": {
+    "inputs.receiving_cells": {
+      "value": 2859,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.inputs.receiving_cells"
+    },
+    "inputs.receiving_residents": {
+      "value": 320042.8,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.inputs.receiving_residents"
+    },
+    "inputs.receiving_incumbents": {
+      "value": 79831.9,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.inputs.receiving_incumbents"
+    },
+    "inputs.movers": {
+      "value": 240211.59569634937,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.inputs.movers"
+    },
+    "inputs.floor_m2_per_person": {
+      "value": 62.4,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.inputs.floor_m2_per_person"
+    },
+    "inputs.receiving_ha": {
+      "value": 1011.7927910824876,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.inputs.receiving_ha"
+    },
+    "inputs.maximum_storeys": {
+      "value": 8,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.inputs.maximum_storeys"
+    },
+    "inputs.residential_share": {
+      "value": 0.5,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.inputs.residential_share"
+    },
+    "inputs.site_coverage": {
+      "value": 0.5,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.inputs.site_coverage"
+    },
+    "inputs.new_floor_m2.0": {
+      "value": 19970670.72,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.inputs.new_floor_m2.0"
+    },
+    "inputs.new_floor_m2.1": {
+      "value": 20235855.821649753,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.inputs.new_floor_m2.1"
+    },
+    "inputs.freed_footprint_m2": {
+      "value": 16807597.1364927,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.inputs.freed_footprint_m2"
+    },
+    "inputs.receiving_existing_residential_floor_m2": {
+      "value": 4981510.56,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.inputs.receiving_existing_residential_floor_m2"
+    },
+    "inputs.biomass_stock_loss_upper_tc": {
+      "value": 0.0,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.inputs.biomass_stock_loss_upper_tc"
+    },
+    "inputs.dry_roof_potential_gwh_year": {
+      "value": 2777.1963615649775,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.inputs.dry_roof_potential_gwh_year"
+    },
+    "inputs.dry_roof_potential_mwp": {
+      "value": 2218.6217296496734,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.inputs.dry_roof_potential_mwp"
+    },
+    "inputs.today_all_roof_reference_gwh_year": {
+      "value": 4331.8,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.inputs.today_all_roof_reference_gwh_year"
+    },
+    "inputs.today_all_roof_reference_mwp": {
+      "value": 3461.7,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.inputs.today_all_roof_reference_mwp"
+    },
+    "result.demolition_floor_m2.0": {
+      "value": 21789107.696492698,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.demolition_floor_m2.0"
+    },
+    "result.demolition_floor_m2.1": {
+      "value": 55404301.9694781,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.demolition_floor_m2.1"
+    },
+    "result.demolition_tco2e.0": {
+      "value": 381309.38468862226,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.demolition_tco2e.0"
+    },
+    "result.demolition_tco2e.1": {
+      "value": 2908725.8533976004,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.demolition_tco2e.1"
+    },
+    "result.biomass_release_tco2.0": {
+      "value": 0.0,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.biomass_release_tco2.0"
+    },
+    "result.biomass_release_tco2.1": {
+      "value": 0.0,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.biomass_release_tco2.1"
+    },
+    "result.construction.a1_a5.concrete.construction_tco2e.0": {
+      "value": 4513371.582719999,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.construction.a1_a5.concrete.construction_tco2e.0"
+    },
+    "result.construction.a1_a5.concrete.construction_tco2e.1": {
+      "value": 5694369.82821224,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.construction.a1_a5.concrete.construction_tco2e.1"
+    },
+    "result.construction.a1_a5.concrete.with_demolition_biomass_tco2e.0": {
+      "value": 4894680.967408622,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.construction.a1_a5.concrete.with_demolition_biomass_tco2e.0"
+    },
+    "result.construction.a1_a5.concrete.with_demolition_biomass_tco2e.1": {
+      "value": 8603095.68160984,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.construction.a1_a5.concrete.with_demolition_biomass_tco2e.1"
+    },
+    "result.construction.a1_a5.mass_timber.construction_tco2e.0": {
+      "value": 2578213.5899519995,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.construction.a1_a5.mass_timber.construction_tco2e.0"
+    },
+    "result.construction.a1_a5.mass_timber.construction_tco2e.1": {
+      "value": 3385458.678962004,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.construction.a1_a5.mass_timber.construction_tco2e.1"
+    },
+    "result.construction.a1_a5.mass_timber.with_demolition_biomass_tco2e.0": {
+      "value": 2959522.974640622,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.construction.a1_a5.mass_timber.with_demolition_biomass_tco2e.0"
+    },
+    "result.construction.a1_a5.mass_timber.with_demolition_biomass_tco2e.1": {
+      "value": 6294184.532359604,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.construction.a1_a5.mass_timber.with_demolition_biomass_tco2e.1"
+    },
+    "result.construction.a_c.concrete.construction_tco2e.0": {
+      "value": 6130995.91104,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.construction.a_c.concrete.construction_tco2e.0"
+    },
+    "result.construction.a_c.concrete.construction_tco2e.1": {
+      "value": 12505758.897779547,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.construction.a_c.concrete.construction_tco2e.1"
+    },
+    "result.construction.a_c.concrete.with_demolition_biomass_tco2e.0": {
+      "value": 6512305.295728622,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.construction.a_c.concrete.with_demolition_biomass_tco2e.0"
+    },
+    "result.construction.a_c.concrete.with_demolition_biomass_tco2e.1": {
+      "value": 15414484.751177147,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.construction.a_c.concrete.with_demolition_biomass_tco2e.1"
+    },
+    "result.construction.a_c.mass_timber.construction_tco2e.0": {
+      "value": 3914251.46112,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.construction.a_c.mass_timber.construction_tco2e.0"
+    },
+    "result.construction.a_c.mass_timber.construction_tco2e.1": {
+      "value": 11939154.934773354,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.construction.a_c.mass_timber.construction_tco2e.1"
+    },
+    "result.construction.a_c.mass_timber.with_demolition_biomass_tco2e.0": {
+      "value": 4295560.845808622,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.construction.a_c.mass_timber.with_demolition_biomass_tco2e.0"
+    },
+    "result.construction.a_c.mass_timber.with_demolition_biomass_tco2e.1": {
+      "value": 14847880.788170954,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.construction.a_c.mass_timber.with_demolition_biomass_tco2e.1"
+    },
+    "result.solar.seattle_low.gross_avoided_first_year_tco2e.0": {
+      "value": 13740.471626052373,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.seattle_low.gross_avoided_first_year_tco2e.0"
+    },
+    "result.solar.seattle_low.gross_avoided_first_year_tco2e.1": {
+      "value": 54961.88650420949,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.seattle_low.gross_avoided_first_year_tco2e.1"
+    },
+    "result.solar.seattle_low.payback.a1_a5.concrete.corners_without_payback": {
+      "value": 16,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.seattle_low.payback.a1_a5.concrete.corners_without_payback"
+    },
+    "result.solar.seattle_low.payback.a1_a5.concrete.corners": {
+      "value": 16,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.seattle_low.payback.a1_a5.concrete.corners"
+    },
+    "result.solar.seattle_low.payback.a1_a5.concrete.remaining_debt_after_pv_life_tco2e.0": {
+      "value": 4972443.819524333,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.seattle_low.payback.a1_a5.concrete.remaining_debt_after_pv_life_tco2e.0"
+    },
+    "result.solar.seattle_low.payback.a1_a5.concrete.remaining_debt_after_pv_life_tco2e.1": {
+      "value": 10694657.105293967,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.seattle_low.payback.a1_a5.concrete.remaining_debt_after_pv_life_tco2e.1"
+    },
+    "result.solar.seattle_low.payback.a1_a5.mass_timber.corners_without_payback": {
+      "value": 16,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.seattle_low.payback.a1_a5.mass_timber.corners_without_payback"
+    },
+    "result.solar.seattle_low.payback.a1_a5.mass_timber.corners": {
+      "value": 16,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.seattle_low.payback.a1_a5.mass_timber.corners"
+    },
+    "result.solar.seattle_low.payback.a1_a5.mass_timber.remaining_debt_after_pv_life_tco2e.0": {
+      "value": 3037285.826756333,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.seattle_low.payback.a1_a5.mass_timber.remaining_debt_after_pv_life_tco2e.0"
+    },
+    "result.solar.seattle_low.payback.a1_a5.mass_timber.remaining_debt_after_pv_life_tco2e.1": {
+      "value": 8385745.9560437305,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.seattle_low.payback.a1_a5.mass_timber.remaining_debt_after_pv_life_tco2e.1"
+    },
+    "result.solar.seattle_low.payback.a_c.concrete.corners_without_payback": {
+      "value": 16,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.seattle_low.payback.a_c.concrete.corners_without_payback"
+    },
+    "result.solar.seattle_low.payback.a_c.concrete.corners": {
+      "value": 16,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.seattle_low.payback.a_c.concrete.corners"
+    },
+    "result.solar.seattle_low.payback.a_c.concrete.remaining_debt_after_pv_life_tco2e.0": {
+      "value": 6590068.147844333,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.seattle_low.payback.a_c.concrete.remaining_debt_after_pv_life_tco2e.0"
+    },
+    "result.solar.seattle_low.payback.a_c.concrete.remaining_debt_after_pv_life_tco2e.1": {
+      "value": 17506046.174861275,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.seattle_low.payback.a_c.concrete.remaining_debt_after_pv_life_tco2e.1"
+    },
+    "result.solar.seattle_low.payback.a_c.mass_timber.corners_without_payback": {
+      "value": 16,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.seattle_low.payback.a_c.mass_timber.corners_without_payback"
+    },
+    "result.solar.seattle_low.payback.a_c.mass_timber.corners": {
+      "value": 16,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.seattle_low.payback.a_c.mass_timber.corners"
+    },
+    "result.solar.seattle_low.payback.a_c.mass_timber.remaining_debt_after_pv_life_tco2e.0": {
+      "value": 4373323.697924334,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.seattle_low.payback.a_c.mass_timber.remaining_debt_after_pv_life_tco2e.0"
+    },
+    "result.solar.seattle_low.payback.a_c.mass_timber.remaining_debt_after_pv_life_tco2e.1": {
+      "value": 16939442.21185508,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.seattle_low.payback.a_c.mass_timber.remaining_debt_after_pv_life_tco2e.1"
+    },
+    "result.solar.unspecified_supply_sensitivity.gross_avoided_first_year_tco2e.0": {
+      "value": 303408.70250097377,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.unspecified_supply_sensitivity.gross_avoided_first_year_tco2e.0"
+    },
+    "result.solar.unspecified_supply_sensitivity.gross_avoided_first_year_tco2e.1": {
+      "value": 1213634.810003895,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.unspecified_supply_sensitivity.gross_avoided_first_year_tco2e.1"
+    },
+    "result.solar.unspecified_supply_sensitivity.payback.a1_a5.concrete.earliest_year": {
+      "value": 2035,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.unspecified_supply_sensitivity.payback.a1_a5.concrete.earliest_year"
+    },
+    "result.solar.unspecified_supply_sensitivity.payback.a1_a5.concrete.corners_without_payback": {
+      "value": 2,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.unspecified_supply_sensitivity.payback.a1_a5.concrete.corners_without_payback"
+    },
+    "result.solar.unspecified_supply_sensitivity.payback.a1_a5.concrete.corners": {
+      "value": 16,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.unspecified_supply_sensitivity.payback.a1_a5.concrete.corners"
+    },
+    "result.solar.unspecified_supply_sensitivity.payback.a1_a5.concrete.remaining_debt_after_pv_life_tco2e.0": {
+      "value": -26181821.98129398,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.unspecified_supply_sensitivity.payback.a1_a5.concrete.remaining_debt_after_pv_life_tco2e.0"
+    },
+    "result.solar.unspecified_supply_sensitivity.payback.a1_a5.concrete.remaining_debt_after_pv_life_tco2e.1": {
+      "value": 1840869.2302183975,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.unspecified_supply_sensitivity.payback.a1_a5.concrete.remaining_debt_after_pv_life_tco2e.1"
+    },
+    "result.solar.unspecified_supply_sensitivity.payback.a1_a5.mass_timber.earliest_year": {
+      "value": 2033,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.unspecified_supply_sensitivity.payback.a1_a5.mass_timber.earliest_year"
+    },
+    "result.solar.unspecified_supply_sensitivity.payback.a1_a5.mass_timber.latest_year_if_all_corners_repay": {
+      "value": 2058,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.unspecified_supply_sensitivity.payback.a1_a5.mass_timber.latest_year_if_all_corners_repay"
+    },
+    "result.solar.unspecified_supply_sensitivity.payback.a1_a5.mass_timber.corners_without_payback": {
+      "value": 0,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.unspecified_supply_sensitivity.payback.a1_a5.mass_timber.corners_without_payback"
+    },
+    "result.solar.unspecified_supply_sensitivity.payback.a1_a5.mass_timber.corners": {
+      "value": 16,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.unspecified_supply_sensitivity.payback.a1_a5.mass_timber.corners"
+    },
+    "result.solar.unspecified_supply_sensitivity.payback.a1_a5.mass_timber.remaining_debt_after_pv_life_tco2e.0": {
+      "value": -28116979.97406198,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.unspecified_supply_sensitivity.payback.a1_a5.mass_timber.remaining_debt_after_pv_life_tco2e.0"
+    },
+    "result.solar.unspecified_supply_sensitivity.payback.a1_a5.mass_timber.remaining_debt_after_pv_life_tco2e.1": {
+      "value": -468041.9190318389,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.unspecified_supply_sensitivity.payback.a1_a5.mass_timber.remaining_debt_after_pv_life_tco2e.1"
+    },
+    "result.solar.unspecified_supply_sensitivity.payback.a_c.concrete.earliest_year": {
+      "value": 2036,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.unspecified_supply_sensitivity.payback.a_c.concrete.earliest_year"
+    },
+    "result.solar.unspecified_supply_sensitivity.payback.a_c.concrete.corners_without_payback": {
+      "value": 5,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.unspecified_supply_sensitivity.payback.a_c.concrete.corners_without_payback"
+    },
+    "result.solar.unspecified_supply_sensitivity.payback.a_c.concrete.corners": {
+      "value": 16,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.unspecified_supply_sensitivity.payback.a_c.concrete.corners"
+    },
+    "result.solar.unspecified_supply_sensitivity.payback.a_c.concrete.remaining_debt_after_pv_life_tco2e.0": {
+      "value": -24564197.65297398,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.unspecified_supply_sensitivity.payback.a_c.concrete.remaining_debt_after_pv_life_tco2e.0"
+    },
+    "result.solar.unspecified_supply_sensitivity.payback.a_c.concrete.remaining_debt_after_pv_life_tco2e.1": {
+      "value": 8652258.299785705,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.unspecified_supply_sensitivity.payback.a_c.concrete.remaining_debt_after_pv_life_tco2e.1"
+    },
+    "result.solar.unspecified_supply_sensitivity.payback.a_c.mass_timber.earliest_year": {
+      "value": 2034,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.unspecified_supply_sensitivity.payback.a_c.mass_timber.earliest_year"
+    },
+    "result.solar.unspecified_supply_sensitivity.payback.a_c.mass_timber.corners_without_payback": {
+      "value": 4,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.unspecified_supply_sensitivity.payback.a_c.mass_timber.corners_without_payback"
+    },
+    "result.solar.unspecified_supply_sensitivity.payback.a_c.mass_timber.corners": {
+      "value": 16,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.unspecified_supply_sensitivity.payback.a_c.mass_timber.corners"
+    },
+    "result.solar.unspecified_supply_sensitivity.payback.a_c.mass_timber.remaining_debt_after_pv_life_tco2e.0": {
+      "value": -26780942.10289398,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.unspecified_supply_sensitivity.payback.a_c.mass_timber.remaining_debt_after_pv_life_tco2e.0"
+    },
+    "result.solar.unspecified_supply_sensitivity.payback.a_c.mass_timber.remaining_debt_after_pv_life_tco2e.1": {
+      "value": 8085654.336779512,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.unspecified_supply_sensitivity.payback.a_c.mass_timber.remaining_debt_after_pv_life_tco2e.1"
+    },
+    "result.solar.zero_carbon_supply.gross_avoided_first_year_tco2e.0": {
+      "value": 0.0,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.zero_carbon_supply.gross_avoided_first_year_tco2e.0"
+    },
+    "result.solar.zero_carbon_supply.gross_avoided_first_year_tco2e.1": {
+      "value": 0.0,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.zero_carbon_supply.gross_avoided_first_year_tco2e.1"
+    },
+    "result.solar.zero_carbon_supply.payback.a1_a5.concrete.corners_without_payback": {
+      "value": 16,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.zero_carbon_supply.payback.a1_a5.concrete.corners_without_payback"
+    },
+    "result.solar.zero_carbon_supply.payback.a1_a5.concrete.corners": {
+      "value": 16,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.zero_carbon_supply.payback.a1_a5.concrete.corners"
+    },
+    "result.solar.zero_carbon_supply.payback.a1_a5.concrete.remaining_debt_after_pv_life_tco2e.0": {
+      "value": 5713192.644884816,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.zero_carbon_supply.payback.a1_a5.concrete.remaining_debt_after_pv_life_tco2e.0"
+    },
+    "result.solar.zero_carbon_supply.payback.a1_a5.concrete.remaining_debt_after_pv_life_tco2e.1": {
+      "value": 11435405.93065445,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.zero_carbon_supply.payback.a1_a5.concrete.remaining_debt_after_pv_life_tco2e.1"
+    },
+    "result.solar.zero_carbon_supply.payback.a1_a5.mass_timber.corners_without_payback": {
+      "value": 16,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.zero_carbon_supply.payback.a1_a5.mass_timber.corners_without_payback"
+    },
+    "result.solar.zero_carbon_supply.payback.a1_a5.mass_timber.corners": {
+      "value": 16,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.zero_carbon_supply.payback.a1_a5.mass_timber.corners"
+    },
+    "result.solar.zero_carbon_supply.payback.a1_a5.mass_timber.remaining_debt_after_pv_life_tco2e.0": {
+      "value": 3778034.6521168165,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.zero_carbon_supply.payback.a1_a5.mass_timber.remaining_debt_after_pv_life_tco2e.0"
+    },
+    "result.solar.zero_carbon_supply.payback.a1_a5.mass_timber.remaining_debt_after_pv_life_tco2e.1": {
+      "value": 9126494.781404214,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.zero_carbon_supply.payback.a1_a5.mass_timber.remaining_debt_after_pv_life_tco2e.1"
+    },
+    "result.solar.zero_carbon_supply.payback.a_c.concrete.corners_without_payback": {
+      "value": 16,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.zero_carbon_supply.payback.a_c.concrete.corners_without_payback"
+    },
+    "result.solar.zero_carbon_supply.payback.a_c.concrete.corners": {
+      "value": 16,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.zero_carbon_supply.payback.a_c.concrete.corners"
+    },
+    "result.solar.zero_carbon_supply.payback.a_c.concrete.remaining_debt_after_pv_life_tco2e.0": {
+      "value": 7330816.973204817,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.zero_carbon_supply.payback.a_c.concrete.remaining_debt_after_pv_life_tco2e.0"
+    },
+    "result.solar.zero_carbon_supply.payback.a_c.concrete.remaining_debt_after_pv_life_tco2e.1": {
+      "value": 18246795.00022176,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.zero_carbon_supply.payback.a_c.concrete.remaining_debt_after_pv_life_tco2e.1"
+    },
+    "result.solar.zero_carbon_supply.payback.a_c.mass_timber.corners_without_payback": {
+      "value": 16,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.zero_carbon_supply.payback.a_c.mass_timber.corners_without_payback"
+    },
+    "result.solar.zero_carbon_supply.payback.a_c.mass_timber.corners": {
+      "value": 16,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.zero_carbon_supply.payback.a_c.mass_timber.corners"
+    },
+    "result.solar.zero_carbon_supply.payback.a_c.mass_timber.remaining_debt_after_pv_life_tco2e.0": {
+      "value": 5114072.523284817,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.zero_carbon_supply.payback.a_c.mass_timber.remaining_debt_after_pv_life_tco2e.0"
+    },
+    "result.solar.zero_carbon_supply.payback.a_c.mass_timber.remaining_debt_after_pv_life_tco2e.1": {
+      "value": 17680191.037215564,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.zero_carbon_supply.payback.a_c.mass_timber.remaining_debt_after_pv_life_tco2e.1"
+    },
+    "result.solar.no_deployment.gross_avoided_first_year_tco2e.0": {
+      "value": 0.0,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.no_deployment.gross_avoided_first_year_tco2e.0"
+    },
+    "result.solar.no_deployment.gross_avoided_first_year_tco2e.1": {
+      "value": 0.0,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.solar.no_deployment.gross_avoided_first_year_tco2e.1"
+    },
+    "result.clf_crosscheck.a1_a5.0": {
+      "value": 5791494.508799999,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.clf_crosscheck.a1_a5.0"
+    },
+    "result.clf_crosscheck.a1_a5.1": {
+      "value": 9915569.352608379,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.clf_crosscheck.a1_a5.1"
+    },
+    "result.clf_crosscheck.a_c.0": {
+      "value": 8187974.9952,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.clf_crosscheck.a_c.0"
+    },
+    "result.clf_crosscheck.a_c.1": {
+      "value": 12546230.609422846,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.clf_crosscheck.a_c.1"
+    },
+    "result.pv_lifecycle_debt_tco2e.0": {
+      "value": 818511.6774761947,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.pv_lifecycle_debt_tco2e.0"
+    },
+    "result.pv_lifecycle_debt_tco2e.1": {
+      "value": 2832310.2490446107,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.pv_lifecycle_debt_tco2e.1"
+    },
+    "result.today_roof_reference_gross_avoided_tco2e_year.seattle_low.0": {
+      "value": 21432.036932452633,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.today_roof_reference_gross_avoided_tco2e_year.seattle_low.0"
+    },
+    "result.today_roof_reference_gross_avoided_tco2e_year.seattle_low.1": {
+      "value": 85728.14772981053,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.today_roof_reference_gross_avoided_tco2e_year.seattle_low.1"
+    },
+    "result.today_roof_reference_gross_avoided_tco2e_year.unspecified_supply_sensitivity.0": {
+      "value": 473249.15,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.today_roof_reference_gross_avoided_tco2e_year.unspecified_supply_sensitivity.0"
+    },
+    "result.today_roof_reference_gross_avoided_tco2e_year.unspecified_supply_sensitivity.1": {
+      "value": 1892996.6,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.today_roof_reference_gross_avoided_tco2e_year.unspecified_supply_sensitivity.1"
+    },
+    "result.today_roof_reference_gross_avoided_tco2e_year.zero_carbon_supply.0": {
+      "value": 0.0,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.today_roof_reference_gross_avoided_tco2e_year.zero_carbon_supply.0"
+    },
+    "result.today_roof_reference_gross_avoided_tco2e_year.zero_carbon_supply.1": {
+      "value": 0.0,
+      "unit": "see metric suffix and research doc",
+      "receipt": "seattle.lifecycle_carbon.compact_sponge.result.today_roof_reference_gross_avoided_tco2e_year.zero_carbon_supply.1"
+    }
+  }
+}
