@@ -1,0 +1,160 @@
+{
+  "ticket": "i108",
+  "analysis_type": "Retrospective historical evaluation with locally time-separated adaptation; not a blind foundation-model holdout",
+  "station": "9447130",
+  "target_units": "metres relative to NOAA MSL",
+  "source": "Previously frozen timeseries_scale/data/water_train.csv.gz, SHA256fe9a6b48c9341203b97c7e672ca93ce28f5d2412af82f1fc1ab0c01015e3355b",
+  "tide_warmup_year": 2015,
+  "local_training_years": [
+    2016,
+    2019
+  ],
+  "selection_year": 2020,
+  "uncertainty_calibration_year": 2021,
+  "retrospective_test_years": [
+    2022,
+    2023,
+    2024
+  ],
+  "physical_partitions": "Initially ONLY2015\u20132020yearfiles are uploaded to a freshVolume.2021uploadedafterselection;2022\u201324uploadedONLYafterparentanalysisprotocoland2021warningcalibrationreleasehashesfreeze. Trials cannot access files not yet uploaded. Record-day actual maximum is local-only in source_record_check.json, never uploaded with the worker manifest. Fresh v2 volume avoids exposing the earlier metadata copy to any training worker.",
+  "annual_tide_rule": "36-constituent fit on preceding366days, refitted at each year boundary; subsequent observed history may contain previous test-year measurements as causally available inputs, without refitting the learned forecast checkpoint",
+  "past_observation_lag_hours": 1,
+  "context_length_hours": 512,
+  "prediction_length": 25,
+  "horizons_hours": [
+    1,
+    6,
+    24
+  ],
+  "output_index_rule": "History endsorigin-1; outputindex0isunknownoriginhour; useindices1,6,24 to predictorigin+h",
+  "covariates": {
+    "past_only": [
+      "pressure",
+      "wind_u",
+      "wind_v",
+      "wind_speed"
+    ],
+    "known_future": [
+      "tide",
+      "hour_sin",
+      "hour_cos",
+      "doy_sin",
+      "doy_cos"
+    ]
+  },
+  "cohort": "Every UTC hour; all1/6/24hactuals andtideaddbackfinite,originand+24htargetsameyear,>=461/512finitepastresiduals,lag1target/pressure/windspeedandlag25residualfinite. One identical complete yearly cohort for every model. No error-based or event-based filtering.",
+  "chronos2": {
+    "id": "amazon/chronos-2",
+    "revision": "29ec3766d36d6f73f0696f85560a422f50e8498c",
+    "license": "Apache-2.0",
+    "parameters_publisher": 120000000,
+    "mode": "full",
+    "optimizer_steps": 1000,
+    "batch_size": 256,
+    "seeds": [
+      0,
+      1
+    ],
+    "learning_rates": [
+      1e-06,
+      1e-05
+    ],
+    "training_items": "four complete calendar-year residual/weather/calendar/tide items2016\u20132019",
+    "internal_validation": false
+  },
+  "lightgbm": {
+    "variant": "past regional weather +gauge",
+    "num_leaves": [
+      15,
+      31,
+      63
+    ],
+    "n_estimators": 600,
+    "learning_rate": 0.05,
+    "min_child_samples": 80,
+    "early_stopping_rounds": 35,
+    "seed": 0
+  },
+  "selection": "All four complete1000step neural trials required; lowest mean2020MAEacross1/6/24h, ties lowerLRthenSeed. Nine GBM fits required; choose lowest2020MAEperhorizon,tiesfewestleaves. No2021calibration or2022\u201324test metric enters selection.",
+  "fixed_baselines": [
+    "annual harmonic tide_only",
+    "last available residual plus known tide (surge_persistence)",
+    "last available raw water level (level_persistence)"
+  ],
+  "inference": {
+    "cross_learning": false,
+    "batch_size_including_covariates": 256,
+    "origin_chunk_size": 1024,
+    "quantiles_exported": [
+      0.5,
+      0.9
+    ]
+  },
+  "primary_warning_protocol": "Parent-owned separately frozen event protocol; common development-only one-sided q90(actual-median) margin calibrated on2021; nativeChronosq90 retained as supplementary comparison",
+  "test_guard": "Exclusive once-only marker before opening each calibration/test year; frozen protocol,data andselected-checkpoint hashes verified before evaluation. Do not alter selection after test outcomes.",
+  "foundation_overlap": "Unknown source-corpus overlap; Chronos foundation checkpoint may have seen2022\u201324 Seattle observations. This is a historical holdout only of this project's local training/selection. Previously published experiments already studied this raw period.",
+  "operational_limits": "Retrospective quality-controlled hourly observations; publication latency and source revisions not reconstructed. Regional Port Townsend past weather, not future weather forecasts. Water-level thresholds do not establish physical inundation, evacuation need or matched DEM datum.",
+  "resource_bounds": {
+    "neural_trials": {
+      "count": 4,
+      "gpu": "H100",
+      "cpu": 8,
+      "memory_mib": 16384,
+      "timeout_seconds": 900,
+      "retries": 0
+    },
+    "smoke": {
+      "count": 1,
+      "gpu": "H100",
+      "cpu": 8,
+      "memory_mib": 16384,
+      "timeout_seconds": 180,
+      "retries": 0
+    },
+    "year_evaluations": {
+      "count": 4,
+      "gpu": "H100",
+      "cpu": 8,
+      "memory_mib": 16384,
+      "timeout_seconds": 900,
+      "retries": 0
+    },
+    "baseline_trials": {
+      "count": 9,
+      "cpu": 4,
+      "memory_mib": 4096,
+      "timeout_seconds": 300,
+      "retries": 0
+    },
+    "cpu_warm": {
+      "count": 3,
+      "cpu": 4,
+      "memory_mib": 8192,
+      "timeout_seconds": 300,
+      "retries": 0
+    },
+    "selection": {
+      "count": 1,
+      "cpu": 4,
+      "memory_mib": 4096,
+      "timeout_seconds": 180,
+      "retries": 0
+    }
+  },
+  "budget": {
+    "entire_current_round_authorized_usd": 80,
+    "parent_additional_ticket_reservation_usd": 12,
+    "historical_configured_compute_upper_bound_usd": 10.07288,
+    "rates_observed_2026_12_06_utc": {
+      "H100_per_hour": 4.29,
+      "cpu_per_core_hour": 0.0473,
+      "memory_per_gib_hour": 0.008
+    },
+    "caveat": "Compute bound counts every configured function timeout once, retries0; image builds, storage, transfer and additional failed attempts draw remaining reserve. Missing billing is not free. No deployment or account setting changes."
+  },
+  "data_manifest_sha256": "14300165fc36cca4905eba715816b721cfb7b03ee931a1fdcfbfb38ea0e53c87",
+  "source_code_sha256": {
+    "history.py": "924cd2034476b425b757a542780acd20c158d2128bba2c3be32e8f486f430d57",
+    "modal_job.py": "b4421e6cc6254dd981af7768e2edaae3a649919fd7bf1863f35ea128b421c168"
+  }
+}

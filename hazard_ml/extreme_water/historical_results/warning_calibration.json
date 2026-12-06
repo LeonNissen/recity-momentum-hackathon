@@ -1,0 +1,118 @@
+{
+  "created_utc": "2026-12-06T05:27:35.642323+00:00",
+  "period": "2021",
+  "analysis_protocol_sha256": "243472aeb68f578b7d2f14904fe18c292a898d7c877dd03d55aa36606cd129f8",
+  "selection_sha256": "11bf38294c7e4d56596ed6ac71529144ce7510991629286d54e9705371ad2db7",
+  "source_sha256": {
+    "historical_results/year-2021/chronos2_finetuned.csv.gz": "4834059c5c02f78ed2614eef585f1acdb543d9463f5853bcc84fabc1819511d8",
+    "historical_results/year-2021/chronos2_native_q90.csv.gz": "4dccc7712d23a6ed3f81e6e7940974fb8766a64943a6fcbc199d54092e6a7cc3",
+    "historical_results/year-2021/lightgbm_weather.csv.gz": "246136ab00e1609b45d8d57449da2be48b989ecfb2b10c686e5930beeacda858",
+    "historical_results/year-2021/tide_only.csv.gz": "ac32d4b6bd15949549ad564c87165e00b9ca0249e5b909e6b668fa58223d518d",
+    "historical_results/year-2021/surge_persistence.csv.gz": "b820a8e7f5427fafa4816f0f222c9f16179dd4ae3cc73b77dfe63b616ab8916b",
+    "historical_results/year-2021/level_persistence.csv.gz": "11221a25cba603c009119fff7980a91fab07b40e44ab63bdffce88344d0981f0"
+  },
+  "models": {
+    "chronos2_finetuned": {
+      "1": {
+        "samples": 8711,
+        "margin_m": 0.03400308000000002,
+        "nominal_quantile": 0.9,
+        "development_coverage": 0.900011479738262
+      },
+      "6": {
+        "samples": 8711,
+        "margin_m": 0.05727179999999987,
+        "nominal_quantile": 0.9,
+        "development_coverage": 0.900011479738262
+      },
+      "24": {
+        "samples": 8711,
+        "margin_m": 0.11179777000000002,
+        "nominal_quantile": 0.9,
+        "development_coverage": 0.900011479738262
+      }
+    },
+    "lightgbm_refit": {
+      "1": {
+        "samples": 8711,
+        "margin_m": 0.03922209241157215,
+        "nominal_quantile": 0.9,
+        "development_coverage": 0.900011479738262
+      },
+      "6": {
+        "samples": 8711,
+        "margin_m": 0.07868826248802185,
+        "nominal_quantile": 0.9,
+        "development_coverage": 0.900011479738262
+      },
+      "24": {
+        "samples": 8711,
+        "margin_m": 0.10825137593650025,
+        "nominal_quantile": 0.9,
+        "development_coverage": 0.900011479738262
+      }
+    },
+    "tide_only": {
+      "1": {
+        "samples": 8711,
+        "margin_m": 0.1800791319085313,
+        "nominal_quantile": 0.9,
+        "development_coverage": 0.900011479738262
+      },
+      "6": {
+        "samples": 8711,
+        "margin_m": 0.18107343030134848,
+        "nominal_quantile": 0.9,
+        "development_coverage": 0.900011479738262
+      },
+      "24": {
+        "samples": 8711,
+        "margin_m": 0.17832500770953197,
+        "nominal_quantile": 0.9,
+        "development_coverage": 0.900011479738262
+      }
+    },
+    "surge_persistence": {
+      "1": {
+        "samples": 8711,
+        "margin_m": 0.07304031234971164,
+        "nominal_quantile": 0.9,
+        "development_coverage": 0.900011479738262
+      },
+      "6": {
+        "samples": 8711,
+        "margin_m": 0.1404758737143974,
+        "nominal_quantile": 0.9,
+        "development_coverage": 0.900011479738262
+      },
+      "24": {
+        "samples": 8711,
+        "margin_m": 0.11439826955121535,
+        "nominal_quantile": 0.9,
+        "development_coverage": 0.900011479738262
+      }
+    },
+    "level_persistence": {
+      "1": {
+        "samples": 8711,
+        "margin_m": 1.179,
+        "nominal_quantile": 0.9,
+        "development_coverage": 0.900011479738262
+      },
+      "6": {
+        "samples": 8711,
+        "margin_m": 2.753,
+        "nominal_quantile": 0.9,
+        "development_coverage": 0.900011479738262
+      },
+      "24": {
+        "samples": 8711,
+        "margin_m": 0.32399999999999995,
+        "nominal_quantile": 0.9,
+        "development_coverage": 0.9002410745035013
+      }
+    }
+  },
+  "test_predictions_opened": false,
+  "caveat": "Fixed empirical all-hour margins, not a guaranteed extreme-event prediction interval"
+}

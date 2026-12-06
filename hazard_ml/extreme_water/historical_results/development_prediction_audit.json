@@ -1,0 +1,24 @@
+{
+  "checked": [
+    {
+      "year": 2020,
+      "models": 6,
+      "origins_per_model": 8653
+    },
+    {
+      "year": 2021,
+      "models": 6,
+      "origins_per_model": 8711
+    }
+  ],
+  "validated_model_origin_horizon_forecasts": 312552,
+  "assertions": [
+    "all_model_origins_equal",
+    "all_model_actuals_equal",
+    "all_target_times_origin_plus_h",
+    "all_actuals_match_source",
+    "all_predictions_finite",
+    "unique_ordered_origins"
+  ],
+  "selection_sha256": "11bf38294c7e4d56596ed6ac71529144ce7510991629286d54e9705371ad2db7"
+}

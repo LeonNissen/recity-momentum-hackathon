@@ -1,0 +1,115 @@
+{
+  "created_utc": "2026-12-06T13:04:52.207444+00:00",
+  "margin_year": 2021,
+  "selection_sha256": "bfaf703827285bcc9a6831a9e950afacc8ec8ed2b8b746ca03aef228c40b11c3",
+  "input_sha256": {
+    "historical_results/year-2021/metrics.json": "f90bd934e63910d7b42411cabea399a5951b2bd3bdf510f4377d0cc5339d2546",
+    "historical_data/water-2021.csv.gz": "289033b27cd7c0bdcf0e9f5e9281c476ac6458e382568dd45175a8bd53efad59",
+    "historical_results/year-2021/chronos2_finetuned.csv.gz": "4834059c5c02f78ed2614eef585f1acdb543d9463f5853bcc84fabc1819511d8",
+    "historical_results/year-2021/lightgbm_weather.csv.gz": "246136ab00e1609b45d8d57449da2be48b989ecfb2b10c686e5930beeacda858",
+    "historical_results/year-2021/chronos2_native_q90.csv.gz": "4dccc7712d23a6ed3f81e6e7940974fb8766a64943a6fcbc199d54092e6a7cc3",
+    "historical_results/year-2021/tide_only.csv.gz": "ac32d4b6bd15949549ad564c87165e00b9ca0249e5b909e6b668fa58223d518d"
+  },
+  "models": {
+    "chronos2_finetuned": {
+      "1": {
+        "samples": 8711,
+        "margin_m": 0.03400308000000002,
+        "nominal_quantile": 0.9,
+        "development_coverage": 0.900011479738262
+      },
+      "6": {
+        "samples": 8711,
+        "margin_m": 0.05727179999999987,
+        "nominal_quantile": 0.9,
+        "development_coverage": 0.900011479738262
+      },
+      "24": {
+        "samples": 8711,
+        "margin_m": 0.11179777000000002,
+        "nominal_quantile": 0.9,
+        "development_coverage": 0.900011479738262
+      }
+    },
+    "lightgbm_weather": {
+      "1": {
+        "samples": 8711,
+        "margin_m": 0.03922209241157215,
+        "nominal_quantile": 0.9,
+        "development_coverage": 0.900011479738262
+      },
+      "6": {
+        "samples": 8711,
+        "margin_m": 0.07868826248802185,
+        "nominal_quantile": 0.9,
+        "development_coverage": 0.900011479738262
+      },
+      "24": {
+        "samples": 8711,
+        "margin_m": 0.10825137593650025,
+        "nominal_quantile": 0.9,
+        "development_coverage": 0.900011479738262
+      }
+    },
+    "chronos2_native_q90": {
+      "1": {
+        "samples": 8711,
+        "margin_m": 0.003541999999999934,
+        "nominal_quantile": 0.9,
+        "development_coverage": 0.900011479738262
+      },
+      "6": {
+        "samples": 8711,
+        "margin_m": 0.01412796999999999,
+        "nominal_quantile": 0.9,
+        "development_coverage": 0.900011479738262
+      },
+      "24": {
+        "samples": 8711,
+        "margin_m": 0.036996039999999994,
+        "nominal_quantile": 0.9,
+        "development_coverage": 0.900011479738262
+      }
+    },
+    "blend_mae": {
+      "1": {
+        "samples": 8711,
+        "margin_m": 0.033253315185991644,
+        "nominal_quantile": 0.9,
+        "development_coverage": 0.900011479738262
+      },
+      "6": {
+        "samples": 8711,
+        "margin_m": 0.05867701269548309,
+        "nominal_quantile": 0.9,
+        "development_coverage": 0.900011479738262
+      },
+      "24": {
+        "samples": 8711,
+        "margin_m": 0.10691933792015917,
+        "nominal_quantile": 0.9,
+        "development_coverage": 0.900011479738262
+      }
+    },
+    "blend_surge": {
+      "1": {
+        "samples": 8711,
+        "margin_m": 0.033601105704983036,
+        "nominal_quantile": 0.9,
+        "development_coverage": 0.900011479738262
+      },
+      "6": {
+        "samples": 8711,
+        "margin_m": 0.05782767748931694,
+        "nominal_quantile": 0.9,
+        "development_coverage": 0.900011479738262
+      },
+      "24": {
+        "samples": 8711,
+        "margin_m": 0.10665896976806577,
+        "nominal_quantile": 0.9,
+        "development_coverage": 0.900011479738262
+      }
+    }
+  }
+}

@@ -1,0 +1,1438 @@
+{
+  "reviewer": "AI reviewer (Codex), not a human",
+  "scored_at_utc": "2026-12-06T07:42:31.822494+00:00",
+  "label_lock_commit": "d73fda6a9ebee563dfea8bce1a50b903600f3e3d",
+  "labels_path": "bonus_model/results/seattle/codex-blind-labels-20261206.geojson",
+  "labels_sha256": "02900a1c0093d4ee50f2ddc8426301e84fc45be12aa0153fe114981d129a8f2e",
+  "anonymous_packet_sha256": "d48312de76de6c16869c6baf5414ac34493fe0c764ac849305bad9d2618228de",
+  "finds_geojson_sha256": "b3029143c437d8e3da2508f543ffc25bfb1b6d7a2483d4d466041fb5a32f02dc",
+  "scorer_sha256": "33b1a87884d74ca41e84c1de46aaca08fa8853c09bf0409223d8b192e555d270",
+  "score_command": "uv run python bonus_model/review_seattle.py --score bonus_model/results/seattle/codex-blind-labels-20261206.geojson",
+  "protocol_counts": {
+    "all": {
+      "agree": 65,
+      "disagree": 0,
+      "uncertain": 4,
+      "missing": 0
+    },
+    "green": {
+      "agree": 26,
+      "disagree": 0,
+      "uncertain": 0,
+      "missing": 0
+    },
+    "landslide": {
+      "agree": 34,
+      "disagree": 0,
+      "uncertain": 2,
+      "missing": 0
+    },
+    "green/landslide": {
+      "agree": 19,
+      "disagree": 0,
+      "uncertain": 0,
+      "missing": 0
+    },
+    "built": {
+      "agree": 39,
+      "disagree": 0,
+      "uncertain": 4,
+      "missing": 0
+    },
+    "built/landslide": {
+      "agree": 15,
+      "disagree": 0,
+      "uncertain": 2,
+      "missing": 0
+    },
+    "liquefaction": {
+      "agree": 30,
+      "disagree": 0,
+      "uncertain": 3,
+      "missing": 0
+    },
+    "built/liquefaction": {
+      "agree": 25,
+      "disagree": 0,
+      "uncertain": 3,
+      "missing": 0
+    },
+    "wildfire": {
+      "agree": 16,
+      "disagree": 0,
+      "uncertain": 0,
+      "missing": 0
+    },
+    "green/wildfire": {
+      "agree": 16,
+      "disagree": 0,
+      "uncertain": 0,
+      "missing": 0
+    },
+    "green/liquefaction": {
+      "agree": 5,
+      "disagree": 0,
+      "uncertain": 0,
+      "missing": 0
+    },
+    "flood_river": {
+      "agree": 15,
+      "disagree": 0,
+      "uncertain": 0,
+      "missing": 0
+    },
+    "built/flood_river": {
+      "agree": 15,
+      "disagree": 0,
+      "uncertain": 0,
+      "missing": 0
+    },
+    "flood_coast": {
+      "agree": 1,
+      "disagree": 0,
+      "uncertain": 0,
+      "missing": 0
+    },
+    "built/flood_coast": {
+      "agree": 1,
+      "disagree": 0,
+      "uncertain": 0,
+      "missing": 0
+    }
+  },
+  "agreement_among_decisive": {
+    "all": {
+      "agree": 65,
+      "decisive": 65,
+      "fraction": 1.0
+    },
+    "green": {
+      "agree": 26,
+      "decisive": 26,
+      "fraction": 1.0
+    },
+    "landslide": {
+      "agree": 34,
+      "decisive": 34,
+      "fraction": 1.0
+    },
+    "green/landslide": {
+      "agree": 19,
+      "decisive": 19,
+      "fraction": 1.0
+    },
+    "built": {
+      "agree": 39,
+      "decisive": 39,
+      "fraction": 1.0
+    },
+    "built/landslide": {
+      "agree": 15,
+      "decisive": 15,
+      "fraction": 1.0
+    },
+    "liquefaction": {
+      "agree": 30,
+      "decisive": 30,
+      "fraction": 1.0
+    },
+    "built/liquefaction": {
+      "agree": 25,
+      "decisive": 25,
+      "fraction": 1.0
+    },
+    "wildfire": {
+      "agree": 16,
+      "decisive": 16,
+      "fraction": 1.0
+    },
+    "green/wildfire": {
+      "agree": 16,
+      "decisive": 16,
+      "fraction": 1.0
+    },
+    "green/liquefaction": {
+      "agree": 5,
+      "decisive": 5,
+      "fraction": 1.0
+    },
+    "flood_river": {
+      "agree": 15,
+      "decisive": 15,
+      "fraction": 1.0
+    },
+    "built/flood_river": {
+      "agree": 15,
+      "decisive": 15,
+      "fraction": 1.0
+    },
+    "flood_coast": {
+      "agree": 1,
+      "decisive": 1,
+      "fraction": 1.0
+    },
+    "built/flood_coast": {
+      "agree": 1,
+      "decisive": 1,
+      "fraction": 1.0
+    }
+  },
+  "disagreements": [],
+  "uncertain_cases": [
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "6b97a9feeea9",
+      "review_index": 4,
+      "find_id": "seattle-089",
+      "model_class": "built",
+      "label": "uncertain",
+      "tentative_class": "built",
+      "confidence": "low",
+      "uncertain": "yes",
+      "outcome": "uncertain",
+      "hazards": {
+        "liquefaction": 1.0
+      },
+      "why": "Housing roofs and paved streets alternate with lawns, including a large open lawn at lower right; whole-box majority is marginal"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "470983548cfb",
+      "review_index": 11,
+      "find_id": "seattle-094",
+      "model_class": "built",
+      "label": "uncertain",
+      "tentative_class": "built",
+      "confidence": "low",
+      "uncertain": "yes",
+      "outcome": "uncertain",
+      "hazards": {
+        "liquefaction": 1.0
+      },
+      "why": "Small houses, alleys and edge streets are closely interspersed with lawns and tree crowns; developed versus vegetated cover is close"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "121e95bc61f9",
+      "review_index": 33,
+      "find_id": "seattle-088",
+      "model_class": "built",
+      "label": "uncertain",
+      "tentative_class": "built",
+      "confidence": "low",
+      "uncertain": "yes",
+      "outcome": "uncertain",
+      "hazards": {
+        "landslide": 1.0,
+        "liquefaction": 1.0
+      },
+      "why": "Narrow houses, alleys and edge streets are mixed with broad leafy crowns and lawns; whole-box cover majority is marginal"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "b4df0e097c9f",
+      "review_index": 61,
+      "find_id": "seattle-071",
+      "model_class": "built",
+      "label": "uncertain",
+      "tentative_class": "built",
+      "confidence": "low",
+      "uncertain": "yes",
+      "outcome": "uncertain",
+      "hazards": {
+        "landslide": 1.0
+      },
+      "why": "House roofs and several streets are interspersed with large lawns and dense tree crowns; whole-box developed majority is not secure"
+    }
+  ],
+  "recommendation": {
+    "status": "Proposal by AI reviewer (Codex), not a human; not adopted; Felix decides",
+    "drop_find_ids": [
+      "seattle-071",
+      "seattle-088",
+      "seattle-089",
+      "seattle-094"
+    ],
+    "retained_count": 65,
+    "original_count": 69,
+    "reason": "Four mixed-cover boxes lack a secure whole-box dominant cover; no definite errors found",
+    "formula": "E_before=10*(65*r+4*q)/69; E_after=10*r; gain=40*(r-q)/69; r is mean judge correctness of retained agreements, q of uncertain boxes",
+    "scenarios": [
+      {
+        "assumed_retained_correctness": 1,
+        "assumed_uncertain_correctness": 0,
+        "expected_before": 9.420289855072463,
+        "expected_after": 10,
+        "expected_gain": 0.5797101449275363
+      },
+      {
+        "assumed_retained_correctness": 1,
+        "assumed_uncertain_correctness": 0.5,
+        "expected_before": 9.710144927536232,
+        "expected_after": 10,
+        "expected_gain": 0.2898550724637681
+      },
+      {
+        "assumed_retained_correctness": 1,
+        "assumed_uncertain_correctness": 1,
+        "expected_before": 10.0,
+        "expected_after": 10,
+        "expected_gain": 0.0
+      }
+    ],
+    "limitation": "Conditional sensitivity analysis, not an empirical judge-score forecast: r and q are unmeasured; AI agreement is not ground truth; retained set is selected on this review"
+  },
+  "checks": {
+    "boxes_preserved": 69,
+    "unique_cases": 69,
+    "imagery_sources_present": 69,
+    "imagery_years_present": 69,
+    "no_confident_disagreements": true
+  },
+  "limitations": [
+    "AI reviewer (Codex), not a human; one independent model-family review, zero human labels",
+    "Only anonymous whole-box dominant land cover assessed; hazards, pixel accuracy and building counts not independently validated",
+    "Public King County/EagleView 2025 mosaic; exact flight date unknown relative to target 2025-06-08",
+    "Counts cover all 69 reported boxes once, not the separate 10 presentation finds; hazard groups overlap",
+    "Class is tentative for uncertain boxes; frozen scorer uses label=uncertain and does not score them as agreement"
+  ],
+  "cases": [
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "1c0673ab15cf",
+      "review_index": 1,
+      "find_id": "seattle-026",
+      "model_class": "green",
+      "label": "green",
+      "tentative_class": "green",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "landslide": 1.0
+      },
+      "why": "Continuous dense tree canopy with a narrow trail and small openings; vegetation clearly dominates"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "738c238811f8",
+      "review_index": 2,
+      "find_id": "seattle-079",
+      "model_class": "built",
+      "label": "built",
+      "tentative_class": "built",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "landslide": 1.0,
+        "liquefaction": 1.0
+      },
+      "why": "Large building roofs, roads, driveways and parking dominate; scattered trees and small lawns"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "58984457a7e7",
+      "review_index": 3,
+      "find_id": "seattle-055",
+      "model_class": "built",
+      "label": "built",
+      "tentative_class": "built",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "liquefaction": 1.0
+      },
+      "why": "Closely spaced large roofs and intersecting streets dominate, with narrow planted strips"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "6b97a9feeea9",
+      "review_index": 4,
+      "find_id": "seattle-089",
+      "model_class": "built",
+      "label": "uncertain",
+      "tentative_class": "built",
+      "confidence": "low",
+      "uncertain": "yes",
+      "outcome": "uncertain",
+      "hazards": {
+        "liquefaction": 1.0
+      },
+      "why": "Housing roofs and paved streets alternate with lawns, including a large open lawn at lower right; whole-box majority is marginal"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "c2ed3bac97f7",
+      "review_index": 5,
+      "find_id": "seattle-009",
+      "model_class": "green",
+      "label": "green",
+      "tentative_class": "green",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "landslide": 1.0,
+        "wildfire": 0.72
+      },
+      "why": "Dense continuous leafy canopy with dark crown shadows and almost no developed surface"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "b7457b51a662",
+      "review_index": 6,
+      "find_id": "seattle-040",
+      "model_class": "green",
+      "label": "green",
+      "tentative_class": "green",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "landslide": 1.0,
+        "liquefaction": 1.0
+      },
+      "why": "Woodland canopy across almost the entire box; a narrow linear clearing crosses the lower half"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "5a824e21872f",
+      "review_index": 7,
+      "find_id": "seattle-062",
+      "model_class": "built",
+      "label": "built",
+      "tentative_class": "built",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "landslide": 1.0
+      },
+      "why": "Large flat roofs, streets and parking dominate the box; small planted patches"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "42bb1745326f",
+      "review_index": 8,
+      "find_id": "seattle-029",
+      "model_class": "green",
+      "label": "green",
+      "tentative_class": "green",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "landslide": 1.0,
+        "wildfire": 1.0
+      },
+      "why": "Near-continuous woodland crowns; a narrow trail or clearing at the lower edge"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "a91e042cde0a",
+      "review_index": 9,
+      "find_id": "seattle-027",
+      "model_class": "green",
+      "label": "green",
+      "tentative_class": "green",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "wildfire": 1.0
+      },
+      "why": "Dense tree canopy with crown shadows and a small light opening; vegetation dominates"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "25fa3eae19a6",
+      "review_index": 10,
+      "find_id": "seattle-080",
+      "model_class": "built",
+      "label": "built",
+      "tentative_class": "built",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "landslide": 1.0
+      },
+      "why": "Flat-roofed buildings, broad streets and paved parking cover most of the box"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "470983548cfb",
+      "review_index": 11,
+      "find_id": "seattle-094",
+      "model_class": "built",
+      "label": "uncertain",
+      "tentative_class": "built",
+      "confidence": "low",
+      "uncertain": "yes",
+      "outcome": "uncertain",
+      "hazards": {
+        "liquefaction": 1.0
+      },
+      "why": "Small houses, alleys and edge streets are closely interspersed with lawns and tree crowns; developed versus vegetated cover is close"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "7828877972d6",
+      "review_index": 12,
+      "find_id": "seattle-065",
+      "model_class": "built",
+      "label": "built",
+      "tentative_class": "built",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "flood_river": 1.0
+      },
+      "why": "Broad roofs, parking and intersecting paved roads dominate; only small planted areas"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "cf8c45abf001",
+      "review_index": 13,
+      "find_id": "seattle-006",
+      "model_class": "green",
+      "label": "green",
+      "tentative_class": "green",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "landslide": 1.0
+      },
+      "why": "Woodland canopy and crown shadows fill almost the entire box"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "990b975e7ebd",
+      "review_index": 14,
+      "find_id": "seattle-031",
+      "model_class": "green",
+      "label": "green",
+      "tentative_class": "green",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "landslide": 1.0,
+        "wildfire": 1.0
+      },
+      "why": "Continuous tree crowns with a few open branches and shadows; no substantial paved area"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "00c2f532404d",
+      "review_index": 15,
+      "find_id": "seattle-058",
+      "model_class": "built",
+      "label": "built",
+      "tentative_class": "built",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "liquefaction": 1.0
+      },
+      "why": "Large parking lot, flat building roofs and roads dominate the box"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "bb2495951150",
+      "review_index": 16,
+      "find_id": "seattle-047",
+      "model_class": "built",
+      "label": "built",
+      "tentative_class": "built",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "liquefaction": 1.0
+      },
+      "why": "Dense large building roofs and paved streets with small scattered trees"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "f0f97c693c58",
+      "review_index": 17,
+      "find_id": "seattle-054",
+      "model_class": "built",
+      "label": "built",
+      "tentative_class": "built",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "liquefaction": 1.0
+      },
+      "why": "Building roofs, alleys, parking and edge streets dominate; a small garden plot and lawns remain"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "9f56b9290a5c",
+      "review_index": 18,
+      "find_id": "seattle-076",
+      "model_class": "built",
+      "label": "built",
+      "tentative_class": "built",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "liquefaction": 1.0
+      },
+      "why": "A wide paved road, large roofs and parking occupy most of the box; narrow planted strips"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "10d7fec91bab",
+      "review_index": 19,
+      "find_id": "seattle-066",
+      "model_class": "built",
+      "label": "built",
+      "tentative_class": "built",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "landslide": 1.0
+      },
+      "why": "Large commercial roofs, parking and streets occupy most of the box"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "d34a8f1dc9b8",
+      "review_index": 20,
+      "find_id": "seattle-074",
+      "model_class": "built",
+      "label": "built",
+      "tentative_class": "built",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "liquefaction": 1.0
+      },
+      "why": "Building roofs, a broad diagonal road and paved lots dominate; one grass plot at upper left"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "dff7675a0e8a",
+      "review_index": 21,
+      "find_id": "seattle-010",
+      "model_class": "green",
+      "label": "green",
+      "tentative_class": "green",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "landslide": 1.0
+      },
+      "why": "Dense continuous leafy canopy and crown shadows throughout the box"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "4c3685c25bef",
+      "review_index": 22,
+      "find_id": "seattle-030",
+      "model_class": "green",
+      "label": "green",
+      "tentative_class": "green",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "wildfire": 1.0
+      },
+      "why": "Woodland crowns dominate; a small path or clearing touches the left edge"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "4e2be3fe513f",
+      "review_index": 23,
+      "find_id": "seattle-042",
+      "model_class": "green",
+      "label": "green",
+      "tentative_class": "green",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "liquefaction": 1.0,
+        "wildfire": 1.0
+      },
+      "why": "Tree canopy fills the box; softer image detail does not obscure the vegetation pattern"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "fb9aebb2c67d",
+      "review_index": 24,
+      "find_id": "seattle-013",
+      "model_class": "green",
+      "label": "green",
+      "tentative_class": "green",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "landslide": 1.0,
+        "wildfire": 1.0
+      },
+      "why": "Continuous dense trees and shadows; no substantial development visible"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "64852b7ede22",
+      "review_index": 25,
+      "find_id": "seattle-070",
+      "model_class": "built",
+      "label": "built",
+      "tentative_class": "built",
+      "confidence": "medium",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "landslide": 1.0
+      },
+      "why": "House roofs, paved streets and alleys together appear to exceed lawns and tree crowns; vegetated yards are substantial"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "9690cccf33a5",
+      "review_index": 26,
+      "find_id": "seattle-072",
+      "model_class": "built",
+      "label": "built",
+      "tentative_class": "built",
+      "confidence": "medium",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "landslide": 1.0
+      },
+      "why": "Curving roads and closely spaced residential roofs dominate together; lawns and trees fill the gaps"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "d0ea1e475a8b",
+      "review_index": 27,
+      "find_id": "seattle-082",
+      "model_class": "built",
+      "label": "built",
+      "tentative_class": "built",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "flood_river": 1.0,
+        "liquefaction": 0.73
+      },
+      "why": "Closely spaced large roofs, streets and a paved parking lot dominate"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "e692418f4c7c",
+      "review_index": 28,
+      "find_id": "seattle-097",
+      "model_class": "built",
+      "label": "built",
+      "tentative_class": "built",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "flood_river": 0.88,
+        "liquefaction": 1.0
+      },
+      "why": "Very large roofs, paved parking and a diagonal street occupy nearly all the box"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "6a34cf9db368",
+      "review_index": 29,
+      "find_id": "seattle-073",
+      "model_class": "built",
+      "label": "built",
+      "tentative_class": "built",
+      "confidence": "medium",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "landslide": 1.0
+      },
+      "why": "Intersecting streets and residential roofs together dominate; small lawns and trees remain between houses"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "f7a4ce1513c9",
+      "review_index": 30,
+      "find_id": "seattle-046",
+      "model_class": "green",
+      "label": "green",
+      "tentative_class": "green",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "landslide": 1.0,
+        "liquefaction": 0.5
+      },
+      "why": "Dense continuous tree canopy with a small central opening"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "b390b8dc75de",
+      "review_index": 31,
+      "find_id": "seattle-090",
+      "model_class": "built",
+      "label": "built",
+      "tentative_class": "built",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "liquefaction": 1.0
+      },
+      "why": "Large building roofs, a large parking lot and intersecting streets dominate"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "e5a74f0670f1",
+      "review_index": 32,
+      "find_id": "seattle-011",
+      "model_class": "green",
+      "label": "green",
+      "tentative_class": "green",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "landslide": 1.0
+      },
+      "why": "Continuous woodland crowns and shadow; no substantial developed surface"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "121e95bc61f9",
+      "review_index": 33,
+      "find_id": "seattle-088",
+      "model_class": "built",
+      "label": "uncertain",
+      "tentative_class": "built",
+      "confidence": "low",
+      "uncertain": "yes",
+      "outcome": "uncertain",
+      "hazards": {
+        "landslide": 1.0,
+        "liquefaction": 1.0
+      },
+      "why": "Narrow houses, alleys and edge streets are mixed with broad leafy crowns and lawns; whole-box cover majority is marginal"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "982c3fe8a28d",
+      "review_index": 34,
+      "find_id": "seattle-038",
+      "model_class": "green",
+      "label": "green",
+      "tentative_class": "green",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "liquefaction": 1.0
+      },
+      "why": "Dense tree canopy and crown shadows across the box"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "a3567dfa8840",
+      "review_index": 35,
+      "find_id": "seattle-083",
+      "model_class": "built",
+      "label": "built",
+      "tentative_class": "built",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "flood_river": 1.0,
+        "landslide": 1.0,
+        "liquefaction": 1.0
+      },
+      "why": "Large roofs, paved parking and a broad road dominate almost the whole box"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "b3b54c127f24",
+      "review_index": 36,
+      "find_id": "seattle-012",
+      "model_class": "green",
+      "label": "green",
+      "tentative_class": "green",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "landslide": 1.0,
+        "wildfire": 0.76
+      },
+      "why": "Dense leafy woodland with small canopy gaps; vegetation dominates"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "eb81816cd750",
+      "review_index": 37,
+      "find_id": "seattle-001",
+      "model_class": "green",
+      "label": "green",
+      "tentative_class": "green",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "landslide": 1.0,
+        "wildfire": 1.0
+      },
+      "why": "Dense woodland crowns and small vegetated openings dominate the whole box"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "6e1efb4f280d",
+      "review_index": 38,
+      "find_id": "seattle-092",
+      "model_class": "built",
+      "label": "built",
+      "tentative_class": "built",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "flood_river": 1.0
+      },
+      "why": "Large roofs, roads, parking and paved yards fill almost the entire box"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "ace4a47b7e28",
+      "review_index": 39,
+      "find_id": "seattle-084",
+      "model_class": "built",
+      "label": "built",
+      "tentative_class": "built",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "flood_river": 1.0,
+        "liquefaction": 1.0
+      },
+      "why": "Industrial roofs, a broad street and paved storage yards dominate"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "7731a39f8a78",
+      "review_index": 40,
+      "find_id": "seattle-093",
+      "model_class": "built",
+      "label": "built",
+      "tentative_class": "built",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "flood_river": 1.0,
+        "liquefaction": 1.0
+      },
+      "why": "Large light roofs, parking lots and a wide street occupy nearly all the box"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "fb411635433f",
+      "review_index": 41,
+      "find_id": "seattle-077",
+      "model_class": "built",
+      "label": "built",
+      "tentative_class": "built",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "flood_river": 1.0,
+        "liquefaction": 1.0
+      },
+      "why": "Large flat roofs and paved parking areas dominate with very little vegetation"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "65dee5ae8ca0",
+      "review_index": 42,
+      "find_id": "seattle-051",
+      "model_class": "built",
+      "label": "built",
+      "tentative_class": "built",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "landslide": 1.0
+      },
+      "why": "Dense roofs, parking, alleys and streets dominate; small garden and tree patches"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "9c54780ed8e5",
+      "review_index": 43,
+      "find_id": "seattle-087",
+      "model_class": "built",
+      "label": "built",
+      "tentative_class": "built",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "flood_river": 1.0,
+        "flood_coast": 0.61,
+        "liquefaction": 1.0
+      },
+      "why": "Circular industrial tank tops, pipes and paved yard dominate almost the whole box"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "db4bf85e061b",
+      "review_index": 44,
+      "find_id": "seattle-069",
+      "model_class": "built",
+      "label": "built",
+      "tentative_class": "built",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "flood_river": 1.0,
+        "liquefaction": 1.0
+      },
+      "why": "Warehouse roofs, parking, paved yard and a diagonal road dominate"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "bea49f157bb1",
+      "review_index": 45,
+      "find_id": "seattle-014",
+      "model_class": "green",
+      "label": "green",
+      "tentative_class": "green",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "landslide": 1.0,
+        "wildfire": 1.0
+      },
+      "why": "Continuous dense tree canopy with small gaps and crown shadows"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "732ee167221c",
+      "review_index": 46,
+      "find_id": "seattle-096",
+      "model_class": "built",
+      "label": "built",
+      "tentative_class": "built",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "flood_river": 1.0,
+        "liquefaction": 1.0
+      },
+      "why": "Wide roads, large industrial roofs and paved lots dominate"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "47807c845cf5",
+      "review_index": 47,
+      "find_id": "seattle-081",
+      "model_class": "built",
+      "label": "built",
+      "tentative_class": "built",
+      "confidence": "medium",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "liquefaction": 1.0
+      },
+      "why": "House roofs, streets, alleys and driveways dominate together; lawns and trees remain substantial but secondary"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "4ba3dbea97bd",
+      "review_index": 48,
+      "find_id": "seattle-064",
+      "model_class": "built",
+      "label": "built",
+      "tentative_class": "built",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "landslide": 1.0
+      },
+      "why": "Several broad streets and dense residential roofs dominate; planted yards fill smaller gaps"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "a546fcca8633",
+      "review_index": 49,
+      "find_id": "seattle-057",
+      "model_class": "built",
+      "label": "built",
+      "tentative_class": "built",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "liquefaction": 1.0
+      },
+      "why": "Large apartment roofs, broad paved roads and parking dominate"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "f08486f46242",
+      "review_index": 50,
+      "find_id": "seattle-099",
+      "model_class": "built",
+      "label": "built",
+      "tentative_class": "built",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "flood_river": 1.0,
+        "liquefaction": 1.0
+      },
+      "why": "Large flat industrial roofs, parking and paved streets fill nearly the whole box"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "87beb03cb130",
+      "review_index": 51,
+      "find_id": "seattle-023",
+      "model_class": "green",
+      "label": "green",
+      "tentative_class": "green",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "landslide": 1.0
+      },
+      "why": "Tree canopy with crown shadows covers almost the entire box"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "f85752246155",
+      "review_index": 52,
+      "find_id": "seattle-085",
+      "model_class": "built",
+      "label": "built",
+      "tentative_class": "built",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "flood_river": 1.0,
+        "liquefaction": 1.0
+      },
+      "why": "Very large warehouse roofs, paved parking and storage yards dominate"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "ab69392b7a3d",
+      "review_index": 53,
+      "find_id": "seattle-002",
+      "model_class": "green",
+      "label": "green",
+      "tentative_class": "green",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "wildfire": 1.0
+      },
+      "why": "Continuous woodland crowns with small openings and branch shadows"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "cc7ec5f58bf4",
+      "review_index": 54,
+      "find_id": "seattle-004",
+      "model_class": "green",
+      "label": "green",
+      "tentative_class": "green",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "landslide": 1.0,
+        "wildfire": 1.0
+      },
+      "why": "Dense tree canopy dominates the whole box with small dark gaps"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "b838e14b4912",
+      "review_index": 55,
+      "find_id": "seattle-052",
+      "model_class": "built",
+      "label": "built",
+      "tentative_class": "built",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "landslide": 1.0,
+        "liquefaction": 1.0
+      },
+      "why": "Dense large roofs, streets and paved parking dominate; little vegetation"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "d948e364bdf4",
+      "review_index": 56,
+      "find_id": "seattle-063",
+      "model_class": "built",
+      "label": "built",
+      "tentative_class": "built",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "landslide": 1.0
+      },
+      "why": "Wide road, commercial roofs and parking dominate with small tree strips"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "c8b87613d280",
+      "review_index": 57,
+      "find_id": "seattle-007",
+      "model_class": "green",
+      "label": "green",
+      "tentative_class": "green",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "landslide": 1.0
+      },
+      "why": "Continuous leafy woodland canopy and crown shadows across the box"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "4c78e173c0fb",
+      "review_index": 58,
+      "find_id": "seattle-059",
+      "model_class": "built",
+      "label": "built",
+      "tentative_class": "built",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "landslide": 1.0
+      },
+      "why": "Large roofs, paved parking and a curved road dominate"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "f1cb2146d881",
+      "review_index": 59,
+      "find_id": "seattle-086",
+      "model_class": "built",
+      "label": "built",
+      "tentative_class": "built",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "flood_river": 0.98,
+        "liquefaction": 1.0
+      },
+      "why": "One very large warehouse roof, paved yards, parking and a rail corridor occupy almost all the box"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "2b3ca8b671a7",
+      "review_index": 60,
+      "find_id": "seattle-091",
+      "model_class": "built",
+      "label": "built",
+      "tentative_class": "built",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "liquefaction": 1.0
+      },
+      "why": "Large roofs, broad intersecting roads and parking dominate; small residential gardens remain"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "b4df0e097c9f",
+      "review_index": 61,
+      "find_id": "seattle-071",
+      "model_class": "built",
+      "label": "uncertain",
+      "tentative_class": "built",
+      "confidence": "low",
+      "uncertain": "yes",
+      "outcome": "uncertain",
+      "hazards": {
+        "landslide": 1.0
+      },
+      "why": "House roofs and several streets are interspersed with large lawns and dense tree crowns; whole-box developed majority is not secure"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "6c5375b5ab51",
+      "review_index": 62,
+      "find_id": "seattle-008",
+      "model_class": "green",
+      "label": "green",
+      "tentative_class": "green",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "landslide": 1.0,
+        "wildfire": 0.52
+      },
+      "why": "Dense continuous tree crowns and shadows fill nearly the entire box"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "00b38a3288b5",
+      "review_index": 63,
+      "find_id": "seattle-075",
+      "model_class": "built",
+      "label": "built",
+      "tentative_class": "built",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "landslide": 1.0
+      },
+      "why": "Large flat roofs, parking and streets dominate; scattered tree strips"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "73150f1ecd9c",
+      "review_index": 64,
+      "find_id": "seattle-028",
+      "model_class": "green",
+      "label": "green",
+      "tentative_class": "green",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "wildfire": 1.0
+      },
+      "why": "Dense woodland crowns and shadow dominate throughout the box"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "d809939da3e2",
+      "review_index": 65,
+      "find_id": "seattle-053",
+      "model_class": "green",
+      "label": "green",
+      "tentative_class": "green",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "liquefaction": 0.88,
+        "wildfire": 1.0
+      },
+      "why": "Vegetated wetland with shrubs and trees dominates; several dark pools occupy a smaller part near the lower edge"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "96637ff53660",
+      "review_index": 66,
+      "find_id": "seattle-056",
+      "model_class": "built",
+      "label": "built",
+      "tentative_class": "built",
+      "confidence": "medium",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "landslide": 1.0
+      },
+      "why": "Large roofs and paved yards in the upper half, houses and streets below; developed surfaces dominate despite lawns and trees"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "47e4a4dcc873",
+      "review_index": 67,
+      "find_id": "seattle-061",
+      "model_class": "built",
+      "label": "built",
+      "tentative_class": "built",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "flood_river": 1.0,
+        "liquefaction": 1.0
+      },
+      "why": "Large paved yard, parking, dense roofs and streets dominate the box"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "355a45138294",
+      "review_index": 68,
+      "find_id": "seattle-005",
+      "model_class": "green",
+      "label": "green",
+      "tentative_class": "green",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "landslide": 1.0,
+        "wildfire": 1.0
+      },
+      "why": "Continuous woodland canopy with small openings and crown shadows"
+    },
+    {
+      "reviewer": "AI reviewer (Codex), not a human",
+      "case": "92e816b91fd8",
+      "review_index": 69,
+      "find_id": "seattle-024",
+      "model_class": "green",
+      "label": "green",
+      "tentative_class": "green",
+      "confidence": "high",
+      "uncertain": "no",
+      "outcome": "agree",
+      "hazards": {
+        "landslide": 1.0
+      },
+      "why": "Dense tree canopy dominates the entire box with no substantial developed surface"
+    }
+  ],
+  "original_pre_rebase_label_lock_commit": "e5d14fc5f163b8dd109b622caa45e50f120a76da"
+}

@@ -1,0 +1,42 @@
+{
+  "audited_utc": "2026-12-06T05:28:43.997197+00:00",
+  "selection_sha256": "11bf38294c7e4d56596ed6ac71529144ce7510991629286d54e9705371ad2db7",
+  "calibration_sha256": "6b8442e970640e202904b17489f45506c7c26e23b07717a597c2e0d41c89e82c",
+  "release_sha256": "f0ddbdd073b037c98525fd404c6c52de6b71150b49e58e14a03e2a0e2942c480",
+  "analysis_protocol_sha256": "243472aeb68f578b7d2f14904fe18c292a898d7c877dd03d55aa36606cd129f8",
+  "origins_per_model": 8711,
+  "model_csvs": 6,
+  "exact_source_target_pairs_checked": 156798,
+  "independently_checked_margins": {
+    "chronos2_finetuned": {
+      "1": 0.03400308000000002,
+      "6": 0.05727179999999987,
+      "24": 0.11179777000000002
+    },
+    "lightgbm_refit": {
+      "1": 0.03922209241157215,
+      "6": 0.07868826248802185,
+      "24": 0.10825137593650025
+    },
+    "tide_only": {
+      "1": 0.1800791319085313,
+      "6": 0.18107343030134848,
+      "24": 0.17832500770953197
+    },
+    "surge_persistence": {
+      "1": 0.07304031234971164,
+      "6": 0.1404758737143974,
+      "24": 0.11439826955121535
+    },
+    "level_persistence": {
+      "1": 1.179,
+      "6": 2.753,
+      "24": 0.32399999999999995
+    }
+  },
+  "training_and_selection_before_2021": true,
+  "local_test_outputs_present": false,
+  "remote_test_outputs_present": false,
+  "all_checks_successful": true,
+  "caveat": "Local fitting/time separation only; foundation-pretraining overlap remains unknown"
+}

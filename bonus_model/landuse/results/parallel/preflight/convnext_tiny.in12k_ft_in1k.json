@@ -1,0 +1,20 @@
+{
+  "model": "convnext_tiny.in12k_ft_in1k",
+  "hf_repository": "timm/convnext_tiny.in12k_ft_in1k",
+  "license": "Apache-2.0",
+  "model_card": "https://huggingface.co/timm/convnext_tiny.in12k_ft_in1k",
+  "device": "cpu",
+  "output_shape": [
+    1,
+    5
+  ],
+  "weights": [
+    {
+      "path": "hf-cache/hub/models--timm--convnext_tiny.in12k_ft_in1k/snapshots/aa096f03029c7f0ec052013f64c819b34f8ad790/model.safetensors",
+      "revision": "aa096f03029c7f0ec052013f64c819b34f8ad790",
+      "bytes": 114374272,
+      "sha256": "a1aefa409b513cf209b085424eb3efffe4e4a9f511491bc2c12ea35209e6bb95"
+    }
+  ],
+  "seconds": 2.9
+}

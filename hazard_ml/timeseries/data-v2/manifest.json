@@ -1,0 +1,577 @@
+{
+  "created_utc": "2026-12-06T02:51:37.022581+00:00",
+  "sources": [
+    {
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=9447130&product=hourly_height&begin_date=20150101&end_date=20151231&datum=MSL&units=metric&time_zone=gmt&interval=h&format=json&application=momentum_research",
+      "path": "raw/noaa_9447130_hourly_height_2015.json",
+      "bytes": 544718,
+      "sha256": "6e4ed59f1b6d28e76101843193261eebe1b9545ba5e5f982356c998a12938f78",
+      "metadata": {
+        "id": "9447130",
+        "name": "Seattle",
+        "lat": "47.6026",
+        "lon": "-122.3393"
+      },
+      "rows": 8760
+    },
+    {
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=9447130&product=hourly_height&begin_date=20160101&end_date=20161231&datum=MSL&units=metric&time_zone=gmt&interval=h&format=json&application=momentum_research",
+      "path": "raw/noaa_9447130_hourly_height_2016.json",
+      "bytes": 546169,
+      "sha256": "e8988260b7b89aa1ef8a652d6c5ed1284eb4dc25f7008d0c6a30cca28c824863",
+      "metadata": {
+        "id": "9447130",
+        "name": "Seattle",
+        "lat": "47.6026",
+        "lon": "-122.3393"
+      },
+      "rows": 8784
+    },
+    {
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=9447130&product=hourly_height&begin_date=20170101&end_date=20171231&datum=MSL&units=metric&time_zone=gmt&interval=h&format=json&application=momentum_research",
+      "path": "raw/noaa_9447130_hourly_height_2017.json",
+      "bytes": 544647,
+      "sha256": "34a880d71863db688d856d0335c28f3036b5447291ae578c13a3d75e4555a3ca",
+      "metadata": {
+        "id": "9447130",
+        "name": "Seattle",
+        "lat": "47.6026",
+        "lon": "-122.3393"
+      },
+      "rows": 8760
+    },
+    {
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=9447130&product=hourly_height&begin_date=20180101&end_date=20181231&datum=MSL&units=metric&time_zone=gmt&interval=h&format=json&application=momentum_research",
+      "path": "raw/noaa_9447130_hourly_height_2018.json",
+      "bytes": 544881,
+      "sha256": "80bdd056cd6aa129afa0c4af2279949235c6b11ace365e310d7b60214f70e3ac",
+      "metadata": {
+        "id": "9447130",
+        "name": "Seattle",
+        "lat": "47.6026",
+        "lon": "-122.3393"
+      },
+      "rows": 8760
+    },
+    {
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=9447130&product=hourly_height&begin_date=20190101&end_date=20191231&datum=MSL&units=metric&time_zone=gmt&interval=h&format=json&application=momentum_research",
+      "path": "raw/noaa_9447130_hourly_height_2019.json",
+      "bytes": 544896,
+      "sha256": "465a6a1a718a21b913b1475e18f8ba71732cd2f64624920a8c8a3ba88fbf9833",
+      "metadata": {
+        "id": "9447130",
+        "name": "Seattle",
+        "lat": "47.6026",
+        "lon": "-122.3393"
+      },
+      "rows": 8760
+    },
+    {
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=9447130&product=hourly_height&begin_date=20200101&end_date=20201231&datum=MSL&units=metric&time_zone=gmt&interval=h&format=json&application=momentum_research",
+      "path": "raw/noaa_9447130_hourly_height_2020.json",
+      "bytes": 546485,
+      "sha256": "d519229ff17829019645684dab5d3a489edf0af53edf876d8ffccd3a101ad095",
+      "metadata": {
+        "id": "9447130",
+        "name": "Seattle",
+        "lat": "47.6026",
+        "lon": "-122.3393"
+      },
+      "rows": 8784
+    },
+    {
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=9447130&product=hourly_height&begin_date=20210101&end_date=20211231&datum=MSL&units=metric&time_zone=gmt&interval=h&format=json&application=momentum_research",
+      "path": "raw/noaa_9447130_hourly_height_2021.json",
+      "bytes": 544850,
+      "sha256": "e87c6d53731e1132264ceb705af475d0ad2c5935464460df6c3a675d4d011137",
+      "metadata": {
+        "id": "9447130",
+        "name": "Seattle",
+        "lat": "47.6026",
+        "lon": "-122.3393"
+      },
+      "rows": 8760
+    },
+    {
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=9447130&product=hourly_height&begin_date=20220101&end_date=20221231&datum=MSL&units=metric&time_zone=gmt&interval=h&format=json&application=momentum_research",
+      "path": "raw/noaa_9447130_hourly_height_2022.json",
+      "bytes": 544946,
+      "sha256": "af8ab8cb62a9e4c12dbf19aa9e37ae859b4b1e9c6183b20d089e243a3e29abb3",
+      "metadata": {
+        "id": "9447130",
+        "name": "Seattle",
+        "lat": "47.6026",
+        "lon": "-122.3393"
+      },
+      "rows": 8760
+    },
+    {
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=9447130&product=hourly_height&begin_date=20230101&end_date=20231231&datum=MSL&units=metric&time_zone=gmt&interval=h&format=json&application=momentum_research",
+      "path": "raw/noaa_9447130_hourly_height_2023.json",
+      "bytes": 544719,
+      "sha256": "864e2fde15653ee1f49ea695086efa8505bd88b772f53fc35123d81d9c874553",
+      "metadata": {
+        "id": "9447130",
+        "name": "Seattle",
+        "lat": "47.6026",
+        "lon": "-122.3393"
+      },
+      "rows": 8760
+    },
+    {
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=9447130&product=hourly_height&begin_date=20240101&end_date=20241231&datum=MSL&units=metric&time_zone=gmt&interval=h&format=json&application=momentum_research",
+      "path": "raw/noaa_9447130_hourly_height_2024.json",
+      "bytes": 546298,
+      "sha256": "ece79a1cee49d671e9675107ad47fec6f443282017978e39fcb309a1af697042",
+      "metadata": {
+        "id": "9447130",
+        "name": "Seattle",
+        "lat": "47.6026",
+        "lon": "-122.3393"
+      },
+      "rows": 8784
+    },
+    {
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=9447130&product=hourly_height&begin_date=20250101&end_date=20251231&datum=MSL&units=metric&time_zone=gmt&interval=h&format=json&application=momentum_research",
+      "path": "raw/noaa_9447130_hourly_height_2025.json",
+      "bytes": 544858,
+      "sha256": "58e65d2d830360c7879d92f6eca9bfe67bb90bd842bda36fa5757e1ec6c65491",
+      "metadata": {
+        "id": "9447130",
+        "name": "Seattle",
+        "lat": "47.6026",
+        "lon": "-122.3393"
+      },
+      "rows": 8760
+    },
+    {
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=9444900&product=wind&begin_date=20150101&end_date=20151231&datum=MSL&units=metric&time_zone=gmt&interval=h&format=json&application=momentum_research",
+      "path": "raw/noaa_9444900_wind_2015.json",
+      "bytes": 717426,
+      "sha256": "292bf02c64bde47aa8cf849845933d652de47d878984f080d09384a05092b42e",
+      "metadata": {
+        "id": "9444900",
+        "name": "Port Townsend",
+        "lat": "48.1112",
+        "lon": "-122.7597"
+      },
+      "rows": 8760
+    },
+    {
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=9444900&product=wind&begin_date=20160101&end_date=20161231&datum=MSL&units=metric&time_zone=gmt&interval=h&format=json&application=momentum_research",
+      "path": "raw/noaa_9444900_wind_2016.json",
+      "bytes": 719417,
+      "sha256": "1df99fe5fdd1491ed1933661441cc178c497dfd9ee6525b1070f08eef221b345",
+      "metadata": {
+        "id": "9444900",
+        "name": "Port Townsend",
+        "lat": "48.1112",
+        "lon": "-122.7597"
+      },
+      "rows": 8784
+    },
+    {
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=9444900&product=wind&begin_date=20170101&end_date=20171231&datum=MSL&units=metric&time_zone=gmt&interval=h&format=json&application=momentum_research",
+      "path": "raw/noaa_9444900_wind_2017.json",
+      "bytes": 719716,
+      "sha256": "ade34d89728616945f1d335be210d14f44fab80a575c76acfd6ad9b5f648ea05",
+      "metadata": {
+        "id": "9444900",
+        "name": "Port Townsend",
+        "lat": "48.1112",
+        "lon": "-122.7597"
+      },
+      "rows": 8759
+    },
+    {
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=9444900&product=wind&begin_date=20180101&end_date=20181231&datum=MSL&units=metric&time_zone=gmt&interval=h&format=json&application=momentum_research",
+      "path": "raw/noaa_9444900_wind_2018.json",
+      "bytes": 718467,
+      "sha256": "f70212a9c285450f4b7e3c7ae9a1398d1cc10f0fda0da9072f02a327acf08922",
+      "metadata": {
+        "id": "9444900",
+        "name": "Port Townsend",
+        "lat": "48.1112",
+        "lon": "-122.7597"
+      },
+      "rows": 8760
+    },
+    {
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=9444900&product=wind&begin_date=20190101&end_date=20191231&datum=MSL&units=metric&time_zone=gmt&interval=h&format=json&application=momentum_research",
+      "path": "raw/noaa_9444900_wind_2019.json",
+      "bytes": 718547,
+      "sha256": "3259fde54cc6093f2874d8bd2a96e693d37962aa4578d8e43cb61ddeaf37dc37",
+      "metadata": {
+        "id": "9444900",
+        "name": "Port Townsend",
+        "lat": "48.1112",
+        "lon": "-122.7597"
+      },
+      "rows": 8760
+    },
+    {
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=9444900&product=wind&begin_date=20200101&end_date=20201231&datum=MSL&units=metric&time_zone=gmt&interval=h&format=json&application=momentum_research",
+      "path": "raw/noaa_9444900_wind_2020.json",
+      "bytes": 720215,
+      "sha256": "0b9b477899526d3c25b7e52110bf4b90ffd858bbd88e46f080b5eda21789e8bb",
+      "metadata": {
+        "id": "9444900",
+        "name": "Port Townsend",
+        "lat": "48.1112",
+        "lon": "-122.7597"
+      },
+      "rows": 8784
+    },
+    {
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=9444900&product=wind&begin_date=20210101&end_date=20211231&datum=MSL&units=metric&time_zone=gmt&interval=h&format=json&application=momentum_research",
+      "path": "raw/noaa_9444900_wind_2021.json",
+      "bytes": 719467,
+      "sha256": "38e70b6d4b397f2bbe887747f5f0da26724f89db16bf2c99544387621add9475",
+      "metadata": {
+        "id": "9444900",
+        "name": "Port Townsend",
+        "lat": "48.1112",
+        "lon": "-122.7597"
+      },
+      "rows": 8760
+    },
+    {
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=9444900&product=wind&begin_date=20220101&end_date=20221231&datum=MSL&units=metric&time_zone=gmt&interval=h&format=json&application=momentum_research",
+      "path": "raw/noaa_9444900_wind_2022.json",
+      "bytes": 719924,
+      "sha256": "d66f2f5046a265a9b2757f099ff0609c2be1f206cdc3d6ac1d9ffd5f2618ea85",
+      "metadata": {
+        "id": "9444900",
+        "name": "Port Townsend",
+        "lat": "48.1112",
+        "lon": "-122.7597"
+      },
+      "rows": 8760
+    },
+    {
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=9444900&product=wind&begin_date=20230101&end_date=20231231&datum=MSL&units=metric&time_zone=gmt&interval=h&format=json&application=momentum_research",
+      "path": "raw/noaa_9444900_wind_2023.json",
+      "bytes": 720094,
+      "sha256": "23b7969c43064c21659c1870362b173483318bd7eef0fd26954e8d64ea92c088",
+      "metadata": {
+        "id": "9444900",
+        "name": "Port Townsend",
+        "lat": "48.1112",
+        "lon": "-122.7597"
+      },
+      "rows": 8760
+    },
+    {
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=9444900&product=wind&begin_date=20240101&end_date=20241231&datum=MSL&units=metric&time_zone=gmt&interval=h&format=json&application=momentum_research",
+      "path": "raw/noaa_9444900_wind_2024.json",
+      "bytes": 722036,
+      "sha256": "a6877fef5eaeddcd435398846363a23e47c1f5ebb95969a74da9ab6f76b73f96",
+      "metadata": {
+        "id": "9444900",
+        "name": "Port Townsend",
+        "lat": "48.1112",
+        "lon": "-122.7597"
+      },
+      "rows": 8784
+    },
+    {
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=9444900&product=wind&begin_date=20250101&end_date=20251231&datum=MSL&units=metric&time_zone=gmt&interval=h&format=json&application=momentum_research",
+      "path": "raw/noaa_9444900_wind_2025.json",
+      "bytes": 720400,
+      "sha256": "28ffe5016f57f3d4b66122ad2bb785e4f9885bc99913ab81e95256fbd5569f36",
+      "metadata": {
+        "id": "9444900",
+        "name": "Port Townsend",
+        "lat": "48.1112",
+        "lon": "-122.7597"
+      },
+      "rows": 8760
+    },
+    {
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=9444900&product=air_pressure&begin_date=20150101&end_date=20151231&datum=MSL&units=metric&time_zone=gmt&interval=h&format=json&application=momentum_research",
+      "path": "raw/noaa_9444900_air_pressure_2015.json",
+      "bytes": 454320,
+      "sha256": "afca2d7df17dcee6d379fc2d87114244a5db3c3a190e64ae3cb64d8107e8e73d",
+      "metadata": {
+        "id": "9444900",
+        "name": "Port Townsend",
+        "lat": "48.1112",
+        "lon": "-122.7597"
+      },
+      "rows": 8760
+    },
+    {
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=9444900&product=air_pressure&begin_date=20160101&end_date=20161231&datum=MSL&units=metric&time_zone=gmt&interval=h&format=json&application=momentum_research",
+      "path": "raw/noaa_9444900_air_pressure_2016.json",
+      "bytes": 455567,
+      "sha256": "f5a16bed0ec383c2b7e0b410006ebfedb400a33f4f26bdc7031640f93aa19ec7",
+      "metadata": {
+        "id": "9444900",
+        "name": "Port Townsend",
+        "lat": "48.1112",
+        "lon": "-122.7597"
+      },
+      "rows": 8784
+    },
+    {
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=9444900&product=air_pressure&begin_date=20170101&end_date=20171231&datum=MSL&units=metric&time_zone=gmt&interval=h&format=json&application=momentum_research",
+      "path": "raw/noaa_9444900_air_pressure_2017.json",
+      "bytes": 455163,
+      "sha256": "3fd57e1301b73d8d65057ea93930df9cc55388c69f65267576051a60ac10fa45",
+      "metadata": {
+        "id": "9444900",
+        "name": "Port Townsend",
+        "lat": "48.1112",
+        "lon": "-122.7597"
+      },
+      "rows": 8759
+    },
+    {
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=9444900&product=air_pressure&begin_date=20180101&end_date=20181231&datum=MSL&units=metric&time_zone=gmt&interval=h&format=json&application=momentum_research",
+      "path": "raw/noaa_9444900_air_pressure_2018.json",
+      "bytes": 454044,
+      "sha256": "3af8dc6045fd1b290e8095ac7dc1bc48df750f3a7414be2d658b35257e21d65b",
+      "metadata": {
+        "id": "9444900",
+        "name": "Port Townsend",
+        "lat": "48.1112",
+        "lon": "-122.7597"
+      },
+      "rows": 8760
+    },
+    {
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=9444900&product=air_pressure&begin_date=20190101&end_date=20191231&datum=MSL&units=metric&time_zone=gmt&interval=h&format=json&application=momentum_research",
+      "path": "raw/noaa_9444900_air_pressure_2019.json",
+      "bytes": 455377,
+      "sha256": "45a457a272b10c65f200bc80c4678236943ed6d2446a36c022d22c7e9eebbc0d",
+      "metadata": {
+        "id": "9444900",
+        "name": "Port Townsend",
+        "lat": "48.1112",
+        "lon": "-122.7597"
+      },
+      "rows": 8760
+    },
+    {
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=9444900&product=air_pressure&begin_date=20200101&end_date=20201231&datum=MSL&units=metric&time_zone=gmt&interval=h&format=json&application=momentum_research",
+      "path": "raw/noaa_9444900_air_pressure_2020.json",
+      "bytes": 456155,
+      "sha256": "fc15c07c6aeeedacf51668a472aef16bc558e6e167d63b908568b19ff43a99e7",
+      "metadata": {
+        "id": "9444900",
+        "name": "Port Townsend",
+        "lat": "48.1112",
+        "lon": "-122.7597"
+      },
+      "rows": 8784
+    },
+    {
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=9444900&product=air_pressure&begin_date=20210101&end_date=20211231&datum=MSL&units=metric&time_zone=gmt&interval=h&format=json&application=momentum_research",
+      "path": "raw/noaa_9444900_air_pressure_2021.json",
+      "bytes": 455240,
+      "sha256": "2d03d9a732cbfeffe2de9cd446e7a3ee1280cd58ab9461fb9278531011f26406",
+      "metadata": {
+        "id": "9444900",
+        "name": "Port Townsend",
+        "lat": "48.1112",
+        "lon": "-122.7597"
+      },
+      "rows": 8760
+    },
+    {
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=9444900&product=air_pressure&begin_date=20220101&end_date=20221231&datum=MSL&units=metric&time_zone=gmt&interval=h&format=json&application=momentum_research",
+      "path": "raw/noaa_9444900_air_pressure_2022.json",
+      "bytes": 455374,
+      "sha256": "8f0bf89ed5422c834ad002eed032d2bdc0874bb1d66cc3f87218afabf0d32089",
+      "metadata": {
+        "id": "9444900",
+        "name": "Port Townsend",
+        "lat": "48.1112",
+        "lon": "-122.7597"
+      },
+      "rows": 8760
+    },
+    {
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=9444900&product=air_pressure&begin_date=20230101&end_date=20231231&datum=MSL&units=metric&time_zone=gmt&interval=h&format=json&application=momentum_research",
+      "path": "raw/noaa_9444900_air_pressure_2023.json",
+      "bytes": 455431,
+      "sha256": "a538ff371913f11e723424c5f9f005b1f9a3020d8016e578a842c7d060513d45",
+      "metadata": {
+        "id": "9444900",
+        "name": "Port Townsend",
+        "lat": "48.1112",
+        "lon": "-122.7597"
+      },
+      "rows": 8760
+    },
+    {
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=9444900&product=air_pressure&begin_date=20240101&end_date=20241231&datum=MSL&units=metric&time_zone=gmt&interval=h&format=json&application=momentum_research",
+      "path": "raw/noaa_9444900_air_pressure_2024.json",
+      "bytes": 456562,
+      "sha256": "424e49f832b5cf7271085759190d3cec4f513fd06d3a5800d89b08afb908d0a2",
+      "metadata": {
+        "id": "9444900",
+        "name": "Port Townsend",
+        "lat": "48.1112",
+        "lon": "-122.7597"
+      },
+      "rows": 8784
+    },
+    {
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=9444900&product=air_pressure&begin_date=20250101&end_date=20251231&datum=MSL&units=metric&time_zone=gmt&interval=h&format=json&application=momentum_research",
+      "path": "raw/noaa_9444900_air_pressure_2025.json",
+      "bytes": 455462,
+      "sha256": "dc72f629dc6be1b417cfe9a855fa855c6d21938b0f49309695e6b0bf10ef7380",
+      "metadata": {
+        "id": "9444900",
+        "name": "Port Townsend",
+        "lat": "48.1112",
+        "lon": "-122.7597"
+      },
+      "rows": 8760
+    },
+    {
+      "url": "https://transmission.bpa.gov/Business/Operations/Wind/OPITabularReports/WindGenTotalLoadYTD_2023.xlsx",
+      "path": "raw/bpa_2023.xlsx",
+      "bytes": 10980901,
+      "sha256": "f24f2bfa3cf6e778e6bc3455c6139ffec687b5f8d6dd4b374c0c4c10cbddfb30"
+    },
+    {
+      "url": "https://transmission.bpa.gov/Business/Operations/Wind/OPITabularReports/WindGenTotalLoadYTD_2024.xlsx",
+      "path": "raw/bpa_2024.xlsx",
+      "bytes": 10857530,
+      "sha256": "7681446aa4ccd4325fed7140f92c1747c03ff943525814895bf211d0aaa9094d"
+    },
+    {
+      "url": "https://transmission.bpa.gov/Business/Operations/Wind/OPITabularReports/WindGenTotalLoadYTD_2025.xlsx",
+      "path": "raw/bpa_2025.xlsx",
+      "bytes": 10885196,
+      "sha256": "161aa6d1340c57ca39e81ecfc80882eaebbc83bf850f050404d8ce933aa51385"
+    }
+  ],
+  "data_sha256": {
+    "water_train.csv.gz": "99de4a9775304fa984b5cbbb3b8a0248d1871e6482b271157a433c3e66d7afba",
+    "water_val.csv.gz": "f294a504f3e75a5ed4269c7f61f421807a1918694a8712812ad42836a21da773",
+    "water_test.csv.gz": "92b2b621de842bcf5fc789323d3554b66fe297dd0d0a019e99127dbf1aadf89b",
+    "energy_train.csv.gz": "e83085d45f85226286402e0e5bdf12453af13c2e660d04d5790866e37eede68f",
+    "energy_val.csv.gz": "fe918b74de4702f2d20e75d36ad1c90729e425d5e873eeeac1624f6508f94cd8",
+    "energy_test.csv.gz": "1fc2c856f91eca4d6b7b09a06c0f6dbc0b685ffe50a4bc61edc4888f2f498ca5"
+  },
+  "source_bytes": 51645498,
+  "seattle": {
+    "water_station": "9447130 Seattle",
+    "water_datum": "MSL",
+    "unit": "metres",
+    "weather_station": "9444900 Port Townsend",
+    "weather_note": "regional coastal observations, not Seattle-local; future weather never used",
+    "rows": 96432,
+    "non_null": {
+      "level": 96432,
+      "wind_u": 95800,
+      "wind_v": 95800,
+      "wind_speed": 95800,
+      "pressure": 95622
+    },
+    "latitude_longitude": [
+      47.60264,
+      -122.3393
+    ],
+    "weather_latitude_longitude": [
+      48.11122,
+      -122.759674
+    ]
+  },
+  "bpa": {
+    "geography": "BPA balancing authority region, NOT Seattle City Light or Seattle district load",
+    "units": "MW measured SCADA load and solar generation",
+    "rows": 26304,
+    "non_null": {
+      "load_mw": 26295,
+      "solar_mw": 26295
+    },
+    "annual_audits": [
+      {
+        "year": 2023,
+        "measured_columns": {
+          "utc": "B",
+          "load_mw": "F",
+          "solar_mw": "M"
+        },
+        "raw_rows": 105120,
+        "header": {
+          "A": "Date/Time",
+          "B": "Date/Time (UTC)",
+          "C": "TOTAL WIND BASE SCHEDULE (FORECAST) IN BPA CONTROL AREA (MW; SCADA 187517",
+          "D": "TOTAL WIND BASEPOINT (FORECAST) IN BPA CONTROL AREA (MW; SCADA 103349",
+          "E": "TOTAL WIND GENERATION  IN BPA CONTROL AREA (MW; SCADA 79687)",
+          "F": "TOTAL BPA CONTROL AREA LOAD (MW; SCADA 45583)",
+          "G": "TOTAL HYDRO GENERATION (MW; SCADA 79682)",
+          "H": "TOTAL FOSSIL/BIOMASS GENERATION (MW; SCADA 164377)",
+          "I": "TOTAL NUCLEAR GENERATION (MW; 70681)",
+          "J": "NET INTERCHANGE (MW; SCADA 45581)",
+          "K": "TOTAL SOLAR BASE SCHEDULE (FORECAST) IN BPA CONTROL AREA (MW; SCADA 187513)",
+          "L": "TOTAL SOLAR Basepoint (FORECAST) IN BPA CONTROL AREA (MW; SCADA 177165)",
+          "M": "TOTAL SOLAR GENERATION  IN BPA CONTROL AREA (MW; SCADA 142383)"
+        },
+        "aggregation": "hourly mean labelled at end of closed hour; require >=10/12 readings"
+      },
+      {
+        "year": 2024,
+        "measured_columns": {
+          "utc": "B",
+          "load_mw": "F",
+          "solar_mw": "M"
+        },
+        "raw_rows": 105408,
+        "header": {
+          "A": "Date/Time",
+          "B": "Date/Time (UTC)",
+          "C": "TOTAL WIND BASE SCHEDULE (FORECAST) IN BPA CONTROL AREA (MW; SCADA 187517",
+          "D": "TOTAL WIND BASEPOINT (FORECAST) IN BPA CONTROL AREA (MW; SCADA 103349",
+          "E": "TOTAL WIND GENERATION  IN BPA CONTROL AREA (MW; SCADA 79687)",
+          "F": "TOTAL BPA CONTROL AREA LOAD (MW; SCADA 45583)",
+          "G": "TOTAL HYDRO GENERATION (MW; SCADA 79682)",
+          "H": "TOTAL FOSSIL/BIOMASS GENERATION (MW; SCADA 164377)",
+          "I": "TOTAL NUCLEAR GENERATION (MW; 70681)",
+          "J": "NET INTERCHANGE (MW; SCADA 45581)",
+          "K": "TOTAL SOLAR BASE SCHEDULE (FORECAST) IN BPA CONTROL AREA (MW; SCADA 187513)",
+          "L": "TOTAL SOLAR Basepoint (FORECAST) IN BPA CONTROL AREA (MW; SCADA 177165)",
+          "M": "TOTAL SOLAR GENERATION  IN BPA CONTROL AREA (MW; SCADA 142383)"
+        },
+        "aggregation": "hourly mean labelled at end of closed hour; require >=10/12 readings"
+      },
+      {
+        "year": 2025,
+        "measured_columns": {
+          "utc": "B",
+          "load_mw": "F",
+          "solar_mw": "M"
+        },
+        "raw_rows": 105120,
+        "header": {
+          "A": "Date/Time",
+          "B": "Date/Time (UTC)",
+          "C": "TOTAL WIND BASE SCHEDULE (FORECAST) IN BPA CONTROL AREA (MW; SCADA 187517",
+          "D": "TOTAL WIND BASEPOINT (FORECAST) IN BPA CONTROL AREA (MW; SCADA 103349",
+          "E": "TOTAL WIND GENERATION  IN BPA CONTROL AREA (MW; SCADA 79687)",
+          "F": "TOTAL BPA CONTROL AREA LOAD (MW; SCADA 45583)",
+          "G": "TOTAL HYDRO GENERATION (MW; SCADA 79682)",
+          "H": "TOTAL FOSSIL/BIOMASS GENERATION (MW; SCADA 164377)",
+          "I": "TOTAL NUCLEAR GENERATION (MW; 70681)",
+          "J": "NET INTERCHANGE (MW; SCADA 45581)",
+          "K": "TOTAL SOLAR BASE SCHEDULE (FORECAST) IN BPA CONTROL AREA (MW; SCADA 187513)",
+          "L": "TOTAL SOLAR Basepoint (FORECAST) IN BPA CONTROL AREA (MW; SCADA 177165)",
+          "M": "TOTAL SOLAR GENERATION  IN BPA CONTROL AREA (MW; SCADA 142383)"
+        },
+        "aggregation": "hourly mean labelled at end of closed hour; require >=10/12 readings"
+      }
+    ]
+  },
+  "upstream": {
+    "model_repo": "https://github.com/lightgbm-org/LightGBM",
+    "model_license": "MIT",
+    "NOAA_api": "https://api.tidesandcurrents.noaa.gov/api/prod/",
+    "BPA_archive": "https://transmission.bpa.gov/Business/Operations/Wind/",
+    "data_terms": "Public US federal agency factual observations; no separate dataset licence text located on API/archive page. Preserve source attribution and provenance; no private data."
+  }
+}

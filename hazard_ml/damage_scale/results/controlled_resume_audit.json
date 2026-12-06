@@ -1,0 +1,24 @@
+{
+  "type": "controlled interruption after8MiB, real origin HTTP Range resume",
+  "source": "data/train-00006-of-00017.parquet",
+  "sha256": "105d95bbc3ff804ed7f9481c0f9177cc995cf72fdc21fcfc9a4f2cb40b30083d",
+  "bytes": 494896074,
+  "attempts": [
+    {
+      "attempt": 1,
+      "start_offset": 0,
+      "status": 200,
+      "content_length": "494896074",
+      "content_range": null,
+      "bytes_after_request": 8388608
+    },
+    {
+      "attempt": 2,
+      "start_offset": 8388608,
+      "status": 206,
+      "content_length": "486507466",
+      "content_range": "bytes 8388608-494896073/494896074",
+      "bytes_after_request": 494896074
+    }
+  ]
+}

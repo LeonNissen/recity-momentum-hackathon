@@ -1,0 +1,36 @@
+{
+  "study": "load_mw",
+  "aux_protocol_sha256": "0ecf3eef7c407cd100e6ba12040d9f475dbed1e3208d98419d02cbce39ce8bc6",
+  "selection_sha256": "be86b67f4d5b6ecc8027b97eb0291d365e7dd83290d455babccd1269d5f79e01",
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "parameters": 1507479406,
+  "trained_here": false,
+  "model": {
+    "horizons": {
+      "1": {
+        "samples": 2407,
+        "mae": 54.17425101808095,
+        "rmse": 72.20706465923197,
+        "bias": 4.354661777497923
+      },
+      "6": {
+        "samples": 2407,
+        "mae": 132.86407916147348,
+        "rmse": 181.3719309703076,
+        "bias": 7.083405280605189
+      },
+      "24": {
+        "samples": 2407,
+        "mae": 193.61139757034604,
+        "rmse": 265.8022041056409,
+        "bias": 18.048377710735192
+      }
+    },
+    "mean_mae": 126.88324258330016,
+    "origins": 2407,
+    "origin_ids_sha256": "5a1379cf7980ce54b02d341185d577d7cb7db086bc1efe4be212b6325d0c58f3",
+    "predictions_sha256": "b4577341a5a49de0b218cd19575311172fb15a296ee7c7bf0d583bfe35091510",
+    "units": "MW"
+  },
+  "seconds": 20.714531033999997
+}

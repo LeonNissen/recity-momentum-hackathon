@@ -1,0 +1,136 @@
+{
+  "created": "2023-05-17T20:47:22.862889+00:00",
+  "modified": "2024-01-11T20:16:50.370089+00:00",
+  "id": 7946594,
+  "conceptrecid": "7946593",
+  "doi": "10.5281/zenodo.7946594",
+  "conceptdoi": "10.5281/zenodo.7946593",
+  "doi_url": "https://doi.org/10.5281/zenodo.7946594",
+  "metadata": {
+    "title": "Modified Sen1Floods11 Dataset for Change Detection",
+    "doi": "10.5281/zenodo.7946594",
+    "publication_date": "2023-05-17",
+    "description": "<p>This is the dataset used for flood mapping as a change detection task in the IGARSS 22 conference paper &quot;Attentive Dual Stream Siamese U-Net for Flood Detection on Multi-Temporal Sentinel-1 Data&quot;</p>\n\n<p>Paper Abstract:</p>\n\n<p>Due to climate and land-use change, natural disasters such as flooding have been increasing in recent years. Timely and reliable flood detection and mapping can help emergency response and disaster management. In this work, we propose a flood detection network using bi-temporal SAR acquisitions. The proposed segmentation network has an encoder-decoder architecture with two Siamese encoders for pre and post-flood images. The network&#39;s feature maps are fused and enhanced using attention blocks to achieve more accurate detection of the flooded areas. Our proposed network is evaluated on publicly available Sen1Flood11 [1] benchmark dataset. The network outperformed the existing state-of-the-art (uni-temporal) flood detection method by 6% IOU. The experiments highlight that the combination of bi-temporal SAR data with an effective network architecture achieves more accurate flood detection than uni-temporal methods.&nbsp;</p>\n\n<p>Full Paper :&nbsp;<a href=\"https://ieeexplore.ieee.org/document/9883132\">https://ieeexplore.ieee.org/document/9883132</a></p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Ritu Yadav",
+        "affiliation": "KTH"
+      }
+    ],
+    "keywords": [
+      "Deep learning",
+      "Flood Mapping",
+      "Change Detection",
+      "Sentinel-1"
+    ],
+    "resource_type": {
+      "title": "Dataset",
+      "type": "dataset"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "communities": [
+      {
+        "id": "flood-risk-community"
+      }
+    ],
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "7946593"
+          }
+        }
+      ]
+    }
+  },
+  "title": "Modified Sen1Floods11 Dataset for Change Detection",
+  "links": {
+    "self": "https://zenodo.org/api/records/7946594",
+    "self_html": "https://zenodo.org/records/7946594",
+    "preview_html": "https://zenodo.org/records/7946594?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.7946594",
+    "self_doi": "https://doi.org/10.5281/zenodo.7946594",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.7946594",
+    "reserve_doi": "https://zenodo.org/api/records/7946594/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/7946593",
+    "parent_html": "https://zenodo.org/records/7946593",
+    "parent_doi": "https://doi.org/10.5281/zenodo.7946593",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.7946593",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:7946594/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:7946594/sequence/default",
+    "files": "https://zenodo.org/api/records/7946594/files",
+    "media_files": "https://zenodo.org/api/records/7946594/media-files",
+    "latest": "https://zenodo.org/api/records/7946594/versions/latest",
+    "latest_html": "https://zenodo.org/records/7946594/latest",
+    "versions": "https://zenodo.org/api/records/7946594/versions",
+    "draft": "https://zenodo.org/api/records/7946594/draft",
+    "access_links": "https://zenodo.org/api/records/7946594/access/links",
+    "access_grants": "https://zenodo.org/api/records/7946594/access/grants",
+    "access_users": "https://zenodo.org/api/records/7946594/access/users",
+    "access_request": "https://zenodo.org/api/records/7946594/access/request",
+    "access": "https://zenodo.org/api/records/7946594/access",
+    "communities": "https://zenodo.org/api/records/7946594/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/7946594/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/7946594/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/7946594/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/7946594/quota-increase",
+    "requests": "https://zenodo.org/api/records/7946594/requests"
+  },
+  "updated": "2024-01-11T20:16:50.370089+00:00",
+  "recid": "7946594",
+  "revision": 6,
+  "files": [
+    {
+      "id": "e7f0e0a2-292e-4c74-9cf3-80e719f87150",
+      "key": "PRE_S1-20230517T191707Z-001.zip",
+      "size": 1520699949,
+      "checksum": "md5:4a32637c56ea519bd3c4baca208b289d",
+      "links": {
+        "self": "https://zenodo.org/api/records/7946594/files/PRE_S1-20230517T191707Z-001.zip/content"
+      }
+    },
+    {
+      "id": "065be532-b502-4555-b194-6483f48e39fb",
+      "key": "Labels-20230517T191741Z-001.zip",
+      "size": 2462219,
+      "checksum": "md5:069b4c05eefb7a6e72c1adb34aaf1a24",
+      "links": {
+        "self": "https://zenodo.org/api/records/7946594/files/Labels-20230517T191741Z-001.zip/content"
+      }
+    },
+    {
+      "id": "79004f89-4fcf-49aa-8a8a-6942d511e560",
+      "key": "POST_S1-20230517T191716Z-001.zip",
+      "size": 729719788,
+      "checksum": "md5:40a505cfbd5318d94a9d5bd7aef88561",
+      "links": {
+        "self": "https://zenodo.org/api/records/7946594/files/POST_S1-20230517T191716Z-001.zip/content"
+      }
+    }
+  ],
+  "swh": {},
+  "owners": [
+    {
+      "id": "438151"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 27452,
+    "unique_downloads": 4944,
+    "views": 3176,
+    "unique_views": 2936,
+    "version_downloads": 27452,
+    "version_unique_downloads": 4944,
+    "version_unique_views": 2931,
+    "version_views": 3171
+  },
+  "state": "done",
+  "submitted": true
+}

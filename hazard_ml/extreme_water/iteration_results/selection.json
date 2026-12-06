@@ -1,0 +1,578 @@
+{
+  "created_utc": "2026-12-06T13:04:50.878282+00:00",
+  "selection_year": 2020,
+  "protocol_sha256": "62645279e89d6089bd5d3cde699d97549a5b7779825f926a2e24d52b9974cc55",
+  "input_sha256": {
+    "historical_results/selection_2020/metrics.json": "317a70e5d52043381069ab53fbac5173c753d6ab73df4838ae6081d4cb418e61",
+    "historical_data/water-2020.csv.gz": "8bb8058e9610c0163651eff3412e7ea89ea5f8ae72d17ac6c3888560899d9c8e",
+    "historical_results/trials/chronos2-seed0-lr1e-05/validation.json": "77bcf5332da1826416b1671eebafbff86f114bc2706f27fa98df0e8f074fbbae",
+    "historical_results/selection_2020/chronos2_finetuned.csv.gz": "6be85d782507f7380a058008b9a900b2df761d6964957940ecfa28fe6e5398cc",
+    "historical_results/selection_2020/lightgbm_weather.csv.gz": "5592274a004342a6c3d7651ee2c5e7a13b95850968d7d4ca627b2a8ed55c2143",
+    "historical_results/selection_2020/chronos2_native_q90.csv.gz": "dabce1c15022bbe68b3023db6d115f6e3fe5d27330ec6559f42e6adb2006d71a",
+    "historical_results/selection_2020/tide_only.csv.gz": "1fca46591c0656516c25a59d47e96bd3b5e2be652a59f57794f6675227b294f8"
+  },
+  "models": {
+    "blend_mae": {
+      "1": {
+        "neural_weight": 0.45,
+        "objective_m": 0.020346791958990553,
+        "trials": [
+          {
+            "neural_weight": 0.0,
+            "objective_m": 0.022335438995427264
+          },
+          {
+            "neural_weight": 0.05,
+            "objective_m": 0.021945110008884532
+          },
+          {
+            "neural_weight": 0.1,
+            "objective_m": 0.02159305540122025
+          },
+          {
+            "neural_weight": 0.15,
+            "objective_m": 0.02128534175271558
+          },
+          {
+            "neural_weight": 0.2,
+            "objective_m": 0.02102071375767922
+          },
+          {
+            "neural_weight": 0.25,
+            "objective_m": 0.02079466432489998
+          },
+          {
+            "neural_weight": 0.3,
+            "objective_m": 0.020612831113032592
+          },
+          {
+            "neural_weight": 0.35,
+            "objective_m": 0.02047455196125505
+          },
+          {
+            "neural_weight": 0.4,
+            "objective_m": 0.02038628698048802
+          },
+          {
+            "neural_weight": 0.45,
+            "objective_m": 0.020346791958990553
+          },
+          {
+            "neural_weight": 0.5,
+            "objective_m": 0.02035864224113893
+          },
+          {
+            "neural_weight": 0.55,
+            "objective_m": 0.020422642110398
+          },
+          {
+            "neural_weight": 0.6,
+            "objective_m": 0.020547633505922147
+          },
+          {
+            "neural_weight": 0.65,
+            "objective_m": 0.02073237758915565
+          },
+          {
+            "neural_weight": 0.7,
+            "objective_m": 0.0209654267758185
+          },
+          {
+            "neural_weight": 0.75,
+            "objective_m": 0.021241565948523836
+          },
+          {
+            "neural_weight": 0.8,
+            "objective_m": 0.021562716605345048
+          },
+          {
+            "neural_weight": 0.85,
+            "objective_m": 0.021927583166053775
+          },
+          {
+            "neural_weight": 0.9,
+            "objective_m": 0.022330205319483442
+          },
+          {
+            "neural_weight": 0.95,
+            "objective_m": 0.022767060424203688
+          },
+          {
+            "neural_weight": 1.0,
+            "objective_m": 0.023239387119715706
+          }
+        ],
+        "samples": 8653,
+        "surge_cutoff_m": 0.141622461863272,
+        "high_surge_samples": 866
+      },
+      "6": {
+        "neural_weight": 0.7,
+        "objective_m": 0.034714322868347726,
+        "trials": [
+          {
+            "neural_weight": 0.0,
+            "objective_m": 0.04302210056762036
+          },
+          {
+            "neural_weight": 0.05,
+            "objective_m": 0.041962580494153585
+          },
+          {
+            "neural_weight": 0.1,
+            "objective_m": 0.040949156066466694
+          },
+          {
+            "neural_weight": 0.15,
+            "objective_m": 0.03998221451688864
+          },
+          {
+            "neural_weight": 0.2,
+            "objective_m": 0.03907846756290065
+          },
+          {
+            "neural_weight": 0.25,
+            "objective_m": 0.03825127501370561
+          },
+          {
+            "neural_weight": 0.3,
+            "objective_m": 0.037496163324524365
+          },
+          {
+            "neural_weight": 0.35,
+            "objective_m": 0.036824796098167537
+          },
+          {
+            "neural_weight": 0.4,
+            "objective_m": 0.036251873369048046
+          },
+          {
+            "neural_weight": 0.45,
+            "objective_m": 0.03576178975774429
+          },
+          {
+            "neural_weight": 0.5,
+            "objective_m": 0.035359639299139316
+          },
+          {
+            "neural_weight": 0.55,
+            "objective_m": 0.03505124720269697
+          },
+          {
+            "neural_weight": 0.6,
+            "objective_m": 0.03483901812327827
+          },
+          {
+            "neural_weight": 0.65,
+            "objective_m": 0.034724674237515775
+          },
+          {
+            "neural_weight": 0.7,
+            "objective_m": 0.034714322868347726
+          },
+          {
+            "neural_weight": 0.75,
+            "objective_m": 0.034802654475137446
+          },
+          {
+            "neural_weight": 0.8,
+            "objective_m": 0.03497758006865753
+          },
+          {
+            "neural_weight": 0.85,
+            "objective_m": 0.035244306453035126
+          },
+          {
+            "neural_weight": 0.9,
+            "objective_m": 0.03560128685558572
+          },
+          {
+            "neural_weight": 0.95,
+            "objective_m": 0.036051080378903144
+          },
+          {
+            "neural_weight": 1.0,
+            "objective_m": 0.03657828676612111
+          }
+        ],
+        "samples": 8653,
+        "surge_cutoff_m": 0.14214024048559792,
+        "high_surge_samples": 866
+      },
+      "24": {
+        "neural_weight": 0.35,
+        "objective_m": 0.06023019722663356,
+        "trials": [
+          {
+            "neural_weight": 0.0,
+            "objective_m": 0.06195611201737618
+          },
+          {
+            "neural_weight": 0.05,
+            "objective_m": 0.061521520355270164
+          },
+          {
+            "neural_weight": 0.1,
+            "objective_m": 0.0611472095602688
+          },
+          {
+            "neural_weight": 0.15,
+            "objective_m": 0.060837738742196196
+          },
+          {
+            "neural_weight": 0.2,
+            "objective_m": 0.06059037076621171
+          },
+          {
+            "neural_weight": 0.25,
+            "objective_m": 0.060404848895616016
+          },
+          {
+            "neural_weight": 0.3,
+            "objective_m": 0.06028301449113412
+          },
+          {
+            "neural_weight": 0.35,
+            "objective_m": 0.06023019722663356
+          },
+          {
+            "neural_weight": 0.4,
+            "objective_m": 0.06023842545789494
+          },
+          {
+            "neural_weight": 0.45,
+            "objective_m": 0.060312650980141776
+          },
+          {
+            "neural_weight": 0.5,
+            "objective_m": 0.060465319905548084
+          },
+          {
+            "neural_weight": 0.55,
+            "objective_m": 0.06067626554064832
+          },
+          {
+            "neural_weight": 0.6,
+            "objective_m": 0.06095699158663625
+          },
+          {
+            "neural_weight": 0.65,
+            "objective_m": 0.06130064348119761
+          },
+          {
+            "neural_weight": 0.7,
+            "objective_m": 0.061711475490047345
+          },
+          {
+            "neural_weight": 0.75,
+            "objective_m": 0.06218546303110532
+          },
+          {
+            "neural_weight": 0.8,
+            "objective_m": 0.06271613175452756
+          },
+          {
+            "neural_weight": 0.85,
+            "objective_m": 0.06330470544241179
+          },
+          {
+            "neural_weight": 0.9,
+            "objective_m": 0.0639453068084018
+          },
+          {
+            "neural_weight": 0.95,
+            "objective_m": 0.06463554994685372
+          },
+          {
+            "neural_weight": 1.0,
+            "objective_m": 0.06538147758881233
+          }
+        ],
+        "samples": 8653,
+        "surge_cutoff_m": 0.1419209906915191,
+        "high_surge_samples": 866
+      }
+    },
+    "blend_surge": {
+      "1": {
+        "neural_weight": 0.4,
+        "objective_m": 0.023168169802577004,
+        "trials": [
+          {
+            "neural_weight": 0.0,
+            "objective_m": 0.024890373195441788
+          },
+          {
+            "neural_weight": 0.05,
+            "objective_m": 0.024494979857444307
+          },
+          {
+            "neural_weight": 0.1,
+            "objective_m": 0.02415988585209984
+          },
+          {
+            "neural_weight": 0.15,
+            "objective_m": 0.023883536096506692
+          },
+          {
+            "neural_weight": 0.2,
+            "objective_m": 0.023646989804543016
+          },
+          {
+            "neural_weight": 0.25,
+            "objective_m": 0.02344904334056692
+          },
+          {
+            "neural_weight": 0.3,
+            "objective_m": 0.023297674001545587
+          },
+          {
+            "neural_weight": 0.35,
+            "objective_m": 0.023202287551707078
+          },
+          {
+            "neural_weight": 0.4,
+            "objective_m": 0.023168169802577004
+          },
+          {
+            "neural_weight": 0.45,
+            "objective_m": 0.023194720173135997
+          },
+          {
+            "neural_weight": 0.5,
+            "objective_m": 0.02327847917515727
+          },
+          {
+            "neural_weight": 0.55,
+            "objective_m": 0.023421743377872166
+          },
+          {
+            "neural_weight": 0.6,
+            "objective_m": 0.023617406056000843
+          },
+          {
+            "neural_weight": 0.65,
+            "objective_m": 0.02387613070853634
+          },
+          {
+            "neural_weight": 0.7,
+            "objective_m": 0.024183722383511342
+          },
+          {
+            "neural_weight": 0.75,
+            "objective_m": 0.02453286140879582
+          },
+          {
+            "neural_weight": 0.8,
+            "objective_m": 0.02492367254060212
+          },
+          {
+            "neural_weight": 0.85,
+            "objective_m": 0.02536358028449621
+          },
+          {
+            "neural_weight": 0.9,
+            "objective_m": 0.025845122096741804
+          },
+          {
+            "neural_weight": 0.95,
+            "objective_m": 0.0263540989303642
+          },
+          {
+            "neural_weight": 1.0,
+            "objective_m": 0.02688922122996899
+          }
+        ],
+        "samples": 8653,
+        "surge_cutoff_m": 0.141622461863272,
+        "high_surge_samples": 866
+      },
+      "6": {
+        "neural_weight": 0.75,
+        "objective_m": 0.04419203737447693,
+        "trials": [
+          {
+            "neural_weight": 0.0,
+            "objective_m": 0.0539928858054841
+          },
+          {
+            "neural_weight": 0.05,
+            "objective_m": 0.05287407066854823
+          },
+          {
+            "neural_weight": 0.1,
+            "objective_m": 0.05180503103346636
+          },
+          {
+            "neural_weight": 0.15,
+            "objective_m": 0.05077461995331903
+          },
+          {
+            "neural_weight": 0.2,
+            "objective_m": 0.04979767501832433
+          },
+          {
+            "neural_weight": 0.25,
+            "objective_m": 0.04888865879651707
+          },
+          {
+            "neural_weight": 0.3,
+            "objective_m": 0.04803244548517395
+          },
+          {
+            "neural_weight": 0.35,
+            "objective_m": 0.04727436514615364
+          },
+          {
+            "neural_weight": 0.4,
+            "objective_m": 0.04659967816422958
+          },
+          {
+            "neural_weight": 0.45,
+            "objective_m": 0.04599192574926678
+          },
+          {
+            "neural_weight": 0.5,
+            "objective_m": 0.04546654063627261
+          },
+          {
+            "neural_weight": 0.55,
+            "objective_m": 0.045020646408264156
+          },
+          {
+            "neural_weight": 0.6,
+            "objective_m": 0.04467020502950962
+          },
+          {
+            "neural_weight": 0.65,
+            "objective_m": 0.04441384711843053
+          },
+          {
+            "neural_weight": 0.7,
+            "objective_m": 0.04424881841569675
+          },
+          {
+            "neural_weight": 0.75,
+            "objective_m": 0.04419203737447693
+          },
+          {
+            "neural_weight": 0.8,
+            "objective_m": 0.044241106172390965
+          },
+          {
+            "neural_weight": 0.85,
+            "objective_m": 0.044370870191812885
+          },
+          {
+            "neural_weight": 0.9,
+            "objective_m": 0.04460066973837333
+          },
+          {
+            "neural_weight": 0.95,
+            "objective_m": 0.04494181394243753
+          },
+          {
+            "neural_weight": 1.0,
+            "objective_m": 0.04537674260510403
+          }
+        ],
+        "samples": 8653,
+        "surge_cutoff_m": 0.14214024048559792,
+        "high_surge_samples": 866
+      },
+      "24": {
+        "neural_weight": 0.4,
+        "objective_m": 0.08507359485576983,
+        "trials": [
+          {
+            "neural_weight": 0.0,
+            "objective_m": 0.08653774963430268
+          },
+          {
+            "neural_weight": 0.05,
+            "objective_m": 0.08619139630221764
+          },
+          {
+            "neural_weight": 0.1,
+            "objective_m": 0.08589193970043128
+          },
+          {
+            "neural_weight": 0.15,
+            "objective_m": 0.08564051831655296
+          },
+          {
+            "neural_weight": 0.2,
+            "objective_m": 0.08543376786710052
+          },
+          {
+            "neural_weight": 0.25,
+            "objective_m": 0.0852719528622184
+          },
+          {
+            "neural_weight": 0.3,
+            "objective_m": 0.08515946512375788
+          },
+          {
+            "neural_weight": 0.35,
+            "objective_m": 0.08509258051185443
+          },
+          {
+            "neural_weight": 0.4,
+            "objective_m": 0.08507359485576983
+          },
+          {
+            "neural_weight": 0.45,
+            "objective_m": 0.08511198184207859
+          },
+          {
+            "neural_weight": 0.5,
+            "objective_m": 0.08521561375627645
+          },
+          {
+            "neural_weight": 0.55,
+            "objective_m": 0.08536299016682404
+          },
+          {
+            "neural_weight": 0.6,
+            "objective_m": 0.08555849849066488
+          },
+          {
+            "neural_weight": 0.65,
+            "objective_m": 0.08579917908818925
+          },
+          {
+            "neural_weight": 0.7,
+            "objective_m": 0.0860925824515535
+          },
+          {
+            "neural_weight": 0.75,
+            "objective_m": 0.08642701154590542
+          },
+          {
+            "neural_weight": 0.8,
+            "objective_m": 0.08680004729683471
+          },
+          {
+            "neural_weight": 0.85,
+            "objective_m": 0.08721699458037437
+          },
+          {
+            "neural_weight": 0.9,
+            "objective_m": 0.08766884654546966
+          },
+          {
+            "neural_weight": 0.95,
+            "objective_m": 0.08816462878034907
+          },
+          {
+            "neural_weight": 1.0,
+            "objective_m": 0.08872895301395957
+          }
+        ],
+        "samples": 8653,
+        "surge_cutoff_m": 0.1419209906915191,
+        "high_surge_samples": 866
+      }
+    }
+  }
+}

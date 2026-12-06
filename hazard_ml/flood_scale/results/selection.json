@@ -1,0 +1,32 @@
+{
+  "frozen": true,
+  "model": "unet101",
+  "seed": 0,
+  "checkpoint_sha256": "fbfb189be3133cf577373c5276a8624f41394fe9621a162c0fee322385aeca23",
+  "selected_trial": "unet101-seed0",
+  "protocol_sha256": "0ce82d4254361f5cbc554876188e98c7a7d50597774527932238521a6246db76",
+  "training_manifest_sha256": "e55ce2068ac9af3fb6e7a13b4eba45075caf20d8ff1e810ebac0c52107ca1967",
+  "fresh_manifest_sha256": "eb23bd2b40b89bc898b23aa2966721b608f5044b30b70ce2072aa89c21aaf9ad",
+  "validation_metrics": {
+    "valid_pixels": 14952415,
+    "water_pixels": 1849612,
+    "water_iou": 0.5593825265496113,
+    "water_f1": 0.7174410601962259,
+    "precision": 0.7610301162009493,
+    "recall": 0.678574749731295,
+    "accuracy": 0.9338819849502572,
+    "tp": 1255100,
+    "fp": 394112,
+    "fn": 594512,
+    "tn": 12708691
+  },
+  "baseline_checkpoint_sha256": "a32270bbeae58d51fb9b74d75fb3bb1dbcd8ae0ff8a10b9fbe93c7094155ce99",
+  "baseline_vh_threshold_db": -21.5,
+  "prediction_threshold": 0.5,
+  "trial_reports_sha256": {
+    "deeplab50-seed0/validation.json": "393b5c7dfb9c1b5ed84075ccfe7c64102e48ddc1133465c0047c5a32efb6a652",
+    "deeplab50-seed1/validation.json": "50c0343628a16e78187fa9c7a60897ed149433de8bf54138b4ccd0ae1c9357f9",
+    "unet101-seed0/validation.json": "20000a2533aa057faf5af616b0506fdd8286942e1e89bfde95e249f871c2496a",
+    "unet101-seed1/validation.json": "1dd5a2db02c381a44e9727c3ae0559b1df63f8bc0c91fde456ada9d91f061fe0"
+  }
+}

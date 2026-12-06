@@ -1,0 +1,111 @@
+{
+  "observed_at": "2026-12-05 17:52 PT",
+  "run_id": "fmow-functional-timed-3seeds-20261205",
+  "successful_app": "ap-LF2M2qMuFDXqMeOtRDLE8Y",
+  "stopped_inconclusive_apps": [
+    "ap-a1PFU3FzfGDHTs0D9qLtBD",
+    "ap-H7WU3ONdQbGhuIW10Nx7ac"
+  ],
+  "app_states": "all stopped, zero tasks verified via modal app list",
+  "end_to_end_seconds": 105.1,
+  "dataset_manifest_sha256": "4e8c461b59742c92159da109483f76cec4ef4204606fab00214054d9aba96bee",
+  "billing_cost_by_app_usd": {
+    "ap-a1PFU3FzfGDHTs0D9qLtBD": 0.12931163,
+    "ap-H7WU3ONdQbGhuIW10Nx7ac": 0.02089627,
+    "ap-LF2M2qMuFDXqMeOtRDLE8Y": 0.05424328
+  },
+  "billing_report_rows": [
+    {
+      "object_id": "ap-H7WU3ONdQbGhuIW10Nx7ac",
+      "description": "momentum-bonus-landuse",
+      "environment": "main",
+      "interval_start": "2026-12-05T17:00:00-08:00",
+      "resource": "T4",
+      "cost": "0.01420845"
+    },
+    {
+      "object_id": "ap-H7WU3ONdQbGhuIW10Nx7ac",
+      "description": "momentum-bonus-landuse",
+      "environment": "main",
+      "interval_start": "2026-12-05T17:00:00-08:00",
+      "resource": "Network Egress",
+      "cost": "0.00002564"
+    },
+    {
+      "object_id": "ap-H7WU3ONdQbGhuIW10Nx7ac",
+      "description": "momentum-bonus-landuse",
+      "environment": "main",
+      "interval_start": "2026-12-05T17:00:00-08:00",
+      "resource": "Memory",
+      "cost": "0.00168396"
+    },
+    {
+      "object_id": "ap-H7WU3ONdQbGhuIW10Nx7ac",
+      "description": "momentum-bonus-landuse",
+      "environment": "main",
+      "interval_start": "2026-12-05T17:00:00-08:00",
+      "resource": "CPU",
+      "cost": "0.00497822"
+    },
+    {
+      "object_id": "ap-LF2M2qMuFDXqMeOtRDLE8Y",
+      "description": "momentum-bonus-landuse",
+      "environment": "main",
+      "interval_start": "2026-12-05T17:00:00-08:00",
+      "resource": "T4",
+      "cost": "0.03689998"
+    },
+    {
+      "object_id": "ap-LF2M2qMuFDXqMeOtRDLE8Y",
+      "description": "momentum-bonus-landuse",
+      "environment": "main",
+      "interval_start": "2026-12-05T17:00:00-08:00",
+      "resource": "Network Egress",
+      "cost": "0.00004131"
+    },
+    {
+      "object_id": "ap-LF2M2qMuFDXqMeOtRDLE8Y",
+      "description": "momentum-bonus-landuse",
+      "environment": "main",
+      "interval_start": "2026-12-05T17:00:00-08:00",
+      "resource": "Memory",
+      "cost": "0.00437333"
+    },
+    {
+      "object_id": "ap-LF2M2qMuFDXqMeOtRDLE8Y",
+      "description": "momentum-bonus-landuse",
+      "environment": "main",
+      "interval_start": "2026-12-05T17:00:00-08:00",
+      "resource": "CPU",
+      "cost": "0.01292866"
+    },
+    {
+      "object_id": "ap-a1PFU3FzfGDHTs0D9qLtBD",
+      "description": "momentum-bonus-landuse",
+      "environment": "main",
+      "interval_start": "2026-12-05T17:00:00-08:00",
+      "resource": "T4",
+      "cost": "0.08523097"
+    },
+    {
+      "object_id": "ap-a1PFU3FzfGDHTs0D9qLtBD",
+      "description": "momentum-bonus-landuse",
+      "environment": "main",
+      "interval_start": "2026-12-05T17:00:00-08:00",
+      "resource": "Memory",
+      "cost": "0.01069701"
+    },
+    {
+      "object_id": "ap-a1PFU3FzfGDHTs0D9qLtBD",
+      "description": "momentum-bonus-landuse",
+      "environment": "main",
+      "interval_start": "2026-12-05T17:00:00-08:00",
+      "resource": "CPU",
+      "cost": "0.03338365"
+    }
+  ],
+  "billing_caveat": "Provisional CLI metering snapshot; not guaranteed final bill. Includes aborted attempts; storage and transfer may settle later.",
+  "workspace_summary_metered_usd": 1.41,
+  "workspace_summary_billed_usd": 0.0,
+  "note": "Seed0 was predetermined as demo; no test-based seed selection"
+}

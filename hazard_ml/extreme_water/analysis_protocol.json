@@ -1,0 +1,45 @@
+{
+  "ticket": "i108",
+  "user_request": "Run experiments on genuine extreme Seattle water levels and measure whether forecasts support useful hazard decisions",
+  "registered_utc": "2026-12-06T05:17:35.315377+00:00",
+  "registration_note": "2026 forecasts and their average scores were already opened; posthoc audit has also examined their minor-event coverage. This is a declared retrospective analysis, not a new blind 2026 test. Historical local-fitting protocol is frozen separately before new fitting/selection/final scoring; known historical events and unknown foundation-pretraining overlap preclude a claim of wholly unseen events.",
+  "station": "9447130",
+  "units": "metres MSL, UTC hourly reference observations",
+  "thresholds_msl_m": {
+    "minor": 2.078,
+    "moderate": 2.343,
+    "major": 2.748
+  },
+  "threshold_authority": "Current NOAA/NOS flood levels, station-datum elevations minus MSL=4.443m, epoch1983-2001; current snapshot applied retrospectively, not historical warning status. NWS levels are different and not substituted.",
+  "threshold_receipt": "noaa/verification.json",
+  "positive_rule": "actual or prediction >= threshold (inclusive)",
+  "reference_events": "Group positive hourly observations when successive positive timestamps are at most48h apart. Build clusters from full reference context, then retain those with positive hours in the evaluation period. This declusters tide cycles descriptively; it does not establish independent meteorological storms.",
+  "reference_censoring": "Require finite hourly reference over48h before and48h after the event and across its span, and full event inside analysis period, for complete-event advance-warning metrics. Keep censored/incomplete events visible separately.",
+  "event_matching": "A correct warning requires the exact predicted target hour to have observed water >=threshold. A target merely inside a multi-tide event span does not suffice. Event detection, advance-warning recall and point-pair precision/recall are separate.",
+  "coverage": "Count all hourly reference events and covered complete events separately. A reference event with no positive target represented in the forecast cohort is unevaluable for that horizon, not a successful negative. Empty denominators produce null, not0 or1.",
+  "advance_warning": "First exact-target-correct warning issued strictly before first observed crossing. Lead=firstcrossing minus earliestcorrectissue; model history ends issue-1h. Hourly historical or3hourly2026 decision clock is disclosed. Later tide-cycle warnings inside an episode are detections but not advance warning of its start.",
+  "policies": [
+    "median",
+    "development_q90"
+  ],
+  "margin": "For each fixed model/horizon compute max(0, higher empirical90th percentile of(actual-predicted)) on development-only paired rows. 2025 for posthoc2026;2021 for historical2022-24. Selection2020 precedes separate2021 calibration for the historical experiment. 2025 was also used for original model selection: explicitly descriptive calibration, no independent coverage guarantee. No Gaussian/MAE proxy or test-based adjustment.",
+  "alert_episodes": "Group positive warning issue timestamps with at most48h gap for descriptive episode counts. An episode is false only if none of its warned exact target hours is positive in reference; mixed true/false episodes remain exposed through point false-positive counts.",
+  "warning_duty": "Each issued warning remains active for one scheduled update interval only (1h historical,3h2026); missing forecasts are unknown, not unbounded held warnings.48h alert clustering never defines warning duration.",
+  "readiness_replay": "Report number of complete covered events with correct warning at least1,3,6,12,24hours before first crossing, together with warning hours/false episodes. These are assumed preparation-duration proxies, not measured evacuation success, affected residents or avoided damage.",
+  "peak_metrics": "For each reference event use window[firstcrossing-24h,lastcrossing+24h]. Report true hourly peak, peak among covered forecast targets, predicted peak and timing difference; sampling aliasing is separate from model error.",
+  "fixed_comparators": [
+    "chronos2_finetuned",
+    "lightgbm_refit",
+    "surge_persistence",
+    "level_persistence",
+    "tide_only"
+  ],
+  "other_existing_2026_comparators": "All fixed Chronos zero-shot comparators remain reported without reselection. Model-predicted quantiles, if retained, are diagnostic and do not replace the common empirical-margin comparison.",
+  "source_flags": "Retain verified NOAA flagged/inferred source observations consistently. Record peak flags and hourly-versus-six-minute differences; do not discard record extremes by a generic flag filter.",
+  "physical_boundary": "Gauge level is not inundation extent. No bathtub, evacuation, road, resident or damage numbers without matching vertical datum, terrain and validated hydraulic assumptions.",
+  "budget": {
+    "combined_current_round_cap_usd": 80,
+    "new_configured_reservation_max_usd": 12,
+    "account_limit_changed": false
+  }
+}

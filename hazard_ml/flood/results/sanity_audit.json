@@ -1,0 +1,61 @@
+{
+  "source_final_metrics_sha256": "17156854528d59789b84f8d6962568ed211217296c37188a309160dfb2bc8b65",
+  "validation_prediction_sanity": [
+    {
+      "trial": "imagenet-seed0",
+      "truth_water_share": 0.12369988393179296,
+      "predicted_water_share": 0.11630770012737073,
+      "confusion": {
+        "tp": 1273337,
+        "fp": 465744,
+        "fn": 576275,
+        "tn": 12637059
+      },
+      "water_iou": 0.5499530093860296
+    },
+    {
+      "trial": "imagenet-seed1",
+      "truth_water_share": 0.12369988393179296,
+      "predicted_water_share": 0.10195503535716471,
+      "confusion": {
+        "tp": 1191575,
+        "fp": 332899,
+        "fn": 658037,
+        "tn": 12769904
+      },
+      "water_iou": 0.5459651749750631
+    },
+    {
+      "trial": "scratch-seed0",
+      "truth_water_share": 0.12369988393179296,
+      "predicted_water_share": 0.11405970206150645,
+      "confusion": {
+        "tp": 1266866,
+        "fp": 438602,
+        "fn": 582746,
+        "tn": 12664201
+      },
+      "water_iou": 0.5536483912780885
+    },
+    {
+      "trial": "scratch-seed1",
+      "truth_water_share": 0.12369988393179296,
+      "predicted_water_share": 0.1092972606766198,
+      "confusion": {
+        "tp": 1241490,
+        "fp": 392768,
+        "fn": 608122,
+        "tn": 12710035
+      },
+      "water_iou": 0.5536483557648569
+    }
+  ],
+  "final_all_water_baseline_from_counts": {
+    "water_iou": 0.1599970117906809,
+    "precision": 0.1599970117906809,
+    "recall": 1
+  },
+  "final_mean_chip_water_iou": 0.4623287823086066,
+  "final_invalid_pixels": 1107726,
+  "note": "Additional reference/sanity summaries only; no model or threshold changed after final evaluation"
+}

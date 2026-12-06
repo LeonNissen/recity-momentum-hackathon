@@ -1,0 +1,114 @@
+{
+  "checked": [
+    {
+      "year": 2022,
+      "models": 6,
+      "origins_per_model": 8724
+    },
+    {
+      "year": 2023,
+      "models": 6,
+      "origins_per_model": 8734
+    },
+    {
+      "year": 2024,
+      "models": 6,
+      "origins_per_model": 8750
+    }
+  ],
+  "validated_model_origin_horizon_forecasts": 471744,
+  "assertions": [
+    "all_model_origins_equal",
+    "all_model_actuals_equal",
+    "all_target_times_origin_plus_h",
+    "all_actuals_match_source",
+    "all_predictions_finite",
+    "unique_ordered_origins"
+  ],
+  "record_target_2022_12_27T17_utc": {
+    "level_persistence": {
+      "1": {
+        "actual_m_msl": 2.57,
+        "prediction_m_msl": 2.128
+      },
+      "6": {
+        "actual_m_msl": 2.57,
+        "prediction_m_msl": -2.059
+      },
+      "24": {
+        "actual_m_msl": 2.57,
+        "prediction_m_msl": 2.16
+      }
+    },
+    "surge_persistence": {
+      "1": {
+        "actual_m_msl": 2.57,
+        "prediction_m_msl": 2.531790408805228
+      },
+      "6": {
+        "actual_m_msl": 2.57,
+        "prediction_m_msl": 2.4215742936458793
+      },
+      "24": {
+        "actual_m_msl": 2.57,
+        "prediction_m_msl": 2.128239924039041
+      }
+    },
+    "tide_only": {
+      "1": {
+        "actual_m_msl": 2.57,
+        "prediction_m_msl": 2.0444519302834494
+      },
+      "6": {
+        "actual_m_msl": 2.57,
+        "prediction_m_msl": 2.0444519302834494
+      },
+      "24": {
+        "actual_m_msl": 2.57,
+        "prediction_m_msl": 2.0444519302834494
+      }
+    },
+    "chronos2_finetuned": {
+      "1": {
+        "actual_m_msl": 2.57,
+        "prediction_m_msl": 2.5391424
+      },
+      "6": {
+        "actual_m_msl": 2.57,
+        "prediction_m_msl": 2.4718916
+      },
+      "24": {
+        "actual_m_msl": 2.57,
+        "prediction_m_msl": 2.0011146
+      }
+    },
+    "chronos2_native_q90": {
+      "1": {
+        "actual_m_msl": 2.57,
+        "prediction_m_msl": 2.6227
+      },
+      "6": {
+        "actual_m_msl": 2.57,
+        "prediction_m_msl": 2.5971882
+      },
+      "24": {
+        "actual_m_msl": 2.57,
+        "prediction_m_msl": 2.179279
+      }
+    },
+    "lightgbm_weather": {
+      "1": {
+        "actual_m_msl": 2.57,
+        "prediction_m_msl": 2.5617690527242396
+      },
+      "6": {
+        "actual_m_msl": 2.57,
+        "prediction_m_msl": 2.5331575428644175
+      },
+      "24": {
+        "actual_m_msl": 2.57,
+        "prediction_m_msl": 2.0634793366556288
+      }
+    }
+  }
+}

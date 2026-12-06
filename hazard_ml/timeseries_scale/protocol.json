@@ -1,0 +1,32 @@
+{
+  "ticket": "i75",
+  "created_utc": "2026-12-06T03:27:25Z",
+  "frozen_before_fresh_quality": true,
+  "studies": ["water", "load_mw", "solar_mw"],
+  "train_years": {"water": [2016, 2024], "energy": [2023, 2024]},
+  "validation_year": 2025,
+  "fresh_test_start": "2026-01-01T00:00:00Z",
+  "fresh_test_end": "2026-10-31T23:00:00Z",
+  "fresh_test_note": "New temporal reference for this project; publisher pretraining corpus overlap is not independently audited",
+  "past_observation_lag_hours": 1,
+  "context_length": 512,
+  "prediction_length": 25,
+  "reported_horizons": [1, 6, 24],
+  "forecast_index_rule": "History ends at origin-1h; output index h predicts origin+h, so forecast25steps and read indices1,6,24",
+  "covariates": {"past_only": ["pressure", "wind_u", "wind_v", "wind_speed"], "known_future": ["tide", "hour_sin", "hour_cos", "doy_sin", "doy_cos"]},
+  "tide": "Existing36-constituent annual fit from preceding366days; year-specific training items; discard all origin pairs crossing year at max24h horizon; energy tide covariate is constant0",
+  "joint_training_items": "9water years2016–24 +2BPAload years2023–24 +2BPAsolar years2023–24, uniformly sampled year items",
+  "models": {
+    "chronos2_finetune": {"id": "amazon/chronos-2", "revision": "29ec3766d36d6f73f0696f85560a422f50e8498c", "license": "Apache-2.0", "parameters_publisher": 120000000, "mode": "full", "steps": 1000, "batch_size": 256, "seeds": [0, 1], "learning_rates": [0.000001, 0.00001], "internal_validation": false},
+    "chronos2_zero_shot": {"id": "amazon/chronos-2", "revision": "29ec3766d36d6f73f0696f85560a422f50e8498c", "trained_here": false},
+    "chronos3_zero_shot": {"id": "amazon/chronos-3-base", "revision": "82143e8cca0640097599f53020829e66423e1f20", "license": "Apache-2.0", "parameters_publisher": 473000000, "trained_here": false, "publisher_training_cutoff": "2025-01-15", "cutoff_independently_audited": false, "finetuning_supported": false},
+    "lightgbm": {"num_leaves": [15, 31, 63], "n_estimators": 600, "learning_rate": 0.05, "min_child_samples": 80, "seed": 0, "early_stopping": 35}
+  },
+  "neural_selection": "For each study, choose one of4complete fine-tunes by mean validation MAE over1,6,24h; ties lower learning rate then seed. Complete rolling2025validation, not only last window of each series.",
+  "baseline_selection": "Refit27LightGBMs on identical new train/validation years; select leaves by validation MAE perstudy/horizon",
+  "inference": {"batch_size_series_including_covariates": 256, "cross_learning": false, "chronos3_context_upsampling": false, "chronos3_symmetric_averaging": true, "chronos3_clip_nonnegative": false, "chronos3_snap_integers": false},
+  "cohort": "Every3rdUTC hour, context512available, >=90%finite target context, all3horizons finite, one common cohort perstudy for every model. Origin and max24h target within same calendar year and split. No fresh-test read during any model selection.",
+  "reference": "NOAASeattle9447130water MSL and regionalPortTownsend9444900weather; BPAregional measuredSCADA load/solar, not SeattleCityLight",
+  "latency_note": "Retrospective quality-controlled observations, publication latency/revisions not reconstructed; no future observed weather or reanalysis used as known forecast",
+  "final": "Freeze all selectedcheckpoint hashes anddata/protocol hashes; one guarded2026evaluation retaining allfixed comparators and losses; solar predictions clipped0"
+}

@@ -1,0 +1,40 @@
+{
+  "smoke": true,
+  "quality": "INCONCLUSIVE",
+  "test_opened": false,
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "steps": 2,
+  "parameters": 119477664,
+  "training_2steps_seconds": 4.506153892,
+  "throughput": {
+    "chronos2_zero_shot": {
+      "water": {
+        "origins": 100,
+        "seconds": 0.2545419349999989
+      },
+      "load_mw": {
+        "origins": 100,
+        "seconds": 0.1383906010000011
+      },
+      "solar_mw": {
+        "origins": 100,
+        "seconds": 0.1356436400000014
+      }
+    },
+    "chronos3_zero_shot": {
+      "water": {
+        "origins": 100,
+        "seconds": 2.8261896779999987
+      },
+      "load_mw": {
+        "origins": 100,
+        "seconds": 0.4357933989999978
+      },
+      "solar_mw": {
+        "origins": 100,
+        "seconds": 0.23301155800000117
+      }
+    }
+  },
+  "development_source": "previous experiment files through2025"
+}

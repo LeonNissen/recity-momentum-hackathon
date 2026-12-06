@@ -1,0 +1,151 @@
+{
+  "created_utc": "2026-12-06T03:36:52.987689+00:00",
+  "baseline_manifest_sha256": "5444f04c640c995401fa03d779ac17cf6de1175bdde7f2535dab0de737cca2f5",
+  "data_sha256": {
+    "water_train.csv.gz": "fe9a6b48c9341203b97c7e672ca93ce28f5d2412af82f1fc1ab0c01015e3355b",
+    "water_val.csv.gz": "c708321f0c46a6fe59293a4a7dad20ac00a049034a0f7fd7dfe2d08388ca4a5d",
+    "water_test.csv.gz": "403ee69e95ff7b9cb5eb54f5725e5686133dd1b84c2c5b5b84f9223c82b777e1",
+    "energy_train.csv.gz": "1064c2fecbd59e8359f42267332fb0b4c6bd81b1a42ba3755c22dbc40489dd53",
+    "energy_val.csv.gz": "13cbe05ba2a40281fab14bb0f5604893b82a32006d0daa1226aa51bf0a6a4f6c",
+    "energy_test.csv.gz": "241e551d48e52b192dc3e0054c8f45e8807582d0aa844224c6855060d5f555e8"
+  },
+  "counts": {
+    "water_train": {
+      "rows": 87672,
+      "non_null": {
+        "level": 87672,
+        "wind_u": 87044,
+        "wind_v": 87044,
+        "wind_speed": 87044,
+        "pressure": 86866
+      }
+    },
+    "water_val": {
+      "rows": 8760,
+      "non_null": {
+        "level": 8760,
+        "wind_u": 8756,
+        "wind_v": 8756,
+        "wind_speed": 8756,
+        "pressure": 8756
+      }
+    },
+    "water_test": {
+      "rows": 7296,
+      "non_null": {
+        "level": 7296,
+        "wind_u": 7291,
+        "wind_v": 7291,
+        "wind_speed": 7291,
+        "pressure": 7271
+      }
+    },
+    "energy_train": {
+      "rows": 17544,
+      "non_null": {
+        "load_mw": 17535,
+        "solar_mw": 17535
+      }
+    },
+    "energy_val": {
+      "rows": 8760,
+      "non_null": {
+        "load_mw": 8760,
+        "solar_mw": 8760
+      }
+    },
+    "energy_test": {
+      "rows": 7296,
+      "non_null": {
+        "load_mw": 7287,
+        "solar_mw": 7284
+      }
+    }
+  },
+  "fresh_sources": [
+    {
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=9447130&product=hourly_height&begin_date=20260101&end_date=20261031&datum=MSL&units=metric&time_zone=gmt&interval=h&format=json&application=momentum_research",
+      "path": "raw/noaa_9447130_hourly_height_2026.json",
+      "bytes": 453848,
+      "sha256": "50a2829422e2cddcddd4a96d6ae7b02cb83b407eea30348e8adcb9eafaf083a5",
+      "metadata": {
+        "id": "9447130",
+        "name": "Seattle",
+        "lat": "47.6026",
+        "lon": "-122.3393"
+      },
+      "rows": 7296,
+      "flag_counts": {
+        "0,0": 7295,
+        "1,1": 1
+      }
+    },
+    {
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=9444900&product=wind&begin_date=20260101&end_date=20261031&datum=MSL&units=metric&time_zone=gmt&interval=h&format=json&application=momentum_research",
+      "path": "raw/noaa_9444900_wind_2026.json",
+      "bytes": 599693,
+      "sha256": "d6619fb7750f4fdbe0479ab97083ef4668dc8d3a17b6e4464b2c74c7cd3bfd2f",
+      "metadata": {
+        "id": "9444900",
+        "name": "Port Townsend",
+        "lat": "48.1112",
+        "lon": "-122.7597"
+      },
+      "rows": 7296,
+      "flag_counts": {
+        "0,0": 7291,
+        "1,1": 5
+      }
+    },
+    {
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=9444900&product=air_pressure&begin_date=20260101&end_date=20261031&datum=MSL&units=metric&time_zone=gmt&interval=h&format=json&application=momentum_research",
+      "path": "raw/noaa_9444900_air_pressure_2026.json",
+      "bytes": 379263,
+      "sha256": "27101c1ccd6e7582eb4ecbcaf22e285fe2e3c9e94c955a52d57d2e4afc481863",
+      "metadata": {
+        "id": "9444900",
+        "name": "Port Townsend",
+        "lat": "48.1112",
+        "lon": "-122.7597"
+      },
+      "rows": 7296,
+      "flag_counts": {
+        "0,0,0": 7271,
+        "1,1,1": 25
+      }
+    },
+    {
+      "url": "https://transmission.bpa.gov/Business/Operations/Wind/OPITabularReports/WindGenTotalLoadYTD_2026.xlsx",
+      "path": "raw/bpa_2026.xlsx",
+      "bytes": 10119819,
+      "sha256": "9bc3f5c3892a8e3587f8b36e2e86f589878ee9634ba7bfe05c16598f71546fde"
+    }
+  ],
+  "energy_audit": {
+    "measured_columns": {
+      "utc": "B",
+      "load_mw": "F",
+      "solar_mw": "M"
+    },
+    "raw_rows": 97344,
+    "header": {
+      "A": "Date/Time",
+      "B": "Date/Time (UTC)",
+      "C": "TOTAL WIND BASE SCHEDULE (FORECAST) IN BPA CONTROL AREA (MW; SCADA 187517",
+      "D": "TOTAL WIND BASEPOINT (FORECAST) IN BPA CONTROL AREA (MW; SCADA 103349",
+      "E": "TOTAL WIND GENERATION  IN BPA CONTROL AREA (MW; SCADA 79687)",
+      "F": "TOTAL BPA CONTROL AREA LOAD (MW; SCADA 45583)",
+      "G": "TOTAL HYDRO GENERATION (MW; SCADA 79682)",
+      "H": "TOTAL FOSSIL/BIOMASS GENERATION (MW; SCADA 164377)",
+      "I": "TOTAL NUCLEAR GENERATION (MW; 70681)",
+      "J": "NET INTERCHANGE (MW; SCADA 45581)",
+      "K": "TOTAL SOLAR BASE SCHEDULE (FORECAST) IN BPA CONTROL AREA (MW; SCADA 187513)",
+      "L": "TOTAL SOLAR Basepoint (FORECAST) IN BPA CONTROL AREA (MW; SCADA 177165)",
+      "M": "TOTAL SOLAR GENERATION  IN BPA CONTROL AREA (MW; SCADA 142383)"
+    },
+    "aggregation": "hourly mean labelled at end of closed hour; require >=10/12 readings"
+  },
+  "fresh_source_bytes": 11552623,
+  "policy": "2026 reference reserved for one final test;2024/25 original tests are now development; NOAA flags retained, BPAforecast columns excluded",
+  "reference_scope": "Seattle NOAAwater+regionalPortTownsendweather; BPAregional MW, not SeattleCityLight"
+}

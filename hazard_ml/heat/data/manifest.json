@@ -1,0 +1,101 @@
+{
+  "task": "Seattle published evening heat-map emulation",
+  "city": "Seattle",
+  "reference": "King County 2020 CAPA HeatWatch model, median by census block; not raw independent thermometer measurements",
+  "reference_date": "2020-07-27",
+  "reference_units": "Celsius, converted from published Fahrenheit",
+  "units_source": "https://cdn.kingcounty.gov/-/media/king-county/depts/local-services/permits/regional-planning/2024-kccp-update/pubrevdraft/29-eir-current-conditions-2024-kccp-prd-060123.pdf",
+  "features": [
+    "tree_cover_fraction",
+    "impervious_cover_fraction",
+    "log1p_source_distance_to_water"
+  ],
+  "excluded_inputs": "all temperature fields other than target, heat quintiles, population, health, equity, block IDs and coordinates",
+  "split_rule": "Predeclared SHA256 group buckets on 2.5 km local grid; train60%,val20%,test20% by groups; drop centroids within300m of every grid edge",
+  "limits": "Single-day model-derived labels, 2021 canopy/impervious features may postdate2020 response; spatial emulation only, not future forecast, health-risk validation or causal tree-planting effect",
+  "source": "https://cd10-prod.kingcounty.gov/en/dept/dnrp/nature-recreation/environment-ecology-conservation/climate-change/climate-action/climate-preparedness/heat-tool",
+  "terms": "https://kingcounty.gov/en/dept/kcit/data-information-services/gis-center/about/terms-conditions-copyrights",
+  "licence_summary": "King County permits copying/distribution/use of its information except sale; third-party rights are not warranted",
+  "frozen_utc": "2026-12-06T02:52:28.504856+00:00",
+  "sources": [
+    {
+      "file": "item.json",
+      "url": "https://www.arcgis.com/sharing/rest/content/items/b2dd37dac0564f3cb9f8b9579e95730f?f=json",
+      "sha256": "437859980713c87153e38726e47c3e54ec21a04a16524a9ec732569151e83287"
+    },
+    {
+      "file": "service.json",
+      "url": "https://services.arcgis.com/Ej0PsM5Aw677QF1W/arcgis/rest/services/blocks20_attributes/FeatureServer/0?f=json",
+      "sha256": "316529859ec4796fa2c9aea8e25724cfb121ad5dc459d2e1afe39670c27550f1"
+    },
+    {
+      "file": "page_00000.json",
+      "url": "https://services.arcgis.com/Ej0PsM5Aw677QF1W/arcgis/rest/services/blocks20_attributes/FeatureServer/0/query?f=json&where=CITYNAME+%3D+%27Seattle%27+AND+heat_mapping+%3D+1&outFields=OBJECTID%2CGEO_ID_BLK%2Cpm_MEDIAN%2Ctree_pct%2Cimp_pct%2Cwaterdist_MEAN%2CCITYNAME%2Cheat_mapping_pct&returnGeometry=false&returnCentroid=true&outSR=4326&resultRecordCount=2000&resultOffset=0&orderByFields=OBJECTID",
+      "sha256": "8a7430466c70568bfb5721b65e530dca119ee57a9eccb44ab1a3ec4496dcf385"
+    },
+    {
+      "file": "page_02000.json",
+      "url": "https://services.arcgis.com/Ej0PsM5Aw677QF1W/arcgis/rest/services/blocks20_attributes/FeatureServer/0/query?f=json&where=CITYNAME+%3D+%27Seattle%27+AND+heat_mapping+%3D+1&outFields=OBJECTID%2CGEO_ID_BLK%2Cpm_MEDIAN%2Ctree_pct%2Cimp_pct%2Cwaterdist_MEAN%2CCITYNAME%2Cheat_mapping_pct&returnGeometry=false&returnCentroid=true&outSR=4326&resultRecordCount=2000&resultOffset=2000&orderByFields=OBJECTID",
+      "sha256": "a4e9bac4cc9467bead8cfa52a635d0c812f4de4bb4d359d4a6895fc5ecb929d5"
+    },
+    {
+      "file": "page_04000.json",
+      "url": "https://services.arcgis.com/Ej0PsM5Aw677QF1W/arcgis/rest/services/blocks20_attributes/FeatureServer/0/query?f=json&where=CITYNAME+%3D+%27Seattle%27+AND+heat_mapping+%3D+1&outFields=OBJECTID%2CGEO_ID_BLK%2Cpm_MEDIAN%2Ctree_pct%2Cimp_pct%2Cwaterdist_MEAN%2CCITYNAME%2Cheat_mapping_pct&returnGeometry=false&returnCentroid=true&outSR=4326&resultRecordCount=2000&resultOffset=4000&orderByFields=OBJECTID",
+      "sha256": "7306dbaa72a1cee6bbb25b579b2b249d76ec4ca815877bc59d1009b395146677"
+    },
+    {
+      "file": "page_06000.json",
+      "url": "https://services.arcgis.com/Ej0PsM5Aw677QF1W/arcgis/rest/services/blocks20_attributes/FeatureServer/0/query?f=json&where=CITYNAME+%3D+%27Seattle%27+AND+heat_mapping+%3D+1&outFields=OBJECTID%2CGEO_ID_BLK%2Cpm_MEDIAN%2Ctree_pct%2Cimp_pct%2Cwaterdist_MEAN%2CCITYNAME%2Cheat_mapping_pct&returnGeometry=false&returnCentroid=true&outSR=4326&resultRecordCount=2000&resultOffset=6000&orderByFields=OBJECTID",
+      "sha256": "b78b67c7586b2146ad54ad2965a388bead7c91142ca70f0992ff4d4e61098527"
+    },
+    {
+      "file": "page_08000.json",
+      "url": "https://services.arcgis.com/Ej0PsM5Aw677QF1W/arcgis/rest/services/blocks20_attributes/FeatureServer/0/query?f=json&where=CITYNAME+%3D+%27Seattle%27+AND+heat_mapping+%3D+1&outFields=OBJECTID%2CGEO_ID_BLK%2Cpm_MEDIAN%2Ctree_pct%2Cimp_pct%2Cwaterdist_MEAN%2CCITYNAME%2Cheat_mapping_pct&returnGeometry=false&returnCentroid=true&outSR=4326&resultRecordCount=2000&resultOffset=8000&orderByFields=OBJECTID",
+      "sha256": "9a436df9f619d9a15dfc73b8e030e005b315cd09491907e62d9706b2c8853e50"
+    }
+  ],
+  "counts": {
+    "train": 3749,
+    "val": 1334,
+    "test": 485
+  },
+  "rejected": {
+    "spatial_buffer": 4064,
+    "missing": 1
+  },
+  "queried_blocks": 9633,
+  "trials": [
+    {
+      "num_leaves": 7,
+      "seed": 0
+    },
+    {
+      "num_leaves": 7,
+      "seed": 1
+    },
+    {
+      "num_leaves": 15,
+      "seed": 0
+    },
+    {
+      "num_leaves": 15,
+      "seed": 1
+    },
+    {
+      "num_leaves": 31,
+      "seed": 0
+    },
+    {
+      "num_leaves": 31,
+      "seed": 1
+    }
+  ],
+  "selection": "Lowest validation MAE; ties num_leaves then seed. Never final-test selection",
+  "train_options": {
+    "max_estimators": 500,
+    "early_stopping_rounds": 30,
+    "learning_rate": 0.03
+  },
+  "trainval.json_sha256": "9d2ec2b8fac841980a9d59a8ff812249fd81d0dc673917ed7c24577218159bde",
+  "test.json_sha256": "64582209ce4fbaa51620f6da22ce78f5006510ce843e0ad7d65de02f9fa01118"
+}

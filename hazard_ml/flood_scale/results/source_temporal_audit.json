@@ -1,0 +1,1188 @@
+{
+  "observed_utc": "2026-12-06T03:44:58.688563+00:00",
+  "old_metadata_url": "https://storage.googleapis.com/sen1floods11/v1.1/Sen1Floods11_Metadata.geojson",
+  "old_metadata_sha256": "29790ad85135d03ebc73af1e582907901e43c3aa411b6f571a8a32ac7f1db536",
+  "old_sar_min": "2016/08/12",
+  "old_sar_max": "2019/09/17",
+  "fresh_sar_min": "2021-01-27 05:11:46",
+  "fresh_sar_max": "2022-10-12 19:41:12",
+  "all_fresh_later": true,
+  "geometric_overlap_count": 0,
+  "fresh_reference_date_min": "2021-01-27 05:12:11",
+  "fresh_reference_date_max": "2022-10-25 07:28:58",
+  "reference_timing_audit": {
+    "pairs": 233,
+    "absolute_offset_gt48h": 103,
+    "min_signed_hours": -0.0077777777777777776,
+    "max_signed_hours": 299.7961111111111,
+    "max_absolute_hours": 299.7961111111111,
+    "per_pair": [
+      {
+        "id": "EMSR496_AOI01_2_3_2_1",
+        "activation": "EMSR496",
+        "reference_minus_sar_hours": 0.006944444444444444
+      },
+      {
+        "id": "EMSR496_AOI01_2_3_2_2",
+        "activation": "EMSR496",
+        "reference_minus_sar_hours": 0.006944444444444444
+      },
+      {
+        "id": "EMSR496_AOI01_1_2_2_1",
+        "activation": "EMSR496",
+        "reference_minus_sar_hours": 0.006944444444444444
+      },
+      {
+        "id": "EMSR496_AOI01_5_3_1_1",
+        "activation": "EMSR496",
+        "reference_minus_sar_hours": 0.006944444444444444
+      },
+      {
+        "id": "EMSR496_AOI01_2_3_1_1",
+        "activation": "EMSR496",
+        "reference_minus_sar_hours": 0.006944444444444444
+      },
+      {
+        "id": "EMSR496_AOI01_4_2_1_2",
+        "activation": "EMSR496",
+        "reference_minus_sar_hours": 0.006944444444444444
+      },
+      {
+        "id": "EMSR496_AOI01_4_2_2_2",
+        "activation": "EMSR496",
+        "reference_minus_sar_hours": 0.006944444444444444
+      },
+      {
+        "id": "EMSR496_AOI01_4_3_1_2",
+        "activation": "EMSR496",
+        "reference_minus_sar_hours": 0.006944444444444444
+      },
+      {
+        "id": "EMSR496_AOI01_5_2_1_2",
+        "activation": "EMSR496",
+        "reference_minus_sar_hours": 0.006944444444444444
+      },
+      {
+        "id": "EMSR496_AOI01_3_2_1_1",
+        "activation": "EMSR496",
+        "reference_minus_sar_hours": 0.006944444444444444
+      },
+      {
+        "id": "EMSR496_AOI01_3_2_2_1",
+        "activation": "EMSR496",
+        "reference_minus_sar_hours": 0.006944444444444444
+      },
+      {
+        "id": "EMSR496_AOI01_3_3_2_1",
+        "activation": "EMSR496",
+        "reference_minus_sar_hours": 0.006944444444444444
+      },
+      {
+        "id": "EMSR496_AOI01_1_1_2_2",
+        "activation": "EMSR496",
+        "reference_minus_sar_hours": 0.006944444444444444
+      },
+      {
+        "id": "EMSR496_AOI01_4_3_2_1",
+        "activation": "EMSR496",
+        "reference_minus_sar_hours": 0.006944444444444444
+      },
+      {
+        "id": "EMSR496_AOI01_1_3_2_2",
+        "activation": "EMSR496",
+        "reference_minus_sar_hours": 0.006944444444444444
+      },
+      {
+        "id": "EMSR496_AOI01_2_2_1_2",
+        "activation": "EMSR496",
+        "reference_minus_sar_hours": 0.006944444444444444
+      },
+      {
+        "id": "EMSR498_AOI01_04_02_1_2",
+        "activation": "EMSR498",
+        "reference_minus_sar_hours": -0.005555555555555556
+      },
+      {
+        "id": "EMSR498_AOI01_03_01_1_2",
+        "activation": "EMSR498",
+        "reference_minus_sar_hours": -0.005555555555555556
+      },
+      {
+        "id": "EMSR498_AOI01_07_05_2_1",
+        "activation": "EMSR498",
+        "reference_minus_sar_hours": -0.005555555555555556
+      },
+      {
+        "id": "EMSR498_AOI01_04_08_1_1",
+        "activation": "EMSR498",
+        "reference_minus_sar_hours": -0.005555555555555556
+      },
+      {
+        "id": "EMSR498_AOI01_05_08_2_1",
+        "activation": "EMSR498",
+        "reference_minus_sar_hours": -0.005555555555555556
+      },
+      {
+        "id": "EMSR498_AOI01_05_07_1_2",
+        "activation": "EMSR498",
+        "reference_minus_sar_hours": -0.005555555555555556
+      },
+      {
+        "id": "EMSR498_AOI01_04_02_1_1",
+        "activation": "EMSR498",
+        "reference_minus_sar_hours": -0.005555555555555556
+      },
+      {
+        "id": "EMSR498_AOI01_06_04_1_2",
+        "activation": "EMSR498",
+        "reference_minus_sar_hours": -0.005555555555555556
+      },
+      {
+        "id": "EMSR498_AOI01_03_08_2_2",
+        "activation": "EMSR498",
+        "reference_minus_sar_hours": -0.005555555555555556
+      },
+      {
+        "id": "EMSR498_AOI01_06_07_2_2",
+        "activation": "EMSR498",
+        "reference_minus_sar_hours": -0.005555555555555556
+      },
+      {
+        "id": "EMSR498_AOI01_08_06_1_1",
+        "activation": "EMSR498",
+        "reference_minus_sar_hours": -0.005555555555555556
+      },
+      {
+        "id": "EMSR498_AOI01_03_02_2_1",
+        "activation": "EMSR498",
+        "reference_minus_sar_hours": -0.005555555555555556
+      },
+      {
+        "id": "EMSR498_AOI01_06_08_2_1",
+        "activation": "EMSR498",
+        "reference_minus_sar_hours": -0.005555555555555556
+      },
+      {
+        "id": "EMSR498_AOI01_06_04_2_1",
+        "activation": "EMSR498",
+        "reference_minus_sar_hours": -0.005555555555555556
+      },
+      {
+        "id": "EMSR498_AOI01_06_03_1_1",
+        "activation": "EMSR498",
+        "reference_minus_sar_hours": -0.005555555555555556
+      },
+      {
+        "id": "EMSR498_AOI01_04_07_1_2",
+        "activation": "EMSR498",
+        "reference_minus_sar_hours": -0.005555555555555556
+      },
+      {
+        "id": "EMSR501_AOI01_08_02_1_1",
+        "activation": "EMSR501",
+        "reference_minus_sar_hours": 71.96194444444444
+      },
+      {
+        "id": "EMSR501_AOI01_02_15_2_2",
+        "activation": "EMSR501",
+        "reference_minus_sar_hours": 71.96194444444444
+      },
+      {
+        "id": "EMSR501_AOI01_08_02_2_1",
+        "activation": "EMSR501",
+        "reference_minus_sar_hours": 71.96194444444444
+      },
+      {
+        "id": "EMSR501_AOI01_11_08_1_2",
+        "activation": "EMSR501",
+        "reference_minus_sar_hours": 71.96194444444444
+      },
+      {
+        "id": "EMSR501_AOI01_02_07_1_2",
+        "activation": "EMSR501",
+        "reference_minus_sar_hours": 71.96194444444444
+      },
+      {
+        "id": "EMSR501_AOI01_10_05_2_1",
+        "activation": "EMSR501",
+        "reference_minus_sar_hours": 71.96194444444444
+      },
+      {
+        "id": "EMSR501_AOI01_06_08_1_1",
+        "activation": "EMSR501",
+        "reference_minus_sar_hours": 71.96194444444444
+      },
+      {
+        "id": "EMSR501_AOI01_06_07_2_2",
+        "activation": "EMSR501",
+        "reference_minus_sar_hours": 71.96194444444444
+      },
+      {
+        "id": "EMSR501_AOI01_06_09_2_1",
+        "activation": "EMSR501",
+        "reference_minus_sar_hours": 71.96194444444444
+      },
+      {
+        "id": "EMSR501_AOI01_11_07_1_2",
+        "activation": "EMSR501",
+        "reference_minus_sar_hours": 71.96194444444444
+      },
+      {
+        "id": "EMSR501_AOI01_10_03_2_2",
+        "activation": "EMSR501",
+        "reference_minus_sar_hours": 71.96194444444444
+      },
+      {
+        "id": "EMSR501_AOI01_11_06_1_2",
+        "activation": "EMSR501",
+        "reference_minus_sar_hours": 71.96194444444444
+      },
+      {
+        "id": "EMSR501_AOI01_08_09_2_2",
+        "activation": "EMSR501",
+        "reference_minus_sar_hours": 71.96194444444444
+      },
+      {
+        "id": "EMSR501_AOI01_05_08_1_1",
+        "activation": "EMSR501",
+        "reference_minus_sar_hours": 71.96194444444444
+      },
+      {
+        "id": "EMSR501_AOI01_02_07_2_2",
+        "activation": "EMSR501",
+        "reference_minus_sar_hours": 71.96194444444444
+      },
+      {
+        "id": "EMSR501_AOI01_02_14_1_1",
+        "activation": "EMSR501",
+        "reference_minus_sar_hours": 71.96194444444444
+      },
+      {
+        "id": "EMSR502_AOI04_2_7_2_1",
+        "activation": "EMSR502",
+        "reference_minus_sar_hours": 36.54222222222222
+      },
+      {
+        "id": "EMSR502_AOI02_1_7_2_2",
+        "activation": "EMSR502",
+        "reference_minus_sar_hours": 36.593333333333334
+      },
+      {
+        "id": "EMSR502_AOI03_01_06_2_1",
+        "activation": "EMSR502",
+        "reference_minus_sar_hours": 23.85527777777778
+      },
+      {
+        "id": "EMSR502_AOI05_05_09_2_1",
+        "activation": "EMSR502",
+        "reference_minus_sar_hours": 36.59222222222222
+      },
+      {
+        "id": "EMSR502_AOI05_03_15_2_2",
+        "activation": "EMSR502",
+        "reference_minus_sar_hours": 36.59222222222222
+      },
+      {
+        "id": "EMSR502_AOI05_06_07_1_1",
+        "activation": "EMSR502",
+        "reference_minus_sar_hours": 36.59222222222222
+      },
+      {
+        "id": "EMSR502_AOI05_05_23_2_2",
+        "activation": "EMSR502",
+        "reference_minus_sar_hours": 36.59222222222222
+      },
+      {
+        "id": "EMSR502_AOI01_05_11_1_1",
+        "activation": "EMSR502",
+        "reference_minus_sar_hours": 23.84722222222222
+      },
+      {
+        "id": "EMSR502_AOI01_06_05_1_1",
+        "activation": "EMSR502",
+        "reference_minus_sar_hours": 23.84722222222222
+      },
+      {
+        "id": "EMSR502_AOI05_06_15_1_1",
+        "activation": "EMSR502",
+        "reference_minus_sar_hours": 36.59222222222222
+      },
+      {
+        "id": "EMSR502_AOI03_03_06_1_2",
+        "activation": "EMSR502",
+        "reference_minus_sar_hours": 23.85527777777778
+      },
+      {
+        "id": "EMSR502_AOI05_07_10_1_1",
+        "activation": "EMSR502",
+        "reference_minus_sar_hours": 36.59222222222222
+      },
+      {
+        "id": "EMSR502_AOI07_1_4_2_2",
+        "activation": "EMSR502",
+        "reference_minus_sar_hours": -0.0077777777777777776
+      },
+      {
+        "id": "EMSR502_AOI01_02_08_2_2",
+        "activation": "EMSR502",
+        "reference_minus_sar_hours": 23.84722222222222
+      },
+      {
+        "id": "EMSR502_AOI05_06_25_1_1",
+        "activation": "EMSR502",
+        "reference_minus_sar_hours": 36.59222222222222
+      },
+      {
+        "id": "EMSR502_AOI05_06_23_1_2",
+        "activation": "EMSR502",
+        "reference_minus_sar_hours": 36.59222222222222
+      },
+      {
+        "id": "EMSR507_AOI01_1_3_2_1",
+        "activation": "EMSR507",
+        "reference_minus_sar_hours": 15.9275
+      },
+      {
+        "id": "EMSR507_AOI03_07_07_2_2",
+        "activation": "EMSR507",
+        "reference_minus_sar_hours": 39.56166666666667
+      },
+      {
+        "id": "EMSR507_AOI03_06_07_2_1",
+        "activation": "EMSR507",
+        "reference_minus_sar_hours": 39.56166666666667
+      },
+      {
+        "id": "EMSR507_AOI03_06_08_1_2",
+        "activation": "EMSR507",
+        "reference_minus_sar_hours": 39.56166666666667
+      },
+      {
+        "id": "EMSR507_AOI02_03_06_1_1",
+        "activation": "EMSR507",
+        "reference_minus_sar_hours": 15.978333333333333
+      },
+      {
+        "id": "EMSR507_AOI02_03_06_2_1",
+        "activation": "EMSR507",
+        "reference_minus_sar_hours": 15.978333333333333
+      },
+      {
+        "id": "EMSR507_AOI03_06_04_2_1",
+        "activation": "EMSR507",
+        "reference_minus_sar_hours": 39.56166666666667
+      },
+      {
+        "id": "EMSR507_AOI02_04_04_1_2",
+        "activation": "EMSR507",
+        "reference_minus_sar_hours": 15.978333333333333
+      },
+      {
+        "id": "EMSR507_AOI03_07_04_2_1",
+        "activation": "EMSR507",
+        "reference_minus_sar_hours": 39.56166666666667
+      },
+      {
+        "id": "EMSR507_AOI02_01_07_2_1",
+        "activation": "EMSR507",
+        "reference_minus_sar_hours": 15.978333333333333
+      },
+      {
+        "id": "EMSR507_AOI03_07_03_2_1",
+        "activation": "EMSR507",
+        "reference_minus_sar_hours": 39.56166666666667
+      },
+      {
+        "id": "EMSR507_AOI02_04_04_2_1",
+        "activation": "EMSR507",
+        "reference_minus_sar_hours": 15.978333333333333
+      },
+      {
+        "id": "EMSR507_AOI03_07_03_1_2",
+        "activation": "EMSR507",
+        "reference_minus_sar_hours": 39.56166666666667
+      },
+      {
+        "id": "EMSR507_AOI02_03_09_1_1",
+        "activation": "EMSR507",
+        "reference_minus_sar_hours": 15.978333333333333
+      },
+      {
+        "id": "EMSR507_AOI02_06_02_1_2",
+        "activation": "EMSR507",
+        "reference_minus_sar_hours": 15.978333333333333
+      },
+      {
+        "id": "EMSR507_AOI02_05_03_1_1",
+        "activation": "EMSR507",
+        "reference_minus_sar_hours": 15.978333333333333
+      },
+      {
+        "id": "EMSR517_AOI06_06_09_1_2",
+        "activation": "EMSR517",
+        "reference_minus_sar_hours": 60.40361111111111
+      },
+      {
+        "id": "EMSR517_AOI05_22_24_2_1",
+        "activation": "EMSR517",
+        "reference_minus_sar_hours": 60.40361111111111
+      },
+      {
+        "id": "EMSR517_AOI06_07_05_1_1",
+        "activation": "EMSR517",
+        "reference_minus_sar_hours": 60.40361111111111
+      },
+      {
+        "id": "EMSR517_AOI05_23_16_1_1",
+        "activation": "EMSR517",
+        "reference_minus_sar_hours": 60.40361111111111
+      },
+      {
+        "id": "EMSR517_AOI06_02_05_1_2",
+        "activation": "EMSR517",
+        "reference_minus_sar_hours": 60.40361111111111
+      },
+      {
+        "id": "EMSR517_AOI05_26_14_2_1",
+        "activation": "EMSR517",
+        "reference_minus_sar_hours": 60.40361111111111
+      },
+      {
+        "id": "EMSR517_AOI05_23_19_1_2",
+        "activation": "EMSR517",
+        "reference_minus_sar_hours": 60.40361111111111
+      },
+      {
+        "id": "EMSR517_AOI05_18_21_1_2",
+        "activation": "EMSR517",
+        "reference_minus_sar_hours": 60.40361111111111
+      },
+      {
+        "id": "EMSR517_AOI06_03_25_1_1",
+        "activation": "EMSR517",
+        "reference_minus_sar_hours": 60.40361111111111
+      },
+      {
+        "id": "EMSR517_AOI06_03_10_2_2",
+        "activation": "EMSR517",
+        "reference_minus_sar_hours": 60.40361111111111
+      },
+      {
+        "id": "EMSR517_AOI05_20_12_2_2",
+        "activation": "EMSR517",
+        "reference_minus_sar_hours": 60.40361111111111
+      },
+      {
+        "id": "EMSR517_AOI01_09_27_1_2",
+        "activation": "EMSR517",
+        "reference_minus_sar_hours": 60.425
+      },
+      {
+        "id": "EMSR517_AOI06_14_07_2_1",
+        "activation": "EMSR517",
+        "reference_minus_sar_hours": 60.40361111111111
+      },
+      {
+        "id": "EMSR517_AOI05_22_25_1_1",
+        "activation": "EMSR517",
+        "reference_minus_sar_hours": 60.40361111111111
+      },
+      {
+        "id": "EMSR517_AOI05_06_05_2_2",
+        "activation": "EMSR517",
+        "reference_minus_sar_hours": 60.40361111111111
+      },
+      {
+        "id": "EMSR517_AOI01_12_25_1_1",
+        "activation": "EMSR517",
+        "reference_minus_sar_hours": 60.425
+      },
+      {
+        "id": "EMSR518_AOI01_10_02_2_2",
+        "activation": "EMSR518",
+        "reference_minus_sar_hours": 83.85083333333333
+      },
+      {
+        "id": "EMSR518_AOI02_13_03_2_2",
+        "activation": "EMSR518",
+        "reference_minus_sar_hours": 83.56527777777778
+      },
+      {
+        "id": "EMSR518_AOI02_15_03_1_2",
+        "activation": "EMSR518",
+        "reference_minus_sar_hours": 83.56527777777778
+      },
+      {
+        "id": "EMSR518_AOI02_13_04_2_1",
+        "activation": "EMSR518",
+        "reference_minus_sar_hours": 83.56527777777778
+      },
+      {
+        "id": "EMSR518_AOI02_13_02_2_2",
+        "activation": "EMSR518",
+        "reference_minus_sar_hours": 83.56527777777778
+      },
+      {
+        "id": "EMSR518_AOI02_14_03_1_1",
+        "activation": "EMSR518",
+        "reference_minus_sar_hours": 83.56527777777778
+      },
+      {
+        "id": "EMSR518_AOI02_14_03_1_2",
+        "activation": "EMSR518",
+        "reference_minus_sar_hours": 83.56527777777778
+      },
+      {
+        "id": "EMSR518_AOI02_13_05_2_1",
+        "activation": "EMSR518",
+        "reference_minus_sar_hours": 83.56527777777778
+      },
+      {
+        "id": "EMSR518_AOI02_11_02_2_1",
+        "activation": "EMSR518",
+        "reference_minus_sar_hours": 83.56527777777778
+      },
+      {
+        "id": "EMSR518_AOI02_12_01_2_2",
+        "activation": "EMSR518",
+        "reference_minus_sar_hours": 83.56527777777778
+      },
+      {
+        "id": "EMSR518_AOI02_15_03_1_1",
+        "activation": "EMSR518",
+        "reference_minus_sar_hours": 83.56527777777778
+      },
+      {
+        "id": "EMSR518_AOI02_12_03_1_2",
+        "activation": "EMSR518",
+        "reference_minus_sar_hours": 83.56527777777778
+      },
+      {
+        "id": "EMSR518_AOI02_12_02_2_2",
+        "activation": "EMSR518",
+        "reference_minus_sar_hours": 83.56527777777778
+      },
+      {
+        "id": "EMSR518_AOI02_14_04_1_2",
+        "activation": "EMSR518",
+        "reference_minus_sar_hours": 83.56527777777778
+      },
+      {
+        "id": "EMSR518_AOI02_14_02_1_2",
+        "activation": "EMSR518",
+        "reference_minus_sar_hours": 83.56527777777778
+      },
+      {
+        "id": "EMSR518_AOI02_14_02_2_2",
+        "activation": "EMSR518",
+        "reference_minus_sar_hours": 83.56527777777778
+      },
+      {
+        "id": "EMSR520_AOI01_13_02_1_2",
+        "activation": "EMSR520",
+        "reference_minus_sar_hours": 23.85
+      },
+      {
+        "id": "EMSR520_AOI01_05_09_1_2",
+        "activation": "EMSR520",
+        "reference_minus_sar_hours": 23.85
+      },
+      {
+        "id": "EMSR520_AOI01_14_08_1_1",
+        "activation": "EMSR520",
+        "reference_minus_sar_hours": 23.85
+      },
+      {
+        "id": "EMSR520_AOI01_14_03_1_1",
+        "activation": "EMSR520",
+        "reference_minus_sar_hours": 23.85
+      },
+      {
+        "id": "EMSR520_AOI01_09_06_1_1",
+        "activation": "EMSR520",
+        "reference_minus_sar_hours": 23.85
+      },
+      {
+        "id": "EMSR520_AOI01_07_08_1_2",
+        "activation": "EMSR520",
+        "reference_minus_sar_hours": 23.85
+      },
+      {
+        "id": "EMSR520_AOI01_10_06_2_1",
+        "activation": "EMSR520",
+        "reference_minus_sar_hours": 23.85
+      },
+      {
+        "id": "EMSR520_AOI01_12_05_1_1",
+        "activation": "EMSR520",
+        "reference_minus_sar_hours": 23.85
+      },
+      {
+        "id": "EMSR520_AOI01_12_04_1_2",
+        "activation": "EMSR520",
+        "reference_minus_sar_hours": 23.85
+      },
+      {
+        "id": "EMSR520_AOI01_13_04_2_1",
+        "activation": "EMSR520",
+        "reference_minus_sar_hours": 23.85
+      },
+      {
+        "id": "EMSR520_AOI01_12_04_2_1",
+        "activation": "EMSR520",
+        "reference_minus_sar_hours": 23.85
+      },
+      {
+        "id": "EMSR520_AOI01_06_09_1_1",
+        "activation": "EMSR520",
+        "reference_minus_sar_hours": 23.85
+      },
+      {
+        "id": "EMSR520_AOI01_13_04_1_2",
+        "activation": "EMSR520",
+        "reference_minus_sar_hours": 23.85
+      },
+      {
+        "id": "EMSR520_AOI01_11_05_2_2",
+        "activation": "EMSR520",
+        "reference_minus_sar_hours": 23.85
+      },
+      {
+        "id": "EMSR520_AOI01_09_06_1_2",
+        "activation": "EMSR520",
+        "reference_minus_sar_hours": 23.85
+      },
+      {
+        "id": "EMSR520_AOI01_12_05_2_1",
+        "activation": "EMSR520",
+        "reference_minus_sar_hours": 23.85
+      },
+      {
+        "id": "EMSR550_AOI04_03_01_2_2",
+        "activation": "EMSR550",
+        "reference_minus_sar_hours": 58.70388888888889
+      },
+      {
+        "id": "EMSR550_AOI04_01_10_2_2",
+        "activation": "EMSR550",
+        "reference_minus_sar_hours": 58.70388888888889
+      },
+      {
+        "id": "EMSR550_AOI04_01_06_2_2",
+        "activation": "EMSR550",
+        "reference_minus_sar_hours": 58.70388888888889
+      },
+      {
+        "id": "EMSR550_AOI01_4_6_2_2",
+        "activation": "EMSR550",
+        "reference_minus_sar_hours": 131.9675
+      },
+      {
+        "id": "EMSR550_AOI04_04_05_1_2",
+        "activation": "EMSR550",
+        "reference_minus_sar_hours": 58.70388888888889
+      },
+      {
+        "id": "EMSR550_AOI01_5_7_1_1",
+        "activation": "EMSR550",
+        "reference_minus_sar_hours": 131.9675
+      },
+      {
+        "id": "EMSR550_AOI04_03_09_1_1",
+        "activation": "EMSR550",
+        "reference_minus_sar_hours": 58.70388888888889
+      },
+      {
+        "id": "EMSR550_AOI01_5_2_1_1",
+        "activation": "EMSR550",
+        "reference_minus_sar_hours": 131.9675
+      },
+      {
+        "id": "EMSR550_AOI04_03_03_1_1",
+        "activation": "EMSR550",
+        "reference_minus_sar_hours": 58.70388888888889
+      },
+      {
+        "id": "EMSR550_AOI04_05_10_1_2",
+        "activation": "EMSR550",
+        "reference_minus_sar_hours": 58.70388888888889
+      },
+      {
+        "id": "EMSR550_AOI04_02_06_1_2",
+        "activation": "EMSR550",
+        "reference_minus_sar_hours": 58.70388888888889
+      },
+      {
+        "id": "EMSR550_AOI07_1_2_2_1",
+        "activation": "EMSR550",
+        "reference_minus_sar_hours": 82.92555555555556
+      },
+      {
+        "id": "EMSR550_AOI01_6_7_1_1",
+        "activation": "EMSR550",
+        "reference_minus_sar_hours": 131.9675
+      },
+      {
+        "id": "EMSR550_AOI04_02_10_2_2",
+        "activation": "EMSR550",
+        "reference_minus_sar_hours": 58.70388888888889
+      },
+      {
+        "id": "EMSR550_AOI04_02_03_1_2",
+        "activation": "EMSR550",
+        "reference_minus_sar_hours": 58.70388888888889
+      },
+      {
+        "id": "EMSR550_AOI01_3_4_1_2",
+        "activation": "EMSR550",
+        "reference_minus_sar_hours": 131.9675
+      },
+      {
+        "id": "EMSR551_AOI01_2_2_2_1",
+        "activation": "EMSR551",
+        "reference_minus_sar_hours": 23.790555555555557
+      },
+      {
+        "id": "EMSR551_AOI01_2_3_2_2",
+        "activation": "EMSR551",
+        "reference_minus_sar_hours": 23.790555555555557
+      },
+      {
+        "id": "EMSR551_AOI01_2_2_1_1",
+        "activation": "EMSR551",
+        "reference_minus_sar_hours": 23.790555555555557
+      },
+      {
+        "id": "EMSR551_AOI01_1_1_2_2",
+        "activation": "EMSR551",
+        "reference_minus_sar_hours": 23.790555555555557
+      },
+      {
+        "id": "EMSR551_AOI01_2_1_1_2",
+        "activation": "EMSR551",
+        "reference_minus_sar_hours": 23.790555555555557
+      },
+      {
+        "id": "EMSR551_AOI01_2_3_2_1",
+        "activation": "EMSR551",
+        "reference_minus_sar_hours": 23.790555555555557
+      },
+      {
+        "id": "EMSR551_AOI01_1_2_2_2",
+        "activation": "EMSR551",
+        "reference_minus_sar_hours": 23.790555555555557
+      },
+      {
+        "id": "EMSR551_AOI01_1_2_2_1",
+        "activation": "EMSR551",
+        "reference_minus_sar_hours": 23.790555555555557
+      },
+      {
+        "id": "EMSR551_AOI01_2_2_2_2",
+        "activation": "EMSR551",
+        "reference_minus_sar_hours": 23.790555555555557
+      },
+      {
+        "id": "EMSR554_AOI01_01_03_2_2",
+        "activation": "EMSR554",
+        "reference_minus_sar_hours": 36.00833333333333
+      },
+      {
+        "id": "EMSR554_AOI02_09_09_2_1",
+        "activation": "EMSR554",
+        "reference_minus_sar_hours": 85.43583333333333
+      },
+      {
+        "id": "EMSR554_AOI01_03_10_2_1",
+        "activation": "EMSR554",
+        "reference_minus_sar_hours": 36.00833333333333
+      },
+      {
+        "id": "EMSR554_AOI01_03_08_1_1",
+        "activation": "EMSR554",
+        "reference_minus_sar_hours": 36.00833333333333
+      },
+      {
+        "id": "EMSR554_AOI01_03_03_2_1",
+        "activation": "EMSR554",
+        "reference_minus_sar_hours": 36.00833333333333
+      },
+      {
+        "id": "EMSR554_AOI02_09_07_1_1",
+        "activation": "EMSR554",
+        "reference_minus_sar_hours": 85.43583333333333
+      },
+      {
+        "id": "EMSR554_AOI01_04_10_1_1",
+        "activation": "EMSR554",
+        "reference_minus_sar_hours": 36.00833333333333
+      },
+      {
+        "id": "EMSR554_AOI01_03_01_2_2",
+        "activation": "EMSR554",
+        "reference_minus_sar_hours": 36.00833333333333
+      },
+      {
+        "id": "EMSR554_AOI02_09_08_1_2",
+        "activation": "EMSR554",
+        "reference_minus_sar_hours": 85.43583333333333
+      },
+      {
+        "id": "EMSR554_AOI02_12_09_1_1",
+        "activation": "EMSR554",
+        "reference_minus_sar_hours": 85.43583333333333
+      },
+      {
+        "id": "EMSR554_AOI02_10_09_2_1",
+        "activation": "EMSR554",
+        "reference_minus_sar_hours": 85.43583333333333
+      },
+      {
+        "id": "EMSR554_AOI02_10_10_1_1",
+        "activation": "EMSR554",
+        "reference_minus_sar_hours": 85.43583333333333
+      },
+      {
+        "id": "EMSR554_AOI01_03_09_1_1",
+        "activation": "EMSR554",
+        "reference_minus_sar_hours": 36.00833333333333
+      },
+      {
+        "id": "EMSR554_AOI01_03_06_2_1",
+        "activation": "EMSR554",
+        "reference_minus_sar_hours": 36.00833333333333
+      },
+      {
+        "id": "EMSR554_AOI02_07_09_2_2",
+        "activation": "EMSR554",
+        "reference_minus_sar_hours": 85.43583333333333
+      },
+      {
+        "id": "EMSR554_AOI01_03_06_1_1",
+        "activation": "EMSR554",
+        "reference_minus_sar_hours": 36.00833333333333
+      },
+      {
+        "id": "EMSR567_AOI10_07_03_1_2",
+        "activation": "EMSR567",
+        "reference_minus_sar_hours": 118.39055555555555
+      },
+      {
+        "id": "EMSR567_AOI13_13_06_2_1",
+        "activation": "EMSR567",
+        "reference_minus_sar_hours": 226.6002777777778
+      },
+      {
+        "id": "EMSR567_AOI13_11_08_2_2",
+        "activation": "EMSR567",
+        "reference_minus_sar_hours": 226.6002777777778
+      },
+      {
+        "id": "EMSR567_AOI13_22_04_2_1",
+        "activation": "EMSR567",
+        "reference_minus_sar_hours": 226.6002777777778
+      },
+      {
+        "id": "EMSR567_AOI16_2_4_1_2",
+        "activation": "EMSR567",
+        "reference_minus_sar_hours": 226.61416666666668
+      },
+      {
+        "id": "EMSR567_AOI13_11_12_2_1",
+        "activation": "EMSR567",
+        "reference_minus_sar_hours": 226.6002777777778
+      },
+      {
+        "id": "EMSR567_AOI10_12_06_1_1",
+        "activation": "EMSR567",
+        "reference_minus_sar_hours": 118.39055555555555
+      },
+      {
+        "id": "EMSR567_AOI13_13_08_1_2",
+        "activation": "EMSR567",
+        "reference_minus_sar_hours": 226.6002777777778
+      },
+      {
+        "id": "EMSR567_AOI10_07_08_2_2",
+        "activation": "EMSR567",
+        "reference_minus_sar_hours": 118.39055555555555
+      },
+      {
+        "id": "EMSR567_AOI10_05_03_2_2",
+        "activation": "EMSR567",
+        "reference_minus_sar_hours": 118.39055555555555
+      },
+      {
+        "id": "EMSR567_AOI13_20_03_1_1",
+        "activation": "EMSR567",
+        "reference_minus_sar_hours": 226.6002777777778
+      },
+      {
+        "id": "EMSR567_AOI13_11_06_2_1",
+        "activation": "EMSR567",
+        "reference_minus_sar_hours": 226.6002777777778
+      },
+      {
+        "id": "EMSR567_AOI13_10_09_1_2",
+        "activation": "EMSR567",
+        "reference_minus_sar_hours": 226.6002777777778
+      },
+      {
+        "id": "EMSR567_AOI13_12_08_2_2",
+        "activation": "EMSR567",
+        "reference_minus_sar_hours": 226.6002777777778
+      },
+      {
+        "id": "EMSR567_AOI13_20_04_2_2",
+        "activation": "EMSR567",
+        "reference_minus_sar_hours": 226.6002777777778
+      },
+      {
+        "id": "EMSR567_AOI13_13_09_2_1",
+        "activation": "EMSR567",
+        "reference_minus_sar_hours": 226.6002777777778
+      },
+      {
+        "id": "EMSR569_AOI02_08_08_1_2",
+        "activation": "EMSR569",
+        "reference_minus_sar_hours": 0.006944444444444444
+      },
+      {
+        "id": "EMSR569_AOI02_04_04_1_2",
+        "activation": "EMSR569",
+        "reference_minus_sar_hours": 0.006944444444444444
+      },
+      {
+        "id": "EMSR569_AOI02_10_12_2_1",
+        "activation": "EMSR569",
+        "reference_minus_sar_hours": 0.006944444444444444
+      },
+      {
+        "id": "EMSR569_AOI02_06_07_1_1",
+        "activation": "EMSR569",
+        "reference_minus_sar_hours": 0.006944444444444444
+      },
+      {
+        "id": "EMSR569_AOI02_02_02_1_1",
+        "activation": "EMSR569",
+        "reference_minus_sar_hours": 0.006944444444444444
+      },
+      {
+        "id": "EMSR569_AOI02_03_03_2_2",
+        "activation": "EMSR569",
+        "reference_minus_sar_hours": 0.006944444444444444
+      },
+      {
+        "id": "EMSR569_AOI02_05_06_2_1",
+        "activation": "EMSR569",
+        "reference_minus_sar_hours": 0.006944444444444444
+      },
+      {
+        "id": "EMSR569_AOI02_10_10_2_2",
+        "activation": "EMSR569",
+        "reference_minus_sar_hours": 0.006944444444444444
+      },
+      {
+        "id": "EMSR569_AOI02_09_08_2_2",
+        "activation": "EMSR569",
+        "reference_minus_sar_hours": 0.006944444444444444
+      },
+      {
+        "id": "EMSR569_AOI02_09_08_1_2",
+        "activation": "EMSR569",
+        "reference_minus_sar_hours": 0.006944444444444444
+      },
+      {
+        "id": "EMSR569_AOI02_03_03_1_2",
+        "activation": "EMSR569",
+        "reference_minus_sar_hours": 0.006944444444444444
+      },
+      {
+        "id": "EMSR569_AOI02_02_03_2_1",
+        "activation": "EMSR569",
+        "reference_minus_sar_hours": 0.006944444444444444
+      },
+      {
+        "id": "EMSR569_AOI02_10_11_2_1",
+        "activation": "EMSR569",
+        "reference_minus_sar_hours": 0.006944444444444444
+      },
+      {
+        "id": "EMSR569_AOI02_04_05_2_1",
+        "activation": "EMSR569",
+        "reference_minus_sar_hours": 0.006944444444444444
+      },
+      {
+        "id": "EMSR569_AOI02_10_10_2_1",
+        "activation": "EMSR569",
+        "reference_minus_sar_hours": 0.006944444444444444
+      },
+      {
+        "id": "EMSR569_AOI02_07_08_2_1",
+        "activation": "EMSR569",
+        "reference_minus_sar_hours": 0.006944444444444444
+      },
+      {
+        "id": "EMSR629_AOI01_03_07_2_2",
+        "activation": "EMSR629",
+        "reference_minus_sar_hours": 4.312777777777778
+      },
+      {
+        "id": "EMSR629_AOI02_05_04_2_2",
+        "activation": "EMSR629",
+        "reference_minus_sar_hours": 4.334444444444444
+      },
+      {
+        "id": "EMSR629_AOI02_04_06_1_1",
+        "activation": "EMSR629",
+        "reference_minus_sar_hours": 4.334444444444444
+      },
+      {
+        "id": "EMSR629_AOI02_07_04_1_2",
+        "activation": "EMSR629",
+        "reference_minus_sar_hours": 4.334444444444444
+      },
+      {
+        "id": "EMSR629_AOI01_08_11_2_2",
+        "activation": "EMSR629",
+        "reference_minus_sar_hours": 4.312777777777778
+      },
+      {
+        "id": "EMSR629_AOI02_08_14_2_1",
+        "activation": "EMSR629",
+        "reference_minus_sar_hours": 4.334444444444444
+      },
+      {
+        "id": "EMSR629_AOI02_07_08_1_2",
+        "activation": "EMSR629",
+        "reference_minus_sar_hours": 4.334444444444444
+      },
+      {
+        "id": "EMSR629_AOI01_02_08_2_2",
+        "activation": "EMSR629",
+        "reference_minus_sar_hours": 4.312777777777778
+      },
+      {
+        "id": "EMSR629_AOI01_02_14_2_1",
+        "activation": "EMSR629",
+        "reference_minus_sar_hours": 4.312777777777778
+      },
+      {
+        "id": "EMSR629_AOI02_01_01_1_2",
+        "activation": "EMSR629",
+        "reference_minus_sar_hours": 4.334444444444444
+      },
+      {
+        "id": "EMSR629_AOI01_03_11_2_1",
+        "activation": "EMSR629",
+        "reference_minus_sar_hours": 4.312777777777778
+      },
+      {
+        "id": "EMSR629_AOI01_03_06_2_2",
+        "activation": "EMSR629",
+        "reference_minus_sar_hours": 4.312777777777778
+      },
+      {
+        "id": "EMSR629_AOI01_06_13_2_1",
+        "activation": "EMSR629",
+        "reference_minus_sar_hours": 4.312777777777778
+      },
+      {
+        "id": "EMSR629_AOI01_03_03_2_2",
+        "activation": "EMSR629",
+        "reference_minus_sar_hours": 4.312777777777778
+      },
+      {
+        "id": "EMSR629_AOI01_07_04_1_2",
+        "activation": "EMSR629",
+        "reference_minus_sar_hours": 4.312777777777778
+      },
+      {
+        "id": "EMSR629_AOI02_08_05_1_2",
+        "activation": "EMSR629",
+        "reference_minus_sar_hours": 4.334444444444444
+      },
+      {
+        "id": "EMSR637_AOI14_04_06_1_2",
+        "activation": "EMSR637",
+        "reference_minus_sar_hours": 287.99666666666667
+      },
+      {
+        "id": "EMSR637_AOI14_05_06_2_2",
+        "activation": "EMSR637",
+        "reference_minus_sar_hours": 287.99666666666667
+      },
+      {
+        "id": "EMSR637_AOI14_07_13_1_1",
+        "activation": "EMSR637",
+        "reference_minus_sar_hours": 287.99666666666667
+      },
+      {
+        "id": "EMSR637_AOI04_2_3_2_1",
+        "activation": "EMSR637",
+        "reference_minus_sar_hours": 61.20333333333333
+      },
+      {
+        "id": "EMSR637_AOI14_18_08_2_1",
+        "activation": "EMSR637",
+        "reference_minus_sar_hours": 287.99666666666667
+      },
+      {
+        "id": "EMSR637_AOI14_12_02_2_2",
+        "activation": "EMSR637",
+        "reference_minus_sar_hours": 287.99666666666667
+      },
+      {
+        "id": "EMSR637_AOI14_11_11_2_2",
+        "activation": "EMSR637",
+        "reference_minus_sar_hours": 287.99666666666667
+      },
+      {
+        "id": "EMSR637_AOI14_08_07_2_1",
+        "activation": "EMSR637",
+        "reference_minus_sar_hours": 287.99666666666667
+      },
+      {
+        "id": "EMSR637_AOI14_12_12_1_2",
+        "activation": "EMSR637",
+        "reference_minus_sar_hours": 287.99666666666667
+      },
+      {
+        "id": "EMSR637_AOI14_17_08_2_2",
+        "activation": "EMSR637",
+        "reference_minus_sar_hours": 287.99666666666667
+      },
+      {
+        "id": "EMSR637_AOI14_13_10_2_2",
+        "activation": "EMSR637",
+        "reference_minus_sar_hours": 287.99666666666667
+      },
+      {
+        "id": "EMSR637_AOI12_1_3_2_2",
+        "activation": "EMSR637",
+        "reference_minus_sar_hours": 299.7961111111111
+      },
+      {
+        "id": "EMSR637_AOI12_3_2_2_1",
+        "activation": "EMSR637",
+        "reference_minus_sar_hours": 299.7961111111111
+      },
+      {
+        "id": "EMSR637_AOI04_5_1_2_2",
+        "activation": "EMSR637",
+        "reference_minus_sar_hours": 61.20333333333333
+      },
+      {
+        "id": "EMSR637_AOI04_1_2_2_2",
+        "activation": "EMSR637",
+        "reference_minus_sar_hours": 61.20333333333333
+      },
+      {
+        "id": "EMSR637_AOI14_14_02_2_2",
+        "activation": "EMSR637",
+        "reference_minus_sar_hours": 287.99666666666667
+      }
+    ],
+    "policy": "Descriptive source-metadata audit only; no cases removed or rescored after seeing final outcomes"
+  }
+}

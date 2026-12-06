@@ -1,0 +1,346 @@
+{
+ "lisbon": {
+  "bbox": [
+   -9.2,
+   38.69,
+   -9.112,
+   38.778
+  ],
+  "cells": [
+   980,
+   980
+  ],
+  "labels": {
+   "call_id": "285b6c7209767369",
+   "file": "data/toolkit/20261205T233000Z-export_grid-a7af85/grid_10m_e8fedc33.tif"
+  },
+  "hazards": {
+   "call_id": "21a8fa08a85bc629",
+   "file": "data/toolkit/20261205T233102Z-export_grid-1ff188/grid_20m_3b5758b8.tif"
+  },
+  "scenes": {
+   "2018": {
+    "call_id": "96124808a286496e",
+    "date": "2018-09-25",
+    "href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/29/S/MC/2018/9/S2B_29SMC_20180925_1_L2A/TCI.tif",
+    "file": "bonus_model/data/scenes/lisbon_2018.tif",
+    "sha256": "12369570507da4529a346aca56fba462780c45eaecbd16481e6b9f3687a0f5c0"
+   },
+   "2021": {
+    "call_id": "9f918cfe5b77ad61",
+    "date": "2021-10-19",
+    "href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/29/S/MC/2021/10/S2B_29SMC_20211019_1_L2A/TCI.tif",
+    "file": "bonus_model/data/scenes/lisbon_2021.tif",
+    "sha256": "f65e8c834f20a0f96deaf967f23b5a36e25b34169c3bda1ca36205bfd0857b97"
+   },
+   "2025": {
+    "call_id": "3aa35c5157c13398",
+    "date": "2025-09-25",
+    "href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/29/S/MC/2025/9/S2A_29SMC_20250925_1_L2A/TCI.tif",
+    "file": "bonus_model/data/scenes/lisbon_2025.tif",
+    "sha256": "7a0de9f46ea6eb3d08ddf29b8908ba70836dcdb18097805aac889c3ff3cc3fe7"
+   }
+  }
+ },
+ "hamburg": {
+  "bbox": [
+   9.93,
+   53.5,
+   10.018,
+   53.588
+  ],
+  "cells": [
+   980,
+   980
+  ],
+  "labels": {
+   "call_id": "beb37b64cd1197d6",
+   "file": "data/toolkit/20261205T233025Z-export_grid-260253/grid_10m_9e4356f8.tif"
+  },
+  "hazards": {
+   "call_id": "2de94acbb507b0e3",
+   "file": "data/toolkit/20261205T233119Z-export_grid-d8da8d/grid_20m_3d1c7d38.tif"
+  },
+  "scenes": {
+   "2018": {
+    "call_id": "6d7473e90e85c529",
+    "date": "2018-05-20",
+    "href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/NE/2018/5/S2B_32UNE_20180520_1_L2A/TCI.tif",
+    "file": "bonus_model/data/scenes/hamburg_2018.tif",
+    "sha256": "73888e0d925ed358d4b38662a6527b928db7e9026cd6c2e3c0af28a0583e7b1a"
+   },
+   "2021": {
+    "call_id": "44e075bd92769318",
+    "date": "2021-06-18",
+    "href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/NE/2021/6/S2A_32UNE_20210618_1_L2A/TCI.tif",
+    "file": "bonus_model/data/scenes/hamburg_2021.tif",
+    "sha256": "1e0b0577e2668606f2aa7e99b76ca2d005a90d8f6a70e45634b1220785612b93"
+   },
+   "2025": {
+    "call_id": "75a6a7d6f7f1fe1d",
+    "date": "2025-06-12",
+    "href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/U/NE/2025/6/S2A_32UNE_20250612_0_L2A/TCI.tif",
+    "file": "bonus_model/data/scenes/hamburg_2025.tif",
+    "sha256": "f6b5e4fce7c5a914690123b4f4c533342778b1db7189da9b9814f324a69cd8e7"
+   }
+  }
+ },
+ "san_francisco": {
+  "bbox": [
+   -122.45,
+   37.73,
+   -122.362,
+   37.818
+  ],
+  "cells": [
+   981,
+   981
+  ],
+  "labels": {
+   "call_id": "89d225437610ceec",
+   "file": "data/toolkit/20261205T233129Z-export_grid-5ee012/grid_10m_f5a052cc.tif"
+  },
+  "hazards": {
+   "call_id": "98189a794210f0e0",
+   "file": "data/toolkit/20261205T233221Z-export_grid-841185/grid_20m_dfd6e379.tif"
+  },
+  "scenes": {
+   "2018": {
+    "call_id": "9e05d849c2b719be",
+    "date": "2018-07-09",
+    "href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/10/S/EG/2018/7/S2B_10SEG_20180709_1_L2A/TCI.tif",
+    "file": "bonus_model/data/scenes/san_francisco_2018.tif",
+    "sha256": "50120b68b90417f9caf1ee8f3fd28acff4df073b65259699fe921bdaf9640f64"
+   },
+   "2021": {
+    "call_id": "474ffe87f6a023a9",
+    "date": "2021-12-10",
+    "href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/10/S/EG/2021/12/S2B_10SEG_20211210_1_L2A/TCI.tif",
+    "file": "bonus_model/data/scenes/san_francisco_2021.tif",
+    "sha256": "8c2325603a0037f6724bf038b7f692336b99b1b82791962aa46fb0c0af7198c8"
+   },
+   "2025": {
+    "call_id": "e28b59ade8fb7617",
+    "date": "2025-03-24",
+    "href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/10/S/EG/2025/3/S2B_10SEG_20250324_0_L2A/TCI.tif",
+    "file": "bonus_model/data/scenes/san_francisco_2025.tif",
+    "sha256": "38731b7513b11ad48f67d7115cc38b313047fb128ee27ac41a30dfcf06f1eb17"
+   }
+  }
+ },
+ "new_orleans": {
+  "bbox": [
+   -90.12,
+   29.92,
+   -90.032,
+   30.008
+  ],
+  "cells": [
+   981,
+   981
+  ],
+  "labels": {
+   "call_id": "e121c520f33f9e60",
+   "file": "data/toolkit/20261205T233130Z-export_grid-1663bd/grid_10m_110ee181.tif"
+  },
+  "hazards": {
+   "call_id": "9c1e6eaa3c252e30",
+   "file": "data/toolkit/20261205T233221Z-export_grid-c447bd/grid_20m_16a3c7cf.tif"
+  },
+  "scenes": {
+   "2018": {
+    "call_id": "cee668c62f79f251",
+    "date": "2018-10-28",
+    "href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/16/R/BU/2018/10/S2B_16RBU_20181028_1_L2A/TCI.tif",
+    "file": "bonus_model/data/scenes/new_orleans_2018.tif",
+    "sha256": "9aa49843411aae243cb98d30185c763a32283cc72af715c8819638d6f7425193"
+   },
+   "2021": {
+    "call_id": "83c114bf7887dfd7",
+    "date": "2021-11-16",
+    "href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/15/R/YP/2021/11/S2A_15RYP_20211116_1_L2A/TCI.tif",
+    "file": "bonus_model/data/scenes/new_orleans_2021.tif",
+    "sha256": "8ad0ecc11616d859d04074903235af21f630e6af8497a8634b9d08cf2c4b6f0d"
+   },
+   "2025": {
+    "call_id": "7d8ae54f1f52dadd",
+    "date": "2025-12-20",
+    "href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/16/R/BU/2025/12/S2B_16RBU_20251220_0_L2A/TCI.tif",
+    "file": "bonus_model/data/scenes/new_orleans_2025.tif",
+    "sha256": "b766d6070311e86add9fde2280b5e4075bbcedb3223d96379c1eb22a721d2c37"
+   }
+  }
+ },
+ "kochi": {
+  "bbox": [
+   133.5,
+   33.52,
+   133.588,
+   33.608
+  ],
+  "cells": [
+   981,
+   980
+  ],
+  "labels": {
+   "call_id": "453aee64bb285f52",
+   "file": "data/toolkit/20261205T233140Z-export_grid-8a80f7/grid_10m_f95a4775.tif"
+  },
+  "hazards": {
+   "call_id": "bbdae5f79685c7ed",
+   "file": "data/toolkit/20261205T233404Z-export_grid-de5e94/grid_20m_cbd06073.tif"
+  },
+  "scenes": {
+   "2018": {
+    "call_id": "b267957e5460ffc6",
+    "date": "2018-03-30",
+    "href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/53/S/LT/2018/3/S2A_53SLT_20180330_1_L2A/TCI.tif",
+    "file": "bonus_model/data/scenes/kochi_2018.tif",
+    "sha256": "12b776a3f51f179aca0f3c5acc455590f841e055161d2c1fa45b1a26db067c2a"
+   },
+   "2021": {
+    "call_id": "166d7d67a561b7b8",
+    "date": "2021-05-23",
+    "href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/53/S/LT/2021/5/S2A_53SLT_20210523_1_L2A/TCI.tif",
+    "file": "bonus_model/data/scenes/kochi_2021.tif",
+    "sha256": "730fc483fd390072065f8163558e89bd82975105c2e6f5b9fcd63554589a0154"
+   },
+   "2025": {
+    "call_id": "e61b402eb8364a47",
+    "date": "2025-03-23",
+    "href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/53/S/LT/2025/3/S2C_53SLT_20250323_0_L2A/TCI.tif",
+    "file": "bonus_model/data/scenes/kochi_2025.tif",
+    "sha256": "9c3835b8f3a3319bf2fcf597178a18e8014b5c056670fa62ced14b8a872ef4bf"
+   }
+  }
+ },
+ "jakarta": {
+  "bbox": [
+   106.78,
+   -6.17,
+   106.868,
+   -6.082
+  ],
+  "cells": [
+   981,
+   981
+  ],
+  "labels": {
+   "call_id": "5e65779ee93abd0b",
+   "file": "data/toolkit/20261205T233140Z-export_grid-528bd7/grid_10m_a6c8fcc8.tif"
+  },
+  "hazards": {
+   "call_id": "fef47284b3832f01",
+   "file": "data/toolkit/20261205T233234Z-export_grid-24f677/grid_20m_b8c98c9a.tif"
+  },
+  "scenes": {
+   "2018": {
+    "call_id": "c783ce28aca0d5d0",
+    "date": "2018-08-13",
+    "href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/YU/2018/8/S2B_48MYU_20180813_0_L2A/TCI.tif",
+    "file": "bonus_model/data/scenes/jakarta_2018.tif",
+    "sha256": "68c86ff8928495ff80be7ac9dd79bee3c7b9a68309ea30a937b0f6c643d8c86d"
+   },
+   "2021": {
+    "call_id": "50163e2b704b79ed",
+    "date": "2021-07-18",
+    "href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/XU/2021/7/S2B_48MXU_20210718_1_L2A/TCI.tif",
+    "file": "bonus_model/data/scenes/jakarta_2021.tif",
+    "sha256": "3800db4bf8e238474d68aba3fe2e978639b71cf524cc29b16e91601c74412b45"
+   },
+   "2025": {
+    "call_id": "b503775985deed0c",
+    "date": "2025-08-26",
+    "href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/YU/2025/8/S2B_48MYU_20250826_0_L2A/TCI.tif",
+    "file": "bonus_model/data/scenes/jakarta_2025.tif",
+    "sha256": "b743abcd604f6f21a92cfdd57840c1a6cd57eda93c9c93396ce674e0f350929d"
+   }
+  }
+ },
+ "wellington": {
+  "bbox": [
+   174.74,
+   -41.33,
+   174.828,
+   -41.242
+  ],
+  "cells": [
+   981,
+   981
+  ],
+  "labels": {
+   "call_id": "b889646db041599c",
+   "file": "data/toolkit/20261205T233152Z-export_grid-16daf0/grid_10m_5b11c904.tif"
+  },
+  "hazards": {
+   "call_id": "7376b8a6b8f5035e",
+   "file": "data/toolkit/20261205T233306Z-export_grid-80a82b/grid_20m_d864d820.tif"
+  },
+  "scenes": {
+   "2018": {
+    "call_id": "9bbe922792379030",
+    "date": "2018-03-10",
+    "href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/60/G/UV/2018/3/S2A_60GUV_20180310_1_L2A/TCI.tif",
+    "file": "bonus_model/data/scenes/wellington_2018.tif",
+    "sha256": "5e8cca3fdf396b2c2d8a7719787728e9e6abffb031db9a26a10efcee414bb954"
+   },
+   "2021": {
+    "call_id": "71e266059b4a581c",
+    "date": "2021-02-02",
+    "href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/60/G/UV/2021/2/S2A_60GUV_20210202_1_L2A/TCI.tif",
+    "file": "bonus_model/data/scenes/wellington_2021.tif",
+    "sha256": "94b0be1a464f08e1fbfabdd1fd69a42371a14edd57c67ab78f427eae0c6ac639"
+   },
+   "2025": {
+    "call_id": "1c40e16dbde54215",
+    "date": "2025-02-21",
+    "href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/60/G/UV/2025/2/S2C_60GUV_20250221_0_L2A/TCI.tif",
+    "file": "bonus_model/data/scenes/wellington_2025.tif",
+    "sha256": "0fddde4f9598bfd95e89f1dc7d86480cb4f89f7e68927ad795b9a6a16a75caa9"
+   }
+  }
+ },
+ "cape_town": {
+  "bbox": [
+   18.4,
+   -33.98,
+   18.488,
+   -33.892
+  ],
+  "cells": [
+   980,
+   981
+  ],
+  "labels": {
+   "call_id": "a15ea23833fbc906",
+   "file": "data/toolkit/20261205T233153Z-export_grid-13bc69/grid_10m_855ec498.tif"
+  },
+  "hazards": {
+   "call_id": "cd6670d2d3b2e360",
+   "file": "data/toolkit/20261205T233518Z-export_grid-fd1a55/grid_20m_efb5e985.tif"
+  },
+  "scenes": {
+   "2018": {
+    "call_id": "e58fd8d1de2eba49",
+    "date": "2018-03-27",
+    "href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/34/H/BH/2018/3/S2A_34HBH_20180327_1_L2A/TCI.tif",
+    "file": "bonus_model/data/scenes/cape_town_2018.tif",
+    "sha256": "d94f02d2b5760eb14e02ac90b2e33162b0869dae20fc803649495403976d91b1"
+   },
+   "2021": {
+    "call_id": "a4a2dc082d9c3270",
+    "date": "2021-06-19",
+    "href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/34/H/BH/2021/6/S2A_34HBH_20210619_1_L2A/TCI.tif",
+    "file": "bonus_model/data/scenes/cape_town_2021.tif",
+    "sha256": "4edc0da90b468c3f0a329a48907c7def6f5ed222d6387dcf35fdaf1acd1f288f"
+   },
+   "2025": {
+    "call_id": "a51fd7a89e3f874a",
+    "date": "2025-05-04",
+    "href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/34/H/BH/2025/5/S2B_34HBH_20250504_0_L2A/TCI.tif",
+    "file": "bonus_model/data/scenes/cape_town_2025.tif",
+    "sha256": "4348032600484409510fff275df84f0dca17205e9ea92dfbc2cd84139e05971c"
+   }
+  }
+ }
+}

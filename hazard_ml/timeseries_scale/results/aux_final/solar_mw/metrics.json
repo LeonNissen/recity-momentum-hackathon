@@ -1,0 +1,36 @@
+{
+  "study": "solar_mw",
+  "aux_protocol_sha256": "0ecf3eef7c407cd100e6ba12040d9f475dbed1e3208d98419d02cbce39ce8bc6",
+  "selection_sha256": "be86b67f4d5b6ecc8027b97eb0291d365e7dd83290d455babccd1269d5f79e01",
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "parameters": 1507479406,
+  "trained_here": false,
+  "model": {
+    "horizons": {
+      "1": {
+        "samples": 2399,
+        "mae": 15.170568246087447,
+        "rmse": 28.645519531565824,
+        "bias": 0.21648182285251072
+      },
+      "6": {
+        "samples": 2399,
+        "mae": 22.0336152864228,
+        "rmse": 40.75101594449686,
+        "bias": 2.3071378517336396
+      },
+      "24": {
+        "samples": 2399,
+        "mae": 25.244632186667033,
+        "rmse": 47.732384059586266,
+        "bias": 2.6984953107114342
+      }
+    },
+    "mean_mae": 20.816271906392426,
+    "origins": 2399,
+    "origin_ids_sha256": "505756b077b812303caaef710089238722d3566eca3b0caa0eba5a8a193b10ba",
+    "predictions_sha256": "ccd0270253756122cb001b724924439b00bbe2b76a63d74590e82d8957b492c1",
+    "units": "MW"
+  },
+  "seconds": 12.303954093999998
+}

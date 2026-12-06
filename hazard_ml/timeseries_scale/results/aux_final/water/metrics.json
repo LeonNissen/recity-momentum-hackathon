@@ -1,0 +1,36 @@
+{
+  "study": "water",
+  "aux_protocol_sha256": "0ecf3eef7c407cd100e6ba12040d9f475dbed1e3208d98419d02cbce39ce8bc6",
+  "selection_sha256": "be86b67f4d5b6ecc8027b97eb0291d365e7dd83290d455babccd1269d5f79e01",
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "parameters": 1507479406,
+  "trained_here": false,
+  "model": {
+    "horizons": {
+      "1": {
+        "samples": 2424,
+        "mae": 0.020792424883831772,
+        "rmse": 0.0266749241095307,
+        "bias": -0.0014295348012266617
+      },
+      "6": {
+        "samples": 2424,
+        "mae": 0.034246857303686394,
+        "rmse": 0.04453861696589881,
+        "bias": -0.0023999043778477345
+      },
+      "24": {
+        "samples": 2424,
+        "mae": 0.04757424458287864,
+        "rmse": 0.06376890944352802,
+        "bias": -0.003570744898521471
+      }
+    },
+    "mean_mae": 0.034204508923465604,
+    "origins": 2424,
+    "origin_ids_sha256": "05338f4d67ff2096304dd111b073c9a929ad572ad09b40782659112c2d1d4159",
+    "predictions_sha256": "b25a6599a611785b55e2b614b633b7a67453e6195e9b3452e3ff1d5257a09a2a",
+    "units": "metres MSL"
+  },
+  "seconds": 32.139596251
+}

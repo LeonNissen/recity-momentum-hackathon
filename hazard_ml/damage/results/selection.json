@@ -1,0 +1,90 @@
+{
+  "frozen": true,
+  "frozen_utc": "2026-12-06T03:00:36.825931+00:00",
+  "selected_trial": "paired-seed1",
+  "model": "resnet18.a1_in1k",
+  "method": "paired",
+  "seed": 1,
+  "dataset_manifest_sha256": "5da5862218a9fb8ec4ea46748e87c1e002c6cd5862577c00afc36bfc383bf850",
+  "checkpoint_sha256": "9509a972525bed3fab80f140169fba83be6133b3e8ccfd2ca70bfca95d65ec90",
+  "baseline_checkpoint_sha256": "e319cc2ae864c9acd447566e0c21fb3cb71aaaaf33b52457695b868e0b3dc365",
+  "baseline": "post-seed0, fixed before test",
+  "selection_rule": "max validation macroF1; ties accuracy, method, seed",
+  "validation_metrics": {
+    "samples": 1017,
+    "accuracy": 0.49852507374631266,
+    "macro_f1": 0.266014188551433,
+    "per_class": {
+      "no-damage": {
+        "precision": 0.6590909090909091,
+        "recall": 0.6464968152866242,
+        "f1": 0.6527331189710611,
+        "support": 628,
+        "predicted_count": 616,
+        "true_positive": 406
+      },
+      "minor-damage": {
+        "precision": 0.06451612903225806,
+        "recall": 0.023255813953488372,
+        "f1": 0.034188034188034185,
+        "support": 86,
+        "predicted_count": 31,
+        "true_positive": 2
+      },
+      "major-damage": {
+        "precision": 0.3233333333333333,
+        "recall": 0.3415492957746479,
+        "f1": 0.33219178082191775,
+        "support": 284,
+        "predicted_count": 300,
+        "true_positive": 97
+      },
+      "destroyed": {
+        "precision": 0.02857142857142857,
+        "recall": 0.10526315789473684,
+        "f1": 0.04494382022471909,
+        "support": 19,
+        "predicted_count": 70,
+        "true_positive": 2
+      }
+    },
+    "confusion_rows_truth_columns_prediction": [
+      [
+        406,
+        15,
+        172,
+        35
+      ],
+      [
+        52,
+        2,
+        24,
+        8
+      ],
+      [
+        149,
+        13,
+        97,
+        25
+      ],
+      [
+        9,
+        1,
+        7,
+        2
+      ]
+    ],
+    "classes": [
+      "no-damage",
+      "minor-damage",
+      "major-damage",
+      "destroyed"
+    ]
+  },
+  "trial_report_sha256": {
+    "paired-seed0/validation.json": "153629e1cd7c8ff10e4c346fbe8ffb407321b2078bca8290a015e428ac5cbe0f",
+    "paired-seed1/validation.json": "ceba43ca4051831b47c6a9a6bd95d8b6fd87330eab1745fa28394929a71863da",
+    "post-seed0/validation.json": "20ee3f8209318ef74c6003e257c7e2339dc0adf21fa6bc4978d02145c0c285e9",
+    "post-seed1/validation.json": "decd64ccd9a8ffd32daffed2ffbf6e6aafbe12a403b2dffc691db69ca94a6280"
+  }
+}

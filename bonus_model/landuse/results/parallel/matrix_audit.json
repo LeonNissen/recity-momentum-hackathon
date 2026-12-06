@@ -1,0 +1,77 @@
+{
+  "observed_at": "2026-12-05 18:17 PT",
+  "preflight_app": "ap-BkqOMGzW29m8uyAq8svwVL",
+  "matrix_app": "ap-fUzreR7uYcoZIeqysl7V45",
+  "app_states": "both stopped, zero tasks verified via modal app list",
+  "matrix_end_to_end_seconds": 145.796,
+  "dataset_manifest_sha256": "3c2548c3d08c110598d09811ab5f24f0e9a426ca314089b02e8a58dcb35ea5a7",
+  "input_isolation": "Each trial extracted only3600train/validationimages;568fresh testimages not materialised or evaluated",
+  "predeclared_matrix": "3Apache2checkpoints x seeds0,1; max20epochs,validationmacroF1,patience5; no test selection",
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "resource_limits": {
+    "max_containers": 6,
+    "timeout_seconds": 1200,
+    "retries": 0,
+    "cpu": 8,
+    "memory_mib": 16384,
+    "data_loader_workers": 4
+  },
+  "metered_cost_by_app_usd": {
+    "ap-BkqOMGzW29m8uyAq8svwVL": 0.00438084,
+    "ap-fUzreR7uYcoZIeqysl7V45": 0.82071952
+  },
+  "billing_report_rows": [
+    {
+      "object_id": "ap-BkqOMGzW29m8uyAq8svwVL",
+      "description": "momentum-landuse-parallel",
+      "environment": "main",
+      "interval_start": "2026-12-05T18:00:00-08:00",
+      "resource": "CPU",
+      "cost": "0.00323380"
+    },
+    {
+      "object_id": "ap-BkqOMGzW29m8uyAq8svwVL",
+      "description": "momentum-landuse-parallel",
+      "environment": "main",
+      "interval_start": "2026-12-05T18:00:00-08:00",
+      "resource": "Memory",
+      "cost": "0.00109388"
+    },
+    {
+      "object_id": "ap-BkqOMGzW29m8uyAq8svwVL",
+      "description": "momentum-landuse-parallel",
+      "environment": "main",
+      "interval_start": "2026-12-05T18:00:00-08:00",
+      "resource": "Network Egress",
+      "cost": "0.00005316"
+    },
+    {
+      "object_id": "ap-fUzreR7uYcoZIeqysl7V45",
+      "description": "momentum-landuse-parallel",
+      "environment": "main",
+      "interval_start": "2026-12-05T18:00:00-08:00",
+      "resource": "CPU",
+      "cost": "0.06474862"
+    },
+    {
+      "object_id": "ap-fUzreR7uYcoZIeqysl7V45",
+      "description": "momentum-landuse-parallel",
+      "environment": "main",
+      "interval_start": "2026-12-05T18:00:00-08:00",
+      "resource": "H100",
+      "cost": "0.73406862"
+    },
+    {
+      "object_id": "ap-fUzreR7uYcoZIeqysl7V45",
+      "description": "momentum-landuse-parallel",
+      "environment": "main",
+      "interval_start": "2026-12-05T18:00:00-08:00",
+      "resource": "Memory",
+      "cost": "0.02190228"
+    }
+  ],
+  "billing_caveat": "Provisional CLI per-app snapshot; storage/network charges and recent intervals may lag",
+  "workspace_monthly_metered_usd": 2.61,
+  "workspace_monthly_billed_usd": 0.0,
+  "fresh_final_test_evaluated": false
+}

@@ -1,0 +1,73 @@
+{
+  "frozen_utc": "2026-12-06T05:24:43.371645+00:00",
+  "frozen": true,
+  "protocol_sha256": "489407ff1c6a429ad8b8e94bcb574a51c2b8ed687d2fefde39d62ac48348557a",
+  "data_manifest_sha256": "14300165fc36cca4905eba715816b721cfb7b03ee931a1fdcfbfb38ea0e53c87",
+  "neural": {
+    "trial": "chronos2-seed0-lr1e-05",
+    "checkpoint_sha256": "e846337bd0f7a204a3a86a2d601764f81e3ce8573f0b606bd0037243e107c592",
+    "validation_report_sha256": "77bcf5332da1826416b1671eebafbff86f114bc2706f27fa98df0e8f074fbbae",
+    "validation": {
+      "file": "chronos2_finetuned.csv.gz",
+      "sha256": "6be85d782507f7380a058008b9a900b2df761d6964957940ecfa28fe6e5398cc",
+      "origins": 8653,
+      "horizons": {
+        "1": {
+          "samples": 8653,
+          "mae": 0.023239386785749966,
+          "rmse": 0.030002508284553128,
+          "bias": 0.0010013784337116677
+        },
+        "6": {
+          "samples": 8653,
+          "mae": 0.03657828674437394,
+          "rmse": 0.048242966395304065,
+          "bias": -0.0006454627525614994
+        },
+        "24": {
+          "samples": 8653,
+          "mae": 0.06538147763905827,
+          "rmse": 0.08940025260617508,
+          "bias": -0.002775800826359765
+        }
+      },
+      "mean_mae": 0.04173305038972739,
+      "origin_ids_sha256": "db40a0cc6e2b1bb713f0f549c88fb3525f205cec8b610c85a8b3cb7b49555a09"
+    }
+  },
+  "lightgbm": {
+    "1": {
+      "trial": "gbm-h1-leaves63",
+      "checkpoint_sha256": "6f8a68cffc1abe3dd5245b40aec06af45dd446c8bcc319bb99b9a416d91903d0",
+      "validation": {
+        "samples": 8653,
+        "mae": 0.022335438995427264,
+        "rmse": 0.028940105021218698,
+        "bias": -0.0010383997571812276
+      }
+    },
+    "6": {
+      "trial": "gbm-h6-leaves63",
+      "checkpoint_sha256": "828b48291d3e12a127936e5b308d1299b4d13aeaa6a813c89b4010cf111dc00f",
+      "validation": {
+        "samples": 8653,
+        "mae": 0.043022100567620354,
+        "rmse": 0.055448728345090535,
+        "bias": -0.003990269447719346
+      }
+    },
+    "24": {
+      "trial": "gbm-h24-leaves15",
+      "checkpoint_sha256": "b494dcefb688571d9bc7f4a60666bdf6b084dd86b63a66d96fa54cfb761ade7e",
+      "validation": {
+        "samples": 8653,
+        "mae": 0.06195611201737618,
+        "rmse": 0.08581577469801571,
+        "bias": 0.0005685165085986358
+      }
+    }
+  },
+  "selection_year": 2020,
+  "rule": "Mean2020MAEover1/6/24h;tieslowerLRthenSeed; GBM2020MAEperh,tiesfewerleaves",
+  "maximum_opened_year": 2020
+}

@@ -1,0 +1,69 @@
+{
+ "protocol_commit": "ad61f180",
+ "bbox": [
+  -122.72,
+  45.48,
+  -122.632,
+  45.568
+ ],
+ "search": "https://earth-search.aws.element84.com/v1/search?collections=sentinel-2-c1-l2a&bbox=-122.72,45.48,-122.632,45.568&datetime=2021-05-01T00:00:00Z/2021-09-30T23:59:59Z&limit=500",
+ "item": "S2A_T10TER_20210621T190713_L2A",
+ "scene": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/10/T/ER/2021/6/S2A_T10TER_20210621T190713_L2A/TCI.tif",
+ "reference": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N45W123_Map.tif",
+ "model_sha256": "0dc1f42a7358f931e6ee75c57c2ecaf1d87e30aeaa1217058112de9f0381df2c",
+ "pixel_sha256": {
+  "rgb": "7b817b7d9c3598c8a420156618c9d6d47b55e341d7abbb6e49c98076448be58f",
+  "worldcover": "2dde4aea47fe8e517aa7588d1b60542401ae94f19e4dd986b300ee8ab203dcf0"
+ },
+ "shape": [
+  1056,
+  1056
+ ],
+ "classes": [
+  "green",
+  "built",
+  "bare",
+  "water"
+ ],
+ "excluded": 0,
+ "metrics": {
+  "cells": 1115136,
+  "accuracy": 0.7949864411157025,
+  "mean_iou": 0.5346990409861819,
+  "iou": {
+   "green": 0.6186441127155732,
+   "built": 0.6774124772070236,
+   "bare": 0.0,
+   "water": 0.8427395740221312
+  },
+  "built_precision": 0.7177432731512126,
+  "built_recall": 0.9234039785706737,
+  "built_f1": 0.8076874190598005,
+  "confusion_rows_label_cols_pred": [
+   [
+    350147,
+    170814,
+    1,
+    6733
+   ],
+   [
+    34537,
+    454348,
+    13,
+    3138
+   ],
+   [
+    1407,
+    6540,
+    0,
+    1762
+   ],
+   [
+    2352,
+    1321,
+    0,
+    82023
+   ]
+  ]
+ }
+}

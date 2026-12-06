@@ -1,0 +1,20 @@
+{
+  "model": "resnet18.a1_in1k",
+  "hf_repository": "timm/resnet18.a1_in1k",
+  "license": "Apache-2.0",
+  "model_card": "https://huggingface.co/timm/resnet18.a1_in1k",
+  "device": "cpu",
+  "output_shape": [
+    1,
+    5
+  ],
+  "weights": [
+    {
+      "path": "hf-cache/hub/models--timm--resnet18.a1_in1k/snapshots/491b427b45c94c7fb0e78b5474cc919aff584bbf/model.safetensors",
+      "revision": "491b427b45c94c7fb0e78b5474cc919aff584bbf",
+      "bytes": 46807446,
+      "sha256": "80c49dee3da4822c009c5a7fe591e9223c5a2cfcf95a4067ca4dfb5a7b89c612"
+    }
+  ],
+  "seconds": 1.739
+}

@@ -1,0 +1,369 @@
+{
+  "observed_at_utc": "2026-12-06T03:57:59.162450+00:00",
+  "apps": [
+    {
+      "app_id": "ap-bp6W001btPhBq6Gmz516Ak",
+      "description": "momentum-damage-scale",
+      "state": "stopped",
+      "tasks": "0",
+      "created_at": "2026-12-05 19:50:53-08:00",
+      "stopped_at": "2026-12-05 19:51:56-08:00"
+    },
+    {
+      "app_id": "ap-8PkrgOcfbcBnoTf9YbRdaK",
+      "description": "momentum-damage-scale-data",
+      "state": "stopped",
+      "tasks": "0",
+      "created_at": "2026-12-05 19:44:58-08:00",
+      "stopped_at": "2026-12-05 19:45:56-08:00"
+    },
+    {
+      "app_id": "ap-XGVHEz1D0tMdhRrJ1OWzAM",
+      "description": "momentum-damage-scale",
+      "state": "stopped",
+      "tasks": "0",
+      "created_at": "2026-12-05 19:39:35-08:00",
+      "stopped_at": "2026-12-05 19:48:08-08:00"
+    },
+    {
+      "app_id": "ap-FKp9mYnuiRrlE3REmXhVuc",
+      "description": "momentum-damage-scale-data",
+      "state": "stopped",
+      "tasks": "0",
+      "created_at": "2026-12-05 19:38:02-08:00",
+      "stopped_at": "2026-12-05 19:39:04-08:00"
+    },
+    {
+      "app_id": "ap-PcH3RCfFDGxvKPpsbEOf5f",
+      "description": "momentum-damage-scale-data",
+      "state": "stopped",
+      "tasks": "0",
+      "created_at": "2026-12-05 19:34:33-08:00",
+      "stopped_at": "2026-12-05 19:37:14-08:00"
+    },
+    {
+      "app_id": "ap-aCQoomkCMiXtOet90Z8ZV9",
+      "description": "momentum-damage-scale-data",
+      "state": "stopped",
+      "tasks": "0",
+      "created_at": "2026-12-05 19:33:35-08:00",
+      "stopped_at": "2026-12-05 19:33:50-08:00"
+    },
+    {
+      "app_id": "ap-Lw84d4hiyR54xPqFKyipmm",
+      "description": "momentum-damage-scale",
+      "state": "stopped",
+      "tasks": "0",
+      "created_at": "2026-12-05 19:33:02-08:00",
+      "stopped_at": "2026-12-05 19:33:27-08:00"
+    },
+    {
+      "app_id": "ap-KvNIy30RcibKbYmHsYD2rg",
+      "description": "momentum-damage-scale",
+      "state": "stopped",
+      "tasks": "0",
+      "created_at": "2026-12-05 19:31:52-08:00",
+      "stopped_at": "2026-12-05 19:33:01-08:00"
+    },
+    {
+      "app_id": "ap-U50Xb57UmEJcuSJWE68rfv",
+      "description": "momentum-damage-scale-data",
+      "state": "stopped",
+      "tasks": "0",
+      "created_at": "2026-12-05 19:28:54-08:00",
+      "stopped_at": "2026-12-05 19:30:04-08:00"
+    }
+  ],
+  "metered_cost_by_app_usd": {
+    "ap-KvNIy30RcibKbYmHsYD2rg": null,
+    "ap-FKp9mYnuiRrlE3REmXhVuc": 0.01739307,
+    "ap-XGVHEz1D0tMdhRrJ1OWzAM": 4.34063874,
+    "ap-8PkrgOcfbcBnoTf9YbRdaK": 0.00168093,
+    "ap-Lw84d4hiyR54xPqFKyipmm": 0.0036920499999999997,
+    "ap-aCQoomkCMiXtOet90Z8ZV9": 0.00028795000000000003,
+    "ap-bp6W001btPhBq6Gmz516Ak": 0.08855318000000001,
+    "ap-U50Xb57UmEJcuSJWE68rfv": 0.02254967,
+    "ap-PcH3RCfFDGxvKPpsbEOf5f": 0.06606978000000001
+  },
+  "visible_metered_app_total_usd": 4.540865370000001,
+  "billing_report_rows": [
+    {
+      "object_id": "ap-8PkrgOcfbcBnoTf9YbRdaK",
+      "description": "momentum-damage-scale-data",
+      "environment": "main",
+      "interval_start": "2026-12-06T03:00:00",
+      "resource": "Network Egress",
+      "cost": "0.00008338",
+      "tags": "{}"
+    },
+    {
+      "object_id": "ap-8PkrgOcfbcBnoTf9YbRdaK",
+      "description": "momentum-damage-scale-data",
+      "environment": "main",
+      "interval_start": "2026-12-06T03:00:00",
+      "resource": "CPU",
+      "cost": "0.00136644",
+      "tags": "{}"
+    },
+    {
+      "object_id": "ap-8PkrgOcfbcBnoTf9YbRdaK",
+      "description": "momentum-damage-scale-data",
+      "environment": "main",
+      "interval_start": "2026-12-06T03:00:00",
+      "resource": "Memory",
+      "cost": "0.00023111",
+      "tags": "{}"
+    },
+    {
+      "object_id": "ap-FKp9mYnuiRrlE3REmXhVuc",
+      "description": "momentum-damage-scale-data",
+      "environment": "main",
+      "interval_start": "2026-12-06T03:00:00",
+      "resource": "Network Egress",
+      "cost": "0.00009127",
+      "tags": "{}"
+    },
+    {
+      "object_id": "ap-FKp9mYnuiRrlE3REmXhVuc",
+      "description": "momentum-damage-scale-data",
+      "environment": "main",
+      "interval_start": "2026-12-06T03:00:00",
+      "resource": "CPU",
+      "cost": "0.01292852",
+      "tags": "{}"
+    },
+    {
+      "object_id": "ap-FKp9mYnuiRrlE3REmXhVuc",
+      "description": "momentum-damage-scale-data",
+      "environment": "main",
+      "interval_start": "2026-12-06T03:00:00",
+      "resource": "Memory",
+      "cost": "0.00437328",
+      "tags": "{}"
+    },
+    {
+      "object_id": "ap-Lw84d4hiyR54xPqFKyipmm",
+      "description": "momentum-damage-scale",
+      "environment": "main",
+      "interval_start": "2026-12-06T03:00:00",
+      "resource": "Network Egress",
+      "cost": "0.00014092",
+      "tags": "{}"
+    },
+    {
+      "object_id": "ap-Lw84d4hiyR54xPqFKyipmm",
+      "description": "momentum-damage-scale",
+      "environment": "main",
+      "interval_start": "2026-12-06T03:00:00",
+      "resource": "CPU",
+      "cost": "0.00265353",
+      "tags": "{}"
+    },
+    {
+      "object_id": "ap-Lw84d4hiyR54xPqFKyipmm",
+      "description": "momentum-damage-scale",
+      "environment": "main",
+      "interval_start": "2026-12-06T03:00:00",
+      "resource": "Memory",
+      "cost": "0.00089760",
+      "tags": "{}"
+    },
+    {
+      "object_id": "ap-PcH3RCfFDGxvKPpsbEOf5f",
+      "description": "momentum-damage-scale-data",
+      "environment": "main",
+      "interval_start": "2026-12-06T03:00:00",
+      "resource": "Network Egress",
+      "cost": "0.00094103",
+      "tags": "{}"
+    },
+    {
+      "object_id": "ap-PcH3RCfFDGxvKPpsbEOf5f",
+      "description": "momentum-damage-scale-data",
+      "environment": "main",
+      "interval_start": "2026-12-06T03:00:00",
+      "resource": "CPU",
+      "cost": "0.04866651",
+      "tags": "{}"
+    },
+    {
+      "object_id": "ap-PcH3RCfFDGxvKPpsbEOf5f",
+      "description": "momentum-damage-scale-data",
+      "environment": "main",
+      "interval_start": "2026-12-06T03:00:00",
+      "resource": "Memory",
+      "cost": "0.01646224",
+      "tags": "{}"
+    },
+    {
+      "object_id": "ap-U50Xb57UmEJcuSJWE68rfv",
+      "description": "momentum-damage-scale-data",
+      "environment": "main",
+      "interval_start": "2026-12-06T03:00:00",
+      "resource": "Network Egress",
+      "cost": "0.00045580",
+      "tags": "{}"
+    },
+    {
+      "object_id": "ap-U50Xb57UmEJcuSJWE68rfv",
+      "description": "momentum-damage-scale-data",
+      "environment": "main",
+      "interval_start": "2026-12-06T03:00:00",
+      "resource": "CPU",
+      "cost": "0.01655768",
+      "tags": "{}"
+    },
+    {
+      "object_id": "ap-U50Xb57UmEJcuSJWE68rfv",
+      "description": "momentum-damage-scale-data",
+      "environment": "main",
+      "interval_start": "2026-12-06T03:00:00",
+      "resource": "Memory",
+      "cost": "0.00553619",
+      "tags": "{}"
+    },
+    {
+      "object_id": "ap-XGVHEz1D0tMdhRrJ1OWzAM",
+      "description": "momentum-damage-scale",
+      "environment": "main",
+      "interval_start": "2026-12-06T03:00:00",
+      "resource": "H200",
+      "cost": "3.94072253",
+      "tags": "{}"
+    },
+    {
+      "object_id": "ap-XGVHEz1D0tMdhRrJ1OWzAM",
+      "description": "momentum-damage-scale",
+      "environment": "main",
+      "interval_start": "2026-12-06T03:00:00",
+      "resource": "CPU",
+      "cost": "0.29883154",
+      "tags": "{}"
+    },
+    {
+      "object_id": "ap-XGVHEz1D0tMdhRrJ1OWzAM",
+      "description": "momentum-damage-scale",
+      "environment": "main",
+      "interval_start": "2026-12-06T03:00:00",
+      "resource": "Memory",
+      "cost": "0.10108467",
+      "tags": "{}"
+    },
+    {
+      "object_id": "ap-aCQoomkCMiXtOet90Z8ZV9",
+      "description": "momentum-damage-scale-data",
+      "environment": "main",
+      "interval_start": "2026-12-06T03:00:00",
+      "resource": "Network Egress",
+      "cost": "0.00000296",
+      "tags": "{}"
+    },
+    {
+      "object_id": "ap-aCQoomkCMiXtOet90Z8ZV9",
+      "description": "momentum-damage-scale-data",
+      "environment": "main",
+      "interval_start": "2026-12-06T03:00:00",
+      "resource": "CPU",
+      "cost": "0.00026277",
+      "tags": "{}"
+    },
+    {
+      "object_id": "ap-aCQoomkCMiXtOet90Z8ZV9",
+      "description": "momentum-damage-scale-data",
+      "environment": "main",
+      "interval_start": "2026-12-06T03:00:00",
+      "resource": "Memory",
+      "cost": "0.00002222",
+      "tags": "{}"
+    },
+    {
+      "object_id": "ap-bp6W001btPhBq6Gmz516Ak",
+      "description": "momentum-damage-scale",
+      "environment": "main",
+      "interval_start": "2026-12-06T03:00:00",
+      "resource": "H200",
+      "cost": "0.08039451",
+      "tags": "{}"
+    },
+    {
+      "object_id": "ap-bp6W001btPhBq6Gmz516Ak",
+      "description": "momentum-damage-scale",
+      "environment": "main",
+      "interval_start": "2026-12-06T03:00:00",
+      "resource": "CPU",
+      "cost": "0.00609645",
+      "tags": "{}"
+    },
+    {
+      "object_id": "ap-bp6W001btPhBq6Gmz516Ak",
+      "description": "momentum-damage-scale",
+      "environment": "main",
+      "interval_start": "2026-12-06T03:00:00",
+      "resource": "Memory",
+      "cost": "0.00206222",
+      "tags": "{}"
+    }
+  ],
+  "workspace_summary": {
+    "metered_cost": "15.06351992",
+    "billed_cost": "0E-8",
+    "adjustments": {
+      "plan_cost": "0E-8",
+      "network_egress_allowance": "-0.00351992",
+      "free_storage": "-0E-8",
+      "credits": "-15.06000000",
+      "reservation_adjustment": "-0E-8"
+    },
+    "metered_cost_breakdown": {
+      "volumes": "0E-8",
+      "ephemeral_apps": "15.05849815",
+      "llm_tokens": "0E-8",
+      "network_egress": "0.00351992"
+    }
+  },
+  "billing_caveat": "Provisional lagged CLI snapshot; absent failed-preflight row means pending/unknown, not zero. Storage/transfer/image-build amounts can lag; not a final bill.",
+  "resource_bound": {
+    "allocation_usd": 35,
+    "trial_max_containers": 8,
+    "trial_timeout_seconds": 1800,
+    "preferred_gpu": "H200",
+    "fallback_gpu": "H100",
+    "actual_gpu": "NVIDIA H200",
+    "cpu": 8,
+    "memory_mib": 16384,
+    "retries": 0,
+    "final_timeout_seconds": 600
+  },
+  "matrix_end_to_end_seconds": 509.238,
+  "final_end_to_end_seconds": 58.975,
+  "final_model_comparison_seconds": 18.199,
+  "weight_preflight_end_to_end_seconds": 20.146,
+  "last_data_preparation_end_to_end_seconds": 59.93,
+  "controlled_resume_check_end_to_end_seconds": 54.754,
+  "dataset_manifest_sha256": "1f0b08c345429e374b956fa39201dcdea3b6bfd413b0261594e3e81be5da3f1c",
+  "protocol_sha256": "14d6173b2e708ad60e7c78c3c337e31e9d6b4ff4c9c0efb8de4f45c4266b047e",
+  "selection_sha256": "d55f10e7992300108d214d4afa074c7c828ec4fa592cd2e658eb5cdfb3bf37d7",
+  "selected_trial": "swin-base-paired-seed1",
+  "selected_checkpoint_sha256": "138fccbe59125df72c3bd03a3d355e88404094c35211623e0a1c88b0e32a9de3",
+  "checkpoint_location": "runs/xbd-larger-8trials-20261205/swin-base-paired-seed1/model.pt",
+  "volume": "momentum-disaster-damage-scale-v1",
+  "failed_attempts": [
+    {
+      "app": "ap-U50Xb57UmEJcuSJWE68rfv",
+      "stage": "source preparation",
+      "reason": "Source shard complete LFSSHA guard failed; no model quality result"
+    },
+    {
+      "app": "ap-PcH3RCfFDGxvKPpsbEOf5f",
+      "stage": "source preparation",
+      "reason": "HTTP200declared494896074butreceived293398937bytes on shard006; no model quality result"
+    },
+    {
+      "app": "ap-KvNIy30RcibKbYmHsYD2rg",
+      "stage": "weight-preflight module import",
+      "reason": "spec module missing from remote import path; fixed before successful finite preflight; no model quality result"
+    }
+  ],
+  "resume_evidence": "Natural successful retry completed oneHTTP200body. Separate controlled earlyEOF test used actual206range and rebuilt fulloriginalSHA; seecontrolled_resume_audit.json.",
+  "quality_limits": "Selected87.53Mmodel checkpoint is head-only warmup epoch1; later fullencoderfinetuningvalidatedworse. Fresh tiles from already-studied events, minoritysupport7, noSeattle validation, manyfalsepositives."
+}

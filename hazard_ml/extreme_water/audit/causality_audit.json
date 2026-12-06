@@ -1,0 +1,18 @@
+{
+  "created_utc": "2026-12-06T05:40:29.720604+00:00",
+  "history_source_sha256": "924cd2034476b425b757a542780acd20c158d2128bba2c3be32e8f486f430d57",
+  "development_maximum_year_opened": 2020,
+  "forecast_origin_utc": "2020-02-01T12:00:00Z",
+  "perturbation": "Add1000toeveryobservedsourcecolumnfromorigininclusive; no model calls",
+  "checked": [
+    "512neuralpastvalues",
+    "pastcovariates",
+    "knownfuturecovariates",
+    "all3horizonGBMfeaturesandfixedbaselines",
+    "all4trainingyearitems35064hourstotal"
+  ],
+  "tests_run": 3,
+  "failures": 0,
+  "errors": 0,
+  "successful": true
+}

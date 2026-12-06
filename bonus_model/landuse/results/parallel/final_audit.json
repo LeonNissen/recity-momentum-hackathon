@@ -1,0 +1,102 @@
+{
+  "observed_at": "2026-12-05 18:20 PT",
+  "final_app": "ap-RGt5bvzpAqma8UEzOaZvnv",
+  "failed_before_checkpoint_load_app": "ap-x9keThpSm59juKRNY1Jcld",
+  "matrix_app": "ap-fUzreR7uYcoZIeqysl7V45",
+  "cpu_preflight_app": "ap-BkqOMGzW29m8uyAq8svwVL",
+  "app_states": "All four apps stopped, zero tasks verified",
+  "final_remote_seconds": 8.3,
+  "final_end_to_end_seconds": 16.442,
+  "checkpoint_sha256": "749e5dc56cf7c895992d66ff4d6b7c6056c383b05ff5c347bdb3526db1cbf4d4",
+  "checkpoint_location": "momentum-bonus-landuse-parallel-v1:runs/fmow-expanded-matrix-20261205/convnext_tiny-in12k_ft_in1k-seed1/model.pt",
+  "local_checkpoint": "runs/landuse-parallel-selected/model.pt (ignored)",
+  "dataset_manifest_sha256": "3c2548c3d08c110598d09811ab5f24f0e9a426ca314089b02e8a58dcb35ea5a7",
+  "selection_sha256": "e1e413f17aa2316456f82d824e21d1d3793dc1455f7527318ec3a729ab948261",
+  "final_examples_verified": 568,
+  "baseline_examples_verified": 568,
+  "matrix_validation_examples_verified": 3600,
+  "metered_cost_by_app_usd": {
+    "ap-BkqOMGzW29m8uyAq8svwVL": 0.00438084,
+    "ap-fUzreR7uYcoZIeqysl7V45": 0.82071952,
+    "ap-x9keThpSm59juKRNY1Jcld": 0.01065929,
+    "ap-RGt5bvzpAqma8UEzOaZvnv": 0.0
+  },
+  "metered_cost_total_apps_usd": 0.8357596500000001,
+  "billing_report_rows": [
+    {
+      "object_id": "ap-BkqOMGzW29m8uyAq8svwVL",
+      "description": "momentum-landuse-parallel",
+      "environment": "main",
+      "interval_start": "2026-12-05T18:00:00-08:00",
+      "resource": "CPU",
+      "cost": "0.00323380"
+    },
+    {
+      "object_id": "ap-BkqOMGzW29m8uyAq8svwVL",
+      "description": "momentum-landuse-parallel",
+      "environment": "main",
+      "interval_start": "2026-12-05T18:00:00-08:00",
+      "resource": "Memory",
+      "cost": "0.00109388"
+    },
+    {
+      "object_id": "ap-BkqOMGzW29m8uyAq8svwVL",
+      "description": "momentum-landuse-parallel",
+      "environment": "main",
+      "interval_start": "2026-12-05T18:00:00-08:00",
+      "resource": "Network Egress",
+      "cost": "0.00005316"
+    },
+    {
+      "object_id": "ap-fUzreR7uYcoZIeqysl7V45",
+      "description": "momentum-landuse-parallel",
+      "environment": "main",
+      "interval_start": "2026-12-05T18:00:00-08:00",
+      "resource": "H100",
+      "cost": "0.73406862"
+    },
+    {
+      "object_id": "ap-fUzreR7uYcoZIeqysl7V45",
+      "description": "momentum-landuse-parallel",
+      "environment": "main",
+      "interval_start": "2026-12-05T18:00:00-08:00",
+      "resource": "CPU",
+      "cost": "0.06474862"
+    },
+    {
+      "object_id": "ap-fUzreR7uYcoZIeqysl7V45",
+      "description": "momentum-landuse-parallel",
+      "environment": "main",
+      "interval_start": "2026-12-05T18:00:00-08:00",
+      "resource": "Memory",
+      "cost": "0.02190228"
+    },
+    {
+      "object_id": "ap-x9keThpSm59juKRNY1Jcld",
+      "description": "momentum-landuse-parallel",
+      "environment": "main",
+      "interval_start": "2026-12-05T18:00:00-08:00",
+      "resource": "H100",
+      "cost": "0.00953389"
+    },
+    {
+      "object_id": "ap-x9keThpSm59juKRNY1Jcld",
+      "description": "momentum-landuse-parallel",
+      "environment": "main",
+      "interval_start": "2026-12-05T18:00:00-08:00",
+      "resource": "CPU",
+      "cost": "0.00084094"
+    },
+    {
+      "object_id": "ap-x9keThpSm59juKRNY1Jcld",
+      "description": "momentum-landuse-parallel",
+      "environment": "main",
+      "interval_start": "2026-12-05T18:00:00-08:00",
+      "resource": "Memory",
+      "cost": "0.00028446"
+    }
+  ],
+  "billing_caveat": "Provisional per-app CLI snapshot; recent intervals/storage/network may lag. Includes failed before-scoring attempt; no paid reruns after final.",
+  "workspace_monthly_metered_usd": 2.62,
+  "workspace_monthly_billed_usd": 0.0
+}

@@ -1,0 +1,617 @@
+{
+ "reference": "stored WorldCover same-class share >= 0.50",
+ "seed": 88,
+ "population": 65,
+ "calibration": 40,
+ "calibration_disagreements": 1,
+ "conformal_level": 0.9,
+ "confidence_strictly_above": 0,
+ "held_out_supported": 25,
+ "held_out_supported_disagreements": 0,
+ "supported": 65,
+ "supported_disagreements": 1,
+ "upper_population_errors_95": 5,
+ "certifies_at_most_10_percent_on_supported": true,
+ "decisions": [
+  {
+   "id": "seattle-001",
+   "split": "calibration",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-002",
+   "split": "held_out",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-003",
+   "split": "screened_out",
+   "status": "inconclusive",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-004",
+   "split": "held_out",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-005",
+   "split": "calibration",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-006",
+   "split": "held_out",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-007",
+   "split": "calibration",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-008",
+   "split": "calibration",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-009",
+   "split": "calibration",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-010",
+   "split": "calibration",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-011",
+   "split": "calibration",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-012",
+   "split": "calibration",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-013",
+   "split": "calibration",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-014",
+   "split": "held_out",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-015",
+   "split": "screened_out",
+   "status": "inconclusive",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-016",
+   "split": "screened_out",
+   "status": "inconclusive",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-017",
+   "split": "screened_out",
+   "status": "inconclusive",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-018",
+   "split": "screened_out",
+   "status": "inconclusive",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-019",
+   "split": "screened_out",
+   "status": "inconclusive",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-020",
+   "split": "screened_out",
+   "status": "inconclusive",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-021",
+   "split": "screened_out",
+   "status": "inconclusive",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-022",
+   "split": "screened_out",
+   "status": "inconclusive",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-023",
+   "split": "held_out",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-024",
+   "split": "calibration",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-025",
+   "split": "screened_out",
+   "status": "inconclusive",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-026",
+   "split": "calibration",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-027",
+   "split": "held_out",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-028",
+   "split": "held_out",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-029",
+   "split": "held_out",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-030",
+   "split": "calibration",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-031",
+   "split": "calibration",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-032",
+   "split": "screened_out",
+   "status": "inconclusive",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-033",
+   "split": "screened_out",
+   "status": "inconclusive",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-034",
+   "split": "screened_out",
+   "status": "inconclusive",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-035",
+   "split": "screened_out",
+   "status": "inconclusive",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-036",
+   "split": "screened_out",
+   "status": "inconclusive",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-037",
+   "split": "screened_out",
+   "status": "inconclusive",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-038",
+   "split": "calibration",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-039",
+   "split": "screened_out",
+   "status": "inconclusive",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-040",
+   "split": "held_out",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-041",
+   "split": "screened_out",
+   "status": "inconclusive",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-042",
+   "split": "held_out",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-043",
+   "split": "screened_out",
+   "status": "inconclusive",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-044",
+   "split": "screened_out",
+   "status": "inconclusive",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-045",
+   "split": "screened_out",
+   "status": "inconclusive",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-046",
+   "split": "calibration",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-047",
+   "split": "held_out",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-048",
+   "split": "screened_out",
+   "status": "inconclusive",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-049",
+   "split": "screened_out",
+   "status": "inconclusive",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-050",
+   "split": "screened_out",
+   "status": "inconclusive",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-051",
+   "split": "calibration",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-052",
+   "split": "calibration",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-053",
+   "split": "calibration",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-054",
+   "split": "calibration",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-055",
+   "split": "held_out",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-056",
+   "split": "held_out",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-057",
+   "split": "held_out",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-058",
+   "split": "calibration",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-059",
+   "split": "held_out",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-060",
+   "split": "screened_out",
+   "status": "inconclusive",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-061",
+   "split": "held_out",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-062",
+   "split": "calibration",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-063",
+   "split": "held_out",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-064",
+   "split": "calibration",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-065",
+   "split": "held_out",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-066",
+   "split": "calibration",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-067",
+   "split": "screened_out",
+   "status": "inconclusive",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-068",
+   "split": "screened_out",
+   "status": "inconclusive",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-069",
+   "split": "held_out",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-070",
+   "split": "held_out",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-071",
+   "split": "screened_out",
+   "status": "inconclusive",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-072",
+   "split": "calibration",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-073",
+   "split": "calibration",
+   "status": "supported",
+   "worldcover_agrees": false
+  },
+  {
+   "id": "seattle-074",
+   "split": "held_out",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-075",
+   "split": "calibration",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-076",
+   "split": "held_out",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-077",
+   "split": "calibration",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-078",
+   "split": "screened_out",
+   "status": "inconclusive",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-079",
+   "split": "calibration",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-080",
+   "split": "calibration",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-081",
+   "split": "calibration",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-082",
+   "split": "calibration",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-083",
+   "split": "calibration",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-084",
+   "split": "calibration",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-085",
+   "split": "calibration",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-086",
+   "split": "calibration",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-087",
+   "split": "calibration",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-088",
+   "split": "screened_out",
+   "status": "inconclusive",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-089",
+   "split": "screened_out",
+   "status": "inconclusive",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-090",
+   "split": "calibration",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-091",
+   "split": "held_out",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-092",
+   "split": "calibration",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-093",
+   "split": "held_out",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-094",
+   "split": "screened_out",
+   "status": "inconclusive",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-095",
+   "split": "screened_out",
+   "status": "inconclusive",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-096",
+   "split": "calibration",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-097",
+   "split": "held_out",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-098",
+   "split": "screened_out",
+   "status": "inconclusive",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-099",
+   "split": "calibration",
+   "status": "supported",
+   "worldcover_agrees": true
+  },
+  {
+   "id": "seattle-100",
+   "split": "screened_out",
+   "status": "inconclusive",
+   "worldcover_agrees": true
+  }
+ ]
+}

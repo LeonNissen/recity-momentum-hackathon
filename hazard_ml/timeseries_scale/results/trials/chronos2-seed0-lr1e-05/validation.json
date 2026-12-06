@@ -1,0 +1,96 @@
+{
+  "seed": 0,
+  "learning_rate": 1e-05,
+  "steps": 1000,
+  "smoke": false,
+  "fresh_test_opened": false,
+  "parameters": 119477664,
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "checkpoint_sha256": "a648174a86050279913810c03e49542ffb14a214d0c7bf2efa8e5921e4056408",
+  "protocol_sha256": "3922b5daa74c2f58cc494e9e4ef1754ce4ade9cd2dc9f5a07f781eca5d7127c9",
+  "dataset_manifest_sha256": "405d24fc28195758bb2ba4a88a4bcbd09440a302fc8a1f20fd42889ceeef2727",
+  "validation": {
+    "water": {
+      "horizons": {
+        "1": {
+          "samples": 2912,
+          "mae": 0.022143360309490705,
+          "rmse": 0.028788407466715692,
+          "bias": 0.0005258467914330305
+        },
+        "6": {
+          "samples": 2912,
+          "mae": 0.03371152069783164,
+          "rmse": 0.04478326526418555,
+          "bias": -0.0018566448380303907
+        },
+        "24": {
+          "samples": 2912,
+          "mae": 0.0592307009927047,
+          "rmse": 0.08153090239319495,
+          "bias": -0.0009868449369262503
+        }
+      },
+      "mean_mae": 0.038361860666675685,
+      "origins": 2912,
+      "origin_ids_sha256": "1c8714478af3e20b9414b0642a6cef9d9458f3378010292183e3bc015d9bbb0a",
+      "predictions_sha256": "2ff52e48815ebf67ca00bdc47812df294e7e7402fe23e36f7b250773aa809f2d",
+      "units": "metres MSL"
+    },
+    "load_mw": {
+      "horizons": {
+        "1": {
+          "samples": 2912,
+          "mae": 80.1288644229814,
+          "rmse": 105.57456705241547,
+          "bias": -5.08968288105327
+        },
+        "6": {
+          "samples": 2912,
+          "mae": 151.8685398705197,
+          "rmse": 202.1710157066262,
+          "bias": -6.430234708986088
+        },
+        "24": {
+          "samples": 2912,
+          "mae": 207.07204499881425,
+          "rmse": 274.0130837331492,
+          "bias": -17.82846054219422
+        }
+      },
+      "mean_mae": 146.35648309743843,
+      "origins": 2912,
+      "origin_ids_sha256": "1c8714478af3e20b9414b0642a6cef9d9458f3378010292183e3bc015d9bbb0a",
+      "predictions_sha256": "6fb0059f912642af38ed35f39a0f201d690e0796a60025f346a33a6bbff52363",
+      "units": "MW"
+    },
+    "solar_mw": {
+      "horizons": {
+        "1": {
+          "samples": 2912,
+          "mae": 9.096435687272422,
+          "rmse": 15.87789545209404,
+          "bias": -0.14651645658971313
+        },
+        "6": {
+          "samples": 2912,
+          "mae": 12.41167706036782,
+          "rmse": 21.023939347843232,
+          "bias": -0.2859513198896681
+        },
+        "24": {
+          "samples": 2912,
+          "mae": 14.606002683098458,
+          "rmse": 24.96175913171357,
+          "bias": 0.3680851263699039
+        }
+      },
+      "mean_mae": 12.0380384769129,
+      "origins": 2912,
+      "origin_ids_sha256": "1c8714478af3e20b9414b0642a6cef9d9458f3378010292183e3bc015d9bbb0a",
+      "predictions_sha256": "0846e132e153e73d873cff89b674073337af96518228bfb8de6c225a09af9e1c",
+      "units": "MW"
+    }
+  },
+  "seconds": 85.970260385
+}

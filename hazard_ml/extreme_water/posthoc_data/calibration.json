@@ -1,0 +1,107 @@
+{
+  "period": "2025",
+  "historical_minor_reference_hours": 0,
+  "caveat": "Also used for original checkpoint selection; no independent extreme-tail coverage guarantee",
+  "models": {
+    "chronos2_finetuned": {
+      "1": {
+        "samples": 2912,
+        "margin_m": 0.03366420000000003,
+        "nominal_quantile": 0.9,
+        "development_coverage": 0.9000686813186813
+      },
+      "6": {
+        "samples": 2912,
+        "margin_m": 0.05553220000000003,
+        "nominal_quantile": 0.9,
+        "development_coverage": 0.9000686813186813
+      },
+      "24": {
+        "samples": 2912,
+        "margin_m": 0.09366550000000007,
+        "nominal_quantile": 0.9,
+        "development_coverage": 0.9000686813186813
+      }
+    },
+    "lightgbm_refit": {
+      "1": {
+        "samples": 2912,
+        "margin_m": 0.03190458914035138,
+        "nominal_quantile": 0.9,
+        "development_coverage": 0.9000686813186813
+      },
+      "6": {
+        "samples": 2912,
+        "margin_m": 0.06353750973483052,
+        "nominal_quantile": 0.9,
+        "development_coverage": 0.9000686813186813
+      },
+      "24": {
+        "samples": 2912,
+        "margin_m": 0.08791434242427787,
+        "nominal_quantile": 0.9,
+        "development_coverage": 0.9000686813186813
+      }
+    },
+    "surge_persistence": {
+      "1": {
+        "samples": 2912,
+        "margin_m": 0.0757148776583535,
+        "nominal_quantile": 0.9,
+        "development_coverage": 0.9000686813186813
+      },
+      "6": {
+        "samples": 2912,
+        "margin_m": 0.1534313499979597,
+        "nominal_quantile": 0.9,
+        "development_coverage": 0.9000686813186813
+      },
+      "24": {
+        "samples": 2912,
+        "margin_m": 0.10309591831336351,
+        "nominal_quantile": 0.9,
+        "development_coverage": 0.9000686813186813
+      }
+    },
+    "level_persistence": {
+      "1": {
+        "samples": 2912,
+        "margin_m": 1.169,
+        "nominal_quantile": 0.9,
+        "development_coverage": 0.9000686813186813
+      },
+      "6": {
+        "samples": 2912,
+        "margin_m": 2.774,
+        "nominal_quantile": 0.9,
+        "development_coverage": 0.9000686813186813
+      },
+      "24": {
+        "samples": 2912,
+        "margin_m": 0.33799999999999997,
+        "nominal_quantile": 0.9,
+        "development_coverage": 0.9004120879120879
+      }
+    },
+    "tide_only": {
+      "1": {
+        "samples": 2912,
+        "margin_m": 0.15281329566180057,
+        "nominal_quantile": 0.9,
+        "development_coverage": 0.9000686813186813
+      },
+      "6": {
+        "samples": 2912,
+        "margin_m": 0.15611180230722965,
+        "nominal_quantile": 0.9,
+        "development_coverage": 0.9000686813186813
+      },
+      "24": {
+        "samples": 2912,
+        "margin_m": 0.15611180230722965,
+        "nominal_quantile": 0.9,
+        "development_coverage": 0.9000686813186813
+      }
+    }
+  }
+}

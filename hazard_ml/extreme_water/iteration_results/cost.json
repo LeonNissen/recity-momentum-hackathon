@@ -1,0 +1,18 @@
+{
+  "ticket": "i200",
+  "registered_as": "i183, corrected after concurrent board-ID collision",
+  "command_before": "uv run --with modal modal billing summary",
+  "workspace_before_display_metered_usd": "55.47",
+  "workspace_before_display_billed_usd": "0.00",
+  "command_after": "uv run --with modal modal billing summary --json",
+  "workspace_after_scoring_metered_usd": "55.46522305",
+  "workspace_after_metered_usd": "58.47522305",
+  "workspace_after_billed_usd": "0E-8",
+  "workspace_after_ephemeral_apps_usd": "58.40242143",
+  "new_app_ids": [],
+  "new_modal_function_invocations": 0,
+  "additional_metered_compute_usd": "0",
+  "own_active_jobs_or_servers": 0,
+  "account_or_payment_settings_changed": false,
+  "caveat": "Workspace observations include concurrent peers and billing lag; rounded display subtraction is not an experiment cost estimator. This task submitted no cloud work and used only local saved forecasts."
+}

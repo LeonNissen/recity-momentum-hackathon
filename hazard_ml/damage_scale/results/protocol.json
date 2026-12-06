@@ -1,0 +1,101 @@
+{
+  "frozen": true,
+  "frozen_utc": "2026-12-06T03:39:33.579362+00:00",
+  "dataset_manifest_sha256": "1f0b08c345429e374b956fa39201dcdea3b6bfd413b0261594e3e81be5da3f1c",
+  "counts": {
+    "train": {
+      "no-damage": 14114,
+      "minor-damage": 2945,
+      "major-damage": 1938,
+      "destroyed": 3456
+    },
+    "val": {
+      "no-damage": 1838,
+      "minor-damage": 591,
+      "major-damage": 1689,
+      "destroyed": 187
+    },
+    "test": {
+      "no-damage": 3619,
+      "minor-damage": 7,
+      "major-damage": 74,
+      "destroyed": 445
+    }
+  },
+  "configs": {
+    "resnet50-post": {
+      "model": "resnet50.a1_in1k",
+      "method": "post"
+    },
+    "resnet50-paired": {
+      "model": "resnet50.a1_in1k",
+      "method": "paired"
+    },
+    "convnext-base-paired": {
+      "model": "convnext_base.fb_in22k_ft_in1k",
+      "method": "paired"
+    },
+    "swin-base-paired": {
+      "model": "swin_base_patch4_window7_224.ms_in22k_ft_in1k",
+      "method": "paired"
+    }
+  },
+  "model_pins": {
+    "resnet50.a1_in1k": {
+      "revision": "767268603ca0cb0bfe326fa87277f19c419566ef",
+      "license": "Apache-2.0"
+    },
+    "convnext_base.fb_in22k_ft_in1k": {
+      "revision": "67758fcbcf9f007ec7630bf8636b74a8f24e52a0",
+      "license": "Apache-2.0"
+    },
+    "swin_base_patch4_window7_224.ms_in22k_ft_in1k": {
+      "revision": "a6a1eb2321b4f556fa0fa243fb777d47679f13c9",
+      "license": "MIT"
+    }
+  },
+  "seeds": [
+    0,
+    1
+  ],
+  "old_baselines": {
+    "post_baseline": {
+      "trial": "post-seed0",
+      "sha256": "e319cc2ae864c9acd447566e0c21fb3cb71aaaaf33b52457695b868e0b3dc365"
+    },
+    "old_paired_baseline": {
+      "trial": "paired-seed1",
+      "sha256": "9509a972525bed3fab80f140169fba83be6133b3e8ccfd2ca70bfca95d65ec90"
+    }
+  },
+  "selection": "max validation four-class macro F1; ties accuracy, config, seed",
+  "training": {
+    "input_size": 224,
+    "batch_size": 64,
+    "precision": "bfloat16 autocast, FP32 parameters",
+    "max_epochs": 12,
+    "max_optimizer_steps": 3000,
+    "early_stopping_patience": 5,
+    "warmup_head_only_epochs": 2,
+    "encoder_lr": 1e-05,
+    "head_lr": 0.0003,
+    "weight_decay": 0.01,
+    "loss": "inverse square root of training class frequency CE",
+    "augment": "shared horizontal flip and 0/90/180/270degree rotation"
+  },
+  "compute": {
+    "preferred_gpu": "H200",
+    "capacity_fallback": "H100",
+    "max_trial_containers": 8,
+    "trial_timeout_seconds": 1800,
+    "final_timeout_seconds": 600,
+    "retries": 0,
+    "cpu": 8,
+    "memory_mib": 16384,
+    "allocated_max_usd_including_failed_attempts": 35
+  },
+  "reference": "xBD source damage masks, connected-region crops; external benchmark, no Seattle validation",
+  "test_rule": "New tiles only from already-studied Palu/Mexico events; all495baseline tiles and exact source/crop hashes excluded; never test-based reselection",
+  "development_disclosure": "Earlier1074test regions are now development evidence and motivated lower encoder LR, head warmup and less aggressive class weights. None is reused in this round.",
+  "training_source_sha256": "c741aa0efbabd42f9607530db6d0d9d56a7d134a533f1ca899e90f77e7f631e1"
+}

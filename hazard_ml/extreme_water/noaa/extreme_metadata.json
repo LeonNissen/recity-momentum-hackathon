@@ -1,0 +1,21 @@
+{
+  "count": 1,
+  "ExtremeWaterLevels": [
+    {
+      "stationId": "9447130",
+      "stationName": "Seattle",
+      "stationTitle": "9447130   Seattle, WA",
+      "state": "WA",
+      "epoch": "1983-2001",
+      "epochMidyear": "1992",
+      "latitude": 47.602639,
+      "longitude": -122.339306,
+      "annotation": "null",
+      "annuals": "https://api.tidesandcurrents.noaa.gov/dpapi/prod/webapi/product.json?name=extremewaterlevels&station=9447130&extremeType=annuals&levelType=high&units=english",
+      "monthlies": "https://api.tidesandcurrents.noaa.gov/dpapi/prod/webapi/product.json?name=extremewaterlevels&station=9447130&extremeType=monthlies&levelType=high&units=english",
+      "exceedanceLevels": "https://api.tidesandcurrents.noaa.gov/dpapi/prod/webapi/product.json?name=extremewaterlevels&station=9447130&details=exceedancelevels&levelType=high&units=english",
+      "exceedanceLevelsByMonth": "https://api.tidesandcurrents.noaa.gov/dpapi/prod/webapi/product.json?name=extremewaterlevels&station=9447130&details=exceedancelevelsmonth&levelType=high&units=english"
+    }
+  ],
+  "self": null
+}

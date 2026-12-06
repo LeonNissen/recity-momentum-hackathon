@@ -1,0 +1,55 @@
+{
+  "audited_utc": "2026-12-06T05:39:32.967992+00:00",
+  "audit_script_sha256": "c8f81b1a27e9a26368698bacfefb12d3351620eff40ffcad11f51eac84ff9a48",
+  "origins_per_year": {
+    "2022": 8724,
+    "2023": 8734,
+    "2024": 8750
+  },
+  "exact_source_target_pairs_checked": 471744,
+  "selected_and_calibration_artifacts_unchanged": true,
+  "source_prediction_sha256": {
+    "historical_results/year-2022/metrics.json": "5dd71ac082640aa23438f381c4e31bd76d287353b1b840b6eaac56cabcd422d8",
+    "historical_results/year-2022/level_persistence.csv.gz": "195d8b185579a5ea7c610e8bfc98c5dd4edf8f776d358548251a4e864deb31f2",
+    "historical_results/year-2022/surge_persistence.csv.gz": "fe75844693f88eb2fbdae541628eb5c1108f87389729f2d20217ec38e7ba8cc3",
+    "historical_results/year-2022/tide_only.csv.gz": "4f27fe95a0271ad0db49616c6766e54aab5a9d5f18590f8668ea48f80a3a0a78",
+    "historical_results/year-2022/chronos2_finetuned.csv.gz": "574b93e50ec93747af692eb235450cf56e759905f47ef4e91a992070f1443a44",
+    "historical_results/year-2022/chronos2_native_q90.csv.gz": "d587beb422cc574a8223fc437a9340eecaff16cb8fdf8c6ad52be73eb5f08ab7",
+    "historical_results/year-2022/lightgbm_weather.csv.gz": "7a08b970d1109bfe2641927027f6f173ba17962336c9b2948a9195b290e8fd4a",
+    "historical_results/year-2023/metrics.json": "8fd0b8d031d6ae23b378862c62d9dea2b881e2362463b8400a6d81a23783c8ce",
+    "historical_results/year-2023/level_persistence.csv.gz": "130fa43656bd2f529c5b4d4fc9c51d1c386aa107bf26d1b99e57b226ad3fc038",
+    "historical_results/year-2023/surge_persistence.csv.gz": "ab1a99943fe2918ad0e4f254e0618cc003836f1a429f833fb1683dea75dea058",
+    "historical_results/year-2023/tide_only.csv.gz": "6c6217a7e435f66a6b85ff61a736060f89f00d4bf09065657e720d6fd8c4a5ed",
+    "historical_results/year-2023/chronos2_finetuned.csv.gz": "446b4af9ebb5899a06409d2acbb15364390ddfbb281747f1bc380c30878d9b3c",
+    "historical_results/year-2023/chronos2_native_q90.csv.gz": "b0674f87392af5404cb017f2777bb545e3a405e00b0ff05b7336874141a667d9",
+    "historical_results/year-2023/lightgbm_weather.csv.gz": "5097fabf150e06a5c7eaee2b8c3ac87352763e6e238e320f684cacb28fdd3424",
+    "historical_results/year-2024/metrics.json": "311c7e06c559bb58fdf07905dd3bcba55306a7f090a8cb16505a7d8feba63bd5",
+    "historical_results/year-2024/level_persistence.csv.gz": "377af08a9f3e7b392211f7fd68464cbac4356f82ed8832fb0d02f2cd2cdb9145",
+    "historical_results/year-2024/surge_persistence.csv.gz": "22aadc1636b2fb90bcfad612d7c370f2c8e05f1bda06fb97c1743a29cd1a0e10",
+    "historical_results/year-2024/tide_only.csv.gz": "9448b406d7008134ce0e966aa1a38e2e85f1be2f106f17e5bcb97f086598a50f",
+    "historical_results/year-2024/chronos2_finetuned.csv.gz": "9c1a82823ccdd274418834ae2deb185207073b7ae270639ef10323cc2e0ad41c",
+    "historical_results/year-2024/chronos2_native_q90.csv.gz": "7db7d6530ac6ee75cad01b237142c04344786d23bdb3c3e83ddbdf6135c7efd2",
+    "historical_results/year-2024/lightgbm_weather.csv.gz": "2b34cba28caeba7a1208cb46cbb41621c638fac3e4e7ff92e6de1b6d535b89db"
+  },
+  "pre_read_markers": {
+    "2022": {
+      "started_utc": "2026-12-06T05:31:21.081646+00:00",
+      "selection_sha256": "11bf38294c7e4d56596ed6ac71529144ce7510991629286d54e9705371ad2db7",
+      "before_first_evaluation_year_read": true,
+      "year": 2022
+    },
+    "2023": {
+      "started_utc": "2026-12-06T05:31:23.136523+00:00",
+      "selection_sha256": "11bf38294c7e4d56596ed6ac71529144ce7510991629286d54e9705371ad2db7",
+      "before_first_evaluation_year_read": true,
+      "year": 2023
+    },
+    "2024": {
+      "started_utc": "2026-12-06T05:31:23.095618+00:00",
+      "selection_sha256": "11bf38294c7e4d56596ed6ac71529144ce7510991629286d54e9705371ad2db7",
+      "before_first_evaluation_year_read": true,
+      "year": 2024
+    }
+  },
+  "all_checks_successful": true
+}

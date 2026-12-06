@@ -1,0 +1,29 @@
+{
+  "frozen": true,
+  "manifest_sha256": "e55ce2068ac9af3fb6e7a13b4eba45075caf20d8ff1e810ebac0c52107ca1967",
+  "pretraining": "scratch",
+  "seed": 0,
+  "checkpoint_sha256": "a32270bbeae58d51fb9b74d75fb3bb1dbcd8ae0ff8a10b9fbe93c7094155ce99",
+  "selected_trial": "scratch-seed0",
+  "baseline_threshold_db": -21.5,
+  "prediction_threshold": 0.5,
+  "validation_metrics": {
+    "valid_pixels": 14952415,
+    "water_pixels": 1849612,
+    "water_iou": 0.5536483912780885,
+    "water_f1": 0.7127074496213869,
+    "precision": 0.7428260160847345,
+    "recall": 0.6849360838921893,
+    "accuracy": 0.9316934421630219,
+    "tp": 1266866,
+    "fp": 438602,
+    "fn": 582746,
+    "tn": 12664201
+  },
+  "validation_report_sha256": {
+    "imagenet-seed0/validation.json": "3767414698a89f39ec9f91763764d4b389a4673ceeebfc936b8dafa9c99d13b3",
+    "imagenet-seed1/validation.json": "288ab9d2569b0f2c15a28cf45a1c3ab5b90a5243c59e41a3da655c2bc1a76bb3",
+    "scratch-seed0/validation.json": "608cc542a954d8424cab1fe81b3ba51564977f26277ab31f0694df6a68136940",
+    "scratch-seed1/validation.json": "04be32f8d7341c3947c31ecf99233f33de1dfde0916227cbe17cb1ba1c1d30d5"
+  }
+}

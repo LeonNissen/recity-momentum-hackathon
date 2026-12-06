@@ -1,0 +1,174 @@
+{
+  "year": 2023,
+  "split": "retrospective_local_holdout",
+  "models": {
+    "chronos2_finetuned": {
+      "file": "chronos2_finetuned.csv.gz",
+      "sha256": "446b4af9ebb5899a06409d2acbb15364390ddfbb281747f1bc380c30878d9b3c",
+      "origins": 8734,
+      "horizons": {
+        "1": {
+          "samples": 8734,
+          "mae": 0.022017555516663005,
+          "rmse": 0.028220423899154995,
+          "bias": 0.0008177558606736704
+        },
+        "6": {
+          "samples": 8734,
+          "mae": 0.03624697608321944,
+          "rmse": 0.047391147344730745,
+          "bias": -0.0007944050311531285
+        },
+        "24": {
+          "samples": 8734,
+          "mae": 0.061059655713909894,
+          "rmse": 0.08229094345210929,
+          "bias": -0.0022639992102036753
+        }
+      },
+      "mean_mae": 0.039774729104597444,
+      "origin_ids_sha256": "fa10bc628b03586a355b2d0ad04436de4146719c0b9b783d60a9736a7ba6df31"
+    },
+    "chronos2_native_q90": {
+      "file": "chronos2_native_q90.csv.gz",
+      "sha256": "b0674f87392af5404cb017f2777bb545e3a405e00b0ff05b7336874141a667d9",
+      "origins": 8734,
+      "horizons": {
+        "1": {
+          "samples": 8734,
+          "mae": 0.03631515075868794,
+          "rmse": 0.04413650940841653,
+          "bias": 0.0330658711352603
+        },
+        "6": {
+          "samples": 8734,
+          "mae": 0.05183633640256908,
+          "rmse": 0.06540616574828761,
+          "bias": 0.04323945624055481
+        },
+        "24": {
+          "samples": 8734,
+          "mae": 0.08764086115466282,
+          "rmse": 0.1122262580346912,
+          "bias": 0.06979977857898825
+        }
+      },
+      "mean_mae": 0.05859744943863995,
+      "origin_ids_sha256": "fa10bc628b03586a355b2d0ad04436de4146719c0b9b783d60a9736a7ba6df31"
+    },
+    "lightgbm_weather": {
+      "file": "lightgbm_weather.csv.gz",
+      "sha256": "5097fabf150e06a5c7eaee2b8c3ac87352763e6e238e320f684cacb28fdd3424",
+      "origins": 8734,
+      "horizons": {
+        "1": {
+          "samples": 8734,
+          "mae": 0.02447349509835263,
+          "rmse": 0.031670672098474115,
+          "bias": -0.0015701406018506768
+        },
+        "6": {
+          "samples": 8734,
+          "mae": 0.051223452998889675,
+          "rmse": 0.06795710712800597,
+          "bias": -0.008635748001603528
+        },
+        "24": {
+          "samples": 8734,
+          "mae": 0.05942258804035423,
+          "rmse": 0.08050591989444172,
+          "bias": -0.008367707763071936
+        }
+      },
+      "mean_mae": 0.04503984537919884,
+      "origin_ids_sha256": "fa10bc628b03586a355b2d0ad04436de4146719c0b9b783d60a9736a7ba6df31"
+    },
+    "tide_only": {
+      "file": "tide_only.csv.gz",
+      "sha256": "6c6217a7e435f66a6b85ff61a736060f89f00d4bf09065657e720d6fd8c4a5ed",
+      "origins": 8734,
+      "horizons": {
+        "1": {
+          "samples": 8734,
+          "mae": 0.11408524412645143,
+          "rmse": 0.1491928085378046,
+          "bias": -0.042166806584100144
+        },
+        "6": {
+          "samples": 8734,
+          "mae": 0.11416175291220053,
+          "rmse": 0.1492731332061533,
+          "bias": -0.04228086290038127
+        },
+        "24": {
+          "samples": 8734,
+          "mae": 0.11413248391367635,
+          "rmse": 0.1491853000067495,
+          "bias": -0.04228586987148035
+        }
+      },
+      "mean_mae": 0.11412649365077611,
+      "origin_ids_sha256": "fa10bc628b03586a355b2d0ad04436de4146719c0b9b783d60a9736a7ba6df31"
+    },
+    "surge_persistence": {
+      "file": "surge_persistence.csv.gz",
+      "sha256": "ab1a99943fe2918ad0e4f254e0618cc003836f1a429f833fb1683dea75dea058",
+      "origins": 8734,
+      "horizons": {
+        "1": {
+          "samples": 8734,
+          "mae": 0.047774833257839155,
+          "rmse": 0.06007544952494779,
+          "bias": -4.91032522901936e-05
+        },
+        "6": {
+          "samples": 8734,
+          "mae": 0.09856426374029914,
+          "rmse": 0.12431560586943609,
+          "bias": -0.0001631595685713244
+        },
+        "24": {
+          "samples": 8734,
+          "mae": 0.06627689990784359,
+          "rmse": 0.09048582884941378,
+          "bias": -0.000168166539670397
+        }
+      },
+      "mean_mae": 0.07087199896866063,
+      "origin_ids_sha256": "fa10bc628b03586a355b2d0ad04436de4146719c0b9b783d60a9736a7ba6df31"
+    },
+    "level_persistence": {
+      "file": "level_persistence.csv.gz",
+      "sha256": "130fa43656bd2f529c5b4d4fc9c51d1c386aa107bf26d1b99e57b226ad3fc038",
+      "origins": 8734,
+      "horizons": {
+        "1": {
+          "samples": 8734,
+          "mae": 0.7077058621479275,
+          "rmse": 0.8518154156211906,
+          "bias": -7.705518662697494e-05
+        },
+        "6": {
+          "samples": 8734,
+          "mae": 1.5828666132356308,
+          "rmse": 1.9477376452241486,
+          "bias": -0.0015886191893748553
+        },
+        "24": {
+          "samples": 8734,
+          "mae": 0.20630890771696817,
+          "rmse": 0.2556191453503802,
+          "bias": -9.411495305701876e-05
+        }
+      },
+      "mean_mae": 0.8322937943668421,
+      "origin_ids_sha256": "fa10bc628b03586a355b2d0ad04436de4146719c0b9b783d60a9736a7ba6df31"
+    }
+  },
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "origins": 8734,
+  "selection_sha256": "11bf38294c7e4d56596ed6ac71529144ce7510991629286d54e9705371ad2db7",
+  "protocol_sha256": "489407ff1c6a429ad8b8e94bcb574a51c2b8ed687d2fefde39d62ac48348557a",
+  "wall_seconds_excludes_initial_integrity_reads": 38.561116340999995,
+  "pretraining_overlap": "Unknown; this is locally time-separated historical evaluation, not unseen foundation data"
+}

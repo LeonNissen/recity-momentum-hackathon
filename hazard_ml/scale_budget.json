@@ -1,0 +1,31 @@
+{
+  "ticket": "i75",
+  "authorisation": "Felix requested larger models, stronger GPUs and more parallelism; latest explicit current-run limit remains $80",
+  "current_run_limit_usd": 80,
+  "includes_baseline_ticket_i61": true,
+  "baseline_displayed_cost_usd": 0.55735431,
+  "baseline_metering_is_provisional": true,
+  "baseline_audit": "execution_audit.json",
+  "stream_allocations_usd": {
+    "damage_scale_including_data_failed_attempts_and_final": 35,
+    "flood_scale_including_data_failed_attempts_and_final": 20,
+    "timeseries_scale_including_data_failed_attempts_and_final": 20
+  },
+  "unallocated_reserve_after_displayed_baseline_usd": 4.44264569,
+  "configured_compute_reservations_usd": {
+    "damage_scale_8_H200_trials_final_and_parallel_CPU_prep": 24,
+    "flood_scale_4_H100_trials_final_and_CPU_data": 12,
+    "timeseries_scale_4_H100_trials_preflight_final_CPU_baselines": 13.23,
+    "optional_Chronos3_large_zero_shot_preflight_and_3_final_tasks": 2.7
+  },
+  "reservation_rule": "Additional attempts must remain within the stream allocation including pending configured worst-case runtime, data/egress and image build costs. Release pending compute reservations only after own apps stop. Missing billing rows are pending, not free.",
+  "account_limit_changed": false,
+  "data_policy": "Keep baseline artifacts frozen as development evidence. Freeze new protocols and validation selection before scoring fresh final observations. Disclose unknown pretrained-corpus overlap and external geography. No test-based reselection.",
+  "allocation_update_reason": "User requested larger models; independent fixed1.5B zero-shot comparator may be added before fresh quality via a separate immutable protocol, keeping120M fine-tuning matrix unchanged",
+  "status": "complete",
+  "pending_compute_reservation_usd": 0,
+  "final_audit": "scale_execution_audit.json",
+  "all_own_apps_stopped": true,
+  "visible_metered_total_usd": 6.90063721,
+  "final_cost_is_provisional": true
+}

@@ -1,0 +1,110 @@
+[
+  {
+    "file": "floodlevels_metric.json",
+    "url": "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/9447130/floodlevels.json?units=metric",
+    "retrieved_utc": "2026-12-06T05:10:38.192808+00:00",
+    "status": 200,
+    "bytes": 261,
+    "sha256": "46f08ae65ca9c97fe030182926d95160f40f81b83ca22777ddd419def2fc9b7a",
+    "headers": {
+      "Date": "Sun, 06 Dec 2026 05:10:38 GMT",
+      "Content-Type": "application/json"
+    }
+  },
+  {
+    "file": "datums_metric.json",
+    "url": "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/9447130/datums.json?units=metric",
+    "retrieved_utc": "2026-12-06T05:10:38.182772+00:00",
+    "status": 200,
+    "bytes": 2225,
+    "sha256": "1d8cd5624607384fb64dca8eaad378492147ebb381e1a66e532f1657327b48ba",
+    "headers": {
+      "Date": "Sun, 06 Dec 2026 05:10:38 GMT",
+      "Content-Type": "application/json"
+    }
+  },
+  {
+    "file": "station_metadata.json",
+    "url": "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/9447130.json?units=metric&expand=details,notices",
+    "retrieved_utc": "2026-12-06T05:10:38.184650+00:00",
+    "status": 200,
+    "bytes": 2876,
+    "sha256": "633da97051119412ce89ff29af633ddcfd917f010ae9f96126a59e70b7ea2bb3",
+    "headers": {
+      "Date": "Sun, 06 Dec 2026 05:10:38 GMT",
+      "Content-Type": "application/json"
+    }
+  },
+  {
+    "file": "topten_msl_metric.json",
+    "url": "https://api.tidesandcurrents.noaa.gov/dpapi/prod/webapi/product.json?name=toptenwaterlevels&station=9447130&units=metric&datum=MSL",
+    "retrieved_utc": "2026-12-06T05:10:38.489926+00:00",
+    "status": 200,
+    "bytes": 4544,
+    "sha256": "3f528023b4258a0a0a5a847d8e4d3311a240ff0c397f33e874f76a1ee7a18187",
+    "headers": {
+      "Date": "Sun, 06 Dec 2026 05:10:38 GMT",
+      "Content-Type": "application/json"
+    }
+  },
+  {
+    "file": "extreme_metadata.json",
+    "url": "https://api.tidesandcurrents.noaa.gov/dpapi/prod/webapi/product.json?name=extremewaterlevels&station=9447130&units=metric",
+    "retrieved_utc": "2026-12-06T05:10:38.486654+00:00",
+    "status": 200,
+    "bytes": 1107,
+    "sha256": "0b7059e44430b327e9def23116c31d59dbaa429b314cad1f6a9f9c6717baed26",
+    "headers": {
+      "Date": "Sun, 06 Dec 2026 05:10:38 GMT",
+      "Content-Type": "application/json"
+    }
+  },
+  {
+    "file": "hourly_height_20221227_msl.json",
+    "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=hourly_height&station=9447130&begin_date=20221227&end_date=20221227&datum=MSL&units=metric&time_zone=gmt&format=json&application=momentum_extreme_water_research",
+    "retrieved_utc": "2026-12-06T05:10:38.501639+00:00",
+    "status": 200,
+    "bytes": 1581,
+    "sha256": "0696d37ee3e436d7c8d4e77e6a9f0759203b63739af9a7743b1177a62ed3cb3c",
+    "headers": {
+      "Date": "Sun, 06 Dec 2026 05:10:38 GMT",
+      "Content-Type": "application/json;charset=UTF-8"
+    }
+  },
+  {
+    "file": "water_level_20221227_msl.json",
+    "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=water_level&station=9447130&begin_date=20221227&end_date=20221227&datum=MSL&units=metric&time_zone=gmt&format=json&application=momentum_extreme_water_research",
+    "retrieved_utc": "2026-12-06T05:10:38.856944+00:00",
+    "status": 200,
+    "bytes": 18118,
+    "sha256": "0c0523a5d428ad33188003380f8e1d3d7f3d9c434a60fecdac783e3ccda416f0",
+    "headers": {
+      "Date": "Sun, 06 Dec 2026 05:10:38 GMT",
+      "Content-Type": "application/json;charset=UTF-8"
+    }
+  },
+  {
+    "file": "hourly_height_20260104_msl.json",
+    "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=hourly_height&station=9447130&begin_date=20260104&end_date=20260104&datum=MSL&units=metric&time_zone=gmt&format=json&application=momentum_extreme_water_research",
+    "retrieved_utc": "2026-12-06T05:10:38.709488+00:00",
+    "status": 200,
+    "bytes": 1584,
+    "sha256": "7cde8af21ca3cc4470d5f96b05f2fe3079e2ac44635b8abac8454f674f33cd2b",
+    "headers": {
+      "Date": "Sun, 06 Dec 2026 05:10:38 GMT",
+      "Content-Type": "application/json;charset=UTF-8"
+    }
+  },
+  {
+    "file": "water_level_20260104_msl.json",
+    "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=water_level&station=9447130&begin_date=20260104&end_date=20260104&datum=MSL&units=metric&time_zone=gmt&format=json&application=momentum_extreme_water_research",
+    "retrieved_utc": "2026-12-06T05:10:38.899262+00:00",
+    "status": 200,
+    "bytes": 18117,
+    "sha256": "725716a0bbb1381418183a78c4741a504322aadfd1d339007a59212a60e0fd48",
+    "headers": {
+      "Date": "Sun, 06 Dec 2026 05:10:38 GMT",
+      "Content-Type": "application/json;charset=UTF-8"
+    }
+  }
+]

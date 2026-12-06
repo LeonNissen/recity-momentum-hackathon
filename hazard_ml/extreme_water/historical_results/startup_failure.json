@@ -1,0 +1,13 @@
+{
+  "app_id": "ap-DDfJNY5H3BIXC97ZVoI49I",
+  "quality": "INCONCLUSIVE",
+  "stage": "CPU warm startup",
+  "verified_failure": "Remote auto-upload executes module from/root/modal_job.py; HERE.parents[1] atmoduleglobal raisesIndexError beforefunctionbody",
+  "fix": "Move repository-relative ROOT calculation inside modal.is_local guard",
+  "no_gpu_started": true,
+  "state": "stopped",
+  "tasks": 0,
+  "superseded_protocol_sha256": "5d0ca469bcd12d28b96af238041b44523a8304ee1e176646ef601e8ab37fba3e",
+  "replacement_protocol_sha256": "e1cb5b835cbce104108f4d5010b495e281543d046f01a1ee97f3fad1089fb969",
+  "additional_worst_case_cpu_reservation_usd": 0.0211
+}

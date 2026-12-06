@@ -1,0 +1,39 @@
+{
+  "apps": [
+    {
+      "app_id": "ap-RQA42zxE3NXaXJXw99qRZV",
+      "description": "momentum-seattle-heat",
+      "state": "stopped",
+      "tasks": "0",
+      "created_at": "2026-12-05 18:58:53-08:00",
+      "stopped_at": "2026-12-05 18:59:02-08:00"
+    },
+    {
+      "app_id": "ap-gBXmfarRqql5coMUID5he9",
+      "description": "momentum-seattle-heat",
+      "state": "stopped",
+      "tasks": "0",
+      "created_at": "2026-12-05 18:56:04-08:00",
+      "stopped_at": "2026-12-05 18:56:22-08:00"
+    },
+    {
+      "app_id": "ap-wtjtC701u6yO8oCNhMTQRD",
+      "description": "momentum-seattle-heat",
+      "state": "stopped",
+      "tasks": "0",
+      "created_at": "2026-12-05 18:54:49-08:00",
+      "stopped_at": "2026-12-05 18:58:08-08:00"
+    }
+  ],
+  "displayed_cost_usd": {
+    "ap-RQA42zxE3NXaXJXw99qRZV": 0.00024578,
+    "ap-gBXmfarRqql5coMUID5he9": 0.00208916,
+    "ap-wtjtC701u6yO8oCNhMTQRD": 0.00035349000000000003
+  },
+  "displayed_total_usd": 0.0026884300000000003,
+  "caveat": "Provisional per-app billing snapshot, recent costs can lag; no rate estimate reported as actual",
+  "trial_end_to_end_seconds": 13.879,
+  "final_end_to_end_seconds": 7.712,
+  "hardware": "CPU only,4 requested cores/4GiB per container",
+  "failed_attempt": "Remote module path import failed in initial app; later completed validation outputs validated; no final-test tuning"
+}

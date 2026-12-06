@@ -1,0 +1,135 @@
+{
+  "created_utc": "2026-12-06T05:15:36.208375+00:00",
+  "source": "hazard_ml/timeseries_scale/data/water_train.csv.gz",
+  "source_sha256": "fe9a6b48c9341203b97c7e672ca93ce28f5d2412af82f1fc1ab0c01015e3355b",
+  "source_manifest_sha256": "405d24fc28195758bb2ba4a88a4bcbd09440a302fc8a1f20fd42889ceeef2727",
+  "data_sha256": {
+    "water-2015.csv.gz": "7f0cf478ccccec6b00600e4458f9d97588632acba448a0cc16d9c305b2be9c92",
+    "water-2016.csv.gz": "0f5d7303370544447e79c45c66eff88b81dbe51a1e7d181b236b7825071abdb5",
+    "water-2017.csv.gz": "f5c81e4cc722ecf16feae8ba93fd97709b196418cb5aea129f1bcd5ad3058120",
+    "water-2018.csv.gz": "5d87e9be4723d50d189345186b4e2bfa8ad292965811b19720650366035c2e44",
+    "water-2019.csv.gz": "dbf40ba66031ad610189446083ce2ec8a275f36870590fa0250029d04ac28b43",
+    "water-2020.csv.gz": "8bb8058e9610c0163651eff3412e7ea89ea5f8ae72d17ac6c3888560899d9c8e",
+    "water-2021.csv.gz": "289033b27cd7c0bdcf0e9f5e9281c476ac6458e382568dd45175a8bd53efad59",
+    "water-2022.csv.gz": "f1f161cf812c3356c93c771e25b791c00fc7196a6b62105bdd75c014c4515ec7",
+    "water-2023.csv.gz": "33837d25216bfb05c34b1a3f2bcfd0106d6d9abdf6fbc14805e2b7047b850d18",
+    "water-2024.csv.gz": "4130f90245e22275d66523405243c06332449f0e1db31e708e2ad50a78a252d2"
+  },
+  "year_counts": {
+    "2015": {
+      "hours": 8760,
+      "non_null": {
+        "level": 8760,
+        "wind_u": 8577,
+        "wind_v": 8577,
+        "wind_speed": 8577,
+        "pressure": 8578
+      }
+    },
+    "2016": {
+      "hours": 8784,
+      "non_null": {
+        "level": 8784,
+        "wind_u": 8602,
+        "wind_v": 8602,
+        "wind_speed": 8602,
+        "pressure": 8603
+      }
+    },
+    "2017": {
+      "hours": 8760,
+      "non_null": {
+        "level": 8760,
+        "wind_u": 8748,
+        "wind_v": 8748,
+        "wind_speed": 8748,
+        "pressure": 8748
+      }
+    },
+    "2018": {
+      "hours": 8760,
+      "non_null": {
+        "level": 8760,
+        "wind_u": 8688,
+        "wind_v": 8688,
+        "wind_speed": 8688,
+        "pressure": 8507
+      }
+    },
+    "2019": {
+      "hours": 8760,
+      "non_null": {
+        "level": 8760,
+        "wind_u": 8736,
+        "wind_v": 8736,
+        "wind_speed": 8736,
+        "pressure": 8736
+      }
+    },
+    "2020": {
+      "hours": 8784,
+      "non_null": {
+        "level": 8784,
+        "wind_u": 8677,
+        "wind_v": 8677,
+        "wind_speed": 8677,
+        "pressure": 8678
+      }
+    },
+    "2021": {
+      "hours": 8760,
+      "non_null": {
+        "level": 8760,
+        "wind_u": 8736,
+        "wind_v": 8736,
+        "wind_speed": 8736,
+        "pressure": 8736
+      }
+    },
+    "2022": {
+      "hours": 8760,
+      "non_null": {
+        "level": 8760,
+        "wind_u": 8748,
+        "wind_v": 8748,
+        "wind_speed": 8748,
+        "pressure": 8748
+      }
+    },
+    "2023": {
+      "hours": 8760,
+      "non_null": {
+        "level": 8760,
+        "wind_u": 8758,
+        "wind_v": 8758,
+        "wind_speed": 8758,
+        "pressure": 8758
+      }
+    },
+    "2024": {
+      "hours": 8784,
+      "non_null": {
+        "level": 8784,
+        "wind_u": 8774,
+        "wind_v": 8774,
+        "wind_speed": 8774,
+        "pressure": 8774
+      }
+    }
+  },
+  "split": {
+    "tide_warmup": 2015,
+    "train": [
+      2016,
+      2019
+    ],
+    "select": 2020,
+    "calibrate": 2021,
+    "retrospective_local_holdout": [
+      2022,
+      2024
+    ]
+  },
+  "reference": "NOAA Seattle9447130 hourly MSL, regionalPortTownsend9444900 observed weather",
+  "overlap": "These raw observations have been studied before; only this experiment's local adaptation and selection exclude2022+. Foundation-pretraining overlap is unknown."
+}

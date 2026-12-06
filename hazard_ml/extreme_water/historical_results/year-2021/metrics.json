@@ -1,0 +1,174 @@
+{
+  "year": 2021,
+  "split": "calibration",
+  "models": {
+    "chronos2_finetuned": {
+      "file": "chronos2_finetuned.csv.gz",
+      "sha256": "4834059c5c02f78ed2614eef585f1acdb543d9463f5853bcc84fabc1819511d8",
+      "origins": 8711,
+      "horizons": {
+        "1": {
+          "samples": 8711,
+          "mae": 0.021580422639246935,
+          "rmse": 0.02799413991382079,
+          "bias": -8.259480399372091e-05
+        },
+        "6": {
+          "samples": 8711,
+          "mae": 0.035437403666543806,
+          "rmse": 0.04700636654478026,
+          "bias": -0.0020031695638955947
+        },
+        "24": {
+          "samples": 8711,
+          "mae": 0.06553624404760319,
+          "rmse": 0.09161378839218391,
+          "bias": -0.006313081501833901
+        }
+      },
+      "mean_mae": 0.040851356784464644,
+      "origin_ids_sha256": "b715034c0e0fe86bfaa0250ea669f6a98637efb84dd0da1df1d8eda7de07f6f2"
+    },
+    "chronos2_native_q90": {
+      "file": "chronos2_native_q90.csv.gz",
+      "sha256": "4dccc7712d23a6ed3f81e6e7940974fb8766a64943a6fcbc199d54092e6a7cc3",
+      "origins": 8711,
+      "horizons": {
+        "1": {
+          "samples": 8711,
+          "mae": 0.03478070753007895,
+          "rmse": 0.04263627962002876,
+          "bias": 0.031199775655486643
+        },
+        "6": {
+          "samples": 8711,
+          "mae": 0.0500199296367699,
+          "rmse": 0.06424854764390296,
+          "bias": 0.04161187347541868
+        },
+        "24": {
+          "samples": 8711,
+          "mae": 0.09018282583221128,
+          "rmse": 0.11994010831743503,
+          "bias": 0.06768706509929127
+        }
+      },
+      "mean_mae": 0.05832782099968672,
+      "origin_ids_sha256": "b715034c0e0fe86bfaa0250ea669f6a98637efb84dd0da1df1d8eda7de07f6f2"
+    },
+    "lightgbm_weather": {
+      "file": "lightgbm_weather.csv.gz",
+      "sha256": "246136ab00e1609b45d8d57449da2be48b989ecfb2b10c686e5930beeacda858",
+      "origins": 8711,
+      "horizons": {
+        "1": {
+          "samples": 8711,
+          "mae": 0.023088195155331587,
+          "rmse": 0.029922748056186388,
+          "bias": -0.0022021567436532794
+        },
+        "6": {
+          "samples": 8711,
+          "mae": 0.04512488526711691,
+          "rmse": 0.05932700100546776,
+          "bias": -0.007297466666704193
+        },
+        "24": {
+          "samples": 8711,
+          "mae": 0.06327097213063598,
+          "rmse": 0.08697005892406107,
+          "bias": -0.007095658875285299
+        }
+      },
+      "mean_mae": 0.04382801751769483,
+      "origin_ids_sha256": "b715034c0e0fe86bfaa0250ea669f6a98637efb84dd0da1df1d8eda7de07f6f2"
+    },
+    "tide_only": {
+      "file": "tide_only.csv.gz",
+      "sha256": "ac32d4b6bd15949549ad564c87165e00b9ca0249e5b909e6b668fa58223d518d",
+      "origins": 8711,
+      "horizons": {
+        "1": {
+          "samples": 8711,
+          "mae": 0.09624061968265235,
+          "rmse": 0.1293523978589313,
+          "bias": -0.02108214298347838
+        },
+        "6": {
+          "samples": 8711,
+          "mae": 0.0963290354064269,
+          "rmse": 0.12943367742467293,
+          "bias": -0.02123085734619737
+        },
+        "24": {
+          "samples": 8711,
+          "mae": 0.09599656873889131,
+          "rmse": 0.12895136915988112,
+          "bias": -0.020906832602437902
+        }
+      },
+      "mean_mae": 0.0961887412759902,
+      "origin_ids_sha256": "b715034c0e0fe86bfaa0250ea669f6a98637efb84dd0da1df1d8eda7de07f6f2"
+    },
+    "surge_persistence": {
+      "file": "surge_persistence.csv.gz",
+      "sha256": "b820a8e7f5427fafa4816f0f222c9f16179dd4ae3cc73b77dfe63b616ab8916b",
+      "origins": 8711,
+      "horizons": {
+        "1": {
+          "samples": 8711,
+          "mae": 0.04561580962454069,
+          "rmse": 0.057727602679822784,
+          "bias": -6.540812856232159e-05
+        },
+        "6": {
+          "samples": 8711,
+          "mae": 0.09080569209089985,
+          "rmse": 0.11467673993015608,
+          "bias": -0.00021412249128130873
+        },
+        "24": {
+          "samples": 8711,
+          "mae": 0.07247556813144486,
+          "rmse": 0.10022525427124508,
+          "bias": 0.00010990225247815707
+        }
+      },
+      "mean_mae": 0.06963235661562846,
+      "origin_ids_sha256": "b715034c0e0fe86bfaa0250ea669f6a98637efb84dd0da1df1d8eda7de07f6f2"
+    },
+    "level_persistence": {
+      "file": "level_persistence.csv.gz",
+      "sha256": "11221a25cba603c009119fff7980a91fab07b40e44ab63bdffce88344d0981f0",
+      "origins": 8711,
+      "horizons": {
+        "1": {
+          "samples": 8711,
+          "mae": 0.7130296177247158,
+          "rmse": 0.852787909221881,
+          "bias": 0.0002641487774078757
+        },
+        "6": {
+          "samples": 8711,
+          "mae": 1.5739334175180806,
+          "rmse": 1.9265011936853391,
+          "bias": 0.003377568591436111
+        },
+        "24": {
+          "samples": 8711,
+          "mae": 0.20437527264378372,
+          "rmse": 0.25247050722779474,
+          "bias": 0.00026713350935598634
+        }
+      },
+      "mean_mae": 0.83044610262886,
+      "origin_ids_sha256": "b715034c0e0fe86bfaa0250ea669f6a98637efb84dd0da1df1d8eda7de07f6f2"
+    }
+  },
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "origins": 8711,
+  "selection_sha256": "11bf38294c7e4d56596ed6ac71529144ce7510991629286d54e9705371ad2db7",
+  "protocol_sha256": "489407ff1c6a429ad8b8e94bcb574a51c2b8ed687d2fefde39d62ac48348557a",
+  "wall_seconds_excludes_initial_integrity_reads": 37.718855211000005,
+  "pretraining_overlap": "Unknown; this is locally time-separated historical evaluation, not unseen foundation data"
+}

@@ -1,0 +1,75 @@
+{
+  "smoke": true,
+  "quality": "INCONCLUSIVE",
+  "steps": 2,
+  "seed": 0,
+  "learning_rate": 1e-06,
+  "parameters": 119477664,
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "protocol_sha256": "489407ff1c6a429ad8b8e94bcb574a51c2b8ed687d2fefde39d62ac48348557a",
+  "data_manifest_sha256": "14300165fc36cca4905eba715816b721cfb7b03ee931a1fdcfbfb38ea0e53c87",
+  "checkpoint_sha256": "a4c01f6479d0c249ef6a073d0313384cee41ae38501a445f9dbac566cca5beb5",
+  "local_training_years": [
+    2016,
+    2019
+  ],
+  "selection_year": 2020,
+  "maximum_opened_year": 2020,
+  "test_opened": false,
+  "validation": {
+    "file": "chronos2_finetuned.csv.gz",
+    "sha256": "1783d52ae2e10b9b77d45d13c63f64511ee6e882c025274ca4c99fc70f3a817a",
+    "origins": 100,
+    "horizons": {
+      "1": {
+        "samples": 100,
+        "mae": 0.03502086556352675,
+        "rmse": 0.042854474742541566,
+        "bias": -5.59495856612871e-05
+      },
+      "6": {
+        "samples": 100,
+        "mae": 0.07600546418380923,
+        "rmse": 0.09263270401085114,
+        "bias": 0.010651188607839873
+      },
+      "24": {
+        "samples": 100,
+        "mae": 0.12650677065089344,
+        "rmse": 0.1526154972484207,
+        "bias": 0.04881585823550821
+      }
+    },
+    "mean_mae": 0.07917770013274314,
+    "origin_ids_sha256": "d684d91c9bcf4467599477288cd0d2de4398865fc1d9100255e0f83161edaf03"
+  },
+  "native_q90": {
+    "file": "chronos2_native_q90.csv.gz",
+    "sha256": "1b431dedda2459cbb85e912015f71f8a1709f1a8aba41cfd5920660d39cd421e",
+    "origins": 100,
+    "horizons": {
+      "1": {
+        "samples": 100,
+        "mae": 0.06533209178260528,
+        "rmse": 0.07628206609906199,
+        "bias": 0.06323075102976525
+      },
+      "6": {
+        "samples": 100,
+        "mae": 0.13053599300470203,
+        "rmse": 0.15141301581638095,
+        "bias": 0.12072772657480091
+      },
+      "24": {
+        "samples": 100,
+        "mae": 0.20950943427637225,
+        "rmse": 0.24622827266843506,
+        "bias": 0.20010461623027925
+      }
+    },
+    "mean_mae": 0.13512583968789318,
+    "origin_ids_sha256": "d684d91c9bcf4467599477288cd0d2de4398865fc1d9100255e0f83161edaf03"
+  },
+  "foundation_revision": "29ec3766d36d6f73f0696f85560a422f50e8498c",
+  "wall_seconds_including_checkpoint_hash": 10.341516252
+}

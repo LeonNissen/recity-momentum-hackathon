@@ -1,0 +1,64 @@
+{
+  "source_product": "NOAA verified hourly_height",
+  "flag_definition_url": "https://api.tidesandcurrents.noaa.gov/api/prod/responseHelp.html",
+  "flag_order": [
+    "inferred",
+    "outside_expected_water_level_limit"
+  ],
+  "counts": {
+    "0,0": 95846,
+    "0,1": 31,
+    "1,0": 553,
+    "1,1": 2
+  },
+  "by_year": {
+    "2017": {
+      "0,0": 8614,
+      "0,1": 20,
+      "1,0": 126
+    },
+    "2021": {
+      "0,0": 8750,
+      "1,0": 10
+    },
+    "2020": {
+      "0,0": 8759,
+      "1,0": 25
+    },
+    "2016": {
+      "0,0": 8645,
+      "1,0": 130,
+      "0,1": 9
+    },
+    "2015": {
+      "0,0": 8611,
+      "1,0": 149
+    },
+    "2019": {
+      "0,0": 8741,
+      "1,0": 19
+    },
+    "2023": {
+      "0,0": 8738,
+      "1,0": 22
+    },
+    "2022": {
+      "0,0": 8748,
+      "1,0": 8,
+      "0,1": 2,
+      "1,1": 2
+    },
+    "2018": {
+      "0,0": 8733,
+      "1,0": 27
+    },
+    "2025": {
+      "0,0": 8760
+    },
+    "2024": {
+      "0,0": 8747,
+      "1,0": 37
+    }
+  },
+  "policy": "Source product retained as supplied; no post-validation quality-dependent cohort filtering; values can be inferred or flagged, not all directly measured ground truth"
+}

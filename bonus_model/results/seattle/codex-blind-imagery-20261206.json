@@ -1,0 +1,2011 @@
+{
+  "reviewer": "AI reviewer (Codex), not a human",
+  "service_metadata": {
+    "currentVersion": 11.5,
+    "cimVersion": "3.5.0",
+    "serviceDescription": "King County tile-cache base map featuring aerial imagery acquired in 2025. The cache was generated from a natural-color orthographic aerial imagery mosaic of King County and southwestern Snohomish County. The source dataset consists of tiled orthogonal imagery derived from aerial photographs captured by EagleView Technologies. Resolution is 3 inches per pixel (\u201cProperty\u201d scale in EagleView terminology) over urbanized, western King County, and 6 inches per pixel (\u201cNeighborhood\u201d scale) over rural, eastern King County. Also covered at the Property level are southwestern Snohomish County, the U.S. Highway 2 corridor in northeastern King County, and the Alpental area near Snoqualmie Pass. The imagery in the mosaic is governed by the license agreement between King County and EagleView Technologies, Inc.",
+    "mapName": "Layers",
+    "description": "King County tile-cache base map featuring aerial imagery acquired in 2025. The cache was generated from a natural-color orthographic aerial imagery mosaic of King County and southwestern Snohomish County. The source dataset consists of tiled orthogonal imagery derived from aerial photographs captured by EagleView Technologies. Resolution is 3 inches per pixel (\u201cProperty\u201d scale in EagleView terminology) over urbanized, western King County, and 6 inches per pixel (\u201cNeighborhood\u201d scale) over rural, eastern King County. Also covered at the Property level are southwestern Snohomish County, the U.S. Highway 2 corridor in northeastern King County, and the Alpental area near Snoqualmie Pass. The imagery in the mosaic is governed by the license agreement between King County and EagleView Technologies, Inc.",
+    "copyrightText": "EagleView Technologies, Inc., King County",
+    "supportsDynamicLayers": false,
+    "layers": [
+      {
+        "id": 0,
+        "name": "Map",
+        "parentLayerId": -1,
+        "defaultVisibility": true,
+        "subLayerIds": null,
+        "minScale": 0,
+        "maxScale": 0,
+        "type": "Feature Layer",
+        "geometryType": "esriGeometryPoint",
+        "supportsDynamicLegends": true
+      }
+    ],
+    "tables": [],
+    "spatialReference": {
+      "wkid": 102100,
+      "latestWkid": 3857,
+      "xyTolerance": 0.001,
+      "zTolerance": 0.001,
+      "mTolerance": 0.001,
+      "falseX": -20037700,
+      "falseY": -30241100,
+      "xyUnits": 10000,
+      "falseZ": -100000,
+      "zUnits": 10000,
+      "falseM": -100000,
+      "mUnits": 10000
+    },
+    "singleFusedMapCache": true,
+    "tileInfo": {
+      "rows": 256,
+      "cols": 256,
+      "dpi": 96,
+      "format": "MIXED",
+      "compressionQuality": 80,
+      "origin": {
+        "x": -20037508.342787,
+        "y": 20037508.342787
+      },
+      "spatialReference": {
+        "wkid": 102100,
+        "latestWkid": 3857,
+        "xyTolerance": 0.001,
+        "zTolerance": 0.001,
+        "mTolerance": 0.001,
+        "falseX": -20037700,
+        "falseY": -30241100,
+        "xyUnits": 10000,
+        "falseZ": -100000,
+        "zUnits": 10000,
+        "falseM": -100000,
+        "mUnits": 10000
+      },
+      "lods": [
+        {
+          "level": 0,
+          "resolution": 156543.03392800014,
+          "scale": 591657527.591555
+        },
+        {
+          "level": 1,
+          "resolution": 78271.51696399994,
+          "scale": 295828763.795777
+        },
+        {
+          "level": 2,
+          "resolution": 39135.75848200009,
+          "scale": 147914381.897889
+        },
+        {
+          "level": 3,
+          "resolution": 19567.87924099992,
+          "scale": 73957190.948944
+        },
+        {
+          "level": 4,
+          "resolution": 9783.93962049996,
+          "scale": 36978595.474472
+        },
+        {
+          "level": 5,
+          "resolution": 4891.96981024998,
+          "scale": 18489297.737236
+        },
+        {
+          "level": 6,
+          "resolution": 2445.98490512499,
+          "scale": 9244648.868618
+        },
+        {
+          "level": 7,
+          "resolution": 1222.992452562495,
+          "scale": 4622324.434309
+        },
+        {
+          "level": 8,
+          "resolution": 611.4962262813797,
+          "scale": 2311162.217155
+        },
+        {
+          "level": 9,
+          "resolution": 305.74811314055756,
+          "scale": 1155581.108577
+        },
+        {
+          "level": 10,
+          "resolution": 152.87405657041106,
+          "scale": 577790.554289
+        },
+        {
+          "level": 11,
+          "resolution": 76.43702828507324,
+          "scale": 288895.277144
+        },
+        {
+          "level": 12,
+          "resolution": 38.21851414253662,
+          "scale": 144447.638572
+        },
+        {
+          "level": 13,
+          "resolution": 19.10925707126831,
+          "scale": 72223.819286
+        },
+        {
+          "level": 14,
+          "resolution": 9.554628535634155,
+          "scale": 36111.909643
+        },
+        {
+          "level": 15,
+          "resolution": 4.77731426794937,
+          "scale": 18055.954822
+        },
+        {
+          "level": 16,
+          "resolution": 2.388657133974685,
+          "scale": 9027.977411
+        },
+        {
+          "level": 17,
+          "resolution": 1.1943285668550503,
+          "scale": 4513.988705
+        },
+        {
+          "level": 18,
+          "resolution": 0.5971642835598172,
+          "scale": 2256.994353
+        },
+        {
+          "level": 19,
+          "resolution": 0.29858214164761665,
+          "scale": 1128.497176
+        },
+        {
+          "level": 20,
+          "resolution": 0.14929107082380833,
+          "scale": 564.248588
+        },
+        {
+          "level": 21,
+          "resolution": 0.07464553541190416,
+          "scale": 282.124294
+        },
+        {
+          "level": 22,
+          "resolution": 0.03732276770595208,
+          "scale": 141.062147
+        },
+        {
+          "level": 23,
+          "resolution": 0.01866138385297604,
+          "scale": 70.5310735
+        }
+      ]
+    },
+    "storageInfo": {
+      "storageFormat": "esriMapCacheStorageModeCompactV2",
+      "packetSize": 128
+    },
+    "initialExtent": {
+      "xmin": -13668631.201465797,
+      "ymin": 5886023.309338122,
+      "xmax": -13450865.609965159,
+      "ymax": 6136654.609441753,
+      "spatialReference": {
+        "wkid": 102100,
+        "latestWkid": 3857,
+        "xyTolerance": 0.001,
+        "zTolerance": 0.001,
+        "mTolerance": 0.001,
+        "falseX": -20037700,
+        "falseY": -30241100,
+        "xyUnits": 10000,
+        "falseZ": -100000,
+        "zUnits": 10000,
+        "falseM": -100000,
+        "mUnits": 10000
+      }
+    },
+    "fullExtent": {
+      "xmin": -20037507.842788246,
+      "ymin": -30240971.45838615,
+      "xmax": 20037507.842788246,
+      "ymax": 30240971.45838615,
+      "spatialReference": {
+        "wkid": 102100,
+        "latestWkid": 3857,
+        "xyTolerance": 0.001,
+        "zTolerance": 0.001,
+        "mTolerance": 0.001,
+        "falseX": -20037700,
+        "falseY": -30241100,
+        "xyUnits": 10000,
+        "falseZ": -100000,
+        "zUnits": 10000,
+        "falseM": -100000,
+        "mUnits": 10000
+      }
+    },
+    "datesInUnknownTimezone": false,
+    "minScale": 2311162.217155,
+    "maxScale": 0,
+    "units": "esriMeters",
+    "supportedImageFormatTypes": "PNG32,PNG24,PNG,JPG,DIB,TIFF,EMF,PS,PDF,GIF,SVG,SVGZ,BMP",
+    "documentInfo": {
+      "Title": "Basemaps: Aerial 2025",
+      "Author": "",
+      "Comments": "King County tile-cache base map featuring aerial imagery acquired in 2025. The cache was generated from a natural-color orthographic aerial imagery mosaic of King County and southwestern Snohomish County. The source dataset consists of tiled orthogonal imagery derived from aerial photographs captured by EagleView Technologies. Resolution is 3 inches per pixel (\u201cProperty\u201d scale in EagleView terminology) over urbanized, western King County, and 6 inches per pixel (\u201cNeighborhood\u201d scale) over rural, eastern King County. Also covered at the Property level are southwestern Snohomish County, the U.S. Highway 2 corridor in northeastern King County, and the Alpental area near Snoqualmie Pass. The imagery in the mosaic is governed by the license agreement between King County and EagleView Technologies, Inc.",
+      "Subject": "King County tile-cache basemap featuring aerial imagery acquired in 2025.",
+      "Category": "",
+      "Version": "2.9.0",
+      "AntialiasingMode": "Fast",
+      "TextAntialiasingMode": "Force",
+      "Keywords": "basemap,basemaps,aerial imagery,orthophotography,King County,raster"
+    },
+    "supportsQueryDomains": true,
+    "capabilities": "Map",
+    "supportedQueryFormats": "JSON, geoJSON, PBF",
+    "exportTilesAllowed": false,
+    "referenceScale": 0.0,
+    "datumTransformations": [
+      {
+        "geoTransforms": [
+          {
+            "wkid": 1900,
+            "latestWkid": 1900,
+            "transformForward": false,
+            "name": "NAD_1983_HARN_To_WGS_1984_2"
+          }
+        ]
+      },
+      {
+        "geoTransforms": [
+          {
+            "wkid": 1900,
+            "latestWkid": 1900,
+            "transformForward": true,
+            "name": "NAD_1983_HARN_To_WGS_1984_2"
+          }
+        ]
+      },
+      {
+        "geoTransforms": [
+          {
+            "wkid": 1580,
+            "latestWkid": 1580,
+            "transformForward": false,
+            "name": "NAD_1983_HARN_To_WGS_1984"
+          }
+        ]
+      },
+      {
+        "geoTransforms": [
+          {
+            "wkid": 1580,
+            "latestWkid": 1580,
+            "transformForward": true,
+            "name": "NAD_1983_HARN_To_WGS_1984"
+          }
+        ]
+      },
+      {
+        "geoTransforms": [
+          {
+            "wkid": 1580,
+            "latestWkid": 1580,
+            "transformForward": false,
+            "name": "NAD_1983_HARN_To_WGS_1984"
+          }
+        ]
+      },
+      {
+        "geoTransforms": [
+          {
+            "wkid": 1580,
+            "latestWkid": 1580,
+            "transformForward": true,
+            "name": "NAD_1983_HARN_To_WGS_1984"
+          }
+        ]
+      },
+      {
+        "geoTransforms": [
+          {
+            "wkid": 1580,
+            "latestWkid": 1580,
+            "transformForward": false,
+            "name": "NAD_1983_HARN_To_WGS_1984"
+          }
+        ]
+      },
+      {
+        "geoTransforms": [
+          {
+            "wkid": 1580,
+            "latestWkid": 1580,
+            "transformForward": true,
+            "name": "NAD_1983_HARN_To_WGS_1984"
+          }
+        ]
+      }
+    ],
+    "supportsDatumTransformation": true,
+    "archivingInfo": {
+      "supportsHistoricMoment": false
+    },
+    "supportsClipping": true,
+    "supportsSpatialFilter": true,
+    "supportsTimeRelation": true,
+    "supportsQueryDataElements": true,
+    "mapUnits": {
+      "uwkid": 9001
+    },
+    "maxSelectionCount": 2000,
+    "maxRecordCount": 2000,
+    "maxImageHeight": 4096,
+    "maxImageWidth": 4096,
+    "supportedExtensions": "",
+    "resampling": true
+  },
+  "images": [
+    {
+      "index": 1,
+      "case": "1c0673ab15cf",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13613429.957374414%2C6040286.709168046%2C-13613269.991266143%2C6040524.101870521&bboxSR=3857&imageSR=3857&size=420%2C623&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "98d3b9d3318c0938ae7a7947342ba30cbd5aca54945037097dea9423a01362ff",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_map6297831905d54a8a9acccaf7618289dc.jpg",
+        "width": 420,
+        "height": 623,
+        "extent": {
+          "xmin": -13613429.994332347,
+          "ymin": 6040286.709168046,
+          "xmax": -13613269.954308206,
+          "ymax": 6040524.101870521,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1440.1773143829148
+      }
+    },
+    {
+      "index": 2,
+      "case": "738c238811f8",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13621269.966472%2C6044796.139568471%2C-13621110.00036373%2C6045033.491098522&bboxSR=3857&imageSR=3857&size=420%2C623&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "b01cdab6c058b2a99a74593feadbd133d2e11171c998e4b4b1d69ed8fc105e15",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_mapf14cc1b42fc64e7bb222abc48a578415.jpg",
+        "width": 420,
+        "height": 623,
+        "extent": {
+          "xmin": -13621269.989551589,
+          "ymin": 6044796.13956847,
+          "xmax": -13621109.977284139,
+          "ymax": 6045033.491098521,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1439.9275358860361
+      }
+    },
+    {
+      "index": 3,
+      "case": "58984457a7e7",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13620629.990719432%2C6044796.139568471%2C-13620470.02461116%2C6045033.491098522&bboxSR=3857&imageSR=3857&size=420%2C623&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "88cbb341a455597bc9b9e9d0f759cba3e6bd9c9ca92ecc8b871fe26fee70f197",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_map950821fb74a841a68530d7c7caa96043.jpg",
+        "width": 420,
+        "height": 623,
+        "extent": {
+          "xmin": -13620630.01379902,
+          "ymin": 6044796.13956847,
+          "xmax": -13620470.00153157,
+          "ymax": 6045033.491098521,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1439.9275358860361
+      }
+    },
+    {
+      "index": 4,
+      "case": "6b97a9feeea9",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13624939.947444474%2C6035542.534463629%2C-13624779.981336202%2C6035779.796837743&bboxSR=3857&imageSR=3857&size=420%2C623&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "2c2883f450bbb07ce067e16ddb83bdf32118aaa0607c378850d11601d5b430ce",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_map99175377d1aa4f19baa2c88aae75c28c.jpg",
+        "width": 420,
+        "height": 623,
+        "extent": {
+          "xmin": -13624939.947444478,
+          "ymin": 6035542.524120386,
+          "xmax": -13624779.981336206,
+          "ymax": 6035779.807180989,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1439.5121560372154
+      }
+    },
+    {
+      "index": 5,
+      "case": "c2ed3bac97f7",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13619669.97143083%2C6030771.280630825%2C-13619510.005322559%2C6031008.412065072&bboxSR=3857&imageSR=3857&size=420%2C623&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "b70854df06dedfcf0001454840a6dcfa3f026640bfff769fb7f998fd7b4da4cf",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_map7b44df5e9f054e5f910d8f512fc2bda3.jpg",
+        "width": 420,
+        "height": 623,
+        "extent": {
+          "xmin": -13619669.971430833,
+          "ymin": 6030771.204817649,
+          "xmax": -13619510.00532256,
+          "ymax": 6031008.487878252,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1439.5121560372154
+      }
+    },
+    {
+      "index": 6,
+      "case": "b7457b51a662",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13611829.96233324%2C6026032.324482635%2C-13611669.99622497%2C6026269.32599474&bboxSR=3857&imageSR=3857&size=420%2C622&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "65a54886f5b1c902bf0eb10dfa164dae185e85da4279cde0cfa8727cf8c73d3f",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_mapdaa3edf4f5ef43539f9ac4c0b29293a5.jpg",
+        "width": 420,
+        "height": 622,
+        "extent": {
+          "xmin": -13611829.995866798,
+          "ymin": 6026032.324482636,
+          "xmax": -13611669.96269142,
+          "ymax": 6026269.325994741,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1440.115683337003
+      }
+    },
+    {
+      "index": 7,
+      "case": "5a824e21872f",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13615830.005595915%2C6040286.709168046%2C-13615670.039487643%2C6040524.101870521&bboxSR=3857&imageSR=3857&size=420%2C623&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "cf69e67c48f0374a42306d2f7353639a16a8d6ac02f0093f15bf24c3ecd9afce",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_map1d25719d7dcd490eaf5f2db03c74a5e5.jpg",
+        "width": 420,
+        "height": 623,
+        "extent": {
+          "xmin": -13615830.042553851,
+          "ymin": 6040286.709168046,
+          "xmax": -13615670.00252971,
+          "ymax": 6040524.101870521,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1440.1773143829148
+      }
+    },
+    {
+      "index": 8,
+      "case": "42bb1745326f",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13627660.039202008%2C6050762.794599014%2C-13627499.961774245%2C6051000.475557915&bboxSR=3857&imageSR=3857&size=420%2C624&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "998111dcd3b83dfd876d211c5e97347b7fcbacf42c9de33d770e880d84c00b6b",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_mapc6a011f5e5e74e1588d8762a9ca11866.jpg",
+        "width": 420,
+        "height": 624,
+        "extent": {
+          "xmin": -13627660.039202007,
+          "ymin": 6050762.7204178395,
+          "xmax": -13627499.961774243,
+          "ymax": 6051000.549739088,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1440.513904239697
+      }
+    },
+    {
+      "index": 9,
+      "case": "a91e042cde0a",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13627339.995665977%2C6051000.475557915%2C-13627180.029557707%2C6051237.9977715835&bboxSR=3857&imageSR=3857&size=420%2C624&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "e7cc4ecf76ba0433d6df0782d449d9c3cf5c5504a92f211fb46b5a3150108a7d",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_mapfafaf220c4c94e2b8b7a92a7f5e3302a.jpg",
+        "width": 420,
+        "height": 624,
+        "extent": {
+          "xmin": -13627339.995665977,
+          "ymin": 6051000.404698606,
+          "xmax": -13627180.029557707,
+          "ymax": 6051238.068630893,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1439.5121560204536
+      }
+    },
+    {
+      "index": 10,
+      "case": "25fa3eae19a6",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13619669.97143083%2C6045508.378918544%2C-13619510.005322559%2C6045745.750031152&bboxSR=3857&imageSR=3857&size=420%2C623&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "406cc709974d15f5f7ba0f2f8cfa6f3fac42f85661ee0786167c305742b821d3",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_mapfee3ae0375714c1b8bb71a2803c66fec.jpg",
+        "width": 420,
+        "height": 623,
+        "extent": {
+          "xmin": -13619670.001111284,
+          "ymin": 6045508.378918544,
+          "xmax": -13619509.975642111,
+          "ymax": 6045745.750031152,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1440.0463363042302
+      }
+    },
+    {
+      "index": 11,
+      "case": "470983548cfb",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13624620.015227934%2C6034831.116382555%2C-13624460.049119664%2C6035068.359224447&bboxSR=3857&imageSR=3857&size=420%2C623&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "95d953c09df27ee8c5edd031841e2ed0588d237a7da4944ce1ddda46e84481b6",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_map8f7766adf94f407b9cf099bf5c8f13a7.jpg",
+        "width": 420,
+        "height": 623,
+        "extent": {
+          "xmin": -13624620.015227934,
+          "ymin": 6034831.096273202,
+          "xmax": -13624460.049119664,
+          "ymax": 6035068.3793338025,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1439.5121560204536
+      }
+    },
+    {
+      "index": 12,
+      "case": "7828877972d6",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13616469.981348487%2C6031719.515558384%2C-13616310.015240215%2C6031956.508080954&bboxSR=3857&imageSR=3857&size=420%2C622&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "f5a9b48d48a7ce5ada19a6978c912ada235149b452ef4f36d94f3df28c9a17c0",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_mapbf37b2bd568a4dc380baff51db32f70d.jpg",
+        "width": 420,
+        "height": 622,
+        "extent": {
+          "xmin": -13616470.011846984,
+          "ymin": 6031719.5155583825,
+          "xmax": -13616309.984741712,
+          "ymax": 6031956.508080952,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1440.0610593260355
+      }
+    },
+    {
+      "index": 13,
+      "case": "cf8c45abf001",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13619990.01496686%2C6032430.6775523005%2C-13619830.048858589%2C6032667.689573582&bboxSR=3857&imageSR=3857&size=420%2C622&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "5dffac3cb8eae4673ef0675664e7558af84c0b71b0f563e461f0c895b0b111f7",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_map23204f4fc13c4a50ba1be0cf837f9bbb.jpg",
+        "width": 420,
+        "height": 622,
+        "extent": {
+          "xmin": -13619990.052048529,
+          "ymin": 6032430.6775523005,
+          "xmax": -13619830.011776924,
+          "ymax": 6032667.689573582,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1440.179541272355
+      }
+    },
+    {
+      "index": 14,
+      "case": "990b975e7ebd",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13626379.976377375%2C6050525.28546595%2C-13626220.010269105%2C6050762.794599014&bboxSR=3857&imageSR=3857&size=420%2C624&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "b5ee2d3f1aec1caa0a8e7a0bb8a9f436588a5ba282fea6d5472ca984e318c1b9",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_mapb4062c352eec4b228f2846bd34a52bd9.jpg",
+        "width": 420,
+        "height": 624,
+        "extent": {
+          "xmin": -13626379.976377375,
+          "ymin": 6050525.208066338,
+          "xmax": -13626220.010269105,
+          "ymax": 6050762.871998625,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1439.5121560204536
+      }
+    },
+    {
+      "index": 15,
+      "case": "00c2f532404d",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13617430.000637088%2C6040049.488068505%2C-13617270.034528818%2C6040286.709168046&bboxSR=3857&imageSR=3857&size=420%2C623&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "f9633b14ea7a8de01b8fcf50bb2092bfc6d737110311799c1d4cced1f3a6fa95",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_mapa58a1bbf25de42ba8cff15d38401f7ba.jpg",
+        "width": 420,
+        "height": 623,
+        "extent": {
+          "xmin": -13617430.00063709,
+          "ymin": 6040049.457087975,
+          "xmax": -13617270.03452882,
+          "ymax": 6040286.740148575,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1439.5121560204536
+      }
+    },
+    {
+      "index": 16,
+      "case": "bb2495951150",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13620789.9568277%2C6046695.630168162%2C-13620629.990719432%2C6046933.033930055&bboxSR=3857&imageSR=3857&size=420%2C623&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "cfe4bf2f09385152352079d94b491b7a8eae467575dc0f14f11c337756073dd6",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_mape89a6e24cdfa4ef7b1f94315af0af78f.jpg",
+        "width": 420,
+        "height": 623,
+        "extent": {
+          "xmin": -13620789.997513529,
+          "ymin": 6046695.630168163,
+          "xmax": -13620629.950033601,
+          "ymax": 6046933.033930056,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1440.2444079422266
+      }
+    },
+    {
+      "index": 17,
+      "case": "f0f97c693c58",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13622709.995404903%2C6047407.86104304%2C-13622550.029296633%2C6047645.449618962&bboxSR=3857&imageSR=3857&size=420%2C624&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "9a8f4a0e853f3f2eb1aef552bba43b67d9548cb743118af8e26ee3fd8cc38ccd",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_mapd942033f654d429ea65f9e4204aed94d.jpg",
+        "width": 420,
+        "height": 624,
+        "extent": {
+          "xmin": -13622709.995404905,
+          "ymin": 6047407.823364857,
+          "xmax": -13622550.029296635,
+          "ymax": 6047645.487297144,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1439.5121560204536
+      }
+    },
+    {
+      "index": 18,
+      "case": "9f56b9290a5c",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13622869.961513173%2C6047882.879506708%2C-13622709.995404903%2C6048120.3159260545&bboxSR=3857&imageSR=3857&size=420%2C623&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "3845c69f23e69070c1d37a3d9b22ef964b80681f81488eb0adb374fe194497af",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_map6e6033155aeb40969bf3b58a17483519.jpg",
+        "width": 420,
+        "height": 623,
+        "extent": {
+          "xmin": -13622870.013207132,
+          "ymin": 6047882.879506709,
+          "xmax": -13622709.943710944,
+          "ymax": 6048120.315926055,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1440.4425291277425
+      }
+    },
+    {
+      "index": 19,
+      "case": "10d7fec91bab",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13616150.049131945%2C6040049.488068505%2C-13615989.971704185%2C6040286.709168046&bboxSR=3857&imageSR=3857&size=420%2C622&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "4aca4b60d5eaac6a5352f1dcda10848d8dab0b3268ae2447ffe6523e57c69898",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_map7cf220d1cfe64f04b924bdacfb6061c5.jpg",
+        "width": 420,
+        "height": 622,
+        "extent": {
+          "xmin": -13616150.10114299,
+          "ymin": 6040049.488068505,
+          "xmax": -13615989.919693138,
+          "ymax": 6040286.709168046,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1441.449984145075
+      }
+    },
+    {
+      "index": 20,
+      "case": "d34a8f1dc9b8",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13615989.971704185%2C6037202.6827896815%2C-13615830.005595915%2C6037439.990755195&bboxSR=3857&imageSR=3857&size=420%2C623&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "caf851aa8dbead65bd5d5cc40b9450daa1ee9cf441285a9141b639a00fb4e11c",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_map312b97c8d2684a45bc2164cc3ec3a690.jpg",
+        "width": 420,
+        "height": 623,
+        "extent": {
+          "xmin": -13615989.9800991,
+          "ymin": 6037202.682789682,
+          "xmax": -13615829.997201001,
+          "ymax": 6037439.990755196,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1439.6632452963033
+      }
+    },
+    {
+      "index": 21,
+      "case": "dff7675a0e8a",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13619029.995678259%2C6029823.314579386%2C-13618870.029569987%2C6030060.420013939&bboxSR=3857&imageSR=3857&size=420%2C623&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "f3611bd05cbb91f2afe1578c3643c70c74c955bc028cf2cd6c6bc8fd994529d0",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_map9d9b16c784e74cfa93d8a272be3016cf.jpg",
+        "width": 420,
+        "height": 623,
+        "extent": {
+          "xmin": -13619029.995678259,
+          "ymin": 6029823.225766363,
+          "xmax": -13618870.029569987,
+          "ymax": 6030060.5088269655,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1439.5121560372154
+      }
+    },
+    {
+      "index": 22,
+      "case": "4c3685c25bef",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13626700.019913405%2C6050762.794599014%2C-13626540.053805135%2C6051000.475557915&bboxSR=3857&imageSR=3857&size=420%2C624&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "fd189d004eb6108c8864e17074db220ea2e1d99d01d54e65a85aa0e6d8ae90e4",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_map167052e75dc742328d505d8b12337e68.jpg",
+        "width": 420,
+        "height": 624,
+        "extent": {
+          "xmin": -13626700.02564352,
+          "ymin": 6050762.794599016,
+          "xmax": -13626540.04807503,
+          "ymax": 6051000.475557917,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1439.61528490703
+      }
+    },
+    {
+      "index": 23,
+      "case": "4e2be3fe513f",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13616629.947456755%2C6060984.030039535%2C-13616469.981348487%2C6061221.992860514&bboxSR=3857&imageSR=3857&size=420%2C625&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "fcc6fa678676003b7a0143438e6c5c5184be5fd3d20c56f3d5d1e6d05b0b8772",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_map90350b0c2d21444081da5fe716515ba9.jpg",
+        "width": 420,
+        "height": 625,
+        "extent": {
+          "xmin": -13616629.947456753,
+          "ymin": 6060983.989048039,
+          "xmax": -13616469.981348485,
+          "ymax": 6061222.033852009,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1439.512156003692
+      }
+    },
+    {
+      "index": 24,
+      "case": "fb9aebb2c67d",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13618709.95214223%2C6028164.582824903%2C-13618549.986033957%2C6028401.477922136&bboxSR=3857&imageSR=3857&size=420%2C622&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "36d6159c2b80a897c57f2e5f8e47083679bbca216124469b10794dee1e50e015",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_map85fbc422aaca4e8f98d84b2c476e0867.jpg",
+        "width": 420,
+        "height": 622,
+        "extent": {
+          "xmin": -13618709.952142233,
+          "ymin": 6028164.579279061,
+          "xmax": -13618549.986033961,
+          "ymax": 6028401.481467978,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1439.5121560372154
+      }
+    },
+    {
+      "index": 25,
+      "case": "64852b7ede22",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13625419.957088774%2C6034831.116382555%2C-13625259.990980504%2C6035068.359224447&bboxSR=3857&imageSR=3857&size=420%2C623&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "877fe77b7dfb07f08909c2ea7d0e98c4f4c80246a2bb87f8c52f8c26240e8975",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_map2561ddc6b379441fa361f8ad3bddf1e4.jpg",
+        "width": 420,
+        "height": 623,
+        "extent": {
+          "xmin": -13625419.957088772,
+          "ymin": 6034831.096273202,
+          "xmax": -13625259.990980502,
+          "ymax": 6035068.3793338025,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1439.5121560204536
+      }
+    },
+    {
+      "index": 26,
+      "case": "9690cccf33a5",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13626220.010269105%2C6047170.444221509%2C-13626060.044160834%2C6047407.86104304&bboxSR=3857&imageSR=3857&size=420%2C623&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "ef6c11aa1b6dd9e572811367bc8ea3d973e67b96c65b94dd8bc8d9a4b97eab0c",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_map63086fc491504ae7a604b107b7096e4f.jpg",
+        "width": 420,
+        "height": 623,
+        "extent": {
+          "xmin": -13626220.05535706,
+          "ymin": 6047170.444221509,
+          "xmax": -13626059.999072881,
+          "ymax": 6047407.86104304,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1440.323636134803
+      }
+    },
+    {
+      "index": 27,
+      "case": "d0ea1e475a8b",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13616949.990992788%2C6030771.280630825%2C-13616790.024884516%2C6031008.412065072&bboxSR=3857&imageSR=3857&size=420%2C623&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "5ff216f313ef06c09e8b98104cb8e5e865430be11d9661b904b8dbdb76737c54",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_map180176edb4904934b90752640d680fe7.jpg",
+        "width": 420,
+        "height": 623,
+        "extent": {
+          "xmin": -13616949.990992788,
+          "ymin": 6030771.204817649,
+          "xmax": -13616790.024884516,
+          "ymax": 6031008.487878252,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1439.5121560372154
+      }
+    },
+    {
+      "index": 28,
+      "case": "e692418f4c7c",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13617109.957101054%2C6032193.50710108%2C-13616949.990992788%2C6032430.6775523005&bboxSR=3857&imageSR=3857&size=420%2C623&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "f0c323827c316f8e260dbdc0f0167243da6d2974f9f2835a870be67d194bc2d1",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_mape54d0b0bde574ee2b751215770ad8563.jpg",
+        "width": 420,
+        "height": 623,
+        "extent": {
+          "xmin": -13617109.957101053,
+          "ymin": 6032193.450796393,
+          "xmax": -13616949.990992786,
+          "ymax": 6032430.733856988,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1439.5121559869306
+      }
+    },
+    {
+      "index": 29,
+      "case": "6a34cf9db368",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13624939.947444474%2C6054802.442721579%2C-13624779.981336202%2C6055040.069639855&bboxSR=3857&imageSR=3857&size=420%2C624&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "7eba8a2bfbbcd2988c66cbca6b7a15b2f4080a9ceab19984714462251a470ea6",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_map8d0f41588ca04d07b58b8af4355c0209.jpg",
+        "width": 420,
+        "height": 624,
+        "extent": {
+          "xmin": -13624939.947444478,
+          "ymin": 6054802.424214573,
+          "xmax": -13624779.981336206,
+          "ymax": 6055040.088146863,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1439.5121560372154
+      }
+    },
+    {
+      "index": 30,
+      "case": "f7a4ce1513c9",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13612470.049405303%2C6027216.902492095%2C-13612309.971977541%2C6027453.771629929&bboxSR=3857&imageSR=3857&size=420%2C621&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "ba7e6cd141cfdca74955fe00a77d2340ae25d8c04a5d88c222f57deb0d1b74f4",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_map4abdb406a17f4eb497938493c6f3404e.jpg",
+        "width": 420,
+        "height": 621,
+        "extent": {
+          "xmin": -13612470.111366047,
+          "ymin": 6027216.902492093,
+          "xmax": -13612309.910016786,
+          "ymax": 6027453.771629927,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1441.629056086272
+      }
+    },
+    {
+      "index": 31,
+      "case": "b390b8dc75de",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13617589.966745356%2C6040524.101870521%2C-13617430.000637088%2C6040761.336005789&bboxSR=3857&imageSR=3857&size=420%2C623&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "b6e8c6cc2280b016e888dc771924fa74fa60db0d58bce00ded68c8a8312e25df",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_mapcf5f8384943d404da654d1570231cb0a.jpg",
+        "width": 420,
+        "height": 623,
+        "extent": {
+          "xmin": -13617589.966745352,
+          "ymin": 6040524.077407856,
+          "xmax": -13617430.000637084,
+          "ymax": 6040761.360468454,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1439.512156003692
+      }
+    },
+    {
+      "index": 32,
+      "case": "e5a74f0670f1",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13618870.029569987%2C6029112.367025475%2C-13618709.95214223%2C6029349.45296444&bboxSR=3857&imageSR=3857&size=420%2C622&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "cdf0ff67098471834e9afd22337b356c08e6c84a3e3df5896d4dc5b34b4ac0f0",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_map2449c9abe44240e08faba81ae79b6e81.jpg",
+        "width": 420,
+        "height": 622,
+        "extent": {
+          "xmin": -13618870.03594804,
+          "ymin": 6029112.367025473,
+          "xmax": -13618709.945764173,
+          "ymax": 6029349.452964438,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1440.6286945941404
+      }
+    },
+    {
+      "index": 33,
+      "case": "121e95bc61f9",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13624939.947444474%2C6034831.116382555%2C-13624779.981336202%2C6035068.359224447&bboxSR=3857&imageSR=3857&size=420%2C623&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "b9952032a7cff9df6762ca6570b30a6831d00acfa9dfce272a18aad9181d3ebd",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_map2fdc41bdef0f42b48fc75969c68a8a2c.jpg",
+        "width": 420,
+        "height": 623,
+        "extent": {
+          "xmin": -13624939.947444478,
+          "ymin": 6034831.0962732,
+          "xmax": -13624779.981336206,
+          "ymax": 6035068.3793338025,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1439.5121560372154
+      }
+    },
+    {
+      "index": 34,
+      "case": "982c3fe8a28d",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13610870.05436413%2C6025795.49427101%2C-13610709.97693637%2C6026032.324482635&bboxSR=3857&imageSR=3857&size=420%2C621&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "c1661bfe9b31a43230968abaec81003bdbeff88c301724f4f9ecb7bb5813f7bd",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_mapa34c3719f680462198373641a8e40e79.jpg",
+        "width": 420,
+        "height": 621,
+        "extent": {
+          "xmin": -13610870.103161426,
+          "ymin": 6025795.49427101,
+          "xmax": -13610709.928139072,
+          "ymax": 6026032.324482635,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1441.3921440207403
+      }
+    },
+    {
+      "index": 35,
+      "case": "a3567dfa8840",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13616949.990992788%2C6038151.623679162%2C-13616790.024884516%2C6038388.792665147&bboxSR=3857&imageSR=3857&size=420%2C623&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "f527cf721c38f01f725d6f7a6c3ea371634379c68061c56137e858af450e745a",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_map3ed53e84a6e5419cbb5ad9aac2b9605b.jpg",
+        "width": 420,
+        "height": 623,
+        "extent": {
+          "xmin": -13616949.990992788,
+          "ymin": 6038151.566641853,
+          "xmax": -13616790.024884516,
+          "ymax": 6038388.849702456,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1439.5121560372154
+      }
+    },
+    {
+      "index": 36,
+      "case": "b3b54c127f24",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13618870.029569987%2C6028638.544370056%2C-13618709.95214223%2C6028875.452452268&bboxSR=3857&imageSR=3857&size=420%2C622&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "4a9dbebd5329f74e1e29586121168fd77230a57fb4935b708b9a0f78366fa050",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_map5aafadadd9b04d2ea0fbada40e89e2b2.jpg",
+        "width": 420,
+        "height": 622,
+        "extent": {
+          "xmin": -13618870.029569985,
+          "ymin": 6028638.464887273,
+          "xmax": -13618709.952142227,
+          "ymax": 6028875.531935047,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1440.513904189412
+      }
+    },
+    {
+      "index": 37,
+      "case": "eb81816cd750",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13620950.034255462%2C6033853.012136387%2C-13620789.9568277%2C6034090.228128929&bboxSR=3857&imageSR=3857&size=420%2C622&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "3bacac082a9d864bc9a4f6eeb608fdf352033a9f12c906be685ee903acc44761",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_map790659cb517d46d2b8807c23b1673173.jpg",
+        "width": 420,
+        "height": 622,
+        "extent": {
+          "xmin": -13620950.084542282,
+          "ymin": 6033853.012136388,
+          "xmax": -13620789.906540887,
+          "ymax": 6034090.22812893,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1441.4189519774359
+      }
+    },
+    {
+      "index": 38,
+      "case": "6e1efb4f280d",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13616629.947456755%2C6032193.50710108%2C-13616469.981348487%2C6032430.6775523005&bboxSR=3857&imageSR=3857&size=420%2C623&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "91e04edb95b23a189516448567660aa94f18d93d311f0824715d708fbf20ba0e",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_map7736eb3022c54a61a0f03f428b559ff3.jpg",
+        "width": 420,
+        "height": 623,
+        "extent": {
+          "xmin": -13616629.947456753,
+          "ymin": 6032193.450796392,
+          "xmax": -13616469.981348485,
+          "ymax": 6032430.733856989,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1439.512156003692
+      }
+    },
+    {
+      "index": 39,
+      "case": "ace4a47b7e28",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13618230.05381742%2C6032904.708093933%2C-13618069.976389658%2C6033141.898060475&bboxSR=3857&imageSR=3857&size=420%2C622&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "669cdc84ccf4ee732fd7c031fe0d123e0249f6d4b566e9780a75505f3fb4178e",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_mapf92681a5a774448399bdf0dde4839914.jpg",
+        "width": 420,
+        "height": 622,
+        "extent": {
+          "xmin": -13618230.09531732,
+          "ymin": 6032904.708093934,
+          "xmax": -13618069.934889752,
+          "ymax": 6033141.8980604755,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1441.2608076276736
+      }
+    },
+    {
+      "index": 40,
+      "case": "7731a39f8a78",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13618230.05381742%2C6037677.140205827%2C-13618069.976389658%2C6037914.296166228&bboxSR=3857&imageSR=3857&size=420%2C622&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "6ceb0d199201f024d71b60d1b24fa8d57b4fe4d968d29ad8586cbfcb7c193fd5",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_map176e0338d8da44a48dc7287a8087cbfe.jpg",
+        "width": 420,
+        "height": 622,
+        "extent": {
+          "xmin": -13618230.08383615,
+          "ymin": 6037677.1402058285,
+          "xmax": -13618069.946370926,
+          "ymax": 6037914.29616623,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1441.05417276706
+      }
+    },
+    {
+      "index": 41,
+      "case": "fb411635433f",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13617589.966745356%2C6036016.900725138%2C-13617430.000637088%2C6036254.01111875&bboxSR=3857&imageSR=3857&size=420%2C623&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "01a77bb4e91d9da2035aeb7491958f91c46fa6206218bc2a8e85fb9fa2e1e4fe",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_mapa80c7cd98e7e4cbdacae24d39a68dedb.jpg",
+        "width": 420,
+        "height": 623,
+        "extent": {
+          "xmin": -13617589.966745352,
+          "ymin": 6036016.814391645,
+          "xmax": -13617430.000637084,
+          "ymax": 6036254.097452243,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1439.512156003692
+      }
+    },
+    {
+      "index": 42,
+      "case": "65dee5ae8ca0",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13619669.97143083%2C6045033.491098522%2C-13619510.005322559%2C6045271.014332445&bboxSR=3857&imageSR=3857&size=420%2C624&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "7b2eccd58aab075d3cebd9aa5b4991653b99f0edabf176f31b11825d4d17507d",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_mapfd8b9e86f23641639d04316e33b6ef7e.jpg",
+        "width": 420,
+        "height": 624,
+        "extent": {
+          "xmin": -13619669.971430833,
+          "ymin": 6045033.420749339,
+          "xmax": -13619510.00532256,
+          "ymax": 6045271.084681629,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1439.5121560372154
+      }
+    },
+    {
+      "index": 43,
+      "case": "9c54780ed8e5",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13620149.98107513%2C6037202.6827896815%2C-13619990.01496686%2C6037439.990755195&bboxSR=3857&imageSR=3857&size=420%2C623&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "371634f2e860f1508f180f813b13994fc3fc64fbc6613fc11a178d572488cd1a",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_map65e3e80e1928417aa0fee5b99591adda.jpg",
+        "width": 420,
+        "height": 623,
+        "extent": {
+          "xmin": -13620149.989470044,
+          "ymin": 6037202.682789682,
+          "xmax": -13619990.006571945,
+          "ymax": 6037439.990755196,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1439.6632452963033
+      }
+    },
+    {
+      "index": 44,
+      "case": "db4bf85e061b",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13617109.957101054%2C6031719.515558384%2C-13616949.990992788%2C6031956.508080954&bboxSR=3857&imageSR=3857&size=420%2C622&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "974188018bc0ea3b87ce94c090f4b63bb085a6bb2fe7bd99998eeaa899c7dedb",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_mapcd00c79ef2204355a65e147c76c9a140.jpg",
+        "width": 420,
+        "height": 622,
+        "extent": {
+          "xmin": -13617109.987599554,
+          "ymin": 6031719.5155583825,
+          "xmax": -13616949.960494282,
+          "ymax": 6031956.508080952,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1440.0610593260355
+      }
+    },
+    {
+      "index": 45,
+      "case": "bea49f157bb1",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13618549.986033957%2C6027690.812098368%2C-13618390.019925687%2C6027927.694217152&bboxSR=3857&imageSR=3857&size=420%2C622&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "fb573b135b36e45ff887228977336a20e8e26f3dfdd45012e9dccb7ed3c4d730",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_map247fb24a1a4d4362b73b83aa8ca13289.jpg",
+        "width": 420,
+        "height": 622,
+        "extent": {
+          "xmin": -13618549.986033961,
+          "ymin": 6027690.802063305,
+          "xmax": -13618390.019925691,
+          "ymax": 6027927.704252219,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1439.5121560204536
+      }
+    },
+    {
+      "index": 46,
+      "case": "732ee167221c",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13618230.05381742%2C6032430.6775523005%2C-13618069.976389658%2C6032667.689573582&bboxSR=3857&imageSR=3857&size=420%2C622&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "b5c599cc973288ef63cadf4408e3c32cd071b82ce3f8798b14f1ca88a33b7ab3",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_map6fa4e4d72b6d4944af2cc1b774cae5f0.jpg",
+        "width": 420,
+        "height": 622,
+        "extent": {
+          "xmin": -13618230.053817417,
+          "ymin": 6032430.650039052,
+          "xmax": -13618069.976389656,
+          "ymax": 6032667.717086832,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1440.5139042229353
+      }
+    },
+    {
+      "index": 47,
+      "case": "47807c845cf5",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13624460.049119664%2C6035305.44359169%2C-13624299.971691903%2C6035542.534463629&bboxSR=3857&imageSR=3857&size=420%2C622&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "f61bb8ba585275f77a2935ac999fca63b6af2abde9f249650a982496fdadb56e",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_map8506326f18d64e2996b4b18f1530e40c.jpg",
+        "width": 420,
+        "height": 622,
+        "extent": {
+          "xmin": -13624460.05716319,
+          "ymin": 6035305.44359169,
+          "xmax": -13624299.963648375,
+          "ymax": 6035542.534463629,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1440.6586693178242
+      }
+    },
+    {
+      "index": 48,
+      "case": "4ba3dbea97bd",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13624140.005583635%2C6029586.380525658%2C-13623980.039475363%2C6029823.314579386&bboxSR=3857&imageSR=3857&size=420%2C622&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "29a8f156c2e01c6877d5ac9053ebd8d29b072eeafdf558c631a4da982cde6fd5",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_mapa68bdaf3463f4ca98b79da97a0eec43a.jpg",
+        "width": 420,
+        "height": 622,
+        "extent": {
+          "xmin": -13624140.01634185,
+          "ymin": 6029586.380525658,
+          "xmax": -13623980.028717145,
+          "ymax": 6029823.314579386,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1439.7057793438773
+      }
+    },
+    {
+      "index": 49,
+      "case": "a546fcca8633",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13622869.961513173%2C6046933.033930055%2C-13622709.995404903%2C6047170.444221509&bboxSR=3857&imageSR=3857&size=420%2C623&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "d57b70ca48f4a36085e9f9720b48d887f7ccc14b547769d06f5ae70752dc7340",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_mapefbd1a1380a74ae7ab632b58d75f286e.jpg",
+        "width": 420,
+        "height": 623,
+        "extent": {
+          "xmin": -13622870.004399981,
+          "ymin": 6046933.033930057,
+          "xmax": -13622709.952518102,
+          "ymax": 6047170.444221511,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1440.284020479679
+      }
+    },
+    {
+      "index": 50,
+      "case": "f08486f46242",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13617270.034528818%2C6035068.359224447%2C-13617109.957101054%2C6035305.44359169&bboxSR=3857&imageSR=3857&size=420%2C622&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "36d31a716aa41becb45eb9fe7894474141e197d8b44bcfd60dc337bd2e5e6f45",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_mapcbf02a81e383424cabc2f7ce92f6d6f3.jpg",
+        "width": 420,
+        "height": 622,
+        "extent": {
+          "xmin": -13617270.040376224,
+          "ymin": 6035068.359224448,
+          "xmax": -13617109.951253649,
+          "ymax": 6035305.443591691,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1440.6191441757592
+      }
+    },
+    {
+      "index": 51,
+      "case": "87beb03cb130",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13625740.000624804%2C6036491.128019093%2C-13625580.034516534%2C6036728.416441746&bboxSR=3857&imageSR=3857&size=420%2C623&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "ce74cadb30dd15d09f5ab071112f6dd1e805a62bc1dcc5b9d12032c3f6bb8a56",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_mapf317907d31754f51ac8dc02a182d6f79.jpg",
+        "width": 420,
+        "height": 623,
+        "extent": {
+          "xmin": -13625740.002432236,
+          "ymin": 6036491.128019093,
+          "xmax": -13625580.0327091,
+          "ymax": 6036728.416441746,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1439.5446856931317
+      }
+    },
+    {
+      "index": 52,
+      "case": "f85752246155",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13617750.044173118%2C6028164.582824903%2C-13617589.966745356%2C6028401.477922136&bboxSR=3857&imageSR=3857&size=420%2C622&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "af41236c57e175c04e26ad8ef99e986f0f54c808b2180c39cfed7a0d37fbdc84",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_map75c194dc0ad9472e8ead5c9cc700369a.jpg",
+        "width": 420,
+        "height": 622,
+        "extent": {
+          "xmin": -13617750.044173118,
+          "ymin": 6028164.496849627,
+          "xmax": -13617589.966745356,
+          "ymax": 6028401.563897408,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1440.5139042229353
+      }
+    },
+    {
+      "index": 53,
+      "case": "ab69392b7a3d",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13622709.995404903%2C6033615.967610157%2C-13622550.029296633%2C6033853.012136387&bboxSR=3857&imageSR=3857&size=420%2C622&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "6d45d8c3f9014d0ece269e4d5f68c25bdefb380ae11acb7321b27d5836bdb610",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_map324cabab1b1f45cb9f43a5265dec2370.jpg",
+        "width": 420,
+        "height": 622,
+        "extent": {
+          "xmin": -13622710.043460913,
+          "ymin": 6033615.967610159,
+          "xmax": -13622549.98124063,
+          "ymax": 6033853.012136389,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1440.377054293922
+      }
+    },
+    {
+      "index": 54,
+      "case": "cc7ec5f58bf4",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13622550.029296633%2C6033141.898060475%2C-13622389.951868873%2C6033378.929585021&bboxSR=3857&imageSR=3857&size=420%2C622&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "5d3e6770cad7b040de76a3d5eeca5ee5d9e6535cc6d9d046bb29d7b475b98f69",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_map02f0c1fdfd3e458e8d120035aa21e0ba.jpg",
+        "width": 420,
+        "height": 622,
+        "extent": {
+          "xmin": -13622550.029296633,
+          "ymin": 6033141.8802988585,
+          "xmax": -13622389.951868873,
+          "ymax": 6033378.947346636,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1440.5139042061735
+      }
+    },
+    {
+      "index": 55,
+      "case": "b838e14b4912",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13617109.957101054%2C6040049.488068505%2C-13616949.990992788%2C6040286.709168046&bboxSR=3857&imageSR=3857&size=420%2C623&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "2795327eb128a0920843bcb8733fa376953f5712958b0a95434cae75bc7c1b7d",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_mapde2dcfcceedf4c68bd5deb0a4035a5a2.jpg",
+        "width": 420,
+        "height": 623,
+        "extent": {
+          "xmin": -13617109.957101053,
+          "ymin": 6040049.457087976,
+          "xmax": -13616949.990992786,
+          "ymax": 6040286.740148571,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1439.5121559869306
+      }
+    },
+    {
+      "index": 56,
+      "case": "d948e364bdf4",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13619350.039214289%2C6044796.139568471%2C-13619189.961786529%2C6045033.491098522&bboxSR=3857&imageSR=3857&size=420%2C623&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "711b0b8f3a264cd4aa52dac572bb10ec963c4c74237b8a2449d3a60f5eeeaf2d",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_mapf6c9571d60814e67a1ef3ccd279cb560.jpg",
+        "width": 420,
+        "height": 623,
+        "extent": {
+          "xmin": -13619350.039214285,
+          "ymin": 6044796.0912412405,
+          "xmax": -13619189.961786525,
+          "ymax": 6045033.539425751,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1440.5139042061735
+      }
+    },
+    {
+      "index": 57,
+      "case": "c8b87613d280",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13619830.048858589%2C6031956.508080954%2C-13619669.97143083%2C6032193.50710108&bboxSR=3857&imageSR=3857&size=420%2C622&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "5331ad856ad5aa4e99da434e7217c9f9314289d87dfa981fbf4dcf8fad6bac45",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_mapc7938161317a4d86b651352ff9137ebf.jpg",
+        "width": 420,
+        "height": 622,
+        "extent": {
+          "xmin": -13619830.048858589,
+          "ymin": 6031956.474067129,
+          "xmax": -13619669.97143083,
+          "ymax": 6032193.541114904,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1440.513904189412
+      }
+    },
+    {
+      "index": 58,
+      "case": "4c78e173c0fb",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13614550.054090774%2C6051237.9977715835%2C-13614389.976663012%2C6051475.526524046&bboxSR=3857&imageSR=3857&size=420%2C623&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "ba09d4f3499a39a246b778acf4d4548a417db5e1c40639a77a4ae16398571875",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_mapd8a4eeb3f01244f08d15fdc9dc2b05f5.jpg",
+        "width": 420,
+        "height": 623,
+        "extent": {
+          "xmin": -13614550.081248509,
+          "ymin": 6051237.9977715835,
+          "xmax": -13614389.949505275,
+          "ymax": 6051475.526524046,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1441.0026813963054
+      }
+    },
+    {
+      "index": 59,
+      "case": "f1cb2146d881",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13617430.000637088%2C6037914.296166228%2C-13617270.034528818%2C6038151.623679162&bboxSR=3857&imageSR=3857&size=420%2C623&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "4afee7fc099f3b72866a5355d1d576c1e7d414825cd4c6e9415b456185f4624e",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_map36b205ba977c474b88a921ba91824506.jpg",
+        "width": 420,
+        "height": 623,
+        "extent": {
+          "xmin": -13617430.01562102,
+          "ymin": 6037914.296166228,
+          "xmax": -13617270.019544885,
+          "ymax": 6038151.623679162,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1439.7818325562432
+      }
+    },
+    {
+      "index": 60,
+      "case": "2b3ca8b671a7",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13624299.971691903%2C6034327.285663394%2C-13624140.005583635%2C6034564.349700481&bboxSR=3857&imageSR=3857&size=420%2C622&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "9f86279ca6afa8e9ab1b0b671d1250d6ad8ec0765b8d8c3923e3fe64180835dd",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_map90e63f9c44134dbbb00117215a67ec4c.jpg",
+        "width": 420,
+        "height": 622,
+        "extent": {
+          "xmin": -13624300.02633517,
+          "ymin": 6034327.285663392,
+          "xmax": -13624139.950940354,
+          "ymax": 6034564.349700479,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1440.4956100419076
+      }
+    },
+    {
+      "index": 61,
+      "case": "b4df0e097c9f",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13624299.971691903%2C6037914.296166228%2C-13624140.005583635%2C6038151.623679162&bboxSR=3857&imageSR=3857&size=420%2C623&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "8c2f29391f34e31511a3268789dbb743fccdf80f2001da6af99c056b1e5dd41f",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_map89ecd27159724d6889377162cc6753d7.jpg",
+        "width": 420,
+        "height": 623,
+        "extent": {
+          "xmin": -13624299.98667583,
+          "ymin": 6037914.296166228,
+          "xmax": -13624139.990599696,
+          "ymax": 6038151.623679162,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1439.7818325562432
+      }
+    },
+    {
+      "index": 62,
+      "case": "6c5375b5ab51",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13619830.048858589%2C6031245.3850934785%2C-13619669.97143083%2C6031482.364617926&bboxSR=3857&imageSR=3857&size=420%2C622&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "b82309362979b53ed0eacb4f79fa16827ae0609fd5cf1e3af66473d6231a931f",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_map4736a2dc145d4b5c909067727c2d0590.jpg",
+        "width": 420,
+        "height": 622,
+        "extent": {
+          "xmin": -13619830.048858589,
+          "ymin": 6031245.341331815,
+          "xmax": -13619669.97143083,
+          "ymax": 6031482.40837959,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1440.513904189412
+      }
+    },
+    {
+      "index": 63,
+      "case": "00b38a3288b5",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13616469.981348487%2C6040049.488068505%2C-13616310.015240215%2C6040286.709168046&bboxSR=3857&imageSR=3857&size=420%2C623&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "2b66596cf436e0b3310644645411d016089df0c77d0bebdce0553201cb0ddc76",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_mapec73c8e4c01649ef8732f225622ee232.jpg",
+        "width": 420,
+        "height": 623,
+        "extent": {
+          "xmin": -13616469.981348487,
+          "ymin": 6040049.457087974,
+          "xmax": -13616310.015240215,
+          "ymax": 6040286.740148577,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1439.5121560372154
+      }
+    },
+    {
+      "index": 64,
+      "case": "73150f1ecd9c",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13627019.952129945%2C6051000.475557915%2C-13626859.986021677%2C6051237.9977715835&bboxSR=3857&imageSR=3857&size=420%2C624&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "65adfcabbe072cef7bb3457d04a48863c9bedc66133bf88d50176f31b32b33cf",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_map420d9393c1c04ef5a86c15fbc7cccbb3.jpg",
+        "width": 420,
+        "height": 624,
+        "extent": {
+          "xmin": -13627019.952129943,
+          "ymin": 6051000.4046986075,
+          "xmax": -13626859.986021675,
+          "ymax": 6051238.068630892,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1439.512156003692
+      }
+    },
+    {
+      "index": 65,
+      "case": "d809939da3e2",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13609430.025431227%2C6053376.4880021345%2C-13609269.948003469%2C6053614.075640312&bboxSR=3857&imageSR=3857&size=420%2C623&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "d17ddd628a793994cfc5eeaffdf75e1b4d9d797b31763f9ddbc2a50d157cf397",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_map35aa04e233e244078f62a220db731c1c.jpg",
+        "width": 420,
+        "height": 623,
+        "extent": {
+          "xmin": -13609430.072438082,
+          "ymin": 6053376.4880021345,
+          "xmax": -13609269.900996614,
+          "ymax": 6053614.075640312,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1441.3599201313468
+      }
+    },
+    {
+      "index": 66,
+      "case": "96637ff53660",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13616310.015240215%2C6033141.898060475%2C-13616150.049131945%2C6033378.929585021&bboxSR=3857&imageSR=3857&size=420%2C622&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "778fbe47a63aa877887c82fdc489c8549b1f7cac4611b39c136e80a2cd59b219",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_map15d36f01cb6d4cb6a77abb26d4d06179.jpg",
+        "width": 420,
+        "height": 622,
+        "extent": {
+          "xmin": -13616310.058906585,
+          "ymin": 6033141.898060473,
+          "xmax": -13616150.005465573,
+          "ymax": 6033378.929585019,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1440.2980508922037
+      }
+    },
+    {
+      "index": 67,
+      "case": "47e4a4dcc873",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13617430.000637088%2C6028401.477922136%2C-13617270.034528818%2C6028638.544370056&bboxSR=3857&imageSR=3857&size=420%2C622&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "8d49848fdebaefd580c6ace45f9029f991061c920791712143ec1d48ebf08283",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_map7a958083eeaa44dcb18027e90d48be96.jpg",
+        "width": 420,
+        "height": 622,
+        "extent": {
+          "xmin": -13617430.05609431,
+          "ymin": 6028401.477922137,
+          "xmax": -13617269.979071599,
+          "ymax": 6028638.544370057,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1440.5102592285232
+      }
+    },
+    {
+      "index": 68,
+      "case": "355a45138294",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13620149.98107513%2C6032904.708093933%2C-13619990.01496686%2C6033141.898060475&bboxSR=3857&imageSR=3857&size=420%2C623&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "beeb46a5b61955c22793e983ec4368cf1574daf57c9e9fd9987df9e7886de0d5",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_mape7383e285bd348eb97a2cfe1f01b85fd.jpg",
+        "width": 420,
+        "height": 623,
+        "extent": {
+          "xmin": -13620149.981075132,
+          "ymin": 6032904.661546905,
+          "xmax": -13619990.014966862,
+          "ymax": 6033141.944607505,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1439.5121560204536
+      }
+    },
+    {
+      "index": 69,
+      "case": "92e816b91fd8",
+      "image_source": "https://gismaps.kingcounty.gov/arcgis/rest/services/BaseMaps/KingCo_Aerial_2025/MapServer/export?bbox=-13615670.039487643%2C6046458.067734235%2C-13615509.962059885%2C6046695.630168162&bboxSR=3857&imageSR=3857&size=420%2C623&format=jpg&f=pjson",
+      "image_date": "2025",
+      "image_date_precision": "year; exact flight date unavailable",
+      "sha256": "f5b3d3a1f002c3d9bc8fa6c73016a4d2f0bd0396b3a47796553ab531d25d537a",
+      "response": {
+        "href": "https://gismaps.kingcounty.gov/arcgis/rest/directories/arcgisoutput/BaseMaps/KingCo_Aerial_2025_MapServer/_ags_map0f6e6e6dfacf4bf092a7f6685f59a170.jpg",
+        "width": 420,
+        "height": 623,
+        "extent": {
+          "xmin": -13615670.077998683,
+          "ymin": 6046458.067734234,
+          "xmax": -13615509.923548844,
+          "ymax": 6046695.630168161,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "scale": 1441.2070148953453
+      }
+    }
+  ]
+}

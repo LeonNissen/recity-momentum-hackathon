@@ -1,0 +1,98 @@
+[
+  {
+    "config": "convnext-base-paired",
+    "seed": 0,
+    "accuracy": 0.4473867595818815,
+    "macro_f1": 0.24616996146184913,
+    "best_epoch": 1,
+    "epochs": 6,
+    "steps": 2106,
+    "parameters": 88354180,
+    "gpu": "NVIDIA H200",
+    "seconds": 214.363
+  },
+  {
+    "config": "convnext-base-paired",
+    "seed": 1,
+    "accuracy": 0.42857142857142855,
+    "macro_f1": 0.25142803143103487,
+    "best_epoch": 1,
+    "epochs": 6,
+    "steps": 2106,
+    "parameters": 88354180,
+    "gpu": "NVIDIA H200",
+    "seconds": 207.623
+  },
+  {
+    "config": "resnet50-paired",
+    "seed": 0,
+    "accuracy": 0.43066202090592337,
+    "macro_f1": 0.2484195104181962,
+    "best_epoch": 5,
+    "epochs": 9,
+    "steps": 3000,
+    "parameters": 25082180,
+    "gpu": "NVIDIA H200",
+    "seconds": 213.483
+  },
+  {
+    "config": "resnet50-paired",
+    "seed": 1,
+    "accuracy": 0.4367015098722416,
+    "macro_f1": 0.24706282094258214,
+    "best_epoch": 3,
+    "epochs": 8,
+    "steps": 2808,
+    "parameters": 25082180,
+    "gpu": "NVIDIA H200",
+    "seconds": 194.883
+  },
+  {
+    "config": "resnet50-post",
+    "seed": 0,
+    "accuracy": 0.4336817653890825,
+    "macro_f1": 0.2342419000602248,
+    "best_epoch": 5,
+    "epochs": 9,
+    "steps": 3000,
+    "parameters": 24033604,
+    "gpu": "NVIDIA H200",
+    "seconds": 198.208
+  },
+  {
+    "config": "resnet50-post",
+    "seed": 1,
+    "accuracy": 0.4362369337979094,
+    "macro_f1": 0.23563532268584006,
+    "best_epoch": 5,
+    "epochs": 9,
+    "steps": 3000,
+    "parameters": 24033604,
+    "gpu": "NVIDIA H200",
+    "seconds": 180.639
+  },
+  {
+    "config": "swin-base-paired",
+    "seed": 0,
+    "accuracy": 0.4629500580720093,
+    "macro_f1": 0.260026955811848,
+    "best_epoch": 7,
+    "epochs": 9,
+    "steps": 3000,
+    "parameters": 87530940,
+    "gpu": "NVIDIA H200",
+    "seconds": 375.124
+  },
+  {
+    "config": "swin-base-paired",
+    "seed": 1,
+    "accuracy": 0.42415795586527294,
+    "macro_f1": 0.28641462189907146,
+    "best_epoch": 1,
+    "epochs": 6,
+    "steps": 2106,
+    "parameters": 87530940,
+    "gpu": "NVIDIA H200",
+    "seconds": 251.498
+  }
+]

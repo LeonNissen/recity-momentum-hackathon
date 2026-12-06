@@ -1,0 +1,162 @@
+{
+  "frozen": true,
+  "frozen_utc": "2026-12-06T02:17:37.473284+00:00",
+  "model": "convnext_tiny.in12k_ft_in1k",
+  "seed": 1,
+  "classes": [
+    "building",
+    "construction_site",
+    "park",
+    "residential",
+    "other"
+  ],
+  "checkpoint_sha256": "749e5dc56cf7c895992d66ff4d6b7c6056c383b05ff5c347bdb3526db1cbf4d4",
+  "dataset_manifest_sha256": "3c2548c3d08c110598d09811ab5f24f0e9a426ca314089b02e8a58dcb35ea5a7",
+  "baseline_checkpoint_sha256": "9723962d91354f3346b39cf6a69b85d1d407b95d6076a2a4804100ca5e83f4c2",
+  "thresholds": {
+    "building": 0.9074016809463501,
+    "construction_site": 0.9163106679916382,
+    "park": 0.977207601070404,
+    "residential": 0.8635126948356628,
+    "other": 0.6995323896408081
+  },
+  "threshold_validation_evidence": {
+    "building": {
+      "selected": 181,
+      "true_positive": 163,
+      "support": 250,
+      "precision": 0.9005524861878453,
+      "recall": 0.652
+    },
+    "construction_site": {
+      "selected": 14,
+      "true_positive": 13,
+      "support": 50,
+      "precision": 0.9285714285714286,
+      "recall": 0.26
+    },
+    "park": {
+      "selected": 35,
+      "true_positive": 32,
+      "support": 50,
+      "precision": 0.9142857142857143,
+      "recall": 0.64
+    },
+    "residential": {
+      "selected": 33,
+      "true_positive": 30,
+      "support": 100,
+      "precision": 0.9090909090909091,
+      "recall": 0.3
+    },
+    "other": {
+      "selected": 144,
+      "true_positive": 130,
+      "support": 150,
+      "precision": 0.9027777777777778,
+      "recall": 0.8666666666666667
+    }
+  },
+  "selection_rule": "Highest validation macro F1; ties validation accuracy, model name, then seed",
+  "reporting_rule": "Validation precision >= .90, at least 10 predictions, recall >= .20; maximise coverage. Null means abstain for class. Not calibrated probabilities or guaranteed test precision.",
+  "validation_metrics": {
+    "samples": 600,
+    "accuracy": 0.815,
+    "macro_f1": 0.7651919569195783,
+    "per_class": {
+      "building": {
+        "precision": 0.7964285714285714,
+        "recall": 0.892,
+        "f1": 0.8415094339622642,
+        "support": 250,
+        "predicted_count": 280,
+        "true_positive": 223
+      },
+      "construction_site": {
+        "precision": 0.7714285714285715,
+        "recall": 0.54,
+        "f1": 0.6352941176470588,
+        "support": 50,
+        "predicted_count": 35,
+        "true_positive": 27
+      },
+      "park": {
+        "precision": 0.6833333333333333,
+        "recall": 0.82,
+        "f1": 0.7454545454545455,
+        "support": 50,
+        "predicted_count": 60,
+        "true_positive": 41
+      },
+      "residential": {
+        "precision": 0.8656716417910447,
+        "recall": 0.58,
+        "f1": 0.6946107784431138,
+        "support": 100,
+        "predicted_count": 67,
+        "true_positive": 58
+      },
+      "other": {
+        "precision": 0.8860759493670886,
+        "recall": 0.9333333333333333,
+        "f1": 0.9090909090909091,
+        "support": 150,
+        "predicted_count": 158,
+        "true_positive": 140
+      }
+    },
+    "confusion_rows_truth_columns_prediction": [
+      [
+        223,
+        4,
+        9,
+        9,
+        5
+      ],
+      [
+        12,
+        27,
+        5,
+        0,
+        6
+      ],
+      [
+        2,
+        1,
+        41,
+        0,
+        6
+      ],
+      [
+        37,
+        1,
+        3,
+        58,
+        1
+      ],
+      [
+        6,
+        2,
+        2,
+        0,
+        140
+      ]
+    ],
+    "class_order": [
+      "building",
+      "construction_site",
+      "park",
+      "residential",
+      "other"
+    ]
+  },
+  "selected_trial": "convnext_tiny-in12k_ft_in1k-seed1",
+  "trial_report_sha256": {
+    "convnext_tiny-in12k_ft_in1k-seed0/validation.json": "f686e22617bc0056917cc4d6ff4ec468343bd8ac8e95e497e4b584e299ee30bb",
+    "convnext_tiny-in12k_ft_in1k-seed1/validation.json": "6c92b771334ec4a8f6dc7b49d71edc2257093d0a8965f1c195f94badfb6f9eb8",
+    "resnet18-a1_in1k-seed0/validation.json": "34c60f388a3ac8fa8e82fe7a65c417a10ad1f123539eb3408a804070bea8849e",
+    "resnet18-a1_in1k-seed1/validation.json": "ca2be9edd8676b258c39d3ae44b243ef8dd2070a751a842e7039428f4d4d0a4d",
+    "resnet50-a1_in1k-seed0/validation.json": "6607edaed689612ec38a4c9330d1456e73efe10b957a1fb7ad50133872b30990",
+    "resnet50-a1_in1k-seed1/validation.json": "6a2d4598161353789a1029e53277f161192997c540daf0f3e20c20bec5c7ace7"
+  }
+}

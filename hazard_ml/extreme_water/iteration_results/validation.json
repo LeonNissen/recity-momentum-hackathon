@@ -1,0 +1,17 @@
+{
+  "created_utc": "2026-12-06T13:14:21.638729+00:00",
+  "gate_command": "make check -o twin-data -o twin/node_modules",
+  "data_command": "uv run python tools/build_twin_data.py",
+  "gate_log_sha256": "c159f87893ae0efec6895ea7949e6d8f6ce953c1b364141690ef7507fe82f4d7",
+  "repository_python_tests": 730,
+  "repository_python_skipped": 3,
+  "additional_iteration_tests": 7,
+  "frontend_tests": 151,
+  "frontend_failures": 0,
+  "used_receipt_values_checked": 4636,
+  "receipt_errors": 0,
+  "production_build": true,
+  "city_export_launched": false,
+  "city_assets_reused": true,
+  "independent_report_audit_sha256": "b83de55fae71443c7bd530bee0b191389ca40a7e56e888a492563a77f33e9bf0"
+}

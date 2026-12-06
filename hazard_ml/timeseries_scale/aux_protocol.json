@@ -1,0 +1,41 @@
+{
+  "ticket": "i75",
+  "created_utc": "2026-12-06 03:40:30 UTC",
+  "primary_protocol_sha256": "3922b5daa74c2f58cc494e9e4ef1754ce4ade9cd2dc9f5a07f781eca5d7127c9",
+  "dataset_manifest_sha256": "405d24fc28195758bb2ba4a88a4bcbd09440a302fc8a1f20fd42889ceeef2727",
+  "frozen_before_any2026_quality": true,
+  "model": {
+    "id": "amazon/chronos-3-large",
+    "revision": "7145d9f8c5e26d06b13dd03a26cb3276e22be9f6",
+    "license": "Apache-2.0",
+    "parameters_publisher": 1500000000,
+    "trained_here": false,
+    "finetuning_supported": false,
+    "publisher_training_cutoff": "2025-01-15",
+    "cutoff_independently_audited": false
+  },
+  "studies": [
+    "water",
+    "load_mw",
+    "solar_mw"
+  ],
+  "mode": "Fixed zero-shot comparator; no model selection or tuning on2026; same origins and forecastindex1/6/24 as primary frozen protocol",
+  "inference": {
+    "batch_size": 256,
+    "context_length": 512,
+    "prediction_length": 25,
+    "cross_learning": false,
+    "context_upsampling": false,
+    "symmetric_averaging": true,
+    "clip_nonnegative": false,
+    "snap_integers": false
+  },
+  "resources": {
+    "gpu": "H100",
+    "preflight_timeout": 180,
+    "final_timeout": 600,
+    "max_final_containers": 3,
+    "retries": 0
+  },
+  "causality": "Onlypastobservations endingorigin-1h; futurecovariatesonlyharmonictide/calendar; jointbatchcross_learningdisabled; fresh2026qualityfirstafterglobalprimaryselectionfrozen"
+}

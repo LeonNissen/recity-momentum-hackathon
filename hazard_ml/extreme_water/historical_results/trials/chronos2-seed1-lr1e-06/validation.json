@@ -1,0 +1,75 @@
+{
+  "smoke": false,
+  "quality": "validation only",
+  "steps": 1000,
+  "seed": 1,
+  "learning_rate": 1e-06,
+  "parameters": 119477664,
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "protocol_sha256": "489407ff1c6a429ad8b8e94bcb574a51c2b8ed687d2fefde39d62ac48348557a",
+  "data_manifest_sha256": "14300165fc36cca4905eba715816b721cfb7b03ee931a1fdcfbfb38ea0e53c87",
+  "checkpoint_sha256": "87e7bfa2e9ea781331abd0e8f9c0aeb7d61e6dae9769930982c6f1b9da4308a3",
+  "local_training_years": [
+    2016,
+    2019
+  ],
+  "selection_year": 2020,
+  "maximum_opened_year": 2020,
+  "test_opened": false,
+  "validation": {
+    "file": "chronos2_finetuned.csv.gz",
+    "sha256": "bf2105f0978aa0492990935ce10d7f1ad5ec3ffb5df39b6601e80e0a6d104f9e",
+    "origins": 8653,
+    "horizons": {
+      "1": {
+        "samples": 8653,
+        "mae": 0.0253987955703699,
+        "rmse": 0.032704863757862176,
+        "bias": -0.0006183790642354622
+      },
+      "6": {
+        "samples": 8653,
+        "mae": 0.038779689314659624,
+        "rmse": 0.050286207058008715,
+        "bias": -8.750793027024043e-05
+      },
+      "24": {
+        "samples": 8653,
+        "mae": 0.0634882870162208,
+        "rmse": 0.08684381651834402,
+        "bias": -0.002348959924060804
+      }
+    },
+    "mean_mae": 0.04255559063375011,
+    "origin_ids_sha256": "db40a0cc6e2b1bb713f0f549c88fb3525f205cec8b610c85a8b3cb7b49555a09"
+  },
+  "native_q90": {
+    "file": "chronos2_native_q90.csv.gz",
+    "sha256": "9a981bd5d1e51f6232e95ec92c3ee43e506f80b314c8b5183fbfefa351d7eb26",
+    "origins": 8653,
+    "horizons": {
+      "1": {
+        "samples": 8653,
+        "mae": 0.04514412082389157,
+        "rmse": 0.054091075657760175,
+        "bias": 0.04200124104002238
+      },
+      "6": {
+        "samples": 8653,
+        "mae": 0.06918118805098387,
+        "rmse": 0.0847019494831763,
+        "bias": 0.06517674482613676
+      },
+      "24": {
+        "samples": 8653,
+        "mae": 0.10641086785505435,
+        "rmse": 0.13359988989375995,
+        "bias": 0.09378938195924352
+      }
+    },
+    "mean_mae": 0.07357872557664326,
+    "origin_ids_sha256": "db40a0cc6e2b1bb713f0f549c88fb3525f205cec8b610c85a8b3cb7b49555a09"
+  },
+  "foundation_revision": "29ec3766d36d6f73f0696f85560a422f50e8498c",
+  "wall_seconds_including_checkpoint_hash": 87.222406471
+}

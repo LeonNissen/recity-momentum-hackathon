@@ -1,0 +1,760 @@
+{
+  "selection_sha256": "705c28bc18de13d7374dde633174acb6c87f7baaa0ecbbe40410165bfd8ca11a",
+  "protocol_sha256": "870e0bad38cfa47a23d8c0825a2a94eb7c025a7c6d3ca12bc56d06d4aeeeb279",
+  "dataset_manifest_sha256": "5444f04c640c995401fa03d779ac17cf6de1175bdde7f2535dab0de737cca2f5",
+  "results": [
+    {
+      "task": "water-gauge_only-h1",
+      "kind": "water",
+      "variant": "gauge_only",
+      "horizon_hours": 1,
+      "units": "metres MSL",
+      "num_leaves": 63,
+      "model": {
+        "samples": 5843,
+        "mae": 0.025740809378536227,
+        "rmse": 0.03373765017212416,
+        "bias": 0.00039639350165165407,
+        "extreme": {
+          "threshold": 1.745,
+          "reference_pairs": 71,
+          "predicted_pairs": 79,
+          "true_positive": 62,
+          "false_positive": 17,
+          "false_negative": 9,
+          "precision": 0.7848101265822784,
+          "recall": 0.8732394366197183,
+          "mae_on_extremes": 0.03290531378964891
+        }
+      },
+      "baselines": {
+        "tide_only": {
+          "samples": 5843,
+          "mae": 0.11255529319027081,
+          "rmse": 0.14788549142837765,
+          "bias": 0.015306893990002046,
+          "extreme": {
+            "threshold": 1.745,
+            "reference_pairs": 71,
+            "predicted_pairs": 77,
+            "true_positive": 28,
+            "false_positive": 49,
+            "false_negative": 43,
+            "precision": 0.36363636363636365,
+            "recall": 0.39436619718309857,
+            "mae_on_extremes": 0.16238648926673413
+          }
+        },
+        "surge_persistence": {
+          "samples": 5843,
+          "mae": 0.04870453472287988,
+          "rmse": 0.06130701827694007,
+          "bias": -2.6663996864969697e-05,
+          "extreme": {
+            "threshold": 1.745,
+            "reference_pairs": 71,
+            "predicted_pairs": 103,
+            "true_positive": 65,
+            "false_positive": 38,
+            "false_negative": 6,
+            "precision": 0.6310679611650486,
+            "recall": 0.9154929577464789,
+            "mae_on_extremes": 0.04737088291115997
+          }
+        },
+        "level_persistence": {
+          "samples": 5843,
+          "mae": 0.7035740201951053,
+          "rmse": 0.8485206963116119,
+          "bias": -0.00024730446688344743,
+          "extreme": {
+            "threshold": 1.745,
+            "reference_pairs": 71,
+            "predicted_pairs": 71,
+            "true_positive": 8,
+            "false_positive": 63,
+            "false_negative": 63,
+            "precision": 0.11267605633802817,
+            "recall": 0.11267605633802817,
+            "mae_on_extremes": 0.5576338028169013
+          }
+        }
+      },
+      "test_first_origin": "2024-01-01 00:00:00+00:00",
+      "test_last_target": "2025-12-31 22:00:00+00:00",
+      "checkpoint_sha256": "afc75f4996042a4c1d1a2e6879c802929adc425c255ebf49a1f18c01680466a9",
+      "training_samples": 51974,
+      "predictions_sha256": "bc92a8f9d498288f34fc09bc6b0c0fd2d04c9e14bd157d26b0d6eaa7f6c3311b"
+    },
+    {
+      "task": "water-gauge_only-h6",
+      "kind": "water",
+      "variant": "gauge_only",
+      "horizon_hours": 6,
+      "units": "metres MSL",
+      "num_leaves": 63,
+      "model": {
+        "samples": 5839,
+        "mae": 0.062278616883028735,
+        "rmse": 0.08401176761125295,
+        "bias": 0.002799307322635832,
+        "extreme": {
+          "threshold": 1.745,
+          "reference_pairs": 81,
+          "predicted_pairs": 65,
+          "true_positive": 49,
+          "false_positive": 16,
+          "false_negative": 32,
+          "precision": 0.7538461538461538,
+          "recall": 0.6049382716049383,
+          "mae_on_extremes": 0.10051313105666886
+        }
+      },
+      "baselines": {
+        "tide_only": {
+          "samples": 5839,
+          "mae": 0.11291303775884798,
+          "rmse": 0.14823681441152328,
+          "bias": 0.015487082860398108,
+          "extreme": {
+            "threshold": 1.745,
+            "reference_pairs": 81,
+            "predicted_pairs": 79,
+            "true_positive": 40,
+            "false_positive": 39,
+            "false_negative": 41,
+            "precision": 0.5063291139240507,
+            "recall": 0.49382716049382713,
+            "mae_on_extremes": 0.16558522567411482
+          }
+        },
+        "surge_persistence": {
+          "samples": 5839,
+          "mae": 0.09925881002389542,
+          "rmse": 0.1268108090368368,
+          "bias": 0.00018710699322347762,
+          "extreme": {
+            "threshold": 1.745,
+            "reference_pairs": 81,
+            "predicted_pairs": 114,
+            "true_positive": 59,
+            "false_positive": 55,
+            "false_negative": 22,
+            "precision": 0.5175438596491229,
+            "recall": 0.7283950617283951,
+            "mae_on_extremes": 0.11722600230107712
+          }
+        },
+        "level_persistence": {
+          "samples": 5839,
+          "mae": 1.5802329165953073,
+          "rmse": 1.9463700892699887,
+          "bias": 2.5689330364775166e-05,
+          "extreme": {
+            "threshold": 1.745,
+            "reference_pairs": 81,
+            "predicted_pairs": 71,
+            "true_positive": 0,
+            "false_positive": 71,
+            "false_negative": 81,
+            "precision": 0.0,
+            "recall": 0.0,
+            "mae_on_extremes": 3.241234567901234
+          }
+        }
+      },
+      "test_first_origin": "2024-01-01 00:00:00+00:00",
+      "test_last_target": "2025-12-31 21:00:00+00:00",
+      "checkpoint_sha256": "2280207acfdd75feafb62e06000fa212fc2d5994ec37550fcffd2ca9064f35e1",
+      "training_samples": 51944,
+      "predictions_sha256": "be0bbb4b140cee69206caf1166b53a3d47be43950458ca2effc6895b6da6c70b"
+    },
+    {
+      "task": "water-gauge_only-h24",
+      "kind": "water",
+      "variant": "gauge_only",
+      "horizon_hours": 24,
+      "units": "metres MSL",
+      "num_leaves": 31,
+      "model": {
+        "samples": 5827,
+        "mae": 0.06645165187402209,
+        "rmse": 0.09055082128976186,
+        "bias": 0.0012278353431629102,
+        "extreme": {
+          "threshold": 1.745,
+          "reference_pairs": 80,
+          "predicted_pairs": 63,
+          "true_positive": 46,
+          "false_positive": 17,
+          "false_negative": 34,
+          "precision": 0.7301587301587301,
+          "recall": 0.575,
+          "mae_on_extremes": 0.11657808890253393
+        }
+      },
+      "baselines": {
+        "tide_only": {
+          "samples": 5827,
+          "mae": 0.11301081071605085,
+          "rmse": 0.14828435878257062,
+          "bias": 0.015457108689089618,
+          "extreme": {
+            "threshold": 1.745,
+            "reference_pairs": 80,
+            "predicted_pairs": 77,
+            "true_positive": 39,
+            "false_positive": 38,
+            "false_negative": 41,
+            "precision": 0.5064935064935064,
+            "recall": 0.4875,
+            "mae_on_extremes": 0.1671133339579546
+          }
+        },
+        "surge_persistence": {
+          "samples": 5827,
+          "mae": 0.07109872958476181,
+          "rmse": 0.09750168182022108,
+          "bias": 0.00039784578243518844,
+          "extreme": {
+            "threshold": 1.745,
+            "reference_pairs": 80,
+            "predicted_pairs": 80,
+            "true_positive": 48,
+            "false_positive": 32,
+            "false_negative": 32,
+            "precision": 0.6,
+            "recall": 0.6,
+            "mae_on_extremes": 0.12280298808741183
+          }
+        },
+        "level_persistence": {
+          "samples": 5827,
+          "mae": 0.21169469709970826,
+          "rmse": 0.26228060090113653,
+          "bias": 0.00014707396602025075,
+          "extreme": {
+            "threshold": 1.745,
+            "reference_pairs": 80,
+            "predicted_pairs": 71,
+            "true_positive": 38,
+            "false_positive": 33,
+            "false_negative": 42,
+            "precision": 0.5352112676056338,
+            "recall": 0.475,
+            "mae_on_extremes": 0.17521249999999997
+          }
+        }
+      },
+      "test_first_origin": "2024-01-01 00:00:00+00:00",
+      "test_last_target": "2025-12-31 21:00:00+00:00",
+      "checkpoint_sha256": "282bebca23dbf39ad952f7cb5048f1070736588bb3790a1f0275e99e31960dcf",
+      "training_samples": 51836,
+      "predictions_sha256": "1624f6f42a7f5bdfb946af03ffc2c37b2c46d2eba94c221f1459113e226f2cb2"
+    },
+    {
+      "task": "water-gauge_weather-h1",
+      "kind": "water",
+      "variant": "gauge_weather",
+      "horizon_hours": 1,
+      "units": "metres MSL",
+      "num_leaves": 63,
+      "model": {
+        "samples": 5843,
+        "mae": 0.023494829182586056,
+        "rmse": 0.03070567997599876,
+        "bias": 0.0012275059991708887,
+        "extreme": {
+          "threshold": 1.745,
+          "reference_pairs": 71,
+          "predicted_pairs": 79,
+          "true_positive": 64,
+          "false_positive": 15,
+          "false_negative": 7,
+          "precision": 0.810126582278481,
+          "recall": 0.9014084507042254,
+          "mae_on_extremes": 0.030542449661384842
+        }
+      },
+      "baselines": {
+        "tide_only": {
+          "samples": 5843,
+          "mae": 0.11255529319027081,
+          "rmse": 0.14788549142837765,
+          "bias": 0.015306893990002046,
+          "extreme": {
+            "threshold": 1.745,
+            "reference_pairs": 71,
+            "predicted_pairs": 77,
+            "true_positive": 28,
+            "false_positive": 49,
+            "false_negative": 43,
+            "precision": 0.36363636363636365,
+            "recall": 0.39436619718309857,
+            "mae_on_extremes": 0.16238648926673413
+          }
+        },
+        "surge_persistence": {
+          "samples": 5843,
+          "mae": 0.04870453472287988,
+          "rmse": 0.06130701827694007,
+          "bias": -2.6663996864969697e-05,
+          "extreme": {
+            "threshold": 1.745,
+            "reference_pairs": 71,
+            "predicted_pairs": 103,
+            "true_positive": 65,
+            "false_positive": 38,
+            "false_negative": 6,
+            "precision": 0.6310679611650486,
+            "recall": 0.9154929577464789,
+            "mae_on_extremes": 0.04737088291115997
+          }
+        },
+        "level_persistence": {
+          "samples": 5843,
+          "mae": 0.7035740201951053,
+          "rmse": 0.8485206963116119,
+          "bias": -0.00024730446688344743,
+          "extreme": {
+            "threshold": 1.745,
+            "reference_pairs": 71,
+            "predicted_pairs": 71,
+            "true_positive": 8,
+            "false_positive": 63,
+            "false_negative": 63,
+            "precision": 0.11267605633802817,
+            "recall": 0.11267605633802817,
+            "mae_on_extremes": 0.5576338028169013
+          }
+        }
+      },
+      "test_first_origin": "2024-01-01 00:00:00+00:00",
+      "test_last_target": "2025-12-31 22:00:00+00:00",
+      "checkpoint_sha256": "1e6957348a7fe14c3fe9433ace5eef94118e08feb13b5c77a4772ac2d8d91e8a",
+      "training_samples": 51974,
+      "predictions_sha256": "61017afbf6d0c8376b4c5633be912ddee796b9cfb74298a49601b16cfed7e22b"
+    },
+    {
+      "task": "water-gauge_weather-h6",
+      "kind": "water",
+      "variant": "gauge_weather",
+      "horizon_hours": 6,
+      "units": "metres MSL",
+      "num_leaves": 63,
+      "model": {
+        "samples": 5839,
+        "mae": 0.04890428302034765,
+        "rmse": 0.06499924290784236,
+        "bias": 0.004980662808360235,
+        "extreme": {
+          "threshold": 1.745,
+          "reference_pairs": 81,
+          "predicted_pairs": 72,
+          "true_positive": 60,
+          "false_positive": 12,
+          "false_negative": 21,
+          "precision": 0.8333333333333334,
+          "recall": 0.7407407407407407,
+          "mae_on_extremes": 0.06758202114718899
+        }
+      },
+      "baselines": {
+        "tide_only": {
+          "samples": 5839,
+          "mae": 0.11291303775884798,
+          "rmse": 0.14823681441152328,
+          "bias": 0.015487082860398108,
+          "extreme": {
+            "threshold": 1.745,
+            "reference_pairs": 81,
+            "predicted_pairs": 79,
+            "true_positive": 40,
+            "false_positive": 39,
+            "false_negative": 41,
+            "precision": 0.5063291139240507,
+            "recall": 0.49382716049382713,
+            "mae_on_extremes": 0.16558522567411482
+          }
+        },
+        "surge_persistence": {
+          "samples": 5839,
+          "mae": 0.09925881002389542,
+          "rmse": 0.1268108090368368,
+          "bias": 0.00018710699322347762,
+          "extreme": {
+            "threshold": 1.745,
+            "reference_pairs": 81,
+            "predicted_pairs": 114,
+            "true_positive": 59,
+            "false_positive": 55,
+            "false_negative": 22,
+            "precision": 0.5175438596491229,
+            "recall": 0.7283950617283951,
+            "mae_on_extremes": 0.11722600230107712
+          }
+        },
+        "level_persistence": {
+          "samples": 5839,
+          "mae": 1.5802329165953073,
+          "rmse": 1.9463700892699887,
+          "bias": 2.5689330364775166e-05,
+          "extreme": {
+            "threshold": 1.745,
+            "reference_pairs": 81,
+            "predicted_pairs": 71,
+            "true_positive": 0,
+            "false_positive": 71,
+            "false_negative": 81,
+            "precision": 0.0,
+            "recall": 0.0,
+            "mae_on_extremes": 3.241234567901234
+          }
+        }
+      },
+      "test_first_origin": "2024-01-01 00:00:00+00:00",
+      "test_last_target": "2025-12-31 21:00:00+00:00",
+      "checkpoint_sha256": "8cfe1aa19fe092238447fae6a954997e2038c08a6bc7076bce1e56e40b98228a",
+      "training_samples": 51944,
+      "predictions_sha256": "8a305dbdd6312644efdb9879eb059c20c8c53cfcb5880b8ddd4a4055e5b1896d"
+    },
+    {
+      "task": "water-gauge_weather-h24",
+      "kind": "water",
+      "variant": "gauge_weather",
+      "horizon_hours": 24,
+      "units": "metres MSL",
+      "num_leaves": 15,
+      "model": {
+        "samples": 5827,
+        "mae": 0.061274453378306774,
+        "rmse": 0.08352867015674613,
+        "bias": 0.00046535113738767537,
+        "extreme": {
+          "threshold": 1.745,
+          "reference_pairs": 80,
+          "predicted_pairs": 62,
+          "true_positive": 47,
+          "false_positive": 15,
+          "false_negative": 33,
+          "precision": 0.7580645161290323,
+          "recall": 0.5875,
+          "mae_on_extremes": 0.11329885481938078
+        }
+      },
+      "baselines": {
+        "tide_only": {
+          "samples": 5827,
+          "mae": 0.11301081071605085,
+          "rmse": 0.14828435878257062,
+          "bias": 0.015457108689089618,
+          "extreme": {
+            "threshold": 1.745,
+            "reference_pairs": 80,
+            "predicted_pairs": 77,
+            "true_positive": 39,
+            "false_positive": 38,
+            "false_negative": 41,
+            "precision": 0.5064935064935064,
+            "recall": 0.4875,
+            "mae_on_extremes": 0.1671133339579546
+          }
+        },
+        "surge_persistence": {
+          "samples": 5827,
+          "mae": 0.07109872958476181,
+          "rmse": 0.09750168182022108,
+          "bias": 0.00039784578243518844,
+          "extreme": {
+            "threshold": 1.745,
+            "reference_pairs": 80,
+            "predicted_pairs": 80,
+            "true_positive": 48,
+            "false_positive": 32,
+            "false_negative": 32,
+            "precision": 0.6,
+            "recall": 0.6,
+            "mae_on_extremes": 0.12280298808741183
+          }
+        },
+        "level_persistence": {
+          "samples": 5827,
+          "mae": 0.21169469709970826,
+          "rmse": 0.26228060090113653,
+          "bias": 0.00014707396602025075,
+          "extreme": {
+            "threshold": 1.745,
+            "reference_pairs": 80,
+            "predicted_pairs": 71,
+            "true_positive": 38,
+            "false_positive": 33,
+            "false_negative": 42,
+            "precision": 0.5352112676056338,
+            "recall": 0.475,
+            "mae_on_extremes": 0.17521249999999997
+          }
+        }
+      },
+      "test_first_origin": "2024-01-01 00:00:00+00:00",
+      "test_last_target": "2025-12-31 21:00:00+00:00",
+      "checkpoint_sha256": "352bb6e4e85fb9d4d37df5e4661e9314141de854be1d31990e1bac4c3a1f2dff",
+      "training_samples": 51836,
+      "predictions_sha256": "9873f9ec7ffb396b0265468cc21530522e7c5000fcc4b195860f540a2522ca14"
+    },
+    {
+      "task": "energy-load_mw-h1",
+      "kind": "energy",
+      "variant": "load_mw",
+      "horizon_hours": 1,
+      "units": "MW",
+      "num_leaves": 63,
+      "model": {
+        "samples": 2920,
+        "mae": 102.28909459484449,
+        "rmse": 138.18315272480123,
+        "bias": 2.856557850138242
+      },
+      "baselines": {
+        "persistence": {
+          "samples": 2920,
+          "mae": 350.746266256026,
+          "rmse": 429.7315815531711,
+          "bias": 5.249676606149388
+        },
+        "seasonal_day": {
+          "samples": 2920,
+          "mae": 250.31236243400397,
+          "rmse": 332.3003901791541,
+          "bias": -2.7736301369863012
+        },
+        "seasonal_week": {
+          "samples": 2920,
+          "mae": 403.61040509050946,
+          "rmse": 558.3065553273528,
+          "bias": -17.75245433789954
+        }
+      },
+      "test_first_origin": "2025-01-01 00:00:00+00:00",
+      "test_last_target": "2025-12-31 22:00:00+00:00",
+      "checkpoint_sha256": "6ddd2e721a0771d0b131c1b5967018145f2d41139c5c1b706d393108c1d55e15",
+      "training_samples": 8581,
+      "predictions_sha256": "200551773561a4571da5eaf3a8c34f2706997830f5b8538367e274d5e885aeb9"
+    },
+    {
+      "task": "energy-load_mw-h6",
+      "kind": "energy",
+      "variant": "load_mw",
+      "horizon_hours": 6,
+      "units": "MW",
+      "num_leaves": 15,
+      "model": {
+        "samples": 2918,
+        "mae": 246.22300687718285,
+        "rmse": 322.70993509235325,
+        "bias": -35.34103104403217
+      },
+      "baselines": {
+        "persistence": {
+          "samples": 2918,
+          "mae": 868.7077555447562,
+          "rmse": 1043.3986523851536,
+          "bias": 3.0263128431771062
+        },
+        "seasonal_day": {
+          "samples": 2918,
+          "mae": 252.07694099884694,
+          "rmse": 336.84198850037365,
+          "bias": -2.651216586703221
+        },
+        "seasonal_week": {
+          "samples": 2918,
+          "mae": 404.0502192301376,
+          "rmse": 558.7988529121958,
+          "bias": -17.23589216358237
+        }
+      },
+      "test_first_origin": "2025-01-01 00:00:00+00:00",
+      "test_last_target": "2025-12-31 21:00:00+00:00",
+      "checkpoint_sha256": "44530a8c6a34fcbfe590015f787d8b66de65d510f313baeaa65172052f9a7231",
+      "training_samples": 8576,
+      "predictions_sha256": "19c1b70f3c10df3df6b18b11588ccedfa42c7f643e4229ce89410336dba3a41d"
+    },
+    {
+      "task": "energy-load_mw-h24",
+      "kind": "energy",
+      "variant": "load_mw",
+      "horizon_hours": 24,
+      "units": "MW",
+      "num_leaves": 63,
+      "model": {
+        "samples": 2912,
+        "mae": 235.4695776931902,
+        "rmse": 320.2643015257543,
+        "bias": -51.99191028247979
+      },
+      "baselines": {
+        "persistence": {
+          "samples": 2912,
+          "mae": 311.77837546745855,
+          "rmse": 406.2020894041317,
+          "bias": 0.9195676086507011
+        },
+        "seasonal_day": {
+          "samples": 2912,
+          "mae": 386.44521821358984,
+          "rmse": 506.0603029579917,
+          "bias": -5.659626831501829
+        },
+        "seasonal_week": {
+          "samples": 2912,
+          "mae": 404.02405209943055,
+          "rmse": 558.9501341774404,
+          "bias": -16.41271749084248
+        }
+      },
+      "test_first_origin": "2025-01-01 00:00:00+00:00",
+      "test_last_target": "2025-12-31 21:00:00+00:00",
+      "checkpoint_sha256": "ba59a1f9bcd226f8fef06a80c67edfbc9b0d4e78d98babdd1abffd7ed0f5abc6",
+      "training_samples": 8558,
+      "predictions_sha256": "4732320c2bfbc0a2e4b9f816ec573d9bb6668ee9048a1567718257b067749086"
+    },
+    {
+      "task": "energy-solar_mw-h1",
+      "kind": "energy",
+      "variant": "solar_mw",
+      "horizon_hours": 1,
+      "units": "MW",
+      "num_leaves": 63,
+      "model": {
+        "samples": 2920,
+        "mae": 13.040577621336332,
+        "rmse": 23.133418256236403,
+        "bias": -2.1305553983127523
+      },
+      "baselines": {
+        "persistence": {
+          "samples": 2920,
+          "mae": 25.95378528435035,
+          "rmse": 47.58642717550633,
+          "bias": -0.23009806973848018
+        },
+        "seasonal_day": {
+          "samples": 2920,
+          "mae": 15.500591531755916,
+          "rmse": 28.90779331174592,
+          "bias": -0.015696347031963445
+        },
+        "seasonal_week": {
+          "samples": 2920,
+          "mae": 20.73906185139062,
+          "rmse": 36.29447303930119,
+          "bias": -0.14006849315068556
+        }
+      },
+      "test_first_origin": "2025-01-01 00:00:00+00:00",
+      "test_last_target": "2025-12-31 22:00:00+00:00",
+      "checkpoint_sha256": "167b4f4027c370e9cd8a298f13d64abdf2087d889c1ddf42cb0d6b9e2120a48b",
+      "training_samples": 8581,
+      "daylight_actual_gt5MW": {
+        "samples": 1703,
+        "mae": 20.841529467734553,
+        "rmse": 29.97042226034509,
+        "bias": -4.955903137351823
+      },
+      "predictions_sha256": "70f703c9b6afc2845166482883db636064ed2804253f02e508d99b88cb825386"
+    },
+    {
+      "task": "energy-solar_mw-h6",
+      "kind": "energy",
+      "variant": "solar_mw",
+      "horizon_hours": 6,
+      "units": "MW",
+      "num_leaves": 31,
+      "model": {
+        "samples": 2918,
+        "mae": 26.310345828123175,
+        "rmse": 39.301557381738725,
+        "bias": -4.72960586734947
+      },
+      "baselines": {
+        "persistence": {
+          "samples": 2918,
+          "mae": 77.15242901946124,
+          "rmse": 101.50868262668872,
+          "bias": -0.04402143435728049
+        },
+        "seasonal_day": {
+          "samples": 2918,
+          "mae": 15.945196481608406,
+          "rmse": 29.08400549826855,
+          "bias": -0.019619602467443455
+        },
+        "seasonal_week": {
+          "samples": 2918,
+          "mae": 20.95227895819054,
+          "rmse": 36.2053805688592,
+          "bias": -0.16646675805346128
+        }
+      },
+      "test_first_origin": "2025-01-01 00:00:00+00:00",
+      "test_last_target": "2025-12-31 21:00:00+00:00",
+      "checkpoint_sha256": "52b4abeb4e8e8f666298b2e040afd5a59c1c337b24e6aa013682d13bb12c4a42",
+      "training_samples": 8576,
+      "daylight_actual_gt5MW": {
+        "samples": 1776,
+        "mae": 37.783377168275635,
+        "rmse": 47.61433234635461,
+        "bias": -13.110118755252627
+      },
+      "predictions_sha256": "b0f3679160a01db539ea9aa0fb33ace1dc88d20dcbf19fe63954a3435798e854"
+    },
+    {
+      "task": "energy-solar_mw-h24",
+      "kind": "energy",
+      "variant": "solar_mw",
+      "horizon_hours": 24,
+      "units": "MW",
+      "num_leaves": 63,
+      "model": {
+        "samples": 2912,
+        "mae": 18.535914705405357,
+        "rmse": 30.97381693625784,
+        "bias": -6.8885006404827305
+      },
+      "baselines": {
+        "persistence": {
+          "samples": 2912,
+          "mae": 23.139149912587417,
+          "rmse": 39.16874899887337,
+          "bias": -0.07962610306360303
+        },
+        "seasonal_day": {
+          "samples": 2912,
+          "mae": 18.536398497336,
+          "rmse": 33.035956271078526,
+          "bias": -0.08273237179487182
+        },
+        "seasonal_week": {
+          "samples": 2912,
+          "mae": 20.990813873626372,
+          "rmse": 36.24219434931577,
+          "bias": -0.17144574175824176
+        }
+      },
+      "test_first_origin": "2025-01-01 00:00:00+00:00",
+      "test_last_target": "2025-12-31 21:00:00+00:00",
+      "checkpoint_sha256": "09798ca7bbd4d1bea44d39c373f8c08f5a353e7f656dfd2fb28ad1f760010af4",
+      "training_samples": 8558,
+      "daylight_actual_gt5MW": {
+        "samples": 1774,
+        "mae": 29.16921778863245,
+        "rmse": 39.51178036323126,
+        "bias": -12.45332454032845
+      },
+      "predictions_sha256": "d1616cea8672c63209dda257612bd586190c348bfec0da4fa4ef3e85b47124e4"
+    }
+  ],
+  "seconds": 9.201,
+  "device": "CPU",
+  "test_evaluation": "one frozen evaluation; fixed variants/horizons retained regardless of final score"
+}

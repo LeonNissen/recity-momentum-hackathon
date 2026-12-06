@@ -1,0 +1,66 @@
+{
+  "ticket": "i183",
+  "created_utc": "2026-12-06T13:04:49.223931+00:00",
+  "local_adaptation_years": [
+    2016,
+    2017,
+    2018,
+    2019
+  ],
+  "selection_year": 2020,
+  "margin_year": 2021,
+  "replay_years": [
+    2022,
+    2023,
+    2024
+  ],
+  "neural_weights": [
+    0.0,
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95,
+    1.0
+  ],
+  "tie_break": "less neural weight",
+  "objectives": [
+    "all-hour MAE",
+    "MAE with 10x weight on top-decile observed surge in 2020"
+  ],
+  "policies": [
+    "point/unaltered native q0.9",
+    "nonnegative 2021 empirical q0.9 residual margin"
+  ],
+  "event_rules": "Unchanged analysis_protocol.json and events.py; all three thresholds and horizons",
+  "source_sha256": {
+    "iteration.py": "8269caed0b63c3594168bd7a3de309b1b60b43dc6997b49a1b6dd397b9d4496c",
+    "events.py": "fbdc5f83ea0522a5494674b9a0f2dbd44c9f151cbb04678b18c8b8158195a703",
+    "posthoc.py": "6cf1cbc70299775a85b68f5838f512b05c32e422787d85efe9af7f87cc4b8f90",
+    "analysis_protocol.json": "243472aeb68f578b7d2f14904fe18c292a898d7c877dd03d55aa36606cd129f8",
+    "historical_results/selection.json": "11bf38294c7e4d56596ed6ac71529144ce7510991629286d54e9705371ad2db7",
+    "historical_data/manifest.json": "14300165fc36cca4905eba715816b721cfb7b03ee931a1fdcfbfb38ea0e53c87"
+  },
+  "evidence_boundary": "Follow-up on already-known 2022\u20132024 replay, not a fresh blind test. No new training, foundation-pretraining overlap unknown, no operational promotion.",
+  "budget": {
+    "new_modal_apps": 0,
+    "planned_new_metered_compute_usd": 0,
+    "task_ceiling_usd": 40,
+    "workspace_stop_usd": 150,
+    "felix_hackathon_cap_usd": 170
+  }
+}

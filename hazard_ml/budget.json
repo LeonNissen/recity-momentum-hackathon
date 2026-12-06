@@ -1,0 +1,24 @@
+{
+  "round": "Seattle disaster ML, ticket i61, 2026-12-05 PT",
+  "authorisation": "Felix's latest instruction: limit current run to $80; supersedes earlier $20 and broader usage plan",
+  "round_limit_usd": 80,
+  "allocations_usd": {
+    "radar_flood": 25,
+    "building_damage": 25,
+    "water_and_energy": 10,
+    "heat": 10,
+    "unallocated_billing_lag_reserve": 10
+  },
+  "reserved_configured_compute_usd": {
+    "radar_flood_initial_matrix_and_final": 6,
+    "building_damage_initial_matrix_and_final": 12,
+    "water_and_energy_initial_matrix_and_final": 1.55,
+    "heat_initial_matrix_with_one_retry_and_final": 0.25
+  },
+  "metering_rule": "Sum all apps started for this round including failed attempts; pending maximum execution bounds stay reserved until jobs stop. Account-wide summaries can lag or be revised. Do not use summary differences as an exact per-round invoice.",
+  "account_limit_changed": false,
+  "deployment_rule": "modal run only; stop each own app, no persistent deployments",
+  "baseline_workspace_metered_snapshot_usd": 2.32019303,
+  "baseline_workspace_billed_snapshot_usd": 0,
+  "baseline_snapshot_caveat": "Provisional CLI summary before this round's apps; earlier snapshots differed. This is not a final bill."
+}

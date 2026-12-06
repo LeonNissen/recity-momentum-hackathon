@@ -1,0 +1,34 @@
+{
+  "frozen_before_final_test": true,
+  "created_utc": "2026-12-06T02:51:25Z",
+  "purpose": "Seattle water/weather ablation and regional BPA measured load/solar forecasting",
+  "water": {
+    "gauge": "NOAA 9447130 Seattle, metres MSL",
+    "weather": "NOAA 9444900 Port Townsend, regional observed wind/pressure",
+    "warmup_year": 2015,
+    "train_target_years": [2016, 2021],
+    "validation_target_years": [2022, 2023],
+    "test_target_years": [2024, 2025],
+    "tide_policy": "36-constituent existing response_agent harmonic fit on preceding 366 days, refit at each year start using past observations only; discard horizon pairs crossing a year boundary",
+    "variants": ["gauge_only", "gauge_weather"],
+    "availability": "all observed water/weather inputs lagged at least one hour; historical quality-controlled observation revisions/publication latency not reconstructed; retrospective hindcast, not an operational archived-forecast test"
+  },
+  "energy": {
+    "geography": "BPA balancing authority, NOT Seattle City Light or Seattle district load",
+    "targets": ["load_mw", "solar_mw"],
+    "train_target_years": [2023, 2023],
+    "validation_target_years": [2024, 2024],
+    "test_target_years": [2025, 2025],
+    "aggregation": "measured 5-minute SCADA samples averaged over closed preceding hour, labelled by closing UTC timestamp; >=10 samples required",
+    "availability": "all observed inputs lagged one hour; no BPA forecast/basepoint or future generation/load/weather input"
+  },
+  "horizons_hours": [1, 6, 24],
+  "validation_parameter_grid_num_leaves": [15, 31, 63],
+  "lightgbm": {"n_estimators": 600, "learning_rate": 0.05, "min_child_samples": 80, "random_state": 0, "n_jobs": 4, "early_stopping_rounds": 35},
+  "selection": "minimum validation MAE within each task/variant/horizon, ties smaller num_leaves; freeze all checkpoint hashes before any fresh-test evaluation",
+  "evaluation_origins": "every third UTC hour, complete common-feature sites per task; training uses all eligible hours",
+  "split_guard": "origin and target inside the same declared split and calendar year, so labels never cross training/validation/test boundaries",
+  "extreme_water_rule": "actual water level above training-only 99th percentile; event counts are forecast-origin pairs, not independent storms",
+  "solar_daylight_rule": "actual generation >5MW; descriptive test subgroup only, never selection input",
+  "final_policy": "one guarded final evaluation after selection, retains every prediction and fixed baselines; no test-driven reselection"
+}
