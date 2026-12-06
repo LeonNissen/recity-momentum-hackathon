@@ -1,0 +1,183 @@
+# Group 2 — river and heat cities (Nijmegen, Bangkok, Singapore, Phoenix, Paris)
+
+Method note: facts come from WebSearch result summaries (search-engine abstracts); few pages were opened in full. "(from memory)" marks anything not seen in a source. Dates: today is 2026-12-05.
+
+---
+
+## Nijmegen, Netherlands
+- **Residents / area**: ~187,000 on 1 Jan 2024 (Wikipedia-derived page; municipal document says 187,100; other registries 189,000-189,871 for 2024/25); 57.6 km² incl. 4.5 km² water (Wikipedia-derived / overheid.nl 57.78 km²). Source: https://nijmegen.bestuurlijkeinformatie.nl/ , https://organisaties.overheid.nl/33391/Gemeente_Nijmegen
+- **Toolkit hazards present**:
+  - river flood: severe, the defining hazard. Waal is the Rhine's main distributary. Dutch high water of 1993 and 1995 (1995: ~250,000 people evacuated, from memory); the Rijkswaterstaat 2026 piece says 2021 high water levels exceeded those of 1993 and 1995 on the Dutch river system (no Nijmegen figure found). Source: https://www.rijkswaterstaat.nl/en/news/archive/2026/02/living-alongside-rivers-means-living-with-water
+  - storm tide, sea level, quake/liquefaction, landslide, wildfire: not relevant at Nijmegen (inland). Sea level matters only indirectly (from memory).
+  - heat: present, not researched (not found).
+- **Measures**:
+  - [Hazard-proof] BY LOCATION + more room: the Lent dike was moved ~350 m inland, a bypass (ancillary) channel cut through Lent, creating the island "Veur-Lent" and the Spiegelwaal. In high flow roughly one-third of the discharge goes through the channel (EEA/Climate-ADAPT summary). Design high-water level lowered ~27 cm per plan; post-completion reduction reported ~35 cm (2016) (Climate-ADAPT / review summaries, not primary). Households in the project area were bought out and cleared. Source: https://climate-adapt.eea.europa.eu/en/metadata/case-studies/room-for-the-river-waal-2013-protecting-the-city-of-nijmegen
+  - [Smart] Works inside national Room for the River programme (30+ locations, ~EUR 2.3 bn per one summary); water-level based design discharge. Early warning/monitoring by Rijkswaterstaat (from memory, not sourced).
+  - [Sustainable] Nature-based: floodplain, urban river park, ecology; the project kept the water as a landscape (HNS Landscape architects page https://hnsland.nl/en/projects/room-river-nijmegen/).
+  - [Flair] Spiegelwaal urban river park, bridges, city beach, and the city treated "Nijmegen European Green Capital 2018" (from memory); Arcadia article calls it "the waterway city embracing the Waal": https://www.environmentandsociety.org/arcadia/metamorphosis-waterway-city-nijmegen-embraces-river-waal
+- **Tested by a real event?** Partly. Jan 2018 high water: the city page says the Spiegelwaal park filled and "ensures a safe course" of the exceptional high water levels; residents came out to watch (6-7 Jan 2018). Not a record event; no source found with Nijmegen stage numbers for 2018 or 2021. So "held" is plausible but not proven against a design-level flood.
+- **GOOD**:
+  - Lowers flood stage by a measured amount (~27 cm design, ~35 cm reported after 2016) at the city's worst bottleneck. Climate-ADAPT link above.
+  - Works by LOCATION: space for water instead of a higher wall; one-third of high flow goes through the bypass.
+  - Social cost-benefit analysis found net positive effect of more than USD 295 million (Climate-ADAPT/TU Delft summary).
+  - Multi-use: flood channel doubles as park, sport, event space (HNS, Arcadia).
+  - Tested in Jan 2018 high water, park flooded as designed (TU Delft/city page via search summary).
+- **BAD**:
+  - Residents of Lent opposed the relocation, and proposed an alternative that did not meet the discharge requirement; properties in the area had to be cleared and compensated. Source: eplanete https://eplanete.oieau.fr/case-study/room-river-nijmegen-dike-relocation-netherlands ; UVM blog https://blog.uvm.edu/netherlands/?p=194
+  - Cost: EUR 351 m total listed by eplanete; another source USD 381.6 m pre-completion estimate. No authoritative final cost or overrun figure found. Treat "no overrun found" as not-found, not as proof.
+  - Environmental groups raised concerns about landscape changes (UVM blog, secondary).
+  - Budget limits were a constraint on the wider programme (TU Delft course page). Not found: criticism of how well 2021 levels were handled in Nijmegen.
+- **Transferable lesson**: Do not build the wall higher; set the flood-prone strip aside as a multi-use park and bypass channel before houses go there, and move people out of that strip early with fair compensation.
+- **Proposed scores**: Hazard-proof 3 (built, location-based, reduces stage, exposed to a high water in 2018, though not a record). Smart 2 (national monitoring, designed on discharge; no city sensing data found). Sustainable 2 (floodplain ecology, nature-based; carbon not found). Flair 3 (Spiegelwaal river park is an icon, widely published).
+- **Fit as a hackathon pick**:
+  - ≥100k residents? Yes (~187k).
+  - ≥2 toolkit hazards affecting ≥10,000 residents? Not shown: river flood yes; heat likely but not sourced. Likely fail/uncertain.
+  - Safe ground inside boundary? Yes: Nijmegen has higher ground (Hunerberg/ice-age push moraine ridge, from memory).
+  - Sun/wind resource: modest NW-European resource (from memory; not found).
+  - 3D flythrough: strong (river, island, bridges, old town).
+- **Sources**: https://climate-adapt.eea.europa.eu/en/metadata/case-studies/room-for-the-river-waal-2013-protecting-the-city-of-nijmegen ; https://eplanete.oieau.fr/case-study/room-river-nijmegen-dike-relocation-netherlands ; https://blog.uvm.edu/netherlands/?p=194 ; https://hnsland.nl/en/projects/room-river-nijmegen/ ; https://www.environmentandsociety.org/arcadia/metamorphosis-waterway-city-nijmegen-embraces-river-waal ; https://ocw.tudelft.nl/course-lectures/2-2-case-study-the-waal-river/ ; https://www.rijkswaterstaat.nl/en/news/archive/2026/02/living-alongside-rivers-means-living-with-water ; https://organisaties.overheid.nl/33391/Gemeente_Nijmegen
+
+---
+
+## Bangkok, Thailand
+- **Residents / area**: ~9.0 million (2021 estimate) to 10.5 million (2020 figure), BMA area 1,568.7 km² (Wikipedia and Tokyo Metropolitan Gov. page https://www.sp.metro.tokyo.lg.jp/seisakukikaku/gaimubu/anmc21/anmc21org/english/member/bangkok/index.html); metro region ~17.4 million on ~7,700 km² (Wikipedia). Sources conflict by year.
+- **Toolkit hazards present**:
+  - river flood: severe. 2011 Thailand floods: ~815 deaths nationally, World Bank est. USD 46.5 bn damage and losses, 65 of 77 provinces affected, some areas flooded to mid-Jan 2012 (Wikipedia citing World Bank). https://en.wikipedia.org/wiki/2011_Thailand_floods
+  - sea level / land subsidence: city 0.5-2 m above sea level; subsidence once up to ~3 cm/yr, ~1 cm/yr average since groundwater extraction curbed in 1977; has sunk >1 m; sea level +4 mm/yr (ULI, PreventionWeb, Wikipedia). One source says up to 2 cm/yr; conflicting. https://urbanland.uli.org/sustainability/bangkok-the-sinking-city-faces-severe-climate-challenges
+  - storm tide: Gulf of Thailand tides plus river flood (from memory; not sourced).
+  - heat: present (not researched).
+  - quake/liquefaction, landslide, wildfire: not found/not relevant.
+- **Measures**:
+  - [Hazard-proof] Mostly DEFENCE: ~88 km flood barrier/floodwall along Chao Phraya, ~2.8 m height; one undated report says river peaked at 2.1 m, 70 cm below the wall, 4.35 km weak spots sandbagged, 11 communities outside the wall (AsiaNews, undated). https://asianews.network/?p=238135 . Groundwater pumping restricted since 1977 (location-neutral defence of the ground itself).
+  - [Smart] Inner city drained by pumps/tunnels (from memory); post-2011 plan critics: schemes delayed/abandoned (Bangkok Post). No early warning details found.
+  - [Sustainable] "Monkey cheeks" retention concept (King Bhumibol). Chulalongkorn University Centenary Park, opened 2017, 4.5-4.8 ha (sources differ), designed by Kotchakorn Voraakhom/Landprocess, holds about 1 million gallons per Bangkok Post/TED. Also urban forests push (Mongabay 2024). https://www.bangkokpost.com/news/special-reports/1346526/bangkoks-secret-weapon-in-war-against-floods ; https://news.mongabay.com/2024/09/bangkok-turns-to-urban-forests-to-beat-worsening-floods/
+  - [Flair] Centenary Park: sloped green roof, retention pond, widely published (TED). https://www.ted.com/ideas/when-bangkok-floods-and-it-floods-a-lot-this-park-does-something-amazing/
+- **Tested by a real event?** 2011: the system failed (Inquirer: defences did not stop run-off swamping at least a fifth of the capital). Post-2011: Centenary Park reportedly took water in later heavy rain (search summary, no number). Wall level 2.1 m vs 2.8 m height in an undated high-water episode: held. A 2022 flood status was not found.
+- **GOOD**:
+  - Groundwater extraction halted 1977 slowed subsidence from up to 3 cm/yr to ~1 cm/yr average (Wikipedia/ULI).
+  - Floodwall (88 km) held in a later high-water event with ~70 cm margin (AsiaNews, undated).
+  - Centenary Park shows small-scale retention inside a dense district: ~1 million gallons (Bangkok Post/TED); small compared with city scale, but a replicable pattern.
+  - Urban forest/"monkey cheek" approach is being scaled (Mongabay 2024).
+- **BAD**:
+  - 2011: ~815 deaths, USD 46.5 bn (World Bank via Wikipedia), long duration; defences failed to stop run-off swamping at least a fifth of the capital (Inquirer). https://newsinfo.inquirer.net/89853/floods-show-what-lies-ahead-for-sinking-bangkok
+  - Equity: inner city, incl. wealthy, stayed dry while outer districts took the flood (Bangkok Post opinion). https://www.bangkokpost.com/opinion/opinion/383252/ (URL in result had a stray fragment; verify)
+  - Governance: many post-2011 flood schemes delayed or abandoned, weak local/central coordination (Bangkok Post). https://bangkokpost.com/news/general/1384514/flood-prevention-an-uphill-struggle ; suspicion of negligence over dam/waterway management (IDE-JETRO). https://www.ide.go.jp/library/English/Publish/Reports/Spot/pdf/SPT003400_004.pdf
+  - Structures create false security and discourage land-use and response planning (Heinrich Boell). https://th.boell.org/en/2021/11/01/short-long-term-solutions-bangkok-flood
+  - Subsidence from groundwater pumping and building weight undermines every wall (ULI).
+- **Transferable lesson**: Never put a sinking city behind a single wall; stop groundwater pumping first, protect the whole basin not only the rich core, and add distributed retention parks so a breach in one place is not the outcome for all.
+- **Proposed scores**: Hazard-proof 1 (wall built but defence-only, subsidence unsolved, 2011 failed; 2 for the wall's later hold is arguable, kept at 1 for sinking ground). Smart 1 (pumps/plans; many schemes delayed). Sustainable 2 (Centenary Park and urban forests built and working locally). Flair 3 (Centenary Park is iconic).
+- **Fit as a hackathon pick**:
+  - ≥100k residents? Yes (~9-10 M).
+  - ≥2 toolkit hazards ≥10,000 residents? Yes: river flood, sea level/subsidence, heat (heat not sourced here).
+  - Safe ground inside the boundary? Weak: city is 0.5-2 m above sea level; higher ground is north/outside (from memory).
+  - Sun/wind: strong sun (tropical), weak wind (from memory).
+  - 3D flythrough: strong (river, canals, towers, parks).
+- **Sources**: https://en.wikipedia.org/wiki/2011_Thailand_floods ; https://urbanland.uli.org/sustainability/bangkok-the-sinking-city-faces-severe-climate-challenges ; https://th.boell.org/en/2021/11/01/short-long-term-solutions-bangkok-flood ; https://newsinfo.inquirer.net/89853/floods-show-what-lies-ahead-for-sinking-bangkok ; https://bangkokpost.com/news/general/1384514/flood-prevention-an-uphill-struggle ; https://www.ide.go.jp/library/English/Publish/Reports/Spot/pdf/SPT003400_004.pdf ; https://www.bangkokpost.com/news/special-reports/1346526/bangkoks-secret-weapon-in-war-against-floods ; https://www.ted.com/ideas/when-bangkok-floods-and-it-floods-a-lot-this-park-does-something-amazing/ ; https://news.mongabay.com/2024/09/bangkok-turns-to-urban-forests-to-beat-worsening-floods/ ; https://asianews.network/?p=238135 ; https://www.sp.metro.tokyo.lg.jp/seisakukikaku/gaimubu/anmc21/anmc21org/english/member/bangkok/index.html
+
+---
+
+## Singapore, Singapore
+- **Residents / area**: 6.11 million total population, 4.20 million residents (SingStat 2025); ~744.3 km² land at end Dec 2025 (SingStat); density 8,300/km². https://www.singstat.gov.sg/-/media/files/visualising_data/infographics/population/population-trends-2025.ashx
+- **Toolkit hazards present**:
+  - sea level: mean sea level up to 1.15 m by 2100; ~30% of the island is <5 m above mean sea level (MSE parliamentary answer / NCCS). https://www.nccs.gov.sg/singapores-climate-action/coastal-protection/
+  - heat: built-up areas ~0-2 C hotter than forest by day and 2-4 C at night; urban-rural gaps up to 7 C in studies (SG101 / World Bank summaries). https://www.sg101.gov.sg/resources/connexionsg/urbanheatislandeffect/
+  - river flood / pluvial flash flood: present (Orchard Road floods; not found in this search, from memory).
+  - storm tide: low (Singapore sits outside the typhoon belt, from memory).
+  - quake, landslide, wildfire: not found/minor.
+- **Measures**:
+  - [Hazard-proof] Mostly DEFENCE plus new land: S$100 bn+ over 100 years estimated for coastal and flood protection (PM Lee 2019; MSE reply says based on BCA Coastal Adaptation Study 2013; the figure "could change"); S$5 bn initial injection into the Coastal and Flood Protection Fund; Long Island reclamation off East Coast still in study phase, polders along east coast discussed. Raised minimum platform levels for new land (from memory). https://www.mof.gov.sg/news-resources/newsroom/budget-to-build-necessary-infrastructure-for-rising-sea-levels-and-climate-change/ ; https://www.ura.gov.sg/land-planning/master-plan/master-plan-2025/themes/strengthening-urban-resilience/a-flood-resilient-city-and-coast/
+  - [Smart] Cooling Singapore digital urban climate twin; MOM heat-stress framework with buddy system (2024) and inspections (enhanced measures 2023). https://www.mom.gov.sg/newsroom/press-releases/2024/0906-revised-framework-to-guide-employers-and-protect-outdoor-workers-against-heat-stress
+  - [Sustainable] Green Plan 2030: park within 10-minute walk of every household; skyrise greenery added over 300 ha since 2009; cool paint pilots reaching ~80% of residents in public housing estates (search summary); district cooling in Jurong Lake District. https://www.greenplan.gov.sg/vision/
+  - [Flair] Gardens by the Bay, skyrise greening (from memory; not sourced here).
+- **Tested by a real event?** Heat: no mass-casualty heat event found; the migrant worker criticism (2022) shows worker exposure. Coastal: no major storm-tide event; Long Island is a plan. Flash floods: not found in this search. So "tested" is thin.
+- **GOOD**:
+  - Long-horizon financing: S$5 bn initial fund seeded; S$100 bn+ over 100 years estimate set (MOF/MSE).
+  - Modelled benefit of Green Plan scenario ~0.13 C island-wide cooling (Cooling Singapore 2.0 twin; single study, mostly early morning) — evidence that data drives siting. https://www.preventionweb.net/quick/80285
+  - Heat rules updated after criticism: 2023 enhanced measures, 2024 revised framework (MOM).
+  - Park within 10 min of every household targeted by 2030; >300 ha skyrise greenery since 2009.
+- **BAD**:
+  - 0.13 C modelled cooling from a big green programme is small; the main cooling is still air-conditioning (district cooling shift is partial).
+  - Migrant workers: activists said no "stop work orders" were imposed during a 2022 hot spell; workers may not speak up (CNN via SMU). https://cis.smu.edu.sg/sites/cis.smu.edu.sg/files/news/2%20Aug%202022%20-%20CNN%20Online.pdf
+  - Coastal plan unfinished: Long Island still in study phase; cost estimate imprecise ("we do not yet have good estimates", 2022 budget reply) (MOF).
+  - Sources disagree on when Long Island was announced (URA says 2019 rally; NCCS 2023) — a sign of fuzzy public documentation.
+  - Criticism of flash floods: not found.
+- **Transferable lesson**: Fund coastal and heat adaptation from a dedicated multi-decade ring-fenced fund, but do not count modelled green cooling as the heat answer; protect outdoor workers by mandatory rules, not guidance.
+- **Proposed scores**: Hazard-proof 1 (large plans and fund, little built yet that was tested). Smart 2 (digital twin, district cooling, data-driven rules, built in part). Sustainable 2 (greenery and parks built, effect modelled small). Flair 3 (Gardens/skyrise greening is internationally iconic, from memory).
+- **Fit as a hackathon pick**:
+  - ≥100k residents? Yes (6.11 M).
+  - ≥2 hazards ≥10k residents? Yes: heat island, sea level (30% island <5 m) plus pluvial flood.
+  - Safe ground inside boundary? Yes: central ridge/Bukit Timah (from memory; not sourced).
+  - Sun/wind: strong sun, low wind, rooftop PV constrained (from memory).
+  - 3D flythrough: very strong.
+- **Sources**: https://www.singstat.gov.sg/-/media/files/visualising_data/infographics/population/population-trends-2025.ashx ; https://www.nccs.gov.sg/singapores-climate-action/coastal-protection/ ; https://www.mof.gov.sg/news-resources/newsroom/budget-to-build-necessary-infrastructure-for-rising-sea-levels-and-climate-change/ ; https://www.mse.gov.sg/latest-news/parliament-q--a-on-sea-level-rise-coastal-defences/ ; https://www.ura.gov.sg/land-planning/master-plan/master-plan-2025/themes/strengthening-urban-resilience/a-flood-resilient-city-and-coast/ ; https://www.greenplan.gov.sg/vision/ ; https://www.preventionweb.net/quick/80285 ; https://www.sg101.gov.sg/resources/connexionsg/urbanheatislandeffect/ ; https://www.mom.gov.sg/newsroom/press-releases/2024/0906-revised-framework-to-guide-employers-and-protect-outdoor-workers-against-heat-stress ; https://cis.smu.edu.sg/sites/cis.smu.edu.sg/files/news/2%20Aug%202022%20-%20CNN%20Online.pdf
+
+---
+
+## Phoenix, USA
+- **Residents / area**: 1,673,164 (Census Vintage 2024, via ABC15; QuickFacts shows 1,650,070 for 2023); ~518 square miles land = ~1,342 km² (Census QuickFacts 2020 land area 518.00 sq mi; km² conversion is mine). https://www.census.gov/quickfacts/geo/chart/phoenixcityarizona/PST045225
+- **Toolkit hazards present**:
+  - heat: extreme. Maricopa County: 645 heat deaths in 2023 (record), 602 in 2024, preliminary 425 in 2025 (city/county reports). Almost half of last-reported victims were homeless (290 people, one-third of heat 911 calls outside business hours) (news summaries). https://www.phoenix.gov/newsroom/mayors-office-news/3377.html ; https://www.phoenix.gov/content/dam/phoenix/heatsite/documents/2026%20Heat%20Response%20Plan.pdf
+  - river flood / flash flood: monsoon flash flooding (from memory; not researched).
+  - wildfire: low inside the city (from memory).
+  - quake, landslide, sea level, storm tide: not applicable.
+- **Measures**:
+  - [Hazard-proof] Mostly DEFENCE and relief: Office of Heat Response and Mitigation, first publicly funded office of its kind, USD 2.8 m budget (city). Cooling centers, later 10 centers 24/7 after criticism. No location-based measure (no relocation or no-build) found.
+  - [Smart] Heat Response Plan (annual), weekly reports, ASU-backed data; cool-pavement mapping: "more miles of cool pavement than any other city in North America" per director Hondula (claim).
+  - [Sustainable] Shade Phoenix plan (trees plus built shade) replacing 2010 goal of 25% shade by 2030; study: canopy 10% to 25% could cut ~4.3 F in a typical neighborhood. https://www.smartcitiesdive.com/news/phoenix-shade-plan-built-tree-canopy-extreme-heat/736789/
+  - [Flair] Shade structures, not found as iconic.
+- **Tested by a real event?** Yes, repeatedly: 2023 record 645 deaths despite new office (office created 2021, from memory/summaries); 2024 602 (down), 2025 425 preliminary. City credits its efforts for the dip; no study found proving the cause.
+- **GOOD**:
+  - Real office, budget (USD 2.8 m) and annual plan: governance for heat exists. Source: phoenix.gov above.
+  - Deaths fell 645 (2023) -> 602 (2024) -> 425 prelim (2025) (Maricopa/Phoenix). Attribution is unproven.
+  - 24/7 cooling centers added after data showed one-third of heat 911 calls outside hours; 28,000+ visits logged (news summaries). https://news.yahoo.com/phoenixs-heat-response-draws-criticism-150016898.html
+  - Shade plan shifts to built shade because trees alone were not meeting goals.
+- **BAD**:
+  - Cool pavement: an ASU study found it raises the radiant heat a person feels by ~5.5 F on average; the city director acknowledged it and not good for high-foot-traffic areas. https://news.yahoo.com/phoenixs-heat-response-draws-criticism-150016898.html
+  - Shade goal off track: 25% by 2030 "falling far short"; median census tract has 11% canopy; metro cover ~8.5% (Yahoo/Smart Cities Dive). https://news.yahoo.com/phoenix-wanted-more-shade-trees-130155129.html
+  - Equity: low-income neighborhoods lack shade trees (Yahoo/KJZZ). Homeless: almost half of victims; centers closed evenings/weekends until criticism.
+  - A study questioned whether cooling centers reduce deaths (Yahoo, title only; unverified).
+  - Deaths still 400-600 per year in the county; records set in 2023.
+- **Transferable lesson**: Keep cooling places open when the deaths happen (nights, weekends), count shade as built structures as well as trees, and test cool surfaces for pedestrian heat before paving a district.
+- **Proposed scores**: Hazard-proof 1 (relief and no exposure reduction by location; deaths still hundreds). Smart 2 (office, plan, data, 24/7 centers built). Sustainable 1 (shade goal behind; cool pavement disputed). Flair 1 (nothing iconic found).
+- **Fit as a hackathon pick**:
+  - ≥100k residents? Yes (1.67 M).
+  - ≥2 hazards ≥10k residents? Heat yes; flash flood probably (from memory); thin.
+  - Safe ground inside boundary? Yes, flat/open, lots of land (from memory); pure heat problem, so no hazard relocation to show.
+  - Sun/wind: excellent solar, weak wind (from memory).
+  - 3D flythrough: weak/medium (sprawl, mountains).
+- **Sources**: https://www.phoenix.gov/newsroom/mayors-office-news/3377.html ; https://www.phoenix.gov/content/dam/phoenix/heatsite/documents/2026%20Heat%20Response%20Plan.pdf ; https://news.yahoo.com/phoenixs-heat-response-draws-criticism-150016898.html ; https://news.yahoo.com/phoenix-wanted-more-shade-trees-130155129.html ; https://www.smartcitiesdive.com/news/phoenix-shade-plan-built-tree-canopy-extreme-heat/736789/ ; https://grist.org/solutions/phoenix-heat-equity-office/ ; https://www.census.gov/quickfacts/geo/chart/phoenixcityarizona/PST045225 ; https://www.abc15.com/news/business/phoenix-solidifies-spot-as-5th-largest-us-city-other-az-cities-show-population-surges ; https://www.scientificamerican.com/article/phoenix-americas-hottest-city-is-having-a-surge-of-deaths/
+
+---
+
+## Paris, France
+- **Residents / area**: ~2.1 million, 105 km² (from memory; INSEE page returned but figure not seen). Paris region: more than 6 million people, half of the region, live in areas exposed to urban heat islands (Santé publique France summary). https://invs.santepubliquefrance.fr/en/node/33854
+- **Toolkit hazards present**:
+  - heat: severe. 2003: ~15,000 excess deaths in France, nearly 1,100 in Paris (EEA Climate-ADAPT); June 2017 heat wave: further 580 deaths (same source); July 2025: red alert for all 8 Ile-de-France departments 1-2 July (Sante publique France); ~1,243 excess deaths in France 2-22 July 2025 (one news report, year not fully confirmed); a Euronews Aug 2025 piece says Paris had the most heat-wave excess deaths among capitals studied. https://climate-adapt.eea.europa.eu/en/metadata/case-studies/paris-oasis-schoolyard-programme-france ; https://euronews.com/my-europe/2025/08/21/is-paris-europes-most-deadly-capital-during-heatwaves
+  - river flood: Seine, floods May-June 2016 (OECD); flood risks "not always taken into account in urban development" and funding "not commensurate with the stakes" (OECD). https://www.oecd.org/governance/preventing-the-flooding-of-the-seine-in-the-paris-ile-de-france-region_9789264289932-en
+  - storm tide, sea level, quake, landslide, wildfire: not relevant/not found.
+- **Measures**:
+  - [Hazard-proof] Largely DEFENCE/relief for heat (cool rooms, cool islands, night-open parks); flood plan PPRI (zoning, location-based) exists; no relocation found. Heat-prone building retrofit: not found.
+  - [Smart] Cool rooms and "ilots de fraicheur" activation per heat alert; 140 green spaces open 24 h all year; parks and pools extended hours (Sortiraparis, secondary). https://www.sortiraparis.com/en/news/in-paris/articles/330255-heatwave-cooled-rooms-paris-city
+  - [Sustainable] OASIS schoolyards: unsealed ground, fountains, drought-tolerant plants, rainwater infiltration; 10 pilots then 75 transformed by 2022 (EEA), 130+ (UIA earlier page), 208 (city-linked page), target all 770 Paris schools by 2050. 15,000 trees planted in one winter (2025 report). Plan Climat: not researched/not found.
+  - [Flair] Seine swimming reopened after the 2024 Olympics clean-up; lifeguarded Seine bathing sites (search summary).
+- **Tested by a real event?** Yes: heat waves 2003 (before), 2017 (580 deaths), 2025 (red alert, 1-2 July). No source found measuring whether OASIS yards reduced deaths. Paris 2025 had high excess deaths among capitals per Euronews, so measures did not clearly prevent it.
+- **GOOD**:
+  - OASIS: scales from 10 pilots to 75 (2022) to 130-208 depending on source; clear target of all 770 schools by 2050; schoolyards open to vulnerable people and neighbours (EEA/UIA).
+  - Co-designed with pupils and based on the Paris Resilience Strategy (EEA).
+  - 24 h access to 140 green spaces and cool rooms during alerts (Sortiraparis).
+  - Heat vulnerability mapping at fine scale exists (SpF study on Paris region).
+- **BAD**:
+  - Paris still had the highest heat-wave excess deaths among capitals studied (Euronews 2025).
+  - Heat inequality: Paris UHI exposure has a U-shaped relationship with income (Banque de France/INSEE working paper); French heat inequality coverage (Al Jazeera 2026). https://banque-france.fr/en/publications-and-statistics/publications/urban-heat-islands-and-inequalities-evidence-french-cities
+  - OASIS community stewardship ("OASIS Collectives") for after-hours management ran into trouble (UIA, text cut off); later phases (green walls, rainwater-absorbing surfaces) may be harder to sell (inkl/Guardian summary). Cost and delay numbers: not found.
+  - Flood funding not commensurate with stakes; flood risk not always in urban planning (OECD).
+  - Unsupervised Seine swimming: ~20 drownings reported in a French heatwave (news summary, scope unclear).
+- **Transferable lesson**: Convert existing sealed school and public yards into cool, unsealed, open-to-all refuges in every neighbourhood within walking distance, but do not rely on them alone: also retrofit the hot buildings where the vulnerable sleep.
+- **Proposed scores**: Hazard-proof 1 (relief plans; no building retrofits or location measures found). Smart 2 (alert-based cool rooms and mapped vulnerability). Sustainable 2 (OASIS built at 75-208 sites, unsealing and trees). Flair 3 (OASIS and Seine swimming, widely publicised).
+- **Fit as a hackathon pick**:
+  - ≥100k residents? Yes.
+  - ≥2 hazards ≥10k residents? Yes: heat and Seine flood (flood affected population number not found; from memory large).
+  - Safe ground inside boundary? Yes: Montmartre/Belleville heights (from memory).
+  - Sun/wind: moderate; no strong wind resource (from memory).
+  - 3D flythrough: very strong.
+- **Sources**: https://climate-adapt.eea.europa.eu/en/metadata/case-studies/paris-oasis-schoolyard-programme-france ; https://www.uia-initiative.eu/en/pdf/2732 ; https://www.inkl.com/news/green-space-in-every-schoolyard-the-radical-plan-to-cool-paris ; https://www.santepubliquefrance.fr/en/regions-et-territoires/ile-de-france/regional-bulletin/heat-waves-and-health-ile-de-france-region-bulletin-dated-july-9-2025 ; https://euronews.com/my-europe/2025/08/21/is-paris-europes-most-deadly-capital-during-heatwaves ; https://www.sortiraparis.com/en/news/in-paris/articles/330255-heatwave-cooled-rooms-paris-city ; https://www.oecd.org/governance/preventing-the-flooding-of-the-seine-in-the-paris-ile-de-france-region_9789264289932-en ; https://banque-france.fr/en/publications-and-statistics/publications/urban-heat-islands-and-inequalities-evidence-french-cities ; https://invs.santepubliquefrance.fr/en/node/33854 ; https://aljazeera.com/news/2026/7/6/we-have-nothing-to-cool-off-with-french-heatwave-exposes-inequalities

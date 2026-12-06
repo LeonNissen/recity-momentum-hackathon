@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="icon" href="data:,"/><title>Satellite model · Visual review</title></head>
+<body>
+  <header><a href="/explorer.html">← Map explorer</a><span>OUR SATELLITE MODEL</span><a class="tag" href="/landuse.html">Functional categories →</a></header>
+  <main>
+    <div class="intro"><div><p class="eyebrow">SENTINEL-2 · 10 M PER CELL</p><h1>See what the model sees</h1><p>Compare a real satellite image with our model’s land-cover prediction. Each city shown here was held out of that model’s training.</p></div><div class="legend" id="legend"></div></div>
+    <section class="toolbar" aria-label="Image selection">
+      <label>City<select id="city"></select></label><label>Scene year<select id="year"></select></label>
+      <label>Zoom<select id="zoom"><option value="1">Fit tile</option><option value="2">2× · scroll to inspect</option><option value="4">4× · scroll to inspect</option></select></label>
+      <div id="scene-info" aria-live="polite"></div>
+    </section>
+    <div id="error" role="alert" hidden></div>
+    <section class="panels" aria-label="Aligned image comparison">
+      <article><div class="panel-title"><span class="step">01</span><h2>Real satellite image</h2></div><div class="viewport"><img id="rgb" alt="Sentinel-2 true-colour satellite image"/></div><p>Observed colours · Sentinel-2</p></article>
+      <article><div class="panel-title"><span class="step">02</span><h2>Our model’s output</h2></div><div class="viewport"><img id="prediction" alt="Held-out U-Net prediction"/></div><p>One predicted class per cell · original U-Net</p></article>
+      <article><div class="panel-title"><span class="step">03</span><h2>Reference map</h2></div><div class="viewport"><img id="reference" alt="ESA WorldCover 2021 reference classes"/></div><p>ESA WorldCover 2021 · also model-derived</p></article>
+    </section>
+    <div class="assessment"><p id="metrics"></p><p>Images show exactly the same tile. Zoom and scroll are linked across all three views. Black or transparent edges have no image data.</p></div>
+    <section class="wipe-section"><div><h2>Image ↔ prediction</h2><p>Drag to reveal the predicted classes over the real image</p></div><div class="wipe" id="wipe"><img id="wipe-rgb" alt="Satellite image for comparison"/><img id="wipe-prediction" alt="Prediction revealed by comparison slider"/><div id="wipe-line"></div></div><label class="wipe-control">Reveal prediction<input id="reveal" type="range" min="0" max="100" value="50"/></label></section>
+    <section class="cases"><h2>Inspect the difficult cases</h2><p>These are known failure scenes, included so you can judge the limitations</p><div class="presets"><button data-city="kochi" data-year="2021">Kōchi · turbid water</button><button data-city="wellington" data-year="2025">Wellington · houses among trees</button><button data-city="hamburg" data-year="2025">Hamburg · port and industry</button><button data-city="new_orleans" data-year="2021">New Orleans · brown river</button></div><figure id="failure" hidden><img alt="Failure crop: satellite image, WorldCover reference and model output"/><figcaption>Worst-error crop for this scene · left: satellite, middle: reference, right: prediction</figcaption></figure></section>
+    <section class="finds"><h2>Finds inside hazard zones</h2><p>Selected high-confidence examples from this city, rather than a random accuracy sample. Yellow boxes mark the finds. Left: satellite image; right: prediction with the hazard zone highlighted.</p><div id="finds"></div></section>
+    <footer><a href="/landuse.html">Inspect the functional-category experiment →</a><p>Buildings, construction sites, parks and residential areas on held-out, high-resolution fMoW image crops</p><b>How to read these results</b><p>The colours describe land cover, not individual building footprints. “Green” includes trees, fields and parks. Bare ground is poorly detected, so building sites are not reliably found. Accuracy measures agreement with WorldCover 2021; real changes between years can count as errors. Hazard layers are applied after prediction.</p><details><summary>Source and training split</summary><p id="source"></p><p>Imagery: Copernicus Sentinel-2. Reference: ESA WorldCover 2021, CC BY 4.0. These are the original demo predictions, trained from scratch on the other seven cities’ 2021 images. The reference is a classification product, not a ground survey. No city selection is implied.</p></details></footer>
+  </main><script type="module" src="/src/satellite.js"></script>
+</body></html>

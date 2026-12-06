@@ -1,0 +1,24 @@
+{
+  "name": "seattle-60s-feedback-next",
+  "fps": 60,
+  "status": "Optional prepared edit handed to Florian at 04:35 PT; this workspace is parked and does not assemble",
+  "order": "Felix 03:50: gloomy Today, typed prompt, bright Proposed, forecast, children, storm, transit, hazards, aftermath",
+  "feedback": "runs/sync/film-v3-feedback-felix.md",
+  "shots": [
+    {"id":"intro","frames":180,"brand":"intro.mp4"},
+    {"id":"old-seattle","frames":120,"city":true,"owner":"gloomy-old-seattle","purpose":"Gloomy real Today, large Seattle, Washington title"},
+    {"id":"prompt-reveal","frames":180,"city":true,"owner":"prompt-reveal","purpose":"Exact typed prompt improve seattle, make no mistakes; Today to Proposed"},
+    {"id":"new-seattle","frames":120,"city":true,"owner":"title-flyover","purpose":"Bright actual Proposed skyline and landmarks"},
+    {"id":"forecast","frames":300,"owner":"opening-forecast","purpose":"Cinematic measurements/forecast threshold; historical replay, not a wired response"},
+    {"id":"children","frames":360,"city":true,"owner":"kids-rain-grove","purpose":"Rear follow and close angles in actual green Rain Grove; last angle darkens"},
+    {"id":"storm","frames":180,"city":true,"owner":"storm-approach","purpose":"Same city trees/buildings, storm arrives"},
+    {"id":"boarding","frames":300,"city":true,"owner":"train-boarding","purpose":"Visible people boarding the actual elevated Ring City train"},
+    {"id":"river","frames":240,"city":true,"owner":"hazards-real-model","purpose":"Real terrain/water scenario, correct return-period and plan labels"},
+    {"id":"landslide","frames":300,"city":true,"owner":"hazards-real-model","purpose":"Same-model forest/slope, solid earth; physical-model or illustration label as appropriate"},
+    {"id":"aftermath","frames":180,"city":true,"owner":"hazards-real-model","purpose":"Warm close view; proposal, not proof of survival"},
+    {"id":"all-hazards","frames":240,"city":true,"owner":"before-after-finale","purpose":"Simultaneous mapped hazards; not coupled physics or joint probability"},
+    {"id":"end-card","frames":300,"owner":"before-after-finale","purpose":"Current CSV exposure comparison; never lives saved"},
+    {"id":"other-cities","frames":300,"still":"v2-cities.png","title":"The Earth gets room.\nSeattle stays home.","note":"20-city input/exposure benchmark / not validated redesign outcomes"},
+    {"id":"outro","frames":300,"brand":"outro.mp4"}
+  ]
+}

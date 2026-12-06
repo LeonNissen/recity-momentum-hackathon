@@ -1,0 +1,41 @@
+[
+ {
+  "eval": "(async () => {\n  const sleep = (ms) => new Promise((r) => setTimeout(r, ms));\n  const until = async (ok, what) => { for (let i = 0; i < 900; i++) { if (ok()) return; await sleep(50); } throw new Error('timed out waiting for ' + what); };\n  await until(() => document.querySelectorAll('#tabs button').length > 1, 'city tabs');\n})()"
+ },
+ {
+  "focus": "#compare"
+ },
+ {
+  "start": true
+ },
+ {
+  "wait": 0.5
+ },
+ {
+  "move": "text=Hamburg"
+ },
+ {
+  "wait": 0.6
+ },
+ {
+  "scroll": 420
+ },
+ {
+  "wait": 1.2
+ },
+ {
+  "move": [
+   1200,
+   520
+  ]
+ },
+ {
+  "wait": 1.0
+ },
+ {
+  "scroll": 300
+ },
+ {
+  "wait": 1.5
+ }
+]

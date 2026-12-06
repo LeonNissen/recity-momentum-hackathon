@@ -1,0 +1,18 @@
+{
+  "note": "Render test (#i35). San Francisco is the test subject, not a city decision (#i2).",
+  "city": "san_francisco",
+  "seconds": 1,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "ease": "linear",
+  "labels": false,
+  "show": {
+    "buildingSet": "city",
+    "buildingColor": "height",
+    "showScene": true,
+    "showRaster": false
+  },
+  "from": { "center": [-122.4005, 37.7895], "zoom": 14.6, "pitch": 62, "bearing": -28 },
+  "to": { "center": [-122.4005, 37.7905], "zoom": 14.7, "pitch": 62, "bearing": -22 }
+}

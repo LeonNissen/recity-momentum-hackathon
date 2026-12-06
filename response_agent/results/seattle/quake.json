@@ -1,0 +1,199 @@
+{
+ "key": "seattle",
+ "style": "compact_sponge",
+ "report": "USGS Open-File Report 2021-1026, https://pubs.usgs.gov/of/2021/1026/ofr20211026_v1.1.pdf",
+ "settings": {
+  "telemetry_s": 2.0,
+  "delivery_s": 1.0,
+  "train_speed_kmh": 80.0,
+  "train_brake_ms2": 1.3,
+  "actions": {
+   "announce": {
+    "what": "loudspeaker and phone message: drop, cover, hold on",
+    "needs_s": 1.0,
+    "assets": null
+   },
+   "open_fire_station_doors": {
+    "what": "open the fire-station doors before the frames warp",
+    "needs_s": 10.0,
+    "assets": null
+   },
+   "close_gas_valves": {
+    "what": "shut the gas valves of districts in the liquefaction zone",
+    "needs_s": 10.0,
+    "assets": null
+   },
+   "stop_trains": {
+    "what": "brake every train to a stop",
+    "needs_s": 17.094017094017094,
+    "assets": "rail"
+   },
+   "hold_substations": {
+    "what": "block switching at substations in the liquefaction zone, crews stand clear",
+    "needs_s": 2.0,
+    "assets": "substations"
+   }
+  },
+  "inspection_teams": 50,
+  "buildings_per_team_day": 10,
+  "dock_reach_m": 3000.0,
+  "dock_min_gain": 100.0
+ },
+ "seconds": {
+  "seattle_fault": {
+   "title": "Shallow crustal quake under the city (Seattle Fault, about M7)",
+   "report": "the regions closest to the fault receive no warning before they experience shaking; the late-alert zone can range from a few tens of kilometers around the epicenter for crustal earthquakes",
+   "best": {
+    "warning_s": 0.0,
+    "usable_s": 0.0,
+    "finished": [],
+    "not_finished": [
+     "announce",
+     "open_fire_station_doors",
+     "close_gas_valves",
+     "stop_trains",
+     "hold_substations"
+    ],
+    "train_speed_at_shaking_kmh": 80.0
+   },
+   "typical": {
+    "warning_s": 0.0,
+    "usable_s": 0.0,
+    "finished": [],
+    "not_finished": [
+     "announce",
+     "open_fire_station_doors",
+     "close_gas_valves",
+     "stop_trains",
+     "hold_substations"
+    ],
+    "train_speed_at_shaking_kmh": 80.0
+   }
+  },
+  "deep_intraslab": {
+   "title": "Deep quake under Puget Sound (like Nisqually 2001, M6.8)",
+   "report": "first alert 11 seconds after the rupture begins; the maximum possible warning time in the regions of strong shaking would be about 15 seconds, and 50 percent of users would receive 10 seconds or less",
+   "best": {
+    "warning_s": 15.0,
+    "usable_s": 12.0,
+    "finished": [
+     "announce",
+     "open_fire_station_doors",
+     "close_gas_valves",
+     "hold_substations"
+    ],
+    "not_finished": [
+     "stop_trains"
+    ],
+    "train_speed_at_shaking_kmh": 23.839999999999996
+   },
+   "typical": {
+    "warning_s": 10.0,
+    "usable_s": 7.0,
+    "finished": [
+     "announce",
+     "hold_substations"
+    ],
+    "not_finished": [
+     "open_fire_station_doors",
+     "close_gas_valves",
+     "stop_trains"
+    ],
+    "train_speed_at_shaking_kmh": 47.24
+   }
+  },
+  "cascadia_m9": {
+   "title": "Offshore megathrust (Cascadia, M9)",
+   "report": "Seattle and Portland areas receive less than 50 seconds of warning at the lowest alert level; users alerted only for light damage and above typically less than 30 seconds even in great M9 earthquakes",
+   "best": {
+    "warning_s": 50.0,
+    "usable_s": 47.0,
+    "finished": [
+     "announce",
+     "open_fire_station_doors",
+     "close_gas_valves",
+     "stop_trains",
+     "hold_substations"
+    ],
+    "not_finished": [],
+    "train_speed_at_shaking_kmh": 0.0
+   },
+   "typical": {
+    "warning_s": 30.0,
+    "usable_s": 27.0,
+    "finished": [
+     "announce",
+     "open_fire_station_doors",
+     "close_gas_valves",
+     "stop_trains",
+     "hold_substations"
+    ],
+    "not_finished": [],
+    "train_speed_at_shaking_kmh": 0.0
+   }
+  }
+ },
+ "city": "Seattle",
+ "style_title": "Compact sponge city",
+ "sources": [
+  "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+  "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+  "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+  "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+  "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+  "data/toolkit/20261206T024800Z-export_features-ea847c/substations_fc315b3e.geojson",
+  "data/toolkit/20261206T024759Z-export_features-6f56dd/railways_e69b56d7.geojson",
+  "data/exposure/seattle-building-flags.csv",
+  "tools/styles.json"
+ ],
+ "call_ids": [
+  "8057e9fd01d762ba",
+  "708d7abb87db6deb",
+  "9ea99f75ea2cd102",
+  "965543ae744133ee",
+  "e5c185c075cb8d35",
+  "dc92b3a3510442c8",
+  "534d8e077a8321ab"
+ ],
+ "shaking": {
+  "residents": 709946.10634958,
+  "residents_in_the_quake_zone": 709946.10634958
+ },
+ "assets": {
+  "rail": {
+   "cells_under_passenger_rail": 712,
+   "of_them_in_liquefaction_zone": 210
+  },
+  "substations": {
+   "count": 30,
+   "in_liquefaction_zone": 5
+  }
+ },
+ "liquefaction": {
+  "residents_in_zone_plan": 0.0,
+  "residents_in_zone_today": 81020.4018939476
+ },
+ "triage": {
+  "cells": 0,
+  "residents": 0.0,
+  "buildings": 0,
+  "buildings_per_day": 500,
+  "days_to_inspect_all": 0.0,
+  "days_until_half_the_residents_are_cleared": 0.0,
+  "first_cells": []
+ },
+ "triage_today": {
+  "cells": 3294,
+  "residents": 81020.40189394758,
+  "buildings": 27501,
+  "buildings_per_day": 500,
+  "days_to_inspect_all": 56.0,
+  "days_until_half_the_residents_are_cleared": 9.0
+ },
+ "docks": {
+  "candidate_cells": 642,
+  "sites": [],
+  "residents_covered": 0.0,
+  "residents_coverable_with_every_candidate": 0.0
+ }
+}

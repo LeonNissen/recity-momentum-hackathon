@@ -1,0 +1,471 @@
+{
+  "sourceCommit": "c6c098f4",
+  "designSha256": "c252928356b7ae0890f6802112dce144562e0b1a8c3baffd2c92fa4ef98ef0b0",
+  "units": "metres",
+  "up": "Y",
+  "pivot": "horizontal AABB centre at minimum Y; translate source by negative sourceOffset",
+  "materials": "Original vertex colours; named lit structure/planting and unlit lighting layers",
+  "assets": [
+    {
+      "id": "tower-1-gateway",
+      "file": "tower-1-gateway.glb",
+      "bytes": 877096,
+      "sha256": "f8d6517789002f5633669f2ae71d45ffada3c4b0026c8adfa4109166c0629a9f",
+      "triangles": 36472,
+      "bounds": {
+        "min": [
+          -101.73997497558594,
+          0,
+          -67.70973205566406
+        ],
+        "max": [
+          101.73997497558594,
+          480.6516418457031,
+          67.70973205566406
+        ]
+      },
+      "sourceOffset": [
+        -319.8396759033203,
+        -0.6738110780715942,
+        -117.99999809265137
+      ],
+      "kind": "tower",
+      "site": 1,
+      "parameters": {
+        "x": -335,
+        "z": -118,
+        "r": 77,
+        "h": 465,
+        "lean": 69,
+        "twist": 1.3,
+        "style": "gateway",
+        "floors": 93
+      }
+    },
+    {
+      "id": "tower-2-gateway",
+      "file": "tower-2-gateway.glb",
+      "bytes": 818836,
+      "sha256": "9b2cb1bfbddd6b35defd787566136e8b636f29da6942bffd190bdf7a15c14dba",
+      "triangles": 33984,
+      "bounds": {
+        "min": [
+          -96.1638412475586,
+          0,
+          -61.82965087890625
+        ],
+        "max": [
+          96.1638412475586,
+          434.7901611328125,
+          61.82965087890625
+        ]
+      },
+      "sourceOffset": [
+        -96.42430678009987,
+        -0.6722740530967712,
+        -117.99999809265137
+      ],
+      "kind": "tower",
+      "site": 2,
+      "parameters": {
+        "x": -79,
+        "z": -118,
+        "r": 69,
+        "h": 419,
+        "lean": -69,
+        "twist": -1.3,
+        "style": "gateway",
+        "floors": 84
+      }
+    },
+    {
+      "id": "tower-3-spire",
+      "file": "tower-3-spire.glb",
+      "bytes": 643928,
+      "sha256": "45cd51a570e2077286e7ed7066626e2662e43058053ee88ee813fcee58fe25cb",
+      "triangles": 26512,
+      "bounds": {
+        "min": [
+          -73.10516357421875,
+          0,
+          -57.6038818359375
+        ],
+        "max": [
+          73.10516357421875,
+          338.8299255371094,
+          57.6038818359375
+        ]
+      },
+      "sourceOffset": [
+        -827,
+        -0.8299241662025452,
+        -232
+      ],
+      "kind": "tower",
+      "site": 3,
+      "parameters": {
+        "x": -827,
+        "z": -232,
+        "style": "spire",
+        "r": 62,
+        "h": 268,
+        "lean": -32,
+        "twist": 1.7,
+        "floors": 54
+      }
+    },
+    {
+      "id": "tower-4-terraces",
+      "file": "tower-4-terraces.glb",
+      "bytes": 514796,
+      "sha256": "e38602911b7ae5c8337c1b047f42a181d0ce819650cd635da3ea54fb7c2fa56f",
+      "triangles": 20968,
+      "bounds": {
+        "min": [
+          -70.989990234375,
+          0,
+          -56.017486572265625
+        ],
+        "max": [
+          70.989990234375,
+          177.480224609375,
+          56.017486572265625
+        ]
+      },
+      "sourceOffset": [
+        -1310,
+        -0.6663062572479248,
+        -334
+      ],
+      "kind": "tower",
+      "site": 4,
+      "parameters": {
+        "x": -1310,
+        "z": -334,
+        "style": "terraces",
+        "r": 53,
+        "h": 162,
+        "lean": 8,
+        "twist": -0.8,
+        "floors": 33
+      }
+    },
+    {
+      "id": "tower-5-sail",
+      "file": "tower-5-sail.glb",
+      "bytes": 692476,
+      "sha256": "e5818e90ec78ac902ba62c61a36ddc5bdecddd5dfdbaaff22a7df8ffc4b67bce",
+      "triangles": 28564,
+      "bounds": {
+        "min": [
+          -72.24368286132812,
+          0,
+          -67.76700592041016
+        ],
+        "max": [
+          72.24368286132812,
+          344.248291015625,
+          67.76700592041016
+        ]
+      },
+      "sourceOffset": [
+        444.1754455566406,
+        -0.8367373943328857,
+        31.627967834472656
+      ],
+      "kind": "tower",
+      "site": 5,
+      "parameters": {
+        "x": 437,
+        "z": 32,
+        "style": "sail",
+        "r": 66,
+        "h": 306,
+        "lean": 35,
+        "twist": 2.1,
+        "floors": 62
+      }
+    },
+    {
+      "id": "tower-6-terraces",
+      "file": "tower-6-terraces.glb",
+      "bytes": 571640,
+      "sha256": "66d81649d10174a907f7f4006fdcea336a78291fb4ad5a22c744f41c39bc24b9",
+      "triangles": 23396,
+      "bounds": {
+        "min": [
+          -73.25,
+          0,
+          -57.712493896484375
+        ],
+        "max": [
+          73.25,
+          221.8116455078125,
+          57.712493896484375
+        ]
+      },
+      "sourceOffset": [
+        742,
+        -0.677475094795227,
+        199
+      ],
+      "kind": "tower",
+      "site": 6,
+      "parameters": {
+        "x": 742,
+        "z": 199,
+        "style": "terraces",
+        "r": 55,
+        "h": 206,
+        "lean": 20,
+        "twist": -1,
+        "floors": 42
+      }
+    },
+    {
+      "id": "tower-7-spire",
+      "file": "tower-7-spire.glb",
+      "bytes": 777324,
+      "sha256": "16b65ade650e209abe871333c6d7a20012288aa90f36a86f3a89511e815dd5ba",
+      "triangles": 32248,
+      "bounds": {
+        "min": [
+          -87.1043701171875,
+          0,
+          -68.10330963134766
+        ],
+        "max": [
+          87.1043701171875,
+          456.6849670410156,
+          68.10330963134766
+        ]
+      },
+      "sourceOffset": [
+        1180,
+        -0.684964120388031,
+        241.99999237060547
+      ],
+      "kind": "tower",
+      "site": 7,
+      "parameters": {
+        "x": 1180,
+        "z": 242,
+        "style": "spire",
+        "r": 76,
+        "h": 386,
+        "lean": -62,
+        "twist": 1.4,
+        "floors": 78
+      }
+    },
+    {
+      "id": "tower-8-sail",
+      "file": "tower-8-sail.glb",
+      "bytes": 709300,
+      "sha256": "27d01a8dd9f10f985631019a26aeab519d0c4c97c83435db13cc2b610533a853",
+      "triangles": 29320,
+      "bounds": {
+        "min": [
+          -66.39208221435547,
+          0,
+          -58.13214111328125
+        ],
+        "max": [
+          66.39208221435547,
+          366.911865234375,
+          58.13214111328125
+        ]
+      },
+      "sourceOffset": [
+        203.9869155883789,
+        -0.6067034602165222,
+        -748.7210693359375
+      ],
+      "kind": "tower",
+      "site": 8,
+      "parameters": {
+        "x": 197,
+        "z": -752,
+        "style": "sail",
+        "r": 60,
+        "h": 332,
+        "lean": 30,
+        "twist": -1.5,
+        "floors": 67
+      }
+    },
+    {
+      "id": "tower-9-terraces",
+      "file": "tower-9-terraces.glb",
+      "bytes": 643976,
+      "sha256": "f3d6849fd5b92aed09179c886deff710d4e636c6408c71af2854d759a171ee13",
+      "triangles": 26516,
+      "bounds": {
+        "min": [
+          -81.15997314453125,
+          0,
+          -63.64501953125
+        ],
+        "max": [
+          81.15997314453125,
+          293.7014465332031,
+          63.64501953125
+        ]
+      },
+      "sourceOffset": [
+        -663,
+        -0.6226456761360168,
+        -927
+      ],
+      "kind": "tower",
+      "site": 9,
+      "parameters": {
+        "x": -663,
+        "z": -927,
+        "style": "terraces",
+        "r": 62,
+        "h": 278,
+        "lean": 16,
+        "twist": 1.1,
+        "floors": 56
+      }
+    },
+    {
+      "id": "gateway-pair-bridges",
+      "file": "gateway-pair-bridges.glb",
+      "bytes": 1736752,
+      "sha256": "3d07a900db86f2da7dfebb11051727468781100ab52718845efec8c819afc1f3",
+      "triangles": 72236,
+      "bounds": {
+        "min": [
+          -210.6595916748047,
+          0,
+          -67.70973205566406
+        ],
+        "max": [
+          210.6595916748047,
+          480.6516418457031,
+          67.70973205566406
+        ]
+      },
+      "sourceOffset": [
+        -210.92005720734596,
+        -0.6738110780715942,
+        -117.99999809265137
+      ],
+      "kind": "paired towers",
+      "bridgesY": [
+        184,
+        367
+      ],
+      "sites": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "bay-line-station",
+      "file": "bay-line-station.glb",
+      "bytes": 99120,
+      "sha256": "19c901ec402b6bbaa496c6369a368785aee1b200fa18c8eb64b8f2ee8c74b4bc",
+      "triangles": 3920,
+      "bounds": {
+        "min": [
+          -348.33184814453125,
+          0,
+          -242.34817504882812
+        ],
+        "max": [
+          348.33184814453125,
+          81.10594940185547,
+          242.34817504882812
+        ]
+      },
+      "sourceOffset": [
+        -382.1766872406006,
+        -6,
+        324.1001319885254
+      ],
+      "kind": "elevated rail segment and station",
+      "stationT": 0.405,
+      "sourceStation": [
+        -397.44981967264613,
+        51.10594800249678,
+        395.58621112078123
+      ],
+      "routeSampleRange": [
+        70,
+        110
+      ],
+      "routeSampleCount": 220
+    },
+    {
+      "id": "tidal-island",
+      "file": "tidal-island.glb",
+      "bytes": 133600,
+      "sha256": "8ec50e3397814021b8531276297adf9b3ca3c5a957307c82a5cc0ef337025e85",
+      "triangles": 5352,
+      "bounds": {
+        "min": [
+          -131.14349365234375,
+          0,
+          -93.72683715820312
+        ],
+        "max": [
+          131.14349365234375,
+          24.426109313964844,
+          93.72683715820312
+        ]
+      },
+      "sourceOffset": [
+        -397.4498291015625,
+        -6,
+        395.5862121582031
+      ],
+      "kind": "island",
+      "stationT": 0.405,
+      "sourceCentre": [
+        -397.44981967264613,
+        395.58621112078123
+      ],
+      "radii": [
+        122,
+        65
+      ],
+      "note": "Original shelves and seeded planting; standalone seed starts at 2080"
+    },
+    {
+      "id": "pier-ring-great-wheel",
+      "file": "pier-ring-great-wheel.glb",
+      "bytes": 95416,
+      "sha256": "f5c31dabbbdcb722dfdeab06a6bdef7662b2c81727086bd4690d828ecb379277",
+      "triangles": 3660,
+      "bounds": {
+        "min": [
+          -33,
+          0,
+          -68
+        ],
+        "max": [
+          33,
+          64.56170654296875,
+          68
+        ]
+      },
+      "sourceOffset": [
+        205,
+        -6,
+        271
+      ],
+      "kind": "pier ring",
+      "sourceCentre": [
+        206,
+        31,
+        304
+      ],
+      "radius": 27,
+      "note": "Historical source identifies this as Seattle Great Wheel, not a separate sculpture"
+    }
+  ],
+  "totalBytes": 8314260
+}

@@ -1,0 +1,255 @@
+{
+  "status": "Parked for Florian on Felix handover; current-plan packed scene not yet visually rendered",
+  "current_model_source_receipt": "current-model-source.json",
+  "current_model_commit": "0f29bc5ef65ac5963fcf021b7543e0bd56d770ba",
+  "model_coordinate_frame": "Original Seattle local UTM metres, x east, y north, z elevation",
+  "model_origin_utm": [
+    549454.2532220489,
+    5272894.036786707
+  ],
+  "packed_scene": {
+    "path": "/Users/felix/Code/momentum-resilient-city/runs/film/v4-scenes/train-boarding/quality-v2/train-boarding-packed.blend",
+    "sha256": "5cadeb1e00b74931d032bfaea4ede84504e7a022f74eb5de601f44fef4501abc",
+    "bytes": 97157461,
+    "all_image_textures_packed": true,
+    "width": 1920,
+    "height": 1080,
+    "samples": 64,
+    "native_fps": 24,
+    "frames": [
+      1,
+      192
+    ],
+    "duration_seconds": 8,
+    "rendered_current_plan": false
+  },
+  "station": "T03",
+  "camera_poses": [
+    {
+      "frame": 1,
+      "seconds": 0.0,
+      "location_model_m": [
+        2000.73779296875,
+        6605.0986328125,
+        101.31678771972656
+      ],
+      "rotation_quaternion_wxyz": [
+        0.2854427099227905,
+        0.2824748754501343,
+        -0.644191324710846,
+        -0.6509592533111572
+      ],
+      "look_direction": [
+        0.7355186939239502,
+        -0.6774238348007202,
+        -0.010450959205627441
+      ],
+      "heading_degrees_clockwise_from_UTM_north": 132.6455401669238,
+      "lens_mm": 28.0,
+      "clip_end_m": 350000.0
+    },
+    {
+      "frame": 51,
+      "seconds": 2.0833333333333335,
+      "location_model_m": [
+        2000.829345703125,
+        6604.84375,
+        101.32589721679688
+      ],
+      "rotation_quaternion_wxyz": [
+        0.28982222080230713,
+        0.2864655554294586,
+        -0.6419603228569031,
+        -0.6494824886322021
+      ],
+      "look_direction": [
+        0.7442174553871155,
+        -0.6678358316421509,
+        -0.011648863554000854
+      ],
+      "heading_degrees_clockwise_from_UTM_north": 131.90374025987035,
+      "lens_mm": 28.0,
+      "clip_end_m": 350000.0
+    },
+    {
+      "frame": 120,
+      "seconds": 4.958333333333333,
+      "location_model_m": [
+        2000.9556884765625,
+        6604.4921875,
+        101.33844757080078
+      ],
+      "rotation_quaternion_wxyz": [
+        0.2962131202220917,
+        0.29227134585380554,
+        -0.6386544704437256,
+        -0.6472678184509277
+      ],
+      "look_direction": [
+        0.7567113041877747,
+        -0.6536117196083069,
+        -0.0133957639336586
+      ],
+      "heading_degrees_clockwise_from_UTM_north": 130.81891404170327,
+      "lens_mm": 28.0,
+      "clip_end_m": 350000.0
+    },
+    {
+      "frame": 121,
+      "seconds": 5.0,
+      "location_model_m": [
+        1982.8951416015625,
+        6695.5947265625,
+        104.66300201416016
+      ],
+      "rotation_quaternion_wxyz": [
+        0.09731937199831009,
+        0.093618243932724,
+        -0.6869198083877563,
+        -0.7140768766403198
+      ],
+      "look_direction": [
+        0.2674024701118469,
+        -0.9628053903579712,
+        -0.03875366970896721
+      ],
+      "heading_degrees_clockwise_from_UTM_north": 164.47829068205465,
+      "lens_mm": 28.0,
+      "clip_end_m": 350000.0
+    },
+    {
+      "frame": 169,
+      "seconds": 7.0,
+      "location_model_m": [
+        1983.16552734375,
+        6694.841796875,
+        104.66300201416016
+      ],
+      "rotation_quaternion_wxyz": [
+        0.09802444279193878,
+        0.09440117329359055,
+        -0.6872158050537109,
+        -0.7135923504829407
+      ],
+      "look_direction": [
+        0.26945579051971436,
+        -0.9622766375541687,
+        -0.037645697593688965
+      ],
+      "heading_degrees_clockwise_from_UTM_north": 164.3567413794141,
+      "lens_mm": 28.0,
+      "clip_end_m": 350000.0
+    },
+    {
+      "frame": 192,
+      "seconds": 7.958333333333333,
+      "location_model_m": [
+        1983.295166015625,
+        6694.48095703125,
+        104.66300201416016
+      ],
+      "rotation_quaternion_wxyz": [
+        0.0983477532863617,
+        0.09476076066493988,
+        -0.687351405620575,
+        -0.713369607925415
+      ],
+      "look_direction": [
+        0.2703978419303894,
+        -0.9620321989059448,
+        -0.03713689744472504
+      ],
+      "heading_degrees_clockwise_from_UTM_north": 164.30095012602447,
+      "lens_mm": 28.0,
+      "clip_end_m": 350000.0
+    }
+  ],
+  "camera_cut_frame": 121,
+  "departure_clear_sight_lines": 8,
+  "departure_heading_degrees": 164.47828821006172,
+  "rainier_bearing_degrees": 154.44553810481528,
+  "grounding_checks": {
+    "count": 576,
+    "max_error_m": 7.62939453125e-06
+  },
+  "shared_look": {
+    "model_commit": "0f29bc5ef65ac5963fcf021b7543e0bd56d770ba",
+    "mode": "proposed",
+    "water_materials": [
+      "pond",
+      "water"
+    ],
+    "terrain": {
+      "object": "Georeferenced Olympics Cascades Rainier / USGS via Mapzen",
+      "faces": 588194,
+      "heading_degrees_clockwise_from_UTM_north": 132.6455401669238,
+      "geography": "Olympics west, Cascades east, Rainier southeast; all fixed at surveyed lon/lat, no camera-relative mountains",
+      "city_crop_gap_filled_with_original_DEM": true
+    },
+    "near_camera_meshes_smoothed": 6,
+    "fuller_tree_instances_at_original_centres": 0,
+    "aa": "Blackman-Harris 1.5px, >=64 full samples, Cycles denoising",
+    "samples": 64
+  },
+  "historical_stills": [
+    {
+      "file": "look-proof-boarding-start.jpg",
+      "frame": 1,
+      "native_width": 1920,
+      "native_height": 1080,
+      "samples": 64,
+      "source_model_commit": "1788abd986283f56e315165dc73e4074fa8b4ea6",
+      "status": "Historical-plan look/composition reference only; not current-plan footage",
+      "jpeg_sha256": "59ec577521a95a2fd15801804236a1cbb62b0ab5c05e62b6d757b86770f2c83e"
+    },
+    {
+      "file": "look-proof-boarding-mid.jpg",
+      "frame": 51,
+      "native_width": 1920,
+      "native_height": 1080,
+      "samples": 64,
+      "source_model_commit": "1788abd986283f56e315165dc73e4074fa8b4ea6",
+      "status": "Historical-plan look/composition reference only; not current-plan footage",
+      "jpeg_sha256": "07d809844ef88b89d31dea23f8c3b523f94c441847f69a8d17002b3bb0a94f9e"
+    },
+    {
+      "file": "look-proof-departure-old-camera.jpg",
+      "frame": 169,
+      "native_width": 1920,
+      "native_height": 1080,
+      "samples": 64,
+      "source_model_commit": "1788abd986283f56e315165dc73e4074fa8b4ea6",
+      "status": "Historical-plan look/composition reference only; not current-plan footage",
+      "jpeg_sha256": "b769cd98fb1e57c2c0eb67967ab9871c796c9cedaaf6001d56757f73817a0d39"
+    }
+  ],
+  "historical_gpu_proof": {
+    "app_id": "ap-Pcj7mUHBcndqcnI37ZVx0O",
+    "status": "completed/stopped",
+    "local_receipt": "/Users/felix/Code/momentum-resilient-city/runs/film/v4-scenes/train-boarding/quality-v1/gpu-proof/receipt.json",
+    "configured_compute_ceiling_usd": 1.6414666666666669,
+    "workspace_metered_before_usd": 46.32,
+    "workspace_metered_after_usd": 46.81,
+    "workspace_billed_usd": 0,
+    "cost_note": "Workspace delta includes concurrent peers and billing lag, not isolated own spend",
+    "displayed_per_app_metered_rows_provisional": [
+      {
+        "object_id": "ap-Pcj7mUHBcndqcnI37ZVx0O",
+        "description": "momentum-film-render",
+        "environment": "main",
+        "interval_start": "2026-12-06T00:00:00",
+        "cost": "0.07660645"
+      }
+    ],
+    "stopped_state_verified": {
+      "state": "stopped",
+      "tasks": 0
+    }
+  },
+  "shared_terrain": {
+    "path": "runs/film/v4-scenes/modal-proof/terrain/seattle-horizon.npz",
+    "credit": "3DEP, GMTED2010 and SRTM terrain data courtesy of the U.S. Geological Survey; global ETOPO1 terrain data U.S. NOAA; distributed by Mapzen"
+  },
+  "no_full_film_assembly": true,
+  "no_shared_edit_changes": true
+}

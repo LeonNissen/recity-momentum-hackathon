@@ -1,0 +1,172 @@
+{
+ "_shared": {
+  "margin_cells": {
+   "value": 0,
+   "status": "assumption; off by default, on for Seattle (by_city)",
+   "why": "Cells around every cell a flood or the wildfire zone touches that take no new homes. 0 reproduces the plans of #i53; 1 (100 m) is the stricter rule tools/stress.py tests (docs/design/seattle/stress-test.md). Switched on for Seattle on 5 December (docs/decisions.md)"
+  },
+  "receive_outside": {
+   "value": [
+    "flood_river",
+    "flood_coast"
+   ],
+   "status": "assumption; both floods by default, all five zones for Seattle (by_city)",
+   "why": "Zones whose cells take no new homes. With the floods alone the solver may put arriving residents on a cell that a landslide or liquefaction zone touches, as long as no hazard row rises (docs/research/seattle-design.md)"
+  },
+  "by_city": {
+   "value": {
+    "seattle": {
+     "style_rules": {
+      "compact_sponge": {
+       "empty_hazard_zones": true,
+       "exclude_grassland": false
+      }
+     },
+     "margin_cells": 1,
+     "receive_outside": [
+      "flood_river",
+      "flood_coast",
+      "liquefaction",
+      "landslide",
+      "wildfire"
+     ],
+     "receiving_classes": [
+      "built-up"
+     ],
+     "require_zero_residual_styles": [
+      "compact_sponge"
+     ]
+    }
+   },
+   "status": "team decisions, 5 and 6 December (docs/decisions.md)",
+   "why": "Settings of one city laid over the shared ones (designer.rules_of_city). Seattle: new homes outside all five worst-case zones and one cell (100 m) away from the flood and wildfire zones. The plans of the other cities stay as they were; 6 December 01:20 PT: built-up-only receiving ground, zero optimisation tolerance, required zero scored residents for the shown compact_sponge plan. All prior height, margin, edge, heritage and rail rules retained"
+  },
+  "edge_m": {
+   "value": 300,
+   "status": "assumption",
+   "why": "New districts grow from the edge of today's town: a receiving cell lies within 300 m of a cell with at least 20 residents today. Without it the solver opens an isolated block in the hills north of K\u014dchi (map in docs/research/rehousing-solver.md)"
+  },
+  "residential_share": {
+   "value": 0.5,
+   "status": "assumption",
+   "why": "Share of a receiving cell's buildable ground that carries homes; the rest is streets, squares and services. The capacity check of docs/research/city-design-principles.md uses the same 0.5"
+  },
+  "floor_m2_per_person": {
+   "value": "energy_constants.json floor_m2_per_person for the city's country",
+   "status": "assumption, see #i47"
+  },
+  "storey_m": {
+   "value": 3.0,
+   "status": "assumption",
+   "why": "Floor-to-floor height of a residential storey"
+  },
+  "measures": {
+   "value": {
+    "min_share": 0.5,
+    "order": [
+     "flood_coast",
+     "flood_river",
+     "liquefaction",
+     "landslide",
+     "wildfire"
+    ],
+    "by_hazard": {
+     "flood_coast": {
+      "measure": "tidal marsh",
+      "what": "Marsh that takes the storm tide and its waves; the first row can be opened to the sea later",
+      "source": "docs/research/sea-the-change-thesis.md (living shoreline, RQ3); docs/research/city-lessons.md (rule 5, tidal marsh)"
+     },
+     "flood_river": {
+      "measure": "wetland and pond chain",
+      "what": "Flood plain as wetland with a chain of ponds that fills when the river rises",
+      "source": "docs/research/city-lessons.md (rule 5: Spiegelwaal, Enghave Park); docs/research/sea-the-change-thesis.md (pond chain)"
+     },
+     "liquefaction": {
+      "measure": "groundwater canals and ponds",
+      "what": "Open canals and ponds that hold the groundwater down in old fill",
+      "source": "docs/research/sea-the-change-thesis.md (placement rules: groundwater canal, artificial pond; impact claim on soil stability)"
+     },
+     "liquefaction_at_the_water": {
+      "measure": "salt marsh",
+      "what": "Liquefiable fill that the coastal flood also reaches: a salt marsh at the water's edge",
+      "source": "docs/research/sea-the-change-thesis.md (salt-marsh barrier, RQ3)"
+     },
+     "landslide": {
+      "measure": "root forest with terraces",
+      "what": "Forest whose roots hold the slope, with terraces and trails",
+      "source": "docs/research/city-lessons.md (rule 6: landslide zones become forest)"
+     },
+     "wildfire": {
+      "measure": "firebreak orchard and meadow",
+      "what": "Low, watered planting between the wild vegetation and the homes",
+      "source": "docs/research/city-lessons.md (Athens, Mati 2018); tools/protect.py (wildfire edge ring, #i65)"
+     }
+    },
+    "none": "the style's own use"
+   },
+   "status": "assumption",
+   "why": "#i77: each emptied cell gets the measure of the hazard it was emptied for. Generalised from the placement rules of Anna Hinge's Marina thesis (docs/research/sea-the-change-thesis.md) and rules 5 and 6 of docs/research/city-lessons.md. The thesis places ponds and canals by groundwater depth; the toolkit has no groundwater layer, so liquefiable ground stands in for shallow groundwater"
+  }
+ },
+ "garden": {
+  "title": "Garden city",
+  "idea": "Low houses among trees: Freiburg Vauban's density, Pattern Language's four-storey limit, a third of the new ground kept as tree cover (3-30-300).",
+  "cap": 130,
+  "site_coverage": 0.3,
+  "max_floors": 4,
+  "green_reserve": 0.3,
+  "freed_land_becomes": "forest",
+  "sources": [
+   "Freiburg Vauban about 125 to 135 p/ha (docs/research/city-design-principles.md, Freiburg city information board)",
+   "Pattern Language four-storey limit (docs/research/city-design-principles.md, F10)",
+   "30% tree canopy per district, 3-30-300 and EU Nature Restoration Regulation Art. 8 (docs/research/city-design-principles.md, S7)"
+  ],
+  "freed_dry_land_becomes": "forest",
+  "freed_land_becomes_note": "freed_land_becomes: emptied cells at least half in a flood zone; freed_dry_land_becomes: the others"
+ },
+ "sponge": {
+  "title": "Sponge city",
+  "idea": "Mid-rise blocks on dry ground; the emptied flood plain becomes wetland and water squares that fill when the worst case comes (Rotterdam, Copenhagen, Nijmegen).",
+  "cap": 200,
+  "site_coverage": 0.4,
+  "max_floors": 5,
+  "green_reserve": 0.1,
+  "freed_land_becomes": "wetland",
+  "sources": [
+   "UN-Habitat sustainable-neighbourhood band 150 to 600 p/ha (docs/research/rehousing-verification.md)",
+   "London Plan: 4 to 5 storeys, about 130 dwellings/ha (docs/research/rehousing-verification.md)",
+   "Water squares and room for the river: Rotterdam, Copenhagen, Nijmegen (docs/research/city-adaptation.md)"
+  ],
+  "freed_dry_land_becomes": "park",
+  "freed_land_becomes_note": "freed_land_becomes: emptied cells at least half in a flood zone; freed_dry_land_becomes: the others"
+ },
+ "compact": {
+  "title": "Compact city",
+  "idea": "Perimeter blocks of six to eight storeys like Barcelona's Eixample: the most people on the least dry ground, parks where the floods were.",
+  "cap": 350,
+  "site_coverage": 0.5,
+  "max_floors": 8,
+  "green_reserve": 0.0,
+  "freed_land_becomes": "park",
+  "sources": [
+   "Barcelona Eixample about 36,000/km2 gross with 6 to 8 storeys (docs/research/city-design-principles.md)",
+   "4 to 8 storey perimeter blocks deliver about 230 to 400 people/ha (docs/research/rehousing-verification.md)"
+  ],
+  "freed_dry_land_becomes": "park",
+  "freed_land_becomes_note": "freed_land_becomes: emptied cells at least half in a flood zone; freed_dry_land_becomes: the others"
+ },
+ "compact_sponge": {
+  "title": "Compact sponge city",
+  "idea": "The designer loop's combination: Eixample-like blocks on dry ground (compact's hazard reduction) and the emptied flood plain as wetland and water squares (sponge's flood scene). Density and what emptied land becomes are independent settings.",
+  "cap": 350,
+  "site_coverage": 0.5,
+  "max_floors": 8,
+  "green_reserve": 0.1,
+  "freed_land_becomes": "wetland",
+  "freed_dry_land_becomes": "park",
+  "freed_land_becomes_note": "freed_land_becomes: emptied cells at least half in a flood zone; freed_dry_land_becomes: the others",
+  "sources": [
+   "Compact and sponge entries above; the 10% green reserve as in the sponge city"
+  ]
+ }
+}

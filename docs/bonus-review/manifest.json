@@ -1,0 +1,7533 @@
+{
+ "protocol": "prediction-visible-human-v1",
+ "seed": 20261206,
+ "draw_algorithm": "Python random.Random(seed).sample(sorted(find_ids), 10), without replacement",
+ "finds_sha256": "9740948ec670bbb7f5667b69ed9e4ff8ce49e4cbb1286029df1deebac9cbefc1",
+ "finds_geojson_sha256": "ad47c2f6855a1585f397396fed49a02d9eb9f1b6d9650f3162c80f89fa140408",
+ "draw": [
+  "seattle-010",
+  "seattle-059",
+  "seattle-069",
+  "seattle-085",
+  "seattle-031",
+  "seattle-097",
+  "seattle-081",
+  "seattle-093",
+  "seattle-040",
+  "seattle-046"
+ ],
+ "population": [
+  "seattle-001",
+  "seattle-002",
+  "seattle-004",
+  "seattle-005",
+  "seattle-006",
+  "seattle-007",
+  "seattle-008",
+  "seattle-009",
+  "seattle-010",
+  "seattle-011",
+  "seattle-012",
+  "seattle-013",
+  "seattle-014",
+  "seattle-023",
+  "seattle-024",
+  "seattle-026",
+  "seattle-027",
+  "seattle-028",
+  "seattle-029",
+  "seattle-030",
+  "seattle-031",
+  "seattle-038",
+  "seattle-040",
+  "seattle-042",
+  "seattle-046",
+  "seattle-047",
+  "seattle-051",
+  "seattle-052",
+  "seattle-053",
+  "seattle-054",
+  "seattle-055",
+  "seattle-056",
+  "seattle-057",
+  "seattle-058",
+  "seattle-059",
+  "seattle-061",
+  "seattle-062",
+  "seattle-063",
+  "seattle-064",
+  "seattle-065",
+  "seattle-066",
+  "seattle-069",
+  "seattle-070",
+  "seattle-072",
+  "seattle-073",
+  "seattle-074",
+  "seattle-075",
+  "seattle-076",
+  "seattle-077",
+  "seattle-079",
+  "seattle-080",
+  "seattle-081",
+  "seattle-082",
+  "seattle-083",
+  "seattle-084",
+  "seattle-085",
+  "seattle-086",
+  "seattle-087",
+  "seattle-090",
+  "seattle-091",
+  "seattle-092",
+  "seattle-093",
+  "seattle-096",
+  "seattle-097",
+  "seattle-099"
+ ],
+ "evidence": {
+  "seattle-001": {
+   "find": {
+    "id": "seattle-001",
+    "city": "seattle",
+    "rank": 1,
+    "tile": "seattle_r0c1",
+    "class": "green",
+    "hazards": {
+     "landslide": 1.0,
+     "wildfire": 1.0
+    },
+    "hazard_values": {
+     "landslide": 1.0,
+     "wildfire": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.973,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17288,
+    "lon": -122.35836,
+    "lat": 47.56005,
+    "box": [
+     -122.359076,
+     47.559326,
+     -122.357638,
+     47.560764
+    ],
+    "worldcover_same_class_share": 1.0,
+    "chip": "finds/seattle_001.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "cf791b96b8271796",
+    "label_call_id": "d73b0f971009a8cd"
+   },
+   "aerial": {
+    "item": "wa_m_4712230_sw_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.359795,
+     47.558606999999995,
+     -122.35691899999999,
+     47.561482999999996
+    ],
+    "pixels": [
+     400,
+     593
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712230_sw_10_060_20231007_20240209.tif",
+    "sha256": "c314d76af03fa2ebb4f50af9c9d7bdd544a5bc257bbbd2fb8ef3cdd66cdc03c7"
+   },
+   "chip_sha256": "f298c996b9690315e0f14a64e56837ab144e83efacb40e7c6f2c2df99b9239c4",
+   "zone_outlines": {
+    "landslide": {
+     "band": "landslide:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.35988417603369,
+          47.561572212293314
+         ],
+         [
+          -122.35988417603369,
+          47.558517940327306
+         ],
+         [
+          -122.35682990406768,
+          47.558517940327306
+         ],
+         [
+          -122.35682990406768,
+          47.561572212293314
+         ],
+         [
+          -122.35988417603369,
+          47.561572212293314
+         ]
+        ]
+       ]
+      }
+     ]
+    },
+    "wildfire": {
+     "band": "wildfire:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.35988417603369,
+          47.561572212293314
+         ],
+         [
+          -122.35988417603369,
+          47.558787434912546
+         ],
+         [
+          -122.35952484992004,
+          47.558787434912546
+         ],
+         [
+          -122.35952484992004,
+          47.55860777185572
+         ],
+         [
+          -122.35934518686322,
+          47.55860777185572
+         ],
+         [
+          -122.35934518686322,
+          47.558517940327306
+         ],
+         [
+          -122.35682990406768,
+          47.558517940327306
+         ],
+         [
+          -122.35682990406768,
+          47.561572212293314
+         ],
+         [
+          -122.35988417603369,
+          47.561572212293314
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-002": {
+   "find": {
+    "id": "seattle-002",
+    "city": "seattle",
+    "rank": 2,
+    "tile": "seattle_r0c1",
+    "class": "green",
+    "hazards": {
+     "wildfire": 1.0
+    },
+    "hazard_values": {
+     "wildfire": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.973,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17288,
+    "lon": -122.37417,
+    "lat": 47.55861,
+    "box": [
+     -122.374886,
+     47.557889,
+     -122.373449,
+     47.559326
+    ],
+    "worldcover_same_class_share": 1.0,
+    "chip": "finds/seattle_002.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "cf791b96b8271796",
+    "label_call_id": "d73b0f971009a8cd"
+   },
+   "aerial": {
+    "item": "wa_m_4712229_se_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.37560450000001,
+     47.557170500000005,
+     -122.37273049999999,
+     47.5600445
+    ],
+    "pixels": [
+     400,
+     593
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712229_se_10_060_20231007_20240209.tif",
+    "sha256": "ccf86dacda28cedba9e5f0ce36d843225d8285772145cb51c2f8c5094bf47604"
+   },
+   "chip_sha256": "d2e069354feaab705c80b916aaa0de8d87cb6dcd3b95053dbfb5486868322d50",
+   "zone_outlines": {
+    "wildfire": {
+     "band": "wildfire:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.37533519892055,
+          47.56004507631031
+         ],
+         [
+          -122.37533519892055,
+          47.559685750196664
+         ],
+         [
+          -122.37551486197738,
+          47.559685750196664
+         ],
+         [
+          -122.37551486197738,
+          47.55932642408301
+         ],
+         [
+          -122.37560469350579,
+          47.55932642408301
+         ],
+         [
+          -122.37560469350579,
+          47.55717046740113
+         ],
+         [
+          -122.37273008459661,
+          47.55717046740113
+         ],
+         [
+          -122.37273008459661,
+          47.56004507631031
+         ],
+         [
+          -122.37533519892055,
+          47.56004507631031
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-004": {
+   "find": {
+    "id": "seattle-004",
+    "city": "seattle",
+    "rank": 4,
+    "tile": "seattle_r0c1",
+    "class": "green",
+    "hazards": {
+     "landslide": 1.0,
+     "wildfire": 1.0
+    },
+    "hazard_values": {
+     "landslide": 1.0,
+     "wildfire": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.973,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17288,
+    "lon": -122.37273,
+    "lat": 47.55573,
+    "box": [
+     -122.373449,
+     47.555015,
+     -122.372011,
+     47.556452
+    ],
+    "worldcover_same_class_share": 1.0,
+    "chip": "finds/seattle_004.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "cf791b96b8271796",
+    "label_call_id": "d73b0f971009a8cd"
+   },
+   "aerial": {
+    "item": "wa_m_4712230_sw_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.374168,
+     47.55429649999999,
+     -122.37129200000001,
+     47.5571705
+    ],
+    "pixels": [
+     400,
+     592
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712230_sw_10_060_20231007_20240209.tif",
+    "sha256": "30e265c48c7c593cf8b1012428396fcfd36800d2a4a667f08bbb84a7e575a9dc"
+   },
+   "chip_sha256": "b1de403f8c6b6617ca53319072662b4b4481daedf12611b56504da64ef7a9759",
+   "zone_outlines": {
+    "landslide": {
+     "band": "landslide:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.37425722057961,
+          47.55726029892954
+         ],
+         [
+          -122.37425722057961,
+          47.55429585849195
+         ],
+         [
+          -122.3712029486136,
+          47.55429585849195
+         ],
+         [
+          -122.3712029486136,
+          47.55726029892954
+         ],
+         [
+          -122.37425722057961,
+          47.55726029892954
+         ]
+        ]
+       ]
+      }
+     ]
+    },
+    "wildfire": {
+     "band": "wildfire:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.37425722057961,
+          47.55726029892954
+         ],
+         [
+          -122.37425722057961,
+          47.55429585849195
+         ],
+         [
+          -122.3712029486136,
+          47.55429585849195
+         ],
+         [
+          -122.3712029486136,
+          47.55726029892954
+         ],
+         [
+          -122.37425722057961,
+          47.55726029892954
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-005": {
+   "find": {
+    "id": "seattle-005",
+    "city": "seattle",
+    "rank": 5,
+    "tile": "seattle_r0c1",
+    "class": "green",
+    "hazards": {
+     "landslide": 1.0,
+     "wildfire": 1.0
+    },
+    "hazard_values": {
+     "landslide": 1.0,
+     "wildfire": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.973,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17288,
+    "lon": -122.35117,
+    "lat": 47.5543,
+    "box": [
+     -122.351889,
+     47.553577,
+     -122.350452,
+     47.555015
+    ],
+    "worldcover_same_class_share": 1.0,
+    "chip": "finds/seattle_005.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "cf791b96b8271796",
+    "label_call_id": "d73b0f971009a8cd"
+   },
+   "aerial": {
+    "item": "wa_m_4712230_sw_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.3526075,
+     47.552858,
+     -122.34973350000001,
+     47.555734
+    ],
+    "pixels": [
+     400,
+     593
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712230_sw_10_060_20231007_20240209.tif",
+    "sha256": "cff8cbf8b895e9b1e285916a00471ead980e4b689fa62ede3639ad0c029fe8ec"
+   },
+   "chip_sha256": "7ad776024c513ad29b1f68b9dd27c39c260d2ffd03b1224f9f6b1c69302f038d",
+   "zone_outlines": {
+    "landslide": {
+     "band": "landslide:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.35260782223233,
+          47.55582299447495
+         ],
+         [
+          -122.35260782223233,
+          47.552768722508944
+         ],
+         [
+          -122.34973321332315,
+          47.552768722508944
+         ],
+         [
+          -122.34973321332315,
+          47.55582299447495
+         ],
+         [
+          -122.35260782223233,
+          47.55582299447495
+         ]
+        ]
+       ]
+      }
+     ]
+    },
+    "wildfire": {
+     "band": "wildfire:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.35260782223233,
+          47.55582299447495
+         ],
+         [
+          -122.35260782223233,
+          47.552768722508944
+         ],
+         [
+          -122.34973321332315,
+          47.552768722508944
+         ],
+         [
+          -122.34973321332315,
+          47.55582299447495
+         ],
+         [
+          -122.35260782223233,
+          47.55582299447495
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-006": {
+   "find": {
+    "id": "seattle-006",
+    "city": "seattle",
+    "rank": 6,
+    "tile": "seattle_r0c1",
+    "class": "green",
+    "hazards": {
+     "landslide": 1.0
+    },
+    "hazard_values": {
+     "landslide": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.973,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17288,
+    "lon": -122.34973,
+    "lat": 47.55142,
+    "box": [
+     -122.350452,
+     47.550703,
+     -122.349015,
+     47.55214
+    ],
+    "worldcover_same_class_share": 1.0,
+    "chip": "finds/seattle_006.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "cf791b96b8271796",
+    "label_call_id": "d73b0f971009a8cd"
+   },
+   "aerial": {
+    "item": "wa_m_4712230_sw_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.35117050000001,
+     47.549984499999994,
+     -122.34829649999999,
+     47.5528585
+    ],
+    "pixels": [
+     400,
+     593
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712230_sw_10_060_20231007_20240209.tif",
+    "sha256": "5046fd8b69738fef18466f54604351d74f1fdcc153ea65a59bec1d52dc41b038"
+   },
+   "chip_sha256": "b2bfeb9691dd840808abd82157a6b8be0173e04d002cf9432c67ca2f2897f2b5",
+   "zone_outlines": {
+    "landslide": {
+     "band": "landslide:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.35117051777773,
+          47.55285855403736
+         ],
+         [
+          -122.35117051777773,
+          47.550163608184995
+         ],
+         [
+          -122.35000270790837,
+          47.550163608184995
+         ],
+         [
+          -122.35000270790837,
+          47.549983945128176
+         ],
+         [
+          -122.34829590886855,
+          47.549983945128176
+         ],
+         [
+          -122.34829590886855,
+          47.55285855403736
+         ],
+         [
+          -122.35117051777773,
+          47.55285855403736
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-007": {
+   "find": {
+    "id": "seattle-007",
+    "city": "seattle",
+    "rank": 7,
+    "tile": "seattle_r0c1",
+    "class": "green",
+    "hazards": {
+     "landslide": 1.0
+    },
+    "hazard_values": {
+     "landslide": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.973,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17288,
+    "lon": -122.3483,
+    "lat": 47.54855,
+    "box": [
+     -122.349015,
+     47.547828,
+     -122.347577,
+     47.549265
+    ],
+    "worldcover_same_class_share": 1.0,
+    "chip": "finds/seattle_007.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "cf791b96b8271796",
+    "label_call_id": "d73b0f971009a8cd"
+   },
+   "aerial": {
+    "item": "wa_m_4712230_sw_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.34973399999998,
+     47.547109500000005,
+     -122.346858,
+     47.549983499999996
+    ],
+    "pixels": [
+     400,
+     592
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712230_sw_10_060_20231007_20240209.tif",
+    "sha256": "84585c7acc17c72586cce802cd7b76e6edeb50394fde54ab276c16d36e2b537d"
+   },
+   "chip_sha256": "1c0f181f55568fb31c8c18c9733149e5daccd870ff4b9dd357b12833d50c92a8",
+   "zone_outlines": {
+    "landslide": {
+     "band": "landslide:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.34982304485156,
+          47.549983945128176
+         ],
+         [
+          -122.34982304485156,
+          47.547109336218995
+         ],
+         [
+          -122.34676877288555,
+          47.547109336218995
+         ],
+         [
+          -122.34676877288555,
+          47.549983945128176
+         ],
+         [
+          -122.34982304485156,
+          47.549983945128176
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-008": {
+   "find": {
+    "id": "seattle-008",
+    "city": "seattle",
+    "rank": 8,
+    "tile": "seattle_r0c1",
+    "class": "green",
+    "hazards": {
+     "landslide": 1.0,
+     "wildfire": 0.52
+    },
+    "hazard_values": {
+     "landslide": 1.0,
+     "wildfire": 0.55
+    },
+    "share": 1.0,
+    "confidence": 0.973,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17288,
+    "lon": -122.3483,
+    "lat": 47.54423,
+    "box": [
+     -122.349015,
+     47.543516,
+     -122.347577,
+     47.544953
+    ],
+    "worldcover_same_class_share": 1.0,
+    "chip": "finds/seattle_008.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "cf791b96b8271796",
+    "label_call_id": "d73b0f971009a8cd"
+   },
+   "aerial": {
+    "item": "wa_m_4712230_sw_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.34973399999998,
+     47.54279749999999,
+     -122.346858,
+     47.5456715
+    ],
+    "pixels": [
+     400,
+     592
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712230_sw_10_060_20231007_20240209.tif",
+    "sha256": "c8c900fdb468d83882e8fb870467ffe417bca036b0abfd55617dd9000eeb3bd2"
+   },
+   "chip_sha256": "2e25ec8b51f1568beb687a71a924991eafbe38b2416489065fa9e10e51c087aa",
+   "zone_outlines": {
+    "landslide": {
+     "band": "landslide:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.34982304485156,
+          47.5456720317644
+         ],
+         [
+          -122.34982304485156,
+          47.542797422855216
+         ],
+         [
+          -122.34676877288555,
+          47.542797422855216
+         ],
+         [
+          -122.34676877288555,
+          47.5456720317644
+         ],
+         [
+          -122.34982304485156,
+          47.5456720317644
+         ]
+        ]
+       ]
+      }
+     ]
+    },
+    "wildfire": {
+     "band": "wildfire:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.34982304485156,
+          47.5456720317644
+         ],
+         [
+          -122.34982304485156,
+          47.542797422855216
+         ],
+         [
+          -122.34748742511285,
+          47.542797422855216
+         ],
+         [
+          -122.34748742511285,
+          47.54351607508251
+         ],
+         [
+          -122.34766708816967,
+          47.54351607508251
+         ],
+         [
+          -122.34766708816967,
+          47.543695738139334
+         ],
+         [
+          -122.34802641428332,
+          47.543695738139334
+         ],
+         [
+          -122.34802641428332,
+          47.54387540119616
+         ],
+         [
+          -122.34820607734015,
+          47.54387540119616
+         ],
+         [
+          -122.34820607734015,
+          47.54405506425298
+         ],
+         [
+          -122.34838574039696,
+          47.54405506425298
+         ],
+         [
+          -122.34838574039696,
+          47.54459405342345
+         ],
+         [
+          -122.34856540345379,
+          47.54459405342345
+         ],
+         [
+          -122.34856540345379,
+          47.54531270565075
+         ],
+         [
+          -122.34874506651062,
+          47.54531270565075
+         ],
+         [
+          -122.34874506651062,
+          47.54549236870757
+         ],
+         [
+          -122.34892472956744,
+          47.54549236870757
+         ],
+         [
+          -122.34892472956744,
+          47.5456720317644
+         ],
+         [
+          -122.34982304485156,
+          47.5456720317644
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-009": {
+   "find": {
+    "id": "seattle-009",
+    "city": "seattle",
+    "rank": 9,
+    "tile": "seattle_r0c1",
+    "class": "green",
+    "hazards": {
+     "landslide": 1.0,
+     "wildfire": 0.72
+    },
+    "hazard_values": {
+     "landslide": 1.0,
+     "wildfire": 0.72
+    },
+    "share": 1.0,
+    "confidence": 0.973,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17288,
+    "lon": -122.34686,
+    "lat": 47.54136,
+    "box": [
+     -122.347577,
+     47.540641,
+     -122.34614,
+     47.542079
+    ],
+    "worldcover_same_class_share": 1.0,
+    "chip": "finds/seattle_009.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "cf791b96b8271796",
+    "label_call_id": "d73b0f971009a8cd"
+   },
+   "aerial": {
+    "item": "wa_m_4712230_sw_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.3482955,
+     47.539922000000004,
+     -122.34542150000001,
+     47.542798000000005
+    ],
+    "pixels": [
+     400,
+     593
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712230_sw_10_060_20231007_20240209.tif",
+    "sha256": "db148db620f3630f6d598050fe8bc1d944a8735bee32e43fd720b98160dd51a5"
+   },
+   "chip_sha256": "cacc21d56c3c1d5e5c797662ab13786bb175d06df6cb755ba3bc301c75793759",
+   "zone_outlines": {
+    "landslide": {
+     "band": "landslide:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.34829590886855,
+          47.54288725438363
+         ],
+         [
+          -122.34829590886855,
+          47.53983298241762
+         ],
+         [
+          -122.34542129995937,
+          47.53983298241762
+         ],
+         [
+          -122.34542129995937,
+          47.54288725438363
+         ],
+         [
+          -122.34829590886855,
+          47.54288725438363
+         ]
+        ]
+       ]
+      }
+     ]
+    },
+    "wildfire": {
+     "band": "wildfire:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.34829590886855,
+          47.54288725438363
+         ],
+         [
+          -122.34829590886855,
+          47.53983298241762
+         ],
+         [
+          -122.34542129995937,
+          47.53983298241762
+         ],
+         [
+          -122.34542129995937,
+          47.539922813946035
+         ],
+         [
+          -122.34551113148778,
+          47.539922813946035
+         ],
+         [
+          -122.34551113148778,
+          47.54010247700286
+         ],
+         [
+          -122.34569079454461,
+          47.54010247700286
+         ],
+         [
+          -122.34569079454461,
+          47.54028214005968
+         ],
+         [
+          -122.34605012065825,
+          47.54028214005968
+         ],
+         [
+          -122.34605012065825,
+          47.540641466173334
+         ],
+         [
+          -122.34622978371507,
+          47.540641466173334
+         ],
+         [
+          -122.34622978371507,
+          47.54100079228698
+         ],
+         [
+          -122.3464094467719,
+          47.54100079228698
+         ],
+         [
+          -122.3464094467719,
+          47.541360118400625
+         ],
+         [
+          -122.34658910982873,
+          47.541360118400625
+         ],
+         [
+          -122.34658910982873,
+          47.54171944451427
+         ],
+         [
+          -122.34694843594237,
+          47.54171944451427
+         ],
+         [
+          -122.34694843594237,
+          47.542078770627924
+         ],
+         [
+          -122.34712809899919,
+          47.542078770627924
+         ],
+         [
+          -122.34712809899919,
+          47.542258433684744
+         ],
+         [
+          -122.34730776205602,
+          47.542258433684744
+         ],
+         [
+          -122.34730776205602,
+          47.54243809674157
+         ],
+         [
+          -122.34748742511285,
+          47.54243809674157
+         ],
+         [
+          -122.34748742511285,
+          47.54288725438363
+         ],
+         [
+          -122.34829590886855,
+          47.54288725438363
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-010": {
+   "find": {
+    "id": "seattle-010",
+    "city": "seattle",
+    "rank": 10,
+    "tile": "seattle_r0c1",
+    "class": "green",
+    "hazards": {
+     "landslide": 1.0
+    },
+    "hazard_values": {
+     "landslide": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.973,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17288,
+    "lon": -122.34111,
+    "lat": 47.53561,
+    "box": [
+     -122.341828,
+     47.534892,
+     -122.340391,
+     47.53633
+    ],
+    "worldcover_same_class_share": 1.0,
+    "chip": "finds/seattle_010.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "cf791b96b8271796",
+    "label_call_id": "d73b0f971009a8cd"
+   },
+   "aerial": {
+    "item": "wa_m_4712230_sw_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.34254650000001,
+     47.534172999999996,
+     -122.33967249999999,
+     47.537048999999996
+    ],
+    "pixels": [
+     400,
+     593
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712230_sw_10_060_20231007_20240209.tif",
+    "sha256": "b6502f5443518b300737f3ff896d880ab2b7d35d9efbcdc55f54dbcd7435d889"
+   },
+   "chip_sha256": "85494adc6976a4db84d480eca08f22fc15ed02793bfb45d610990a0e9ffb29db",
+   "zone_outlines": {
+    "landslide": {
+     "band": "landslide:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.34254669105019,
+          47.53713803656526
+         ],
+         [
+          -122.34254669105019,
+          47.53408376459925
+         ],
+         [
+          -122.339672082141,
+          47.53408376459925
+         ],
+         [
+          -122.339672082141,
+          47.53713803656526
+         ],
+         [
+          -122.34254669105019,
+          47.53713803656526
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-011": {
+   "find": {
+    "id": "seattle-011",
+    "city": "seattle",
+    "rank": 11,
+    "tile": "seattle_r0c1",
+    "class": "green",
+    "hazards": {
+     "landslide": 1.0
+    },
+    "hazard_values": {
+     "landslide": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.973,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17288,
+    "lon": -122.33967,
+    "lat": 47.5313,
+    "box": [
+     -122.340391,
+     47.53058,
+     -122.338953,
+     47.532018
+    ],
+    "worldcover_same_class_share": 1.0,
+    "chip": "finds/seattle_011.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "cf791b96b8271796",
+    "label_call_id": "d73b0f971009a8cd"
+   },
+   "aerial": {
+    "item": "wa_m_4712230_sw_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.34110999999999,
+     47.529861,
+     -122.338234,
+     47.532737
+    ],
+    "pixels": [
+     400,
+     592
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712230_sw_10_060_20231007_20240209.tif",
+    "sha256": "f3b0a6837f12804993addbe1bf8411a07fe9d3b1db1b700959f9876852ee4831"
+   },
+   "chip_sha256": "23e1b787c68dfb9b62897cdb815df8dde39bfad095f07d6a46586d18d672b992",
+   "zone_outlines": {
+    "landslide": {
+     "band": "landslide:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.341199218124,
+          47.53282612320149
+         ],
+         [
+          -122.341199218124,
+          47.52977185123548
+         ],
+         [
+          -122.338144946158,
+          47.52977185123548
+         ],
+         [
+          -122.338144946158,
+          47.53282612320149
+         ],
+         [
+          -122.341199218124,
+          47.53282612320149
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-012": {
+   "find": {
+    "id": "seattle-012",
+    "city": "seattle",
+    "rank": 12,
+    "tile": "seattle_r0c1",
+    "class": "green",
+    "hazards": {
+     "landslide": 1.0,
+     "wildfire": 0.76
+    },
+    "hazard_values": {
+     "landslide": 1.0,
+     "wildfire": 0.79
+    },
+    "share": 1.0,
+    "confidence": 0.973,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17288,
+    "lon": -122.33967,
+    "lat": 47.52842,
+    "box": [
+     -122.340391,
+     47.527706,
+     -122.338953,
+     47.529143
+    ],
+    "worldcover_same_class_share": 1.0,
+    "chip": "finds/seattle_012.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "cf791b96b8271796",
+    "label_call_id": "d73b0f971009a8cd"
+   },
+   "aerial": {
+    "item": "wa_m_4712230_sw_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.34110999999999,
+     47.526987500000004,
+     -122.338234,
+     47.529861499999996
+    ],
+    "pixels": [
+     400,
+     592
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712230_sw_10_060_20231007_20240209.tif",
+    "sha256": "4a4f7bb138c110025b742d663b0fa5be061aabff6d6a6e3738d179462750a89c"
+   },
+   "chip_sha256": "2929ba9c9a88c427172f4b714dc6c69684eadfaf8ac87d5f1cfdeb14e72587f7",
+   "zone_outlines": {
+    "landslide": {
+     "band": "landslide:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.341199218124,
+          47.529861682763894
+         ],
+         [
+          -122.341199218124,
+          47.52698707385471
+         ],
+         [
+          -122.338144946158,
+          47.52698707385471
+         ],
+         [
+          -122.338144946158,
+          47.529861682763894
+         ],
+         [
+          -122.341199218124,
+          47.529861682763894
+         ]
+        ]
+       ]
+      }
+     ]
+    },
+    "wildfire": {
+     "band": "wildfire:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.33868393532848,
+          47.529143030536595
+         ],
+         [
+          -122.33868393532848,
+          47.528963367479776
+         ],
+         [
+          -122.33904326144211,
+          47.528963367479776
+         ],
+         [
+          -122.33904326144211,
+          47.52878370442295
+         ],
+         [
+          -122.34066022895354,
+          47.52878370442295
+         ],
+         [
+          -122.34066022895354,
+          47.52860404136613
+         ],
+         [
+          -122.34101955506718,
+          47.52860404136613
+         ],
+         [
+          -122.34101955506718,
+          47.5284243783093
+         ],
+         [
+          -122.341199218124,
+          47.5284243783093
+         ],
+         [
+          -122.341199218124,
+          47.52698707385471
+         ],
+         [
+          -122.338144946158,
+          47.52698707385471
+         ],
+         [
+          -122.338144946158,
+          47.529143030536595
+         ],
+         [
+          -122.33868393532848,
+          47.529143030536595
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-013": {
+   "find": {
+    "id": "seattle-013",
+    "city": "seattle",
+    "rank": 13,
+    "tile": "seattle_r0c1",
+    "class": "green",
+    "hazards": {
+     "landslide": 1.0,
+     "wildfire": 1.0
+    },
+    "hazard_values": {
+     "landslide": 1.0,
+     "wildfire": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.973,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17288,
+    "lon": -122.33823,
+    "lat": 47.52555,
+    "box": [
+     -122.338953,
+     47.524831,
+     -122.337516,
+     47.526268
+    ],
+    "worldcover_same_class_share": 1.0,
+    "chip": "finds/seattle_013.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "cf791b96b8271796",
+    "label_call_id": "d73b0f971009a8cd"
+   },
+   "aerial": {
+    "item": "wa_m_4712230_sw_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.33967150000001,
+     47.5241125,
+     -122.33679749999999,
+     47.52698650000001
+    ],
+    "pixels": [
+     400,
+     592
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712230_sw_10_060_20231007_20240209.tif",
+    "sha256": "ecd3d5322e143d54ea782d661af55dd85caffe7f11fc9ef0bd506601d2e86f2d"
+   },
+   "chip_sha256": "bd0d32470a1f21f2aed0102db1178606af124c698c4e4fef7c01fb5a2db3e6e7",
+   "zone_outlines": {
+    "landslide": {
+     "band": "landslide:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.339672082141,
+          47.52698707385471
+         ],
+         [
+          -122.339672082141,
+          47.52411246494553
+         ],
+         [
+          -122.33679747323183,
+          47.52411246494553
+         ],
+         [
+          -122.33679747323183,
+          47.52698707385471
+         ],
+         [
+          -122.339672082141,
+          47.52698707385471
+         ]
+        ]
+       ]
+      }
+     ]
+    },
+    "wildfire": {
+     "band": "wildfire:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.339672082141,
+          47.52698707385471
+         ],
+         [
+          -122.339672082141,
+          47.52411246494553
+         ],
+         [
+          -122.33679747323183,
+          47.52411246494553
+         ],
+         [
+          -122.33679747323183,
+          47.52698707385471
+         ],
+         [
+          -122.339672082141,
+          47.52698707385471
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-014": {
+   "find": {
+    "id": "seattle-014",
+    "city": "seattle",
+    "rank": 14,
+    "tile": "seattle_r0c1",
+    "class": "green",
+    "hazards": {
+     "landslide": 1.0,
+     "wildfire": 1.0
+    },
+    "hazard_values": {
+     "landslide": 1.0,
+     "wildfire": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.973,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17288,
+    "lon": -122.3368,
+    "lat": 47.52268,
+    "box": [
+     -122.337516,
+     47.521957,
+     -122.336079,
+     47.523394
+    ],
+    "worldcover_same_class_share": 1.0,
+    "chip": "finds/seattle_014.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "cf791b96b8271796",
+    "label_call_id": "d73b0f971009a8cd"
+   },
+   "aerial": {
+    "item": "wa_m_4712230_sw_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.3382345,
+     47.521238499999995,
+     -122.33536050000001,
+     47.5241125
+    ],
+    "pixels": [
+     400,
+     592
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712230_sw_10_060_20231007_20240209.tif",
+    "sha256": "ac6203d2c745a08616b18a120b3f2a666a2874e29452270badf213a2fefb9015"
+   },
+   "chip_sha256": "8e27b1aab3e6b27b5f9cd33f140014f062a452f357bd8518a644cbffc9dceba3",
+   "zone_outlines": {
+    "landslide": {
+     "band": "landslide:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.33823477768641,
+          47.524202296473945
+         ],
+         [
+          -122.33823477768641,
+          47.52123785603635
+         ],
+         [
+          -122.33536016877723,
+          47.52123785603635
+         ],
+         [
+          -122.33536016877723,
+          47.524202296473945
+         ],
+         [
+          -122.33823477768641,
+          47.524202296473945
+         ]
+        ]
+       ]
+      }
+     ]
+    },
+    "wildfire": {
+     "band": "wildfire:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.33823477768641,
+          47.524202296473945
+         ],
+         [
+          -122.33823477768641,
+          47.52123785603635
+         ],
+         [
+          -122.33536016877723,
+          47.52123785603635
+         ],
+         [
+          -122.33536016877723,
+          47.524202296473945
+         ],
+         [
+          -122.33823477768641,
+          47.524202296473945
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-023": {
+   "find": {
+    "id": "seattle-023",
+    "city": "seattle",
+    "rank": 23,
+    "tile": "seattle_r1c0",
+    "class": "green",
+    "hazards": {
+     "landslide": 1.0
+    },
+    "hazard_values": {
+     "landslide": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.973,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17260,
+    "lon": -122.40139,
+    "lat": 47.57604,
+    "box": [
+     -122.402105,
+     47.575316,
+     -122.400668,
+     47.576754
+    ],
+    "worldcover_same_class_share": 1.0,
+    "chip": "finds/seattle_023.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "3648b18713990039",
+    "label_call_id": "bf0c4a232985c6b1"
+   },
+   "aerial": {
+    "item": "wa_m_4712229_ne_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.40282350000001,
+     47.574597,
+     -122.39994949999999,
+     47.577473
+    ],
+    "pixels": [
+     400,
+     593
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712229_ne_10_060_20231007_20240209.tif",
+    "sha256": "a46f1bb7b3945ea13190893e0c454951634b7a8024dacc21b134ebb58c3f6ad5"
+   },
+   "chip_sha256": "3f9a93d03618790646e20b391650a9e9e051a7e5d6111f5cb6972164c9eb0a0d",
+   "zone_outlines": {
+    "landslide": {
+     "band": "landslide:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.4028236466146,
+          47.57756222435064
+         ],
+         [
+          -122.4028236466146,
+          47.574507952384636
+         ],
+         [
+          -122.40012870076225,
+          47.574507952384636
+         ],
+         [
+          -122.40012870076225,
+          47.574957110026695
+         ],
+         [
+          -122.39994903770543,
+          47.574957110026695
+         ],
+         [
+          -122.39994903770543,
+          47.57756222435064
+         ],
+         [
+          -122.4028236466146,
+          47.57756222435064
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-024": {
+   "find": {
+    "id": "seattle-024",
+    "city": "seattle",
+    "rank": 24,
+    "tile": "seattle_r1c1",
+    "class": "green",
+    "hazards": {
+     "landslide": 1.0
+    },
+    "hazard_values": {
+     "landslide": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.973,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17260,
+    "lon": -122.31093,
+    "lat": 47.6364,
+    "box": [
+     -122.311645,
+     47.635683,
+     -122.310207,
+     47.637121
+    ],
+    "worldcover_same_class_share": 1.0,
+    "chip": "finds/seattle_024.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "23fc5cbfc3a5660e",
+    "label_call_id": "1b0216851d551dac"
+   },
+   "aerial": {
+    "item": "wa_m_4712222_se_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.312364,
+     47.634964,
+     -122.30948800000002,
+     47.63784
+    ],
+    "pixels": [
+     400,
+     594
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712222_se_10_060_20231007_20240209.tif",
+    "sha256": "9c8d40e7ed222a041f90dd74ba1cef395cb94ff33915e74153c885a55d94e292"
+   },
+   "chip_sha256": "0875b0b4f1fbc00f6863e3e5f249b528cde4b7306b4f38d987d376a9682d997a",
+   "zone_outlines": {
+    "landslide": {
+     "band": "landslide:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.31245312903218,
+          47.637929011443475
+         ],
+         [
+          -122.31245312903218,
+          47.63487473947747
+         ],
+         [
+          -122.30939885706617,
+          47.63487473947747
+         ],
+         [
+          -122.30939885706617,
+          47.637929011443475
+         ],
+         [
+          -122.31245312903218,
+          47.637929011443475
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-026": {
+   "find": {
+    "id": "seattle-026",
+    "city": "seattle",
+    "rank": 26,
+    "tile": "seattle_r1c2",
+    "class": "green",
+    "hazards": {
+     "landslide": 1.0
+    },
+    "hazard_values": {
+     "landslide": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.973,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17260,
+    "lon": -122.2908,
+    "lat": 47.59903,
+    "box": [
+     -122.291522,
+     47.598313,
+     -122.290085,
+     47.599751
+    ],
+    "worldcover_same_class_share": 1.0,
+    "chip": "finds/seattle_026.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "fc25a0f6e26aabe8",
+    "label_call_id": "915c30027ecf8cef"
+   },
+   "aerial": {
+    "item": "wa_m_4712230_ne_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.29224049999999,
+     47.597594,
+     -122.2893665,
+     47.60047
+    ],
+    "pixels": [
+     400,
+     594
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712230_ne_10_060_20231007_20240209.tif",
+    "sha256": "c9984072684becd8c99fd051542c38769e84b59ab86bf8cb1a70565785b03d64"
+   },
+   "chip_sha256": "df46642d5c4420f05df924dcf93913c82d87f8e4e7c41af9952dfa017db6b9e0",
+   "zone_outlines": {
+    "landslide": {
+     "band": "landslide:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.29161221444062,
+          47.6005590956241
+         ],
+         [
+          -122.29161221444062,
+          47.60010993798204
+         ],
+         [
+          -122.29179187749743,
+          47.60010993798204
+         ],
+         [
+          -122.29179187749743,
+          47.599930274925214
+         ],
+         [
+          -122.2922410351395,
+          47.599930274925214
+         ],
+         [
+          -122.2922410351395,
+          47.59750482365809
+         ],
+         [
+          -122.28936642623032,
+          47.59750482365809
+         ],
+         [
+          -122.28936642623032,
+          47.6005590956241
+         ],
+         [
+          -122.29161221444062,
+          47.6005590956241
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-027": {
+   "find": {
+    "id": "seattle-027",
+    "city": "seattle",
+    "rank": 27,
+    "tile": "seattle_r2c0",
+    "class": "green",
+    "hazards": {
+     "wildfire": 1.0
+    },
+    "hazard_values": {
+     "wildfire": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.973,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17232,
+    "lon": -122.41576,
+    "lat": 47.66389,
+    "box": [
+     -122.416478,
+     47.663172,
+     -122.415041,
+     47.664609
+    ],
+    "worldcover_same_class_share": 1.0,
+    "chip": "finds/seattle_027.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "058a9d7c5c483ce1",
+    "label_call_id": "3230918d52a57c18"
+   },
+   "aerial": {
+    "item": "wa_m_4712221_se_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.41719649999999,
+     47.662453500000005,
+     -122.4143225,
+     47.6653275
+    ],
+    "pixels": [
+     400,
+     594
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712221_se_10_060_20231007_20240209.tif",
+    "sha256": "f45f975c180cdce566262cd9bd4e61afa1be6f07cdba2448365a1918a52b078f"
+   },
+   "chip_sha256": "96626feab787562441294dba3501d6fe56d7760a2c619e2ccb2d45f528b1722a",
+   "zone_outlines": {
+    "wildfire": {
+     "band": "wildfire:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.41719669116051,
+          47.665327627609116
+         ],
+         [
+          -122.41719669116051,
+          47.662453018699935
+         ],
+         [
+          -122.41432208225133,
+          47.662453018699935
+         ],
+         [
+          -122.41432208225133,
+          47.665327627609116
+         ],
+         [
+          -122.41719669116051,
+          47.665327627609116
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-028": {
+   "find": {
+    "id": "seattle-028",
+    "city": "seattle",
+    "rank": 28,
+    "tile": "seattle_r2c0",
+    "class": "green",
+    "hazards": {
+     "wildfire": 1.0
+    },
+    "hazard_values": {
+     "wildfire": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.973,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17232,
+    "lon": -122.41288,
+    "lat": 47.66389,
+    "box": [
+     -122.413603,
+     47.663172,
+     -122.412166,
+     47.664609
+    ],
+    "worldcover_same_class_share": 1.0,
+    "chip": "finds/seattle_028.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "058a9d7c5c483ce1",
+    "label_call_id": "3230918d52a57c18"
+   },
+   "aerial": {
+    "item": "wa_m_4712221_se_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.4143215,
+     47.662453500000005,
+     -122.41144750000001,
+     47.6653275
+    ],
+    "pixels": [
+     400,
+     594
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712221_se_10_060_20231007_20240209.tif",
+    "sha256": "982a6ca0ee79b1c47bef54933842cb0a027a944199579c206ab1f92e788be7f9"
+   },
+   "chip_sha256": "ee3d6fd98f107e8cbea7b31796647d9587d77482dec4a016da246ebf2ee2d70b",
+   "zone_outlines": {
+    "wildfire": {
+     "band": "wildfire:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.41432208225133,
+          47.665327627609116
+         ],
+         [
+          -122.41432208225133,
+          47.662453018699935
+         ],
+         [
+          -122.41144747334215,
+          47.662453018699935
+         ],
+         [
+          -122.41144747334215,
+          47.665327627609116
+         ],
+         [
+          -122.41432208225133,
+          47.665327627609116
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-029": {
+   "find": {
+    "id": "seattle-029",
+    "city": "seattle",
+    "rank": 29,
+    "tile": "seattle_r2c0",
+    "class": "green",
+    "hazards": {
+     "landslide": 1.0,
+     "wildfire": 1.0
+    },
+    "hazard_values": {
+     "landslide": 1.0,
+     "wildfire": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.973,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17232,
+    "lon": -122.41863,
+    "lat": 47.66245,
+    "box": [
+     -122.419353,
+     47.661734,
+     -122.417915,
+     47.663172
+    ],
+    "worldcover_same_class_share": 1.0,
+    "chip": "finds/seattle_029.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "058a9d7c5c483ce1",
+    "label_call_id": "3230918d52a57c18"
+   },
+   "aerial": {
+    "item": "wa_m_4712221_se_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.420072,
+     47.661015000000006,
+     -122.41719599999999,
+     47.66389100000001
+    ],
+    "pixels": [
+     400,
+     594
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712221_se_10_060_20231007_20240209.tif",
+    "sha256": "5e1760a7a46f1daf49ff227326b3018966b1b964340f2ebdf0454a1bb542be2a"
+   },
+   "chip_sha256": "2e8bb0e72fbd07777e6f18f3d3b52cbf2b512e56d98f10fa4dd9fcf407a9d027",
+   "zone_outlines": {
+    "landslide": {
+     "band": "landslide:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.4201611315981,
+          47.66398015468294
+         ],
+         [
+          -122.4201611315981,
+          47.66092588271693
+         ],
+         [
+          -122.4171068596321,
+          47.66092588271693
+         ],
+         [
+          -122.4171068596321,
+          47.66398015468294
+         ],
+         [
+          -122.4201611315981,
+          47.66398015468294
+         ]
+        ]
+       ]
+      }
+     ]
+    },
+    "wildfire": {
+     "band": "wildfire:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.4201611315981,
+          47.66398015468294
+         ],
+         [
+          -122.4201611315981,
+          47.66092588271693
+         ],
+         [
+          -122.4171068596321,
+          47.66092588271693
+         ],
+         [
+          -122.4171068596321,
+          47.66398015468294
+         ],
+         [
+          -122.4201611315981,
+          47.66398015468294
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-030": {
+   "find": {
+    "id": "seattle-030",
+    "city": "seattle",
+    "rank": 30,
+    "tile": "seattle_r2c0",
+    "class": "green",
+    "hazards": {
+     "wildfire": 1.0
+    },
+    "hazard_values": {
+     "wildfire": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.973,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17232,
+    "lon": -122.41001,
+    "lat": 47.66245,
+    "box": [
+     -122.410729,
+     47.661734,
+     -122.409292,
+     47.663172
+    ],
+    "worldcover_same_class_share": 1.0,
+    "chip": "finds/seattle_030.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "058a9d7c5c483ce1",
+    "label_call_id": "3230918d52a57c18"
+   },
+   "aerial": {
+    "item": "wa_m_4712221_se_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.41144750000001,
+     47.661015000000006,
+     -122.40857349999999,
+     47.66389100000001
+    ],
+    "pixels": [
+     400,
+     594
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712221_se_10_060_20231007_20240209.tif",
+    "sha256": "ea5b48cc0cfa75a6a9cc252845e3098de85bbff720f526ec6567c57c76d3cded"
+   },
+   "chip_sha256": "06847ae1446c91e2d3013c284c0077c54647d2c10220b7ee626996f75ab596e2",
+   "zone_outlines": {
+    "wildfire": {
+     "band": "wildfire:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.41153730487056,
+          47.66398015468294
+         ],
+         [
+          -122.41153730487056,
+          47.66092588271693
+         ],
+         [
+          -122.40857286443297,
+          47.66092588271693
+         ],
+         [
+          -122.40857286443297,
+          47.66398015468294
+         ],
+         [
+          -122.41153730487056,
+          47.66398015468294
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-031": {
+   "find": {
+    "id": "seattle-031",
+    "city": "seattle",
+    "rank": 31,
+    "tile": "seattle_r2c0",
+    "class": "green",
+    "hazards": {
+     "landslide": 1.0,
+     "wildfire": 1.0
+    },
+    "hazard_values": {
+     "landslide": 1.0,
+     "wildfire": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.973,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17232,
+    "lon": -122.40714,
+    "lat": 47.66102,
+    "box": [
+     -122.407854,
+     47.660297,
+     -122.406417,
+     47.661734
+    ],
+    "worldcover_same_class_share": 1.0,
+    "chip": "finds/seattle_031.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "058a9d7c5c483ce1",
+    "label_call_id": "3230918d52a57c18"
+   },
+   "aerial": {
+    "item": "wa_m_4712221_se_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.40857249999999,
+     47.659578499999995,
+     -122.4056985,
+     47.6624525
+    ],
+    "pixels": [
+     400,
+     594
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712221_se_10_060_20231007_20240209.tif",
+    "sha256": "b8bcac43091372f48795397f71a054480c1ffb36d4bb14f0a9b2834fd301cfbc"
+   },
+   "chip_sha256": "1d49dcc123957d2f04ebf0b00a5ee0bbd293ea3d747cab224b6cccd8d7e22d4e",
+   "zone_outlines": {
+    "landslide": {
+     "band": "landslide:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.40821353831932,
+          47.662453018699935
+         ],
+         [
+          -122.40821353831932,
+          47.659578409790754
+         ],
+         [
+          -122.40569825552379,
+          47.659578409790754
+         ],
+         [
+          -122.40569825552379,
+          47.662453018699935
+         ],
+         [
+          -122.40821353831932,
+          47.662453018699935
+         ]
+        ]
+       ]
+      }
+     ]
+    },
+    "wildfire": {
+     "band": "wildfire:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.40857286443297,
+          47.662453018699935
+         ],
+         [
+          -122.40857286443297,
+          47.659578409790754
+         ],
+         [
+          -122.40569825552379,
+          47.659578409790754
+         ],
+         [
+          -122.40569825552379,
+          47.662453018699935
+         ],
+         [
+          -122.40857286443297,
+          47.662453018699935
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-038": {
+   "find": {
+    "id": "seattle-038",
+    "city": "seattle",
+    "rank": 38,
+    "tile": "seattle_r0c2",
+    "class": "green",
+    "hazards": {
+     "liquefaction": 1.0
+    },
+    "hazard_values": {
+     "liquefaction": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.972,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17288,
+    "lon": -122.26781,
+    "lat": 47.51118,
+    "box": [
+     -122.268526,
+     47.510458,
+     -122.267088,
+     47.511895
+    ],
+    "worldcover_same_class_share": 1.0,
+    "chip": "finds/seattle_038.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "92c787864e8727e2",
+    "label_call_id": "b3d3c661b1d04060"
+   },
+   "aerial": {
+    "item": "wa_m_4712230_se_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.26924499999998,
+     47.509739499999995,
+     -122.266369,
+     47.5126135
+    ],
+    "pixels": [
+     400,
+     592
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712230_se_10_060_20231007_20240209.tif",
+    "sha256": "6ebad6a45efff370edd8fd542469715b4ce5bf5366ce552f5fc06dda26bc5524"
+   },
+   "chip_sha256": "6db55910a5ea91ca73b8c900fffa16908801a8fb6df46b622e4f4ff37856cb46",
+   "zone_outlines": {
+    "liquefaction": {
+     "band": "liquefaction:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.26933399539445,
+          47.5126140293088
+         ],
+         [
+          -122.26933399539445,
+          47.50973942039962
+         ],
+         [
+          -122.26627972342844,
+          47.50973942039962
+         ],
+         [
+          -122.26627972342844,
+          47.5126140293088
+         ],
+         [
+          -122.26933399539445,
+          47.5126140293088
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-040": {
+   "find": {
+    "id": "seattle-040",
+    "city": "seattle",
+    "rank": 40,
+    "tile": "seattle_r0c2",
+    "class": "green",
+    "hazards": {
+     "landslide": 1.0,
+     "liquefaction": 1.0
+    },
+    "hazard_values": {
+     "landslide": 1.0,
+     "liquefaction": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.97,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17288,
+    "lon": -122.27643,
+    "lat": 47.51261,
+    "box": [
+     -122.277149,
+     47.511895,
+     -122.275712,
+     47.513333
+    ],
+    "worldcover_same_class_share": 1.0,
+    "chip": "finds/seattle_040.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "92c787864e8727e2",
+    "label_call_id": "b3d3c661b1d04060"
+   },
+   "aerial": {
+    "item": "wa_m_4712230_se_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.27786749999999,
+     47.511176000000006,
+     -122.2749935,
+     47.51405200000001
+    ],
+    "pixels": [
+     400,
+     593
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712230_se_10_060_20231007_20240209.tif",
+    "sha256": "533e6c3fa3764a095665bb6d98ad2982dab9d9c60dc00bbf9824d6557c51081f"
+   },
+   "chip_sha256": "48794bde8954c9d0039e5b0017843be6e8c390a7bebd68bb4d9db4239e568ac8",
+   "zone_outlines": {
+    "landslide": {
+     "band": "landslide:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.27786799059358,
+          47.514141165291804
+         ],
+         [
+          -122.27786799059358,
+          47.511086893325796
+         ],
+         [
+          -122.27508321321281,
+          47.511086893325796
+         ],
+         [
+          -122.27508321321281,
+          47.514141165291804
+         ],
+         [
+          -122.27786799059358,
+          47.514141165291804
+         ]
+        ]
+       ]
+      }
+     ]
+    },
+    "liquefaction": {
+     "band": "liquefaction:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.27786799059358,
+          47.514141165291804
+         ],
+         [
+          -122.27786799059358,
+          47.511086893325796
+         ],
+         [
+          -122.2749933816844,
+          47.511086893325796
+         ],
+         [
+          -122.2749933816844,
+          47.514141165291804
+         ],
+         [
+          -122.27786799059358,
+          47.514141165291804
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-042": {
+   "find": {
+    "id": "seattle-042",
+    "city": "seattle",
+    "rank": 42,
+    "tile": "seattle_r2c1",
+    "class": "green",
+    "hazards": {
+     "liquefaction": 1.0,
+     "wildfire": 1.0
+    },
+    "hazard_values": {
+     "liquefaction": 1.0,
+     "wildfire": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.969,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17232,
+    "lon": -122.31955,
+    "lat": 47.72426,
+    "box": [
+     -122.320268,
+     47.723538,
+     -122.318831,
+     47.724976
+    ],
+    "worldcover_same_class_share": 1.0,
+    "chip": "finds/seattle_042.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "d086785d2baae9b7",
+    "label_call_id": "cf5e966c424e3a34"
+   },
+   "aerial": {
+    "item": "wa_m_4712222_nw_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.3209865,
+     47.722819,
+     -122.31811250000001,
+     47.725695
+    ],
+    "pixels": [
+     400,
+     595
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712222_nw_10_060_20231007_20240209.tif",
+    "sha256": "25a951a70a5d8016a7f9d1514d3f3e790ff28d974b75db6d5f377ee19fd8a9a7"
+   },
+   "chip_sha256": "1b33d5b55c01dc1cf06852dc4a4cc22c3a50fe6aca527d9ea766912195a49bec",
+   "zone_outlines": {
+    "liquefaction": {
+     "band": "liquefaction:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.32098712423132,
+          47.72578424623036
+         ],
+         [
+          -122.32098712423132,
+          47.722729974264354
+         ],
+         [
+          -122.31802268379373,
+          47.722729974264354
+         ],
+         [
+          -122.31802268379373,
+          47.72578424623036
+         ],
+         [
+          -122.32098712423132,
+          47.72578424623036
+         ]
+        ]
+       ]
+      }
+     ]
+    },
+    "wildfire": {
+     "band": "wildfire:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.32098712423132,
+          47.72578424623036
+         ],
+         [
+          -122.32098712423132,
+          47.722729974264354
+         ],
+         [
+          -122.31981931436196,
+          47.722729974264354
+         ],
+         [
+          -122.31981931436196,
+          47.72281980579277
+         ],
+         [
+          -122.31963965130514,
+          47.72281980579277
+         ],
+         [
+          -122.31963965130514,
+          47.72299946884959
+         ],
+         [
+          -122.31945998824833,
+          47.72299946884959
+         ],
+         [
+          -122.31945998824833,
+          47.72317913190641
+         ],
+         [
+          -122.31910066213467,
+          47.72317913190641
+         ],
+         [
+          -122.31910066213467,
+          47.72335879496324
+         ],
+         [
+          -122.31838200990738,
+          47.72335879496324
+         ],
+         [
+          -122.31838200990738,
+          47.723538458020066
+         ],
+         [
+          -122.31820234685055,
+          47.723538458020066
+         ],
+         [
+          -122.31820234685055,
+          47.723718121076885
+         ],
+         [
+          -122.31802268379373,
+          47.723718121076885
+         ],
+         [
+          -122.31802268379373,
+          47.72578424623036
+         ],
+         [
+          -122.32098712423132,
+          47.72578424623036
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-046": {
+   "find": {
+    "id": "seattle-046",
+    "city": "seattle",
+    "rank": 46,
+    "tile": "seattle_r0c2",
+    "class": "green",
+    "hazards": {
+     "landslide": 1.0,
+     "liquefaction": 0.5
+    },
+    "hazard_values": {
+     "landslide": 1.0,
+     "liquefaction": 0.56
+    },
+    "share": 1.0,
+    "confidence": 0.967,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17288,
+    "lon": -122.28218,
+    "lat": 47.5198,
+    "box": [
+     -122.282899,
+     47.519082,
+     -122.281461,
+     47.520519
+    ],
+    "worldcover_same_class_share": 1.0,
+    "chip": "finds/seattle_046.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "92c787864e8727e2",
+    "label_call_id": "b3d3c661b1d04060"
+   },
+   "aerial": {
+    "item": "wa_m_4712230_se_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.283618,
+     47.51836349999999,
+     -122.28074199999999,
+     47.5212375
+    ],
+    "pixels": [
+     400,
+     592
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712230_se_10_060_20231007_20240209.tif",
+    "sha256": "b801ae2e2a47a8f7c8af50ebcdbcd61bf8289503a4af4676f2c8a042b06eee0f"
+   },
+   "chip_sha256": "66a422a28106cac92ab63d3931e92ec7c3ae0f14d827ed20e160922b27a267c8",
+   "zone_outlines": {
+    "landslide": {
+     "band": "landslide:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.28370703994037,
+          47.52123785603635
+         ],
+         [
+          -122.28370703994037,
+          47.51836324712717
+         ],
+         [
+          -122.28065276797436,
+          47.51836324712717
+         ],
+         [
+          -122.28065276797436,
+          47.52123785603635
+         ],
+         [
+          -122.28370703994037,
+          47.52123785603635
+         ]
+        ]
+       ]
+      }
+     ]
+    },
+    "liquefaction": {
+     "band": "liquefaction:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.28370703994037,
+          47.51980055158176
+         ],
+         [
+          -122.28370703994037,
+          47.51836324712717
+         ],
+         [
+          -122.28065276797436,
+          47.51836324712717
+         ],
+         [
+          -122.28065276797436,
+          47.51980055158176
+         ],
+         [
+          -122.28370703994037,
+          47.51980055158176
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-047": {
+   "find": {
+    "id": "seattle-047",
+    "city": "seattle",
+    "rank": 47,
+    "tile": "seattle_r1c1",
+    "class": "built",
+    "hazards": {
+     "liquefaction": 1.0
+    },
+    "hazard_values": {
+     "liquefaction": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.967,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17260,
+    "lon": -122.35692,
+    "lat": 47.63784,
+    "box": [
+     -122.357638,
+     47.637121,
+     -122.356201,
+     47.638558
+    ],
+    "worldcover_same_class_share": 1.0,
+    "chip": "finds/seattle_047.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "23fc5cbfc3a5660e",
+    "label_call_id": "1b0216851d551dac"
+   },
+   "aerial": {
+    "item": "wa_m_4712222_sw_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.35835649999999,
+     47.6364025,
+     -122.3554825,
+     47.63927650000001
+    ],
+    "pixels": [
+     400,
+     594
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712222_sw_10_060_20231007_20240209.tif",
+    "sha256": "ab4e5f3ffd7ddb41fe7b8c30c736ccdc71ff09678ba235e2b84bad385a9ea0ec"
+   },
+   "chip_sha256": "6df3bd9e67bd79bfb4670398692536eafd966bc7c7d39d5ac2bc322eadf64b8e",
+   "zone_outlines": {
+    "liquefaction": {
+     "band": "liquefaction:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.35835704005069,
+          47.639366315898066
+         ],
+         [
+          -122.35835704005069,
+          47.63640187546047
+         ],
+         [
+          -122.35548243114151,
+          47.63640187546047
+         ],
+         [
+          -122.35548243114151,
+          47.639366315898066
+         ],
+         [
+          -122.35835704005069,
+          47.639366315898066
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-051": {
+   "find": {
+    "id": "seattle-051",
+    "city": "seattle",
+    "rank": 51,
+    "tile": "seattle_r1c1",
+    "class": "built",
+    "hazards": {
+     "landslide": 1.0
+    },
+    "hazard_values": {
+     "landslide": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.964,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17260,
+    "lon": -122.34686,
+    "lat": 47.62778,
+    "box": [
+     -122.347577,
+     47.627059,
+     -122.34614,
+     47.628497
+    ],
+    "worldcover_same_class_share": 0.96,
+    "chip": "finds/seattle_051.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "23fc5cbfc3a5660e",
+    "label_call_id": "1b0216851d551dac"
+   },
+   "aerial": {
+    "item": "wa_m_4712222_sw_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.3482955,
+     47.62634,
+     -122.34542150000001,
+     47.629216
+    ],
+    "pixels": [
+     400,
+     594
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712222_sw_10_060_20231007_20240209.tif",
+    "sha256": "fd71e8ddfe7442e143abc25656de98063afdce7c32e8835505c386c140fa0d77"
+   },
+   "chip_sha256": "3481a5cc7daf11bb9398cec4815d1933db0374be69a98987c478f9fb65c850ba",
+   "zone_outlines": {
+    "landslide": {
+     "band": "landslide:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.34829590886855,
+          47.629305184715925
+         ],
+         [
+          -122.34829590886855,
+          47.62625091274992
+         ],
+         [
+          -122.34542129995937,
+          47.62625091274992
+         ],
+         [
+          -122.34542129995937,
+          47.629305184715925
+         ],
+         [
+          -122.34829590886855,
+          47.629305184715925
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-052": {
+   "find": {
+    "id": "seattle-052",
+    "city": "seattle",
+    "rank": 52,
+    "tile": "seattle_r1c1",
+    "class": "built",
+    "hazards": {
+     "landslide": 1.0,
+     "liquefaction": 1.0
+    },
+    "hazard_values": {
+     "landslide": 1.0,
+     "liquefaction": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.964,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17260,
+    "lon": -122.32386,
+    "lat": 47.59759,
+    "box": [
+     -122.32458,
+     47.596876,
+     -122.323143,
+     47.598313
+    ],
+    "worldcover_same_class_share": 1.0,
+    "chip": "finds/seattle_052.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "23fc5cbfc3a5660e",
+    "label_call_id": "1b0216851d551dac"
+   },
+   "aerial": {
+    "item": "wa_m_4712230_nw_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.3252985,
+     47.596157500000004,
+     -122.32242450000001,
+     47.599031499999995
+    ],
+    "pixels": [
+     400,
+     593
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712230_nw_10_060_20231007_20240209.tif",
+    "sha256": "9067298ddc7e9319e66af4200b6958cca623ebcec5aaf9666fafbbd1d3266927"
+   },
+   "chip_sha256": "d82743e75f1bae04cec8d49775c7a1e1fe980ced7d78fd6178520b89bb25cfab",
+   "zone_outlines": {
+    "landslide": {
+     "band": "landslide:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.32502954300985,
+          47.599031959641096
+         ],
+         [
+          -122.32502954300985,
+          47.596157350731914
+         ],
+         [
+          -122.3224244286859,
+          47.596157350731914
+         ],
+         [
+          -122.3224244286859,
+          47.599031959641096
+         ],
+         [
+          -122.32502954300985,
+          47.599031959641096
+         ]
+        ]
+       ]
+      }
+     ]
+    },
+    "liquefaction": {
+     "band": "liquefaction:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.32529903759509,
+          47.599031959641096
+         ],
+         [
+          -122.32529903759509,
+          47.596157350731914
+         ],
+         [
+          -122.3224244286859,
+          47.596157350731914
+         ],
+         [
+          -122.3224244286859,
+          47.599031959641096
+         ],
+         [
+          -122.32529903759509,
+          47.599031959641096
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-053": {
+   "find": {
+    "id": "seattle-053",
+    "city": "seattle",
+    "rank": 53,
+    "tile": "seattle_r2c2",
+    "class": "green",
+    "hazards": {
+     "liquefaction": 0.88,
+     "wildfire": 1.0
+    },
+    "hazard_values": {
+     "liquefaction": 0.94,
+     "wildfire": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.964,
+    "same_class_2018_2021_share": 0.984,
+    "area_m2": 17232,
+    "lon": -122.25487,
+    "lat": 47.67826,
+    "box": [
+     -122.25559,
+     47.677545,
+     -122.254152,
+     47.678982
+    ],
+    "worldcover_same_class_share": 1.0,
+    "chip": "finds/seattle_053.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "c43d631a6c9dc877",
+    "label_call_id": "4093fc6fbdab79d9"
+   },
+   "aerial": {
+    "item": "wa_m_4712222_se_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.25630899999999,
+     47.676826500000004,
+     -122.253433,
+     47.679700499999996
+    ],
+    "pixels": [
+     400,
+     594
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712222_se_10_060_20231007_20240209.tif",
+    "sha256": "ec8c60e366b856f9471ea8839096fb98676c68f269445c47b04dc5b463ad30b8"
+   },
+   "chip_sha256": "c8a7fb42262c7ed4d6c74f0d7e3ee81165706203e2f45a3c91fb4d3dbeb13853",
+   "zone_outlines": {
+    "liquefaction": {
+     "band": "liquefaction:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.25639825530313,
+          47.67970067215503
+         ],
+         [
+          -122.25639825530313,
+          47.677724378529966
+         ],
+         [
+          -122.25334398333712,
+          47.677724378529966
+         ],
+         [
+          -122.25334398333712,
+          47.67970067215503
+         ],
+         [
+          -122.25639825530313,
+          47.67970067215503
+         ]
+        ]
+       ]
+      }
+     ]
+    },
+    "wildfire": {
+     "band": "wildfire:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.25639825530313,
+          47.67970067215503
+         ],
+         [
+          -122.25639825530313,
+          47.67682606324585
+         ],
+         [
+          -122.25334398333712,
+          47.67682606324585
+         ],
+         [
+          -122.25334398333712,
+          47.67970067215503
+         ],
+         [
+          -122.25639825530313,
+          47.67970067215503
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-054": {
+   "find": {
+    "id": "seattle-054",
+    "city": "seattle",
+    "rank": 54,
+    "tile": "seattle_r1c1",
+    "class": "built",
+    "hazards": {
+     "liquefaction": 1.0
+    },
+    "hazard_values": {
+     "liquefaction": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.958,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17260,
+    "lon": -122.37417,
+    "lat": 47.64215,
+    "box": [
+     -122.374886,
+     47.641432,
+     -122.373449,
+     47.64287
+    ],
+    "worldcover_same_class_share": 0.93,
+    "chip": "finds/seattle_054.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "23fc5cbfc3a5660e",
+    "label_call_id": "1b0216851d551dac"
+   },
+   "aerial": {
+    "item": "wa_m_4712221_se_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.37560450000001,
+     47.640713000000005,
+     -122.37273049999999,
+     47.643589000000006
+    ],
+    "pixels": [
+     400,
+     594
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712221_se_10_060_20231007_20240209.tif",
+    "sha256": "98b56a7e60da90d3155251026ead08a8f33c49d2fa2f9b58924f5bd8907667c5"
+   },
+   "chip_sha256": "0f005723cd15cf2a26423273ee4efe1a895d7371b460f5ba0859e753dc335fff",
+   "zone_outlines": {
+    "liquefaction": {
+     "band": "liquefaction:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.37560469350579,
+          47.64367822926184
+         ],
+         [
+          -122.37560469350579,
+          47.64062395729583
+         ],
+         [
+          -122.37273008459661,
+          47.64062395729583
+         ],
+         [
+          -122.37273008459661,
+          47.64367822926184
+         ],
+         [
+          -122.37560469350579,
+          47.64367822926184
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-055": {
+   "find": {
+    "id": "seattle-055",
+    "city": "seattle",
+    "rank": 55,
+    "tile": "seattle_r1c1",
+    "class": "built",
+    "hazards": {
+     "liquefaction": 1.0
+    },
+    "hazard_values": {
+     "liquefaction": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.958,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17260,
+    "lon": -122.35548,
+    "lat": 47.62634,
+    "box": [
+     -122.356201,
+     47.625622,
+     -122.354764,
+     47.627059
+    ],
+    "worldcover_same_class_share": 0.94,
+    "chip": "finds/seattle_055.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "23fc5cbfc3a5660e",
+    "label_call_id": "1b0216851d551dac"
+   },
+   "aerial": {
+    "item": "wa_m_4712222_sw_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.3569195,
+     47.6249035,
+     -122.35404550000001,
+     47.62777750000001
+    ],
+    "pixels": [
+     400,
+     594
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712222_sw_10_060_20231007_20240209.tif",
+    "sha256": "783ae12765cab1a4c839a0444ba7a7a0447fca2af96067d583045ad44d37b4c3"
+   },
+   "chip_sha256": "7463729af774d8d57ed3e71f8736152e7d70ff4985b708a85acbf17c53f4d6b5",
+   "zone_outlines": {
+    "liquefaction": {
+     "band": "liquefaction:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.3569197355961,
+          47.62777804873292
+         ],
+         [
+          -122.3569197355961,
+          47.62508310288056
+         ],
+         [
+          -122.35467394738579,
+          47.62508310288056
+         ],
+         [
+          -122.35467394738579,
+          47.62777804873292
+         ],
+         [
+          -122.3569197355961,
+          47.62777804873292
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-056": {
+   "find": {
+    "id": "seattle-056",
+    "city": "seattle",
+    "rank": 56,
+    "tile": "seattle_r0c1",
+    "class": "built",
+    "hazards": {
+     "landslide": 1.0
+    },
+    "hazard_values": {
+     "landslide": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.953,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17288,
+    "lon": -122.31668,
+    "lat": 47.55573,
+    "box": [
+     -122.317394,
+     47.555015,
+     -122.315957,
+     47.556452
+    ],
+    "worldcover_same_class_share": 0.83,
+    "chip": "finds/seattle_056.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "cf791b96b8271796",
+    "label_call_id": "d73b0f971009a8cd"
+   },
+   "aerial": {
+    "item": "wa_m_4712230_sw_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.31811249999998,
+     47.55429649999999,
+     -122.31523849999999,
+     47.5571705
+    ],
+    "pixels": [
+     400,
+     593
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712230_sw_10_060_20231007_20240209.tif",
+    "sha256": "1516e03e2814cafec165fb5f64860ca96e94f1a098ae7d4775fa38e38b9248ea"
+   },
+   "chip_sha256": "8790144dff602285d30ed9b1759ae9686b2a98624fadabc738aaecc5abbe1ca5",
+   "zone_outlines": {
+    "landslide": {
+     "band": "landslide:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.31811251532214,
+          47.55726029892954
+         ],
+         [
+          -122.31811251532214,
+          47.55429585849195
+         ],
+         [
+          -122.31523790641296,
+          47.55429585849195
+         ],
+         [
+          -122.31523790641296,
+          47.55726029892954
+         ],
+         [
+          -122.31811251532214,
+          47.55726029892954
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-057": {
+   "find": {
+    "id": "seattle-057",
+    "city": "seattle",
+    "rank": 57,
+    "tile": "seattle_r1c1",
+    "class": "built",
+    "hazards": {
+     "liquefaction": 1.0
+    },
+    "hazard_values": {
+     "liquefaction": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.951,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17260,
+    "lon": -122.3756,
+    "lat": 47.63928,
+    "box": [
+     -122.376323,
+     47.638558,
+     -122.374886,
+     47.639995
+    ],
+    "worldcover_same_class_share": 0.89,
+    "chip": "finds/seattle_057.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "23fc5cbfc3a5660e",
+    "label_call_id": "1b0216851d551dac"
+   },
+   "aerial": {
+    "item": "wa_m_4712221_se_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.37704149999999,
+     47.637839500000005,
+     -122.3741675,
+     47.6407135
+    ],
+    "pixels": [
+     400,
+     594
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712221_se_10_060_20231007_20240209.tif",
+    "sha256": "259e66668904537a9e9227971527ca20265d496e19fa12464607f44c4b83ad82"
+   },
+   "chip_sha256": "6b73b39d2402e9697b16418a5904291cec0c2ede9b2d8c9f82af06a57a16d182",
+   "zone_outlines": {
+    "liquefaction": {
+     "band": "liquefaction:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.37704199796038,
+          47.64071378882424
+         ],
+         [
+          -122.37704199796038,
+          47.63783917991506
+         ],
+         [
+          -122.3741673890512,
+          47.63783917991506
+         ],
+         [
+          -122.3741673890512,
+          47.64071378882424
+         ],
+         [
+          -122.37704199796038,
+          47.64071378882424
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-058": {
+   "find": {
+    "id": "seattle-058",
+    "city": "seattle",
+    "rank": 58,
+    "tile": "seattle_r1c1",
+    "class": "built",
+    "hazards": {
+     "liquefaction": 1.0
+    },
+    "hazard_values": {
+     "liquefaction": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.951,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17260,
+    "lon": -122.32674,
+    "lat": 47.59759,
+    "box": [
+     -122.327455,
+     47.596876,
+     -122.326018,
+     47.598313
+    ],
+    "worldcover_same_class_share": 1.0,
+    "chip": "finds/seattle_058.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "23fc5cbfc3a5660e",
+    "label_call_id": "1b0216851d551dac"
+   },
+   "aerial": {
+    "item": "wa_m_4712230_nw_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.32817349999999,
+     47.596157500000004,
+     -122.3252995,
+     47.599031499999995
+    ],
+    "pixels": [
+     400,
+     593
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712230_nw_10_060_20231007_20240209.tif",
+    "sha256": "cc035eb695619f8bb8d070ee3142471c3ecd99f3b36bff21d067f8f68e7e55c3"
+   },
+   "chip_sha256": "56323365bd4d0ad8d6543a78870a116df7152f13cb0eab0c485d9da032929ee2",
+   "zone_outlines": {
+    "liquefaction": {
+     "band": "liquefaction:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.32817364650427,
+          47.599031959641096
+         ],
+         [
+          -122.32817364650427,
+          47.596157350731914
+         ],
+         [
+          -122.32529903759509,
+          47.596157350731914
+         ],
+         [
+          -122.32529903759509,
+          47.599031959641096
+         ],
+         [
+          -122.32817364650427,
+          47.599031959641096
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-059": {
+   "find": {
+    "id": "seattle-059",
+    "city": "seattle",
+    "rank": 59,
+    "tile": "seattle_r2c2",
+    "class": "built",
+    "hazards": {
+     "landslide": 1.0
+    },
+    "hazard_values": {
+     "landslide": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.951,
+    "same_class_2018_2021_share": 0.996,
+    "area_m2": 17232,
+    "lon": -122.30086,
+    "lat": 47.66533,
+    "box": [
+     -122.301584,
+     47.664609,
+     -122.300146,
+     47.666046
+    ],
+    "worldcover_same_class_share": 0.94,
+    "chip": "finds/seattle_059.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "c43d631a6c9dc877",
+    "label_call_id": "4093fc6fbdab79d9"
+   },
+   "aerial": {
+    "item": "wa_m_4712222_se_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.30230300000001,
+     47.663890499999994,
+     -122.299427,
+     47.6667645
+    ],
+    "pixels": [
+     400,
+     594
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712222_se_10_060_20231007_20240209.tif",
+    "sha256": "409a5bbbf750e5db998eea7501ac069005ca1b4ec7faedcbc31c551bb8e67321"
+   },
+   "chip_sha256": "7f8e210fc3d08025a3231df30e95eeb0f5d4790ea8ca65d50b1ca67d7823f29d",
+   "zone_outlines": {
+    "landslide": {
+     "band": "landslide:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.30239199785005,
+          47.66676493206371
+         ],
+         [
+          -122.30239199785005,
+          47.663890323154526
+         ],
+         [
+          -122.30005637811134,
+          47.663890323154526
+         ],
+         [
+          -122.30005637811134,
+          47.66676493206371
+         ],
+         [
+          -122.30239199785005,
+          47.66676493206371
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-061": {
+   "find": {
+    "id": "seattle-061",
+    "city": "seattle",
+    "rank": 61,
+    "tile": "seattle_r0c1",
+    "class": "built",
+    "hazards": {
+     "flood_river": 1.0,
+     "liquefaction": 1.0
+    },
+    "hazard_values": {
+     "flood_river": 2.83,
+     "liquefaction": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.949,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17288,
+    "lon": -122.32674,
+    "lat": 47.52699,
+    "box": [
+     -122.327455,
+     47.526268,
+     -122.326018,
+     47.527706
+    ],
+    "worldcover_same_class_share": 0.94,
+    "chip": "finds/seattle_061.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "cf791b96b8271796",
+    "label_call_id": "d73b0f971009a8cd"
+   },
+   "aerial": {
+    "item": "wa_m_4712230_sw_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.32817349999999,
+     47.525549,
+     -122.3252995,
+     47.528425
+    ],
+    "pixels": [
+     400,
+     593
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712230_sw_10_060_20231007_20240209.tif",
+    "sha256": "629df7d9661ede815608fd850ff2f8aded97f12d53ab9db4c38ed8561373c82e"
+   },
+   "chip_sha256": "daa0b25e8c1d5a5cb9751cdb9e025daf92fcc51ddb0047818233ea3e5bd6b27b",
+   "zone_outlines": {
+    "flood_river": {
+     "band": "flood_river:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.32817364650427,
+          47.52851420983772
+         ],
+         [
+          -122.32817364650427,
+          47.52545993787171
+         ],
+         [
+          -122.32529903759509,
+          47.52545993787171
+         ],
+         [
+          -122.32529903759509,
+          47.52851420983772
+         ],
+         [
+          -122.32817364650427,
+          47.52851420983772
+         ]
+        ]
+       ]
+      }
+     ]
+    },
+    "liquefaction": {
+     "band": "liquefaction:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.32817364650427,
+          47.52851420983772
+         ],
+         [
+          -122.32817364650427,
+          47.52545993787171
+         ],
+         [
+          -122.32529903759509,
+          47.52545993787171
+         ],
+         [
+          -122.32529903759509,
+          47.52851420983772
+         ],
+         [
+          -122.32817364650427,
+          47.52851420983772
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-062": {
+   "find": {
+    "id": "seattle-062",
+    "city": "seattle",
+    "rank": 62,
+    "tile": "seattle_r1c1",
+    "class": "built",
+    "hazards": {
+     "landslide": 1.0
+    },
+    "hazard_values": {
+     "landslide": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.949,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17260,
+    "lon": -122.31236,
+    "lat": 47.59903,
+    "box": [
+     -122.313082,
+     47.598313,
+     -122.311645,
+     47.599751
+    ],
+    "worldcover_same_class_share": 0.98,
+    "chip": "finds/seattle_062.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "23fc5cbfc3a5660e",
+    "label_call_id": "1b0216851d551dac"
+   },
+   "aerial": {
+    "item": "wa_m_4712230_ne_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.31380049999999,
+     47.597594,
+     -122.3109265,
+     47.60047
+    ],
+    "pixels": [
+     400,
+     594
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712230_ne_10_060_20231007_20240209.tif",
+    "sha256": "cf1d2085ea00de1d9f929f1d3b76a2e959e2c4f72860be9000c39a76ddbd1ee4"
+   },
+   "chip_sha256": "e2817157601137c786be1d5f12eee97f3eeeb0cbec2ec2d88a8f6007eda2c677",
+   "zone_outlines": {
+    "landslide": {
+     "band": "landslide:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.31380060195836,
+          47.599930274925214
+         ],
+         [
+          -122.31380060195836,
+          47.59750482365809
+         ],
+         [
+          -122.31092599304918,
+          47.59750482365809
+         ],
+         [
+          -122.31092599304918,
+          47.599930274925214
+         ],
+         [
+          -122.31380060195836,
+          47.599930274925214
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-063": {
+   "find": {
+    "id": "seattle-063",
+    "city": "seattle",
+    "rank": 63,
+    "tile": "seattle_r1c1",
+    "class": "built",
+    "hazards": {
+     "landslide": 1.0
+    },
+    "hazard_values": {
+     "landslide": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.948,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17260,
+    "lon": -122.34398,
+    "lat": 47.62634,
+    "box": [
+     -122.344703,
+     47.625622,
+     -122.343265,
+     47.627059
+    ],
+    "worldcover_same_class_share": 1.0,
+    "chip": "finds/seattle_063.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "23fc5cbfc3a5660e",
+    "label_call_id": "1b0216851d551dac"
+   },
+   "aerial": {
+    "item": "wa_m_4712222_sw_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.34542199999999,
+     47.6249035,
+     -122.342546,
+     47.62777750000001
+    ],
+    "pixels": [
+     400,
+     593
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712222_sw_10_060_20231007_20240209.tif",
+    "sha256": "60b98ce273e30a999767ffff1004e49d3680d1e28130092466385926d580180a"
+   },
+   "chip_sha256": "13d7f7865d863603975c49c5937634f5dee61b2d10728b1e286b3f78743eecdd",
+   "zone_outlines": {
+    "landslide": {
+     "band": "landslide:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.34551113148778,
+          47.62777804873292
+         ],
+         [
+          -122.34551113148778,
+          47.62508310288056
+         ],
+         [
+          -122.34245685952177,
+          47.62508310288056
+         ],
+         [
+          -122.34245685952177,
+          47.62777804873292
+         ],
+         [
+          -122.34551113148778,
+          47.62777804873292
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-064": {
+   "find": {
+    "id": "seattle-064",
+    "city": "seattle",
+    "rank": 64,
+    "tile": "seattle_r0c0",
+    "class": "built",
+    "hazards": {
+     "landslide": 1.0
+    },
+    "hazard_values": {
+     "landslide": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.946,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17288,
+    "lon": -122.38701,
+    "lat": 47.53417,
+    "box": [
+     -122.387732,
+     47.533455,
+     -122.386295,
+     47.534892
+    ],
+    "worldcover_same_class_share": 0.88,
+    "chip": "finds/seattle_064.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "c28d911c41797ba7",
+    "label_call_id": "e7e8acf6c1e11e7a"
+   },
+   "aerial": {
+    "item": "wa_m_4712229_se_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.3884505,
+     47.5327365,
+     -122.38557650000001,
+     47.535610500000004
+    ],
+    "pixels": [
+     400,
+     592
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712229_se_10_060_20231007_20240209.tif",
+    "sha256": "868fa41fb018c683997cfa9dd69f72279c08ee770f9bc01a34253cda0db6b242"
+   },
+   "chip_sha256": "8d4907af82e0941f264d2fd9903af96338bbc02bd23542a858f2fc14a728a3ca",
+   "zone_outlines": {
+    "landslide": {
+     "band": "landslide:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.38845060206869,
+          47.53561090058226
+         ],
+         [
+          -122.38845060206869,
+          47.53273629167308
+         ],
+         [
+          -122.3855759931595,
+          47.53273629167308
+         ],
+         [
+          -122.3855759931595,
+          47.53561090058226
+         ],
+         [
+          -122.38845060206869,
+          47.53561090058226
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-065": {
+   "find": {
+    "id": "seattle-065",
+    "city": "seattle",
+    "rank": 65,
+    "tile": "seattle_r0c1",
+    "class": "built",
+    "hazards": {
+     "flood_river": 1.0
+    },
+    "hazard_values": {
+     "flood_river": 1.94
+    },
+    "share": 1.0,
+    "confidence": 0.946,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17288,
+    "lon": -122.31811,
+    "lat": 47.54711,
+    "box": [
+     -122.318831,
+     47.546391,
+     -122.317394,
+     47.547828
+    ],
+    "worldcover_same_class_share": 0.99,
+    "chip": "finds/seattle_065.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "cf791b96b8271796",
+    "label_call_id": "d73b0f971009a8cd"
+   },
+   "aerial": {
+    "item": "wa_m_4712230_sw_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.31954950000001,
+     47.545672499999995,
+     -122.31667549999999,
+     47.5485465
+    ],
+    "pixels": [
+     400,
+     593
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712230_sw_10_060_20231007_20240209.tif",
+    "sha256": "7342a37ad1ae90aa641bb70168a2ada8891fc8901f5ef4f9267acf687edd5492"
+   },
+   "chip_sha256": "51112291f447a5fca46e16c08e6027312d1d8a3a2674d7160a6829e22e18b5fe",
+   "zone_outlines": {
+    "flood_river": {
+     "band": "flood_river:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.31954981977673,
+          47.54854664067358
+         ],
+         [
+          -122.31954981977673,
+          47.5456720317644
+         ],
+         [
+          -122.31667521086754,
+          47.5456720317644
+         ],
+         [
+          -122.31667521086754,
+          47.54854664067358
+         ],
+         [
+          -122.31954981977673,
+          47.54854664067358
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-066": {
+   "find": {
+    "id": "seattle-066",
+    "city": "seattle",
+    "rank": 66,
+    "tile": "seattle_r1c1",
+    "class": "built",
+    "hazards": {
+     "landslide": 1.0
+    },
+    "hazard_values": {
+     "landslide": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.946,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17260,
+    "lon": -122.31524,
+    "lat": 47.59759,
+    "box": [
+     -122.315957,
+     47.596876,
+     -122.314519,
+     47.598313
+    ],
+    "worldcover_same_class_share": 0.95,
+    "chip": "finds/seattle_066.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "23fc5cbfc3a5660e",
+    "label_call_id": "1b0216851d551dac"
+   },
+   "aerial": {
+    "item": "wa_m_4712230_nw_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.316676,
+     47.596157500000004,
+     -122.31380000000001,
+     47.599031499999995
+    ],
+    "pixels": [
+     400,
+     593
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712230_nw_10_060_20231007_20240209.tif",
+    "sha256": "33fdf035d7f9feaa135f75e10f5a00115efd37d361a2c0bf6cd3f7732039dcaf"
+   },
+   "chip_sha256": "7fa7e71adc71e8343e1e366cbd803ae5e9855e65fa717d58f85c0c7d4e9c8c1d",
+   "zone_outlines": {
+    "landslide": {
+     "band": "landslide:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.31676504239596,
+          47.599031959641096
+         ],
+         [
+          -122.31676504239596,
+          47.596157350731914
+         ],
+         [
+          -122.31371077042995,
+          47.596157350731914
+         ],
+         [
+          -122.31371077042995,
+          47.599031959641096
+         ],
+         [
+          -122.31676504239596,
+          47.599031959641096
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-069": {
+   "find": {
+    "id": "seattle-069",
+    "city": "seattle",
+    "rank": 69,
+    "tile": "seattle_r0c1",
+    "class": "built",
+    "hazards": {
+     "flood_river": 1.0,
+     "liquefaction": 1.0
+    },
+    "hazard_values": {
+     "flood_river": 1.99,
+     "liquefaction": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.942,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17288,
+    "lon": -122.32386,
+    "lat": 47.54711,
+    "box": [
+     -122.32458,
+     47.546391,
+     -122.323143,
+     47.547828
+    ],
+    "worldcover_same_class_share": 0.99,
+    "chip": "finds/seattle_069.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "cf791b96b8271796",
+    "label_call_id": "d73b0f971009a8cd"
+   },
+   "aerial": {
+    "item": "wa_m_4712230_sw_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.3252985,
+     47.545672499999995,
+     -122.32242450000001,
+     47.5485465
+    ],
+    "pixels": [
+     400,
+     593
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712230_sw_10_060_20231007_20240209.tif",
+    "sha256": "23812e013824320f1056afeb069fae47f5148ec481cd31d0b2e21a48feb60874"
+   },
+   "chip_sha256": "17719d38e54d1f4ee3699943313ace60aad6f73befcd6aa9db4e7fd5287aaf1f",
+   "zone_outlines": {
+    "flood_river": {
+     "band": "flood_river:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.32529903759509,
+          47.54854664067358
+         ],
+         [
+          -122.32529903759509,
+          47.5456720317644
+         ],
+         [
+          -122.3224244286859,
+          47.5456720317644
+         ],
+         [
+          -122.3224244286859,
+          47.54854664067358
+         ],
+         [
+          -122.32529903759509,
+          47.54854664067358
+         ]
+        ]
+       ]
+      }
+     ]
+    },
+    "liquefaction": {
+     "band": "liquefaction:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.32529903759509,
+          47.54854664067358
+         ],
+         [
+          -122.32529903759509,
+          47.5456720317644
+         ],
+         [
+          -122.3224244286859,
+          47.5456720317644
+         ],
+         [
+          -122.3224244286859,
+          47.54854664067358
+         ],
+         [
+          -122.32529903759509,
+          47.54854664067358
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-070": {
+   "find": {
+    "id": "seattle-070",
+    "city": "seattle",
+    "rank": 70,
+    "tile": "seattle_r1c0",
+    "class": "built",
+    "hazards": {
+     "landslide": 1.0
+    },
+    "hazard_values": {
+     "landslide": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.941,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17260,
+    "lon": -122.39851,
+    "lat": 47.56597,
+    "box": [
+     -122.39923,
+     47.565255,
+     -122.397793,
+     47.566693
+    ],
+    "worldcover_same_class_share": 0.82,
+    "chip": "finds/seattle_070.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "3648b18713990039",
+    "label_call_id": "bf0c4a232985c6b1"
+   },
+   "aerial": {
+    "item": "wa_m_4712229_ne_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.39994850000001,
+     47.564536000000004,
+     -122.39707449999999,
+     47.567412000000004
+    ],
+    "pixels": [
+     400,
+     593
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712229_ne_10_060_20231007_20240209.tif",
+    "sha256": "e275fdefad92c2f4c58f43c59ca576bbc8b29ce6a319707e2d8666ab86e67544"
+   },
+   "chip_sha256": "5185bab9c1af4be35963af10c74bcd105883cdec81c19af62a84ca3fb2a740e1",
+   "zone_outlines": {
+    "landslide": {
+     "band": "landslide:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.39994903770543,
+          47.5666926094128
+         ],
+         [
+          -122.39994903770543,
+          47.56498581037297
+         ],
+         [
+          -122.39707442879624,
+          47.56498581037297
+         ],
+         [
+          -122.39707442879624,
+          47.5666926094128
+         ],
+         [
+          -122.39994903770543,
+          47.5666926094128
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-072": {
+   "find": {
+    "id": "seattle-072",
+    "city": "seattle",
+    "rank": 72,
+    "tile": "seattle_r1c0",
+    "class": "built",
+    "hazards": {
+     "landslide": 1.0
+    },
+    "hazard_values": {
+     "landslide": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.939,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17260,
+    "lon": -122.4057,
+    "lat": 47.64071,
+    "box": [
+     -122.406417,
+     47.639995,
+     -122.40498,
+     47.641432
+    ],
+    "worldcover_same_class_share": 0.82,
+    "chip": "finds/seattle_072.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "3648b18713990039",
+    "label_call_id": "bf0c4a232985c6b1"
+   },
+   "aerial": {
+    "item": "wa_m_4712221_se_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.40713550000001,
+     47.639276499999994,
+     -122.40426149999999,
+     47.6421505
+    ],
+    "pixels": [
+     400,
+     594
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712221_se_10_060_20231007_20240209.tif",
+    "sha256": "148ee1b523651aa1eb3d4714d7fba5190b2cf2a5f5f21af1ef6df7f844ce4bfb"
+   },
+   "chip_sha256": "301eac9e4d529e9de2381ab0010ac10a04875a80fc5d2f44623be4a7fd5bbad6",
+   "zone_outlines": {
+    "landslide": {
+     "band": "landslide:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.40713555997837,
+          47.64161210410836
+         ],
+         [
+          -122.40713555997837,
+          47.63927648436965
+         ],
+         [
+          -122.40426095106919,
+          47.63927648436965
+         ],
+         [
+          -122.40426095106919,
+          47.64161210410836
+         ],
+         [
+          -122.40713555997837,
+          47.64161210410836
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-073": {
+   "find": {
+    "id": "seattle-073",
+    "city": "seattle",
+    "rank": 73,
+    "tile": "seattle_r2c0",
+    "class": "built",
+    "hazards": {
+     "landslide": 1.0
+    },
+    "hazard_values": {
+     "landslide": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.939,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17232,
+    "lon": -122.3942,
+    "lat": 47.68689,
+    "box": [
+     -122.394918,
+     47.686169,
+     -122.393481,
+     47.687606
+    ],
+    "worldcover_same_class_share": 0.4,
+    "chip": "finds/seattle_073.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "058a9d7c5c483ce1",
+    "label_call_id": "3230918d52a57c18"
+   },
+   "aerial": {
+    "item": "wa_m_4712221_ne_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.39563650000001,
+     47.6854505,
+     -122.39276249999999,
+     47.68832450000001
+    ],
+    "pixels": [
+     400,
+     594
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712221_ne_10_060_20231007_20240209.tif",
+    "sha256": "071687c249e4e5b26a004225735c78fb3e238f988ec3e68759d780dc0b131cf5"
+   },
+   "chip_sha256": "7969b7b419003ba9bdfe10c5050f16112506026bdb39effb57ad52cb1495cf5f",
+   "zone_outlines": {
+    "landslide": {
+     "band": "landslide:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.39563712434165,
+          47.688414330410986
+         ],
+         [
+          -122.39563712434165,
+          47.68544988997339
+         ],
+         [
+          -122.39267268390405,
+          47.68544988997339
+         ],
+         [
+          -122.39267268390405,
+          47.688414330410986
+         ],
+         [
+          -122.39563712434165,
+          47.688414330410986
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-074": {
+   "find": {
+    "id": "seattle-074",
+    "city": "seattle",
+    "rank": 74,
+    "tile": "seattle_r1c1",
+    "class": "built",
+    "hazards": {
+     "liquefaction": 1.0
+    },
+    "hazard_values": {
+     "liquefaction": 1.0
+    },
+    "share": 0.992,
+    "confidence": 0.946,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17125,
+    "lon": -122.3138,
+    "lat": 47.58035,
+    "box": [
+     -122.314519,
+     47.579628,
+     -122.313082,
+     47.581066
+    ],
+    "worldcover_same_class_share": 0.99,
+    "chip": "finds/seattle_074.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "23fc5cbfc3a5660e",
+    "label_call_id": "1b0216851d551dac"
+   },
+   "aerial": {
+    "item": "wa_m_4712230_ne_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.31523750000001,
+     47.578908999999996,
+     -122.31236349999999,
+     47.581784999999996
+    ],
+    "pixels": [
+     400,
+     593
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712230_ne_10_060_20231007_20240209.tif",
+    "sha256": "b67d6894ee64ec07b3028864f1824b79e1d6607c94b110ff745d07f5e811f687"
+   },
+   "chip_sha256": "4821e3601ea3682dde1cc7b6856d1c0a5989f850c816a2e9d88ea596e89de7a8",
+   "zone_outlines": {
+    "liquefaction": {
+     "band": "liquefaction:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.31523790641296,
+          47.581874137714415
+         ],
+         [
+          -122.31523790641296,
+          47.57881986574841
+         ],
+         [
+          -122.31236329750378,
+          47.57881986574841
+         ],
+         [
+          -122.31236329750378,
+          47.581874137714415
+         ],
+         [
+          -122.31523790641296,
+          47.581874137714415
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-075": {
+   "find": {
+    "id": "seattle-075",
+    "city": "seattle",
+    "rank": 75,
+    "tile": "seattle_r1c1",
+    "class": "built",
+    "hazards": {
+     "landslide": 1.0
+    },
+    "hazard_values": {
+     "landslide": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.938,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17260,
+    "lon": -122.31811,
+    "lat": 47.59759,
+    "box": [
+     -122.318831,
+     47.596876,
+     -122.317394,
+     47.598313
+    ],
+    "worldcover_same_class_share": 1.0,
+    "chip": "finds/seattle_075.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "23fc5cbfc3a5660e",
+    "label_call_id": "1b0216851d551dac"
+   },
+   "aerial": {
+    "item": "wa_m_4712230_nw_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.31954950000001,
+     47.596157500000004,
+     -122.31667549999999,
+     47.599031499999995
+    ],
+    "pixels": [
+     400,
+     593
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712230_nw_10_060_20231007_20240209.tif",
+    "sha256": "be9d2c58ee22cae0963ec814c2b62b560fa20673578fb56cec2a15418e1adad3"
+   },
+   "chip_sha256": "0013f0e5ed88efcbb777c8877a49bf47b5f43c3afbdf2470789ad3aab58a631e",
+   "zone_outlines": {
+    "landslide": {
+     "band": "landslide:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.31954981977673,
+          47.599031959641096
+         ],
+         [
+          -122.31954981977673,
+          47.596157350731914
+         ],
+         [
+          -122.31667521086754,
+          47.596157350731914
+         ],
+         [
+          -122.31667521086754,
+          47.599031959641096
+         ],
+         [
+          -122.31954981977673,
+          47.599031959641096
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-076": {
+   "find": {
+    "id": "seattle-076",
+    "city": "seattle",
+    "rank": 76,
+    "tile": "seattle_r1c1",
+    "class": "built",
+    "hazards": {
+     "liquefaction": 1.0
+    },
+    "hazard_values": {
+     "liquefaction": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.937,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17260,
+    "lon": -122.3756,
+    "lat": 47.64503,
+    "box": [
+     -122.376323,
+     47.644307,
+     -122.374886,
+     47.645744
+    ],
+    "worldcover_same_class_share": 0.89,
+    "chip": "finds/seattle_076.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "23fc5cbfc3a5660e",
+    "label_call_id": "1b0216851d551dac"
+   },
+   "aerial": {
+    "item": "wa_m_4712221_se_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.37704149999999,
+     47.64358849999999,
+     -122.3741675,
+     47.6464625
+    ],
+    "pixels": [
+     400,
+     594
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712221_se_10_060_20231007_20240209.tif",
+    "sha256": "76969b731833b7fbc30fd9f71aebe738e3473c4197ecbedb8e81f70dcc6e43bb"
+   },
+   "chip_sha256": "b431bf991147f8f8a4b546d95e882966254e49277756d349f99a6be5f8e0cd87",
+   "zone_outlines": {
+    "liquefaction": {
+     "band": "liquefaction:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.37704199796038,
+          47.64610368052896
+         ],
+         [
+          -122.37704199796038,
+          47.643588397733424
+         ],
+         [
+          -122.3741673890512,
+          47.643588397733424
+         ],
+         [
+          -122.3741673890512,
+          47.64610368052896
+         ],
+         [
+          -122.37704199796038,
+          47.64610368052896
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-077": {
+   "find": {
+    "id": "seattle-077",
+    "city": "seattle",
+    "rank": 77,
+    "tile": "seattle_r1c1",
+    "class": "built",
+    "hazards": {
+     "flood_river": 1.0,
+     "liquefaction": 1.0
+    },
+    "hazard_values": {
+     "flood_river": 2.31,
+     "liquefaction": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.937,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17260,
+    "lon": -122.32817,
+    "lat": 47.57316,
+    "box": [
+     -122.328892,
+     47.572442,
+     -122.327455,
+     47.573879
+    ],
+    "worldcover_same_class_share": 0.98,
+    "chip": "finds/seattle_077.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "23fc5cbfc3a5660e",
+    "label_call_id": "1b0216851d551dac"
+   },
+   "aerial": {
+    "item": "wa_m_4712230_nw_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.3296105,
+     47.571723500000004,
+     -122.32673650000001,
+     47.574597499999996
+    ],
+    "pixels": [
+     400,
+     593
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712230_nw_10_060_20231007_20240209.tif",
+    "sha256": "8dd77fb20f8ad50a846a43234a2e9caf6db8318c947a4e85b7de1a3f3b5f45bc"
+   },
+   "chip_sha256": "a0d34d87628fb8a8cf92f240cba97a82c8829fb2b88a7e0f9ffe718ebafa0549",
+   "zone_outlines": {
+    "flood_river": {
+     "band": "flood_river:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.32961095095887,
+          47.57459778391305
+         ],
+         [
+          -122.32961095095887,
+          47.57172317500387
+         ],
+         [
+          -122.32673634204968,
+          47.57172317500387
+         ],
+         [
+          -122.32673634204968,
+          47.57459778391305
+         ],
+         [
+          -122.32961095095887,
+          47.57459778391305
+         ]
+        ]
+       ]
+      }
+     ]
+    },
+    "liquefaction": {
+     "band": "liquefaction:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.32961095095887,
+          47.57459778391305
+         ],
+         [
+          -122.32961095095887,
+          47.57172317500387
+         ],
+         [
+          -122.32673634204968,
+          47.57172317500387
+         ],
+         [
+          -122.32673634204968,
+          47.57459778391305
+         ],
+         [
+          -122.32961095095887,
+          47.57459778391305
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-079": {
+   "find": {
+    "id": "seattle-079",
+    "city": "seattle",
+    "rank": 79,
+    "tile": "seattle_r1c1",
+    "class": "built",
+    "hazards": {
+     "landslide": 1.0,
+     "liquefaction": 1.0
+    },
+    "hazard_values": {
+     "landslide": 1.0,
+     "liquefaction": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.935,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17260,
+    "lon": -122.36123,
+    "lat": 47.62634,
+    "box": [
+     -122.36195,
+     47.625622,
+     -122.360513,
+     47.627059
+    ],
+    "worldcover_same_class_share": 0.79,
+    "chip": "finds/seattle_079.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "23fc5cbfc3a5660e",
+    "label_call_id": "1b0216851d551dac"
+   },
+   "aerial": {
+    "item": "wa_m_4712222_sw_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.36266849999998,
+     47.6249035,
+     -122.35979449999999,
+     47.62777750000001
+    ],
+    "pixels": [
+     400,
+     594
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712222_sw_10_060_20231007_20240209.tif",
+    "sha256": "224d01a2b40397bcaa20307157794c301efda796e7b774bd82896a436b1699f9"
+   },
+   "chip_sha256": "76bc5e8103ee3916f17c82056ed33067200bc6aedfd8d413567cda7ba438c86e",
+   "zone_outlines": {
+    "landslide": {
+     "band": "landslide:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.36266895341447,
+          47.62777804873292
+         ],
+         [
+          -122.36266895341447,
+          47.62508310288056
+         ],
+         [
+          -122.35979434450529,
+          47.62508310288056
+         ],
+         [
+          -122.35979434450529,
+          47.62777804873292
+         ],
+         [
+          -122.36266895341447,
+          47.62777804873292
+         ]
+        ]
+       ]
+      }
+     ]
+    },
+    "liquefaction": {
+     "band": "liquefaction:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.36266895341447,
+          47.62777804873292
+         ],
+         [
+          -122.36266895341447,
+          47.62508310288056
+         ],
+         [
+          -122.35979434450529,
+          47.62508310288056
+         ],
+         [
+          -122.35979434450529,
+          47.62777804873292
+         ],
+         [
+          -122.36266895341447,
+          47.62777804873292
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-080": {
+   "find": {
+    "id": "seattle-080",
+    "city": "seattle",
+    "rank": 80,
+    "tile": "seattle_r1c1",
+    "class": "built",
+    "hazards": {
+     "landslide": 1.0
+    },
+    "hazard_values": {
+     "landslide": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.935,
+    "same_class_2018_2021_share": 0.992,
+    "area_m2": 17260,
+    "lon": -122.34686,
+    "lat": 47.63065,
+    "box": [
+     -122.347577,
+     47.629934,
+     -122.34614,
+     47.631371
+    ],
+    "worldcover_same_class_share": 0.98,
+    "chip": "finds/seattle_080.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "23fc5cbfc3a5660e",
+    "label_call_id": "1b0216851d551dac"
+   },
+   "aerial": {
+    "item": "wa_m_4712222_sw_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.3482955,
+     47.6292155,
+     -122.34542150000001,
+     47.632089500000006
+    ],
+    "pixels": [
+     400,
+     594
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712222_sw_10_060_20231007_20240209.tif",
+    "sha256": "add0c83757fc0ae1bcb28f7bb69560629bd4d458d6141b30453198c706a30bfb"
+   },
+   "chip_sha256": "66607ce627c7609d5ba85314cab8e286478d223aee65a48fc36164b1567ebc3d",
+   "zone_outlines": {
+    "landslide": {
+     "band": "landslide:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.34829590886855,
+          47.63208996209669
+         ],
+         [
+          -122.34829590886855,
+          47.62921535318751
+         ],
+         [
+          -122.34542129995937,
+          47.62921535318751
+         ],
+         [
+          -122.34542129995937,
+          47.63208996209669
+         ],
+         [
+          -122.34829590886855,
+          47.63208996209669
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-081": {
+   "find": {
+    "id": "seattle-081",
+    "city": "seattle",
+    "rank": 81,
+    "tile": "seattle_r1c0",
+    "class": "built",
+    "hazards": {
+     "liquefaction": 1.0
+    },
+    "hazard_values": {
+     "liquefaction": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.932,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17260,
+    "lon": -122.38989,
+    "lat": 47.56885,
+    "box": [
+     -122.390607,
+     47.56813,
+     -122.389169,
+     47.569567
+    ],
+    "worldcover_same_class_share": 0.61,
+    "chip": "finds/seattle_081.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "3648b18713990039",
+    "label_call_id": "bf0c4a232985c6b1"
+   },
+   "aerial": {
+    "item": "wa_m_4712229_ne_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.391326,
+     47.56741149999999,
+     -122.38844999999999,
+     47.5702855
+    ],
+    "pixels": [
+     400,
+     592
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712229_ne_10_060_20231007_20240209.tif",
+    "sha256": "adb958f0bf5ad71b58a5dfa4e3dd5600f054ad66d84d1055d776ddf3a9f13479"
+   },
+   "chip_sha256": "521a48db94b36d367c97120b51de2f4b077c5aea1591dc4ca298097ce818b681",
+   "zone_outlines": {
+    "liquefaction": {
+     "band": "liquefaction:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.39141504250628,
+          47.57028587054927
+         ],
+         [
+          -122.39141504250628,
+          47.56741126164009
+         ],
+         [
+          -122.38836077054027,
+          47.56741126164009
+         ],
+         [
+          -122.38836077054027,
+          47.57028587054927
+         ],
+         [
+          -122.39141504250628,
+          47.57028587054927
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-082": {
+   "find": {
+    "id": "seattle-082",
+    "city": "seattle",
+    "rank": 82,
+    "tile": "seattle_r0c1",
+    "class": "built",
+    "hazards": {
+     "flood_river": 1.0,
+     "liquefaction": 0.73
+    },
+    "hazard_values": {
+     "flood_river": 2.3,
+     "liquefaction": 0.75
+    },
+    "share": 1.0,
+    "confidence": 0.93,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17288,
+    "lon": -122.32242,
+    "lat": 47.54136,
+    "box": [
+     -122.323143,
+     47.540641,
+     -122.321706,
+     47.542079
+    ],
+    "worldcover_same_class_share": 0.99,
+    "chip": "finds/seattle_082.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "cf791b96b8271796",
+    "label_call_id": "d73b0f971009a8cd"
+   },
+   "aerial": {
+    "item": "wa_m_4712230_sw_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.32386149999999,
+     47.539922000000004,
+     -122.3209875,
+     47.542798000000005
+    ],
+    "pixels": [
+     400,
+     593
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712230_sw_10_060_20231007_20240209.tif",
+    "sha256": "b04df653d4ca4bd239910aa96d521a54702abdb2a8bd3fa9aaed0459fd02f8c6"
+   },
+   "chip_sha256": "1878da757635fb63ade21f4adb1bb6f6aa242819e4a7f0fc374242292772a7f1",
+   "zone_outlines": {
+    "flood_river": {
+     "band": "flood_river:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.3238617331405,
+          47.54288725438363
+         ],
+         [
+          -122.3238617331405,
+          47.53983298241762
+         ],
+         [
+          -122.32098712423132,
+          47.53983298241762
+         ],
+         [
+          -122.32098712423132,
+          47.54288725438363
+         ],
+         [
+          -122.3238617331405,
+          47.54288725438363
+         ]
+        ]
+       ]
+      }
+     ]
+    },
+    "liquefaction": {
+     "band": "liquefaction:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.3238617331405,
+          47.54288725438363
+         ],
+         [
+          -122.3238617331405,
+          47.53983298241762
+         ],
+         [
+          -122.32098712423132,
+          47.53983298241762
+         ],
+         [
+          -122.32098712423132,
+          47.54082112923015
+         ],
+         [
+          -122.32215493410068,
+          47.54082112923015
+         ],
+         [
+          -122.32215493410068,
+          47.54288725438363
+         ],
+         [
+          -122.3238617331405,
+          47.54288725438363
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-083": {
+   "find": {
+    "id": "seattle-083",
+    "city": "seattle",
+    "rank": 83,
+    "tile": "seattle_r1c1",
+    "class": "built",
+    "hazards": {
+     "flood_river": 1.0,
+     "landslide": 1.0,
+     "liquefaction": 1.0
+    },
+    "hazard_values": {
+     "flood_river": 1.92,
+     "landslide": 1.0,
+     "liquefaction": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.929,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17260,
+    "lon": -122.32242,
+    "lat": 47.5861,
+    "box": [
+     -122.323143,
+     47.585378,
+     -122.321706,
+     47.586815
+    ],
+    "worldcover_same_class_share": 1.0,
+    "chip": "finds/seattle_083.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "23fc5cbfc3a5660e",
+    "label_call_id": "1b0216851d551dac"
+   },
+   "aerial": {
+    "item": "wa_m_4712230_nw_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.32386149999999,
+     47.5846595,
+     -122.3209875,
+     47.587533500000006
+    ],
+    "pixels": [
+     400,
+     593
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712230_nw_10_060_20231007_20240209.tif",
+    "sha256": "1b07f41871dece68bd3407a99151e70ee8e27a685a5fb157ee242c3d77f3ee52"
+   },
+   "chip_sha256": "2692db09edd15041a286e6aa5c11ce1508e84c35a046b0acec4fd478d73d9fae",
+   "zone_outlines": {
+    "flood_river": {
+     "band": "flood_river:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.3238617331405,
+          47.587533524004364
+         ],
+         [
+          -122.3238617331405,
+          47.58465891509518
+         ],
+         [
+          -122.32098712423132,
+          47.58465891509518
+         ],
+         [
+          -122.32098712423132,
+          47.584838578152
+         ],
+         [
+          -122.32107695575974,
+          47.584838578152
+         ],
+         [
+          -122.32107695575974,
+          47.58501824120883
+         ],
+         [
+          -122.32125661881656,
+          47.58501824120883
+         ],
+         [
+          -122.32125661881656,
+          47.58735386094754
+         ],
+         [
+          -122.32098712423132,
+          47.58735386094754
+         ],
+         [
+          -122.32098712423132,
+          47.587533524004364
+         ],
+         [
+          -122.3238617331405,
+          47.587533524004364
+         ]
+        ]
+       ]
+      }
+     ]
+    },
+    "landslide": {
+     "band": "landslide:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.3238617331405,
+          47.587533524004364
+         ],
+         [
+          -122.3238617331405,
+          47.58465891509518
+         ],
+         [
+          -122.32098712423132,
+          47.58465891509518
+         ],
+         [
+          -122.32098712423132,
+          47.587533524004364
+         ],
+         [
+          -122.3238617331405,
+          47.587533524004364
+         ]
+        ]
+       ]
+      }
+     ]
+    },
+    "liquefaction": {
+     "band": "liquefaction:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.3238617331405,
+          47.587533524004364
+         ],
+         [
+          -122.3238617331405,
+          47.58465891509518
+         ],
+         [
+          -122.32098712423132,
+          47.58465891509518
+         ],
+         [
+          -122.32098712423132,
+          47.587533524004364
+         ],
+         [
+          -122.3238617331405,
+          47.587533524004364
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-084": {
+   "find": {
+    "id": "seattle-084",
+    "city": "seattle",
+    "rank": 84,
+    "tile": "seattle_r0c1",
+    "class": "built",
+    "hazards": {
+     "flood_river": 1.0,
+     "liquefaction": 1.0
+    },
+    "hazard_values": {
+     "flood_river": 3.42,
+     "liquefaction": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.928,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17288,
+    "lon": -122.33392,
+    "lat": 47.5543,
+    "box": [
+     -122.334642,
+     47.553577,
+     -122.333204,
+     47.555015
+    ],
+    "worldcover_same_class_share": 1.0,
+    "chip": "finds/seattle_084.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "cf791b96b8271796",
+    "label_call_id": "d73b0f971009a8cd"
+   },
+   "aerial": {
+    "item": "wa_m_4712230_sw_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.335361,
+     47.552858,
+     -122.33248499999999,
+     47.555734
+    ],
+    "pixels": [
+     400,
+     593
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712230_sw_10_060_20231007_20240209.tif",
+    "sha256": "2cd16ad84f0e7a6e9cfe455864f875cb441bc14f501d5d2af9cc809dbd70ecf5"
+   },
+   "chip_sha256": "c40f99c8847649bcca2e055ce1232823bf11a3ebaa374194d1872848b329a06a",
+   "zone_outlines": {
+    "flood_river": {
+     "band": "flood_river:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.33545000030564,
+          47.55582299447495
+         ],
+         [
+          -122.33545000030564,
+          47.552768722508944
+         ],
+         [
+          -122.33239572833963,
+          47.552768722508944
+         ],
+         [
+          -122.33239572833963,
+          47.55582299447495
+         ],
+         [
+          -122.33545000030564,
+          47.55582299447495
+         ]
+        ]
+       ]
+      }
+     ]
+    },
+    "liquefaction": {
+     "band": "liquefaction:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.33545000030564,
+          47.55582299447495
+         ],
+         [
+          -122.33545000030564,
+          47.552768722508944
+         ],
+         [
+          -122.33239572833963,
+          47.552768722508944
+         ],
+         [
+          -122.33239572833963,
+          47.55582299447495
+         ],
+         [
+          -122.33545000030564,
+          47.55582299447495
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-085": {
+   "find": {
+    "id": "seattle-085",
+    "city": "seattle",
+    "rank": 85,
+    "tile": "seattle_r0c1",
+    "class": "built",
+    "hazards": {
+     "flood_river": 1.0,
+     "liquefaction": 1.0
+    },
+    "hazard_values": {
+     "flood_river": 2.14,
+     "liquefaction": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.928,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17288,
+    "lon": -122.32961,
+    "lat": 47.52555,
+    "box": [
+     -122.33033,
+     47.524831,
+     -122.328892,
+     47.526268
+    ],
+    "worldcover_same_class_share": 0.97,
+    "chip": "finds/seattle_085.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "cf791b96b8271796",
+    "label_call_id": "d73b0f971009a8cd"
+   },
+   "aerial": {
+    "item": "wa_m_4712230_sw_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.33104900000001,
+     47.5241125,
+     -122.32817299999999,
+     47.52698650000001
+    ],
+    "pixels": [
+     400,
+     592
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712230_sw_10_060_20231007_20240209.tif",
+    "sha256": "fc38d150cdb3c11edc49c9d2b5b48fdfc0bb122ff9a3117ef2fb0c4dacdc41c6"
+   },
+   "chip_sha256": "a39723f90329d70f52fd5484c36a676d1ca05870477e00184483d1f95db218e0",
+   "zone_outlines": {
+    "flood_river": {
+     "band": "flood_river:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.33113808694186,
+          47.52698707385471
+         ],
+         [
+          -122.33113808694186,
+          47.52590909551377
+         ],
+         [
+          -122.33077876082821,
+          47.52590909551377
+         ],
+         [
+          -122.33077876082821,
+          47.52429212800235
+         ],
+         [
+          -122.33113808694186,
+          47.52429212800235
+         ],
+         [
+          -122.33113808694186,
+          47.52411246494553
+         ],
+         [
+          -122.32808381497586,
+          47.52411246494553
+         ],
+         [
+          -122.32808381497586,
+          47.52698707385471
+         ],
+         [
+          -122.33113808694186,
+          47.52698707385471
+         ]
+        ]
+       ]
+      }
+     ]
+    },
+    "liquefaction": {
+     "band": "liquefaction:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.33113808694186,
+          47.52698707385471
+         ],
+         [
+          -122.33113808694186,
+          47.52411246494553
+         ],
+         [
+          -122.32808381497586,
+          47.52411246494553
+         ],
+         [
+          -122.32808381497586,
+          47.52698707385471
+         ],
+         [
+          -122.33113808694186,
+          47.52698707385471
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-086": {
+   "find": {
+    "id": "seattle-086",
+    "city": "seattle",
+    "rank": 86,
+    "tile": "seattle_r1c1",
+    "class": "built",
+    "hazards": {
+     "flood_river": 0.98,
+     "liquefaction": 1.0
+    },
+    "hazard_values": {
+     "flood_river": 2.29,
+     "liquefaction": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.928,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17260,
+    "lon": -122.32674,
+    "lat": 47.58466,
+    "box": [
+     -122.327455,
+     47.58394,
+     -122.326018,
+     47.585378
+    ],
+    "worldcover_same_class_share": 1.0,
+    "chip": "finds/seattle_086.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "23fc5cbfc3a5660e",
+    "label_call_id": "1b0216851d551dac"
+   },
+   "aerial": {
+    "item": "wa_m_4712230_nw_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.32817349999999,
+     47.583220999999995,
+     -122.3252995,
+     47.586096999999995
+    ],
+    "pixels": [
+     400,
+     593
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712230_nw_10_060_20231007_20240209.tif",
+    "sha256": "c2d9168da8afc28c6b810db71e9ca32ebfdf0bfa7c5b9fb9776a2387d2b89814"
+   },
+   "chip_sha256": "73381b5a2b7df3b997f87cad3ac036c71d0bf689cc270ac9612e2dc3d343cb89",
+   "zone_outlines": {
+    "flood_river": {
+     "band": "flood_river:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.32817364650427,
+          47.58618605107819
+         ],
+         [
+          -122.32817364650427,
+          47.58313177911218
+         ],
+         [
+          -122.32529903759509,
+          47.58313177911218
+         ],
+         [
+          -122.32529903759509,
+          47.58483857815201
+         ],
+         [
+          -122.32592785829397,
+          47.58483857815201
+         ],
+         [
+          -122.32592785829397,
+          47.58501824120883
+         ],
+         [
+          -122.32610752135079,
+          47.58501824120883
+         ],
+         [
+          -122.32610752135079,
+          47.58618605107819
+         ],
+         [
+          -122.32817364650427,
+          47.58618605107819
+         ]
+        ]
+       ]
+      }
+     ]
+    },
+    "liquefaction": {
+     "band": "liquefaction:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.32817364650427,
+          47.58618605107819
+         ],
+         [
+          -122.32817364650427,
+          47.58313177911218
+         ],
+         [
+          -122.32529903759509,
+          47.58313177911218
+         ],
+         [
+          -122.32529903759509,
+          47.58618605107819
+         ],
+         [
+          -122.32817364650427,
+          47.58618605107819
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-087": {
+   "find": {
+    "id": "seattle-087",
+    "city": "seattle",
+    "rank": 87,
+    "tile": "seattle_r1c1",
+    "class": "built",
+    "hazards": {
+     "flood_river": 1.0,
+     "flood_coast": 0.61,
+     "liquefaction": 1.0
+    },
+    "hazard_values": {
+     "flood_river": 5.93,
+     "flood_coast": 0.69,
+     "liquefaction": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.928,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17260,
+    "lon": -122.35117,
+    "lat": 47.58035,
+    "box": [
+     -122.351889,
+     47.579628,
+     -122.350452,
+     47.581066
+    ],
+    "worldcover_same_class_share": 1.0,
+    "chip": "finds/seattle_087.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "23fc5cbfc3a5660e",
+    "label_call_id": "1b0216851d551dac"
+   },
+   "aerial": {
+    "item": "wa_m_4712230_nw_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.3526075,
+     47.578908999999996,
+     -122.34973350000001,
+     47.581784999999996
+    ],
+    "pixels": [
+     400,
+     593
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712230_nw_10_060_20231007_20240209.tif",
+    "sha256": "b145846c184fb21149dc81083c389250108b2c2d5bd00e49edff3560a86410e4"
+   },
+   "chip_sha256": "90e600c79c37344a57607ce428e5af95dc639600bb725bd5d68dfb092e8f996e",
+   "zone_outlines": {
+    "flood_river": {
+     "band": "flood_river:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.35260782223233,
+          47.581874137714415
+         ],
+         [
+          -122.35260782223233,
+          47.57881986574841
+         ],
+         [
+          -122.34973321332315,
+          47.57881986574841
+         ],
+         [
+          -122.34973321332315,
+          47.581874137714415
+         ],
+         [
+          -122.35260782223233,
+          47.581874137714415
+         ]
+        ]
+       ]
+      }
+     ]
+    },
+    "flood_coast": {
+     "band": "flood_coast",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.3501823709652,
+          47.57926902339047
+         ],
+         [
+          -122.3501823709652,
+          47.57881986574841
+         ],
+         [
+          -122.34973321332315,
+          47.57881986574841
+         ],
+         [
+          -122.34973321332315,
+          47.57926902339047
+         ],
+         [
+          -122.3501823709652,
+          47.57926902339047
+         ]
+        ]
+       ]
+      },
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.35260782223233,
+          47.581874137714415
+         ],
+         [
+          -122.35260782223233,
+          47.57881986574841
+         ],
+         [
+          -122.35215866459026,
+          47.57881986574841
+         ],
+         [
+          -122.35215866459026,
+          47.57890969727682
+         ],
+         [
+          -122.35233832764709,
+          47.57890969727682
+         ],
+         [
+          -122.35233832764709,
+          47.57908936033365
+         ],
+         [
+          -122.35251799070392,
+          47.57908936033365
+         ],
+         [
+          -122.35251799070392,
+          47.57926902339047
+         ],
+         [
+          -122.3516196754198,
+          47.57926902339047
+         ],
+         [
+          -122.3516196754198,
+          47.57890969727682
+         ],
+         [
+          -122.35179933847662,
+          47.57890969727682
+         ],
+         [
+          -122.35179933847662,
+          47.57881986574841
+         ],
+         [
+          -122.35144001236297,
+          47.57881986574841
+         ],
+         [
+          -122.35144001236297,
+          47.57890969727682
+         ],
+         [
+          -122.35126034930614,
+          47.57890969727682
+         ],
+         [
+          -122.35126034930614,
+          47.57908936033365
+         ],
+         [
+          -122.35108068624933,
+          47.57908936033365
+         ],
+         [
+          -122.35108068624933,
+          47.57881986574841
+         ],
+         [
+          -122.3509010231925,
+          47.57881986574841
+         ],
+         [
+          -122.3509010231925,
+          47.57890969727682
+         ],
+         [
+          -122.35072136013568,
+          47.57890969727682
+         ],
+         [
+          -122.35072136013568,
+          47.57908936033365
+         ],
+         [
+          -122.35054169707885,
+          47.57908936033365
+         ],
+         [
+          -122.35054169707885,
+          47.57944868644729
+         ],
+         [
+          -122.35072136013568,
+          47.57944868644729
+         ],
+         [
+          -122.35072136013568,
+          47.57962834950412
+         ],
+         [
+          -122.3509010231925,
+          47.57962834950412
+         ],
+         [
+          -122.3509010231925,
+          47.579987675617765
+         ],
+         [
+          -122.35072136013568,
+          47.579987675617765
+         ],
+         [
+          -122.35072136013568,
+          47.580167338674585
+         ],
+         [
+          -122.35054169707885,
+          47.580167338674585
+         ],
+         [
+          -122.35054169707885,
+          47.57962834950412
+         ],
+         [
+          -122.35036203402203,
+          47.57962834950412
+         ],
+         [
+          -122.35036203402203,
+          47.57980801256094
+         ],
+         [
+          -122.34973321332315,
+          47.57980801256094
+         ],
+         [
+          -122.34973321332315,
+          47.58052666478824
+         ],
+         [
+          -122.3501823709652,
+          47.58052666478824
+         ],
+         [
+          -122.3501823709652,
+          47.58070632784506
+         ],
+         [
+          -122.35036203402203,
+          47.58070632784506
+         ],
+         [
+          -122.35036203402203,
+          47.58088599090188
+         ],
+         [
+          -122.34982304485156,
+          47.58088599090188
+         ],
+         [
+          -122.34982304485156,
+          47.58160464312918
+         ],
+         [
+          -122.3501823709652,
+          47.58160464312918
+         ],
+         [
+          -122.3501823709652,
+          47.581784306186
+         ],
+         [
+          -122.35036203402203,
+          47.581784306186
+         ],
+         [
+          -122.35036203402203,
+          47.581874137714415
+         ],
+         [
+          -122.35260782223233,
+          47.581874137714415
+         ]
+        ],
+        [
+         [
+          -122.35233832764709,
+          47.581784306186
+         ],
+         [
+          -122.35215866459026,
+          47.581784306186
+         ],
+         [
+          -122.35215866459026,
+          47.58106565395871
+         ],
+         [
+          -122.35233832764709,
+          47.58106565395871
+         ],
+         [
+          -122.35233832764709,
+          47.58124531701553
+         ],
+         [
+          -122.35251799070392,
+          47.58124531701553
+         ],
+         [
+          -122.35251799070392,
+          47.58160464312918
+         ],
+         [
+          -122.35233832764709,
+          47.58160464312918
+         ],
+         [
+          -122.35233832764709,
+          47.581784306186
+         ]
+        ],
+        [
+         [
+          -122.35179933847662,
+          47.581784306186
+         ],
+         [
+          -122.35054169707885,
+          47.581784306186
+         ],
+         [
+          -122.35054169707885,
+          47.581424980072356
+         ],
+         [
+          -122.35197900153345,
+          47.581424980072356
+         ],
+         [
+          -122.35197900153345,
+          47.58160464312918
+         ],
+         [
+          -122.35179933847662,
+          47.58160464312918
+         ],
+         [
+          -122.35179933847662,
+          47.581784306186
+         ]
+        ],
+        [
+         [
+          -122.35215866459026,
+          47.58088599090188
+         ],
+         [
+          -122.35126034930614,
+          47.58088599090188
+         ],
+         [
+          -122.35126034930614,
+          47.580167338674585
+         ],
+         [
+          -122.35144001236297,
+          47.580167338674585
+         ],
+         [
+          -122.35144001236297,
+          47.579987675617765
+         ],
+         [
+          -122.35179933847662,
+          47.579987675617765
+         ],
+         [
+          -122.35179933847662,
+          47.57980801256094
+         ],
+         [
+          -122.35251799070392,
+          47.57980801256094
+         ],
+         [
+          -122.35251799070392,
+          47.58052666478824
+         ],
+         [
+          -122.35233832764709,
+          47.58052666478824
+         ],
+         [
+          -122.35233832764709,
+          47.58070632784506
+         ],
+         [
+          -122.35215866459026,
+          47.58070632784506
+         ],
+         [
+          -122.35215866459026,
+          47.58088599090188
+         ]
+        ],
+        [
+         [
+          -122.35108068624933,
+          47.58088599090188
+         ],
+         [
+          -122.35072136013568,
+          47.58088599090188
+         ],
+         [
+          -122.35072136013568,
+          47.58070632784506
+         ],
+         [
+          -122.3509010231925,
+          47.58070632784506
+         ],
+         [
+          -122.3509010231925,
+          47.58052666478824
+         ],
+         [
+          -122.35108068624933,
+          47.58052666478824
+         ],
+         [
+          -122.35108068624933,
+          47.58088599090188
+         ]
+        ]
+       ]
+      }
+     ]
+    },
+    "liquefaction": {
+     "band": "liquefaction:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.35260782223233,
+          47.581874137714415
+         ],
+         [
+          -122.35260782223233,
+          47.57881986574841
+         ],
+         [
+          -122.34973321332315,
+          47.57881986574841
+         ],
+         [
+          -122.34973321332315,
+          47.581874137714415
+         ],
+         [
+          -122.35260782223233,
+          47.581874137714415
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-090": {
+   "find": {
+    "id": "seattle-090",
+    "city": "seattle",
+    "rank": 90,
+    "tile": "seattle_r1c1",
+    "class": "built",
+    "hazards": {
+     "liquefaction": 1.0
+    },
+    "hazard_values": {
+     "liquefaction": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.926,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17260,
+    "lon": -122.32817,
+    "lat": 47.60047,
+    "box": [
+     -122.328892,
+     47.599751,
+     -122.327455,
+     47.601188
+    ],
+    "worldcover_same_class_share": 1.0,
+    "chip": "finds/seattle_090.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "23fc5cbfc3a5660e",
+    "label_call_id": "1b0216851d551dac"
+   },
+   "aerial": {
+    "item": "wa_m_4712230_nw_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.3296105,
+     47.59903249999999,
+     -122.32673650000001,
+     47.6019065
+    ],
+    "pixels": [
+     400,
+     593
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712230_nw_10_060_20231007_20240209.tif",
+    "sha256": "ad62f923ab7f757e2aeb21ac00f412becc0900820a4f6617a98186105bf96e10"
+   },
+   "chip_sha256": "9ec22d58ce81c3310ad2480cecdb37c629a38780b9ebae688d2ed63338088111",
+   "zone_outlines": {
+    "liquefaction": {
+     "band": "liquefaction:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.32961095095887,
+          47.60190656855028
+         ],
+         [
+          -122.32961095095887,
+          47.599031959641096
+         ],
+         [
+          -122.32673634204968,
+          47.599031959641096
+         ],
+         [
+          -122.32673634204968,
+          47.60190656855028
+         ],
+         [
+          -122.32961095095887,
+          47.60190656855028
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-091": {
+   "find": {
+    "id": "seattle-091",
+    "city": "seattle",
+    "rank": 91,
+    "tile": "seattle_r0c0",
+    "class": "built",
+    "hazards": {
+     "liquefaction": 1.0
+    },
+    "hazard_values": {
+     "liquefaction": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.925,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17288,
+    "lon": -122.38845,
+    "lat": 47.56292,
+    "box": [
+     -122.389169,
+     47.562201,
+     -122.387732,
+     47.563638
+    ],
+    "worldcover_same_class_share": 0.87,
+    "chip": "finds/seattle_091.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "c28d911c41797ba7",
+    "label_call_id": "e7e8acf6c1e11e7a"
+   },
+   "aerial": {
+    "item": "wa_m_4712229_ne_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.38988749999999,
+     47.561482500000004,
+     -122.3870135,
+     47.564356499999995
+    ],
+    "pixels": [
+     400,
+     593
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712229_ne_10_060_20231007_20240209.tif",
+    "sha256": "ad706f8373abe14db03a6e612f00525af300f5638b131c5f24b8c140230c4f7d"
+   },
+   "chip_sha256": "a067d941f9d468958e1b1eb5e37c5c9584faf9c62cd34eb614d8c4011f84323f",
+   "zone_outlines": {
+    "liquefaction": {
+     "band": "liquefaction:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.38988790652328,
+          47.56435698967408
+         ],
+         [
+          -122.38988790652328,
+          47.56202136993537
+         ],
+         [
+          -122.38719296067093,
+          47.56202136993537
+         ],
+         [
+          -122.38719296067093,
+          47.56435698967408
+         ],
+         [
+          -122.38988790652328,
+          47.56435698967408
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-092": {
+   "find": {
+    "id": "seattle-092",
+    "city": "seattle",
+    "rank": 92,
+    "tile": "seattle_r0c1",
+    "class": "built",
+    "hazards": {
+     "flood_river": 1.0
+    },
+    "hazard_values": {
+     "flood_river": 2.05
+    },
+    "share": 1.0,
+    "confidence": 0.925,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17288,
+    "lon": -122.31955,
+    "lat": 47.54998,
+    "box": [
+     -122.320268,
+     47.549265,
+     -122.318831,
+     47.550703
+    ],
+    "worldcover_same_class_share": 1.0,
+    "chip": "finds/seattle_092.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "cf791b96b8271796",
+    "label_call_id": "d73b0f971009a8cd"
+   },
+   "aerial": {
+    "item": "wa_m_4712230_sw_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.3209865,
+     47.548546,
+     -122.31811250000001,
+     47.551422
+    ],
+    "pixels": [
+     400,
+     593
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712230_sw_10_060_20231007_20240209.tif",
+    "sha256": "092080617ed3b20e052dbfd4f44c3826cfe36008747ed5c11c2705600eea2afa"
+   },
+   "chip_sha256": "938603fffa65102fb8752b8b69ac00e2d58d9e867af275fc825bc97043d29d97",
+   "zone_outlines": {
+    "flood_river": {
+     "band": "flood_river:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.32035830353244,
+          47.55151108111117
+         ],
+         [
+          -122.32035830353244,
+          47.55088226041229
+         ],
+         [
+          -122.32098712423132,
+          47.55088226041229
+         ],
+         [
+          -122.32098712423132,
+          47.548456809145165
+         ],
+         [
+          -122.31802268379373,
+          47.548456809145165
+         ],
+         [
+          -122.31802268379373,
+          47.54926529290088
+         ],
+         [
+          -122.31874133602102,
+          47.54926529290088
+         ],
+         [
+          -122.31874133602102,
+          47.550163608184995
+         ],
+         [
+          -122.31802268379373,
+          47.550163608184995
+         ],
+         [
+          -122.31802268379373,
+          47.55151108111117
+         ],
+         [
+          -122.32035830353244,
+          47.55151108111117
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-093": {
+   "find": {
+    "id": "seattle-093",
+    "city": "seattle",
+    "rank": 93,
+    "tile": "seattle_r1c1",
+    "class": "built",
+    "hazards": {
+     "flood_river": 1.0,
+     "liquefaction": 1.0
+    },
+    "hazard_values": {
+     "flood_river": 3.18,
+     "liquefaction": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.925,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17260,
+    "lon": -122.33392,
+    "lat": 47.58322,
+    "box": [
+     -122.334642,
+     47.582503,
+     -122.333204,
+     47.58394
+    ],
+    "worldcover_same_class_share": 0.98,
+    "chip": "finds/seattle_093.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "23fc5cbfc3a5660e",
+    "label_call_id": "1b0216851d551dac"
+   },
+   "aerial": {
+    "item": "wa_m_4712230_nw_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.335361,
+     47.581784500000005,
+     -122.33248499999999,
+     47.584658499999996
+    ],
+    "pixels": [
+     400,
+     593
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712230_nw_10_060_20231007_20240209.tif",
+    "sha256": "bfebaebd031a3bb349512ccffd9f843f689e5b1f1097260632b21c7837477e2d"
+   },
+   "chip_sha256": "79c336c681af48f2f158ca3ef3cbf5c94cd51153154ec5cf3b7b3efee47f986a",
+   "zone_outlines": {
+    "flood_river": {
+     "band": "flood_river:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.33545000030564,
+          47.58465891509518
+         ],
+         [
+          -122.33545000030564,
+          47.581784306186
+         ],
+         [
+          -122.33239572833963,
+          47.581784306186
+         ],
+         [
+          -122.33239572833963,
+          47.58465891509518
+         ],
+         [
+          -122.33545000030564,
+          47.58465891509518
+         ]
+        ]
+       ]
+      }
+     ]
+    },
+    "liquefaction": {
+     "band": "liquefaction:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.33545000030564,
+          47.58465891509518
+         ],
+         [
+          -122.33545000030564,
+          47.581784306186
+         ],
+         [
+          -122.33239572833963,
+          47.581784306186
+         ],
+         [
+          -122.33239572833963,
+          47.58465891509518
+         ],
+         [
+          -122.33545000030564,
+          47.58465891509518
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-096": {
+   "find": {
+    "id": "seattle-096",
+    "city": "seattle",
+    "rank": 96,
+    "tile": "seattle_r0c1",
+    "class": "built",
+    "hazards": {
+     "flood_river": 1.0,
+     "liquefaction": 1.0
+    },
+    "hazard_values": {
+     "flood_river": 3.53,
+     "liquefaction": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.921,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17288,
+    "lon": -122.33392,
+    "lat": 47.55142,
+    "box": [
+     -122.334642,
+     47.550703,
+     -122.333204,
+     47.55214
+    ],
+    "worldcover_same_class_share": 0.93,
+    "chip": "finds/seattle_096.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "cf791b96b8271796",
+    "label_call_id": "d73b0f971009a8cd"
+   },
+   "aerial": {
+    "item": "wa_m_4712230_sw_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.335361,
+     47.549984499999994,
+     -122.33248499999999,
+     47.5528585
+    ],
+    "pixels": [
+     400,
+     592
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712230_sw_10_060_20231007_20240209.tif",
+    "sha256": "cc8b49fd6ac0f82393e76c57a42c10216187400d7ea36aa5673be66cd6ad7169"
+   },
+   "chip_sha256": "0365102163d7ff366a04222e4f21d1390a0245ee79f88ac2705e22675b09503e",
+   "zone_outlines": {
+    "flood_river": {
+     "band": "flood_river:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.33545000030564,
+          47.55285855403736
+         ],
+         [
+          -122.33545000030564,
+          47.549983945128176
+         ],
+         [
+          -122.33239572833963,
+          47.549983945128176
+         ],
+         [
+          -122.33239572833963,
+          47.55285855403736
+         ],
+         [
+          -122.33545000030564,
+          47.55285855403736
+         ]
+        ]
+       ]
+      }
+     ]
+    },
+    "liquefaction": {
+     "band": "liquefaction:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.33545000030564,
+          47.55285855403736
+         ],
+         [
+          -122.33545000030564,
+          47.549983945128176
+         ],
+         [
+          -122.33239572833963,
+          47.549983945128176
+         ],
+         [
+          -122.33239572833963,
+          47.55285855403736
+         ],
+         [
+          -122.33545000030564,
+          47.55285855403736
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-097": {
+   "find": {
+    "id": "seattle-097",
+    "city": "seattle",
+    "rank": 97,
+    "tile": "seattle_r0c1",
+    "class": "built",
+    "hazards": {
+     "flood_river": 0.88,
+     "liquefaction": 1.0
+    },
+    "hazard_values": {
+     "flood_river": 1.16,
+     "liquefaction": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.921,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17288,
+    "lon": -122.32386,
+    "lat": 47.54998,
+    "box": [
+     -122.32458,
+     47.549265,
+     -122.323143,
+     47.550703
+    ],
+    "worldcover_same_class_share": 0.97,
+    "chip": "finds/seattle_097.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "cf791b96b8271796",
+    "label_call_id": "d73b0f971009a8cd"
+   },
+   "aerial": {
+    "item": "wa_m_4712230_sw_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.3252985,
+     47.548546,
+     -122.32242450000001,
+     47.551422
+    ],
+    "pixels": [
+     400,
+     593
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712230_sw_10_060_20231007_20240209.tif",
+    "sha256": "6e76865200efc2aae1e5ddd05d492b2acce01cde3aaec9f543dc7e7e621e39ac"
+   },
+   "chip_sha256": "a8ff13a632d3609bdba7fc0d18b9929e477811a2b6cb2fbfbc5284c9a952c4ae",
+   "zone_outlines": {
+    "flood_river": {
+     "band": "flood_river:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.32529903759509,
+          47.55151108111117
+         ],
+         [
+          -122.32529903759509,
+          47.548456809145165
+         ],
+         [
+          -122.3224244286859,
+          47.548456809145165
+         ],
+         [
+          -122.3224244286859,
+          47.550163608184995
+         ],
+         [
+          -122.32359223855526,
+          47.550163608184995
+         ],
+         [
+          -122.32359223855526,
+          47.55106192346911
+         ],
+         [
+          -122.32287358632796,
+          47.55106192346911
+         ],
+         [
+          -122.32287358632796,
+          47.55151108111117
+         ],
+         [
+          -122.32529903759509,
+          47.55151108111117
+         ]
+        ]
+       ]
+      }
+     ]
+    },
+    "liquefaction": {
+     "band": "liquefaction:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.32529903759509,
+          47.55151108111117
+         ],
+         [
+          -122.32529903759509,
+          47.548456809145165
+         ],
+         [
+          -122.3224244286859,
+          47.548456809145165
+         ],
+         [
+          -122.3224244286859,
+          47.55151108111117
+         ],
+         [
+          -122.32529903759509,
+          47.55151108111117
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "seattle-099": {
+   "find": {
+    "id": "seattle-099",
+    "city": "seattle",
+    "rank": 99,
+    "tile": "seattle_r1c1",
+    "class": "built",
+    "hazards": {
+     "flood_river": 1.0,
+     "liquefaction": 1.0
+    },
+    "hazard_values": {
+     "flood_river": 4.22,
+     "liquefaction": 1.0
+    },
+    "share": 1.0,
+    "confidence": 0.92,
+    "same_class_2018_2021_share": 1.0,
+    "area_m2": 17260,
+    "lon": -122.3253,
+    "lat": 47.56741,
+    "box": [
+     -122.326018,
+     47.566693,
+     -122.32458,
+     47.56813
+    ],
+    "worldcover_same_class_share": 0.98,
+    "chip": "finds/seattle_099.jpg",
+    "scene_date": "2025-06-08",
+    "scene_call_id": "c11dd9ed08710aef",
+    "hazard_call_id": "23fc5cbfc3a5660e",
+    "label_call_id": "1b0216851d551dac"
+   },
+   "aerial": {
+    "item": "wa_m_4712230_nw_10_060_20231007_20240209",
+    "date": "2023-10-07",
+    "native_gsd_m": 0.6,
+    "bbox": [
+     -122.32673700000001,
+     47.5659745,
+     -122.323861,
+     47.568848499999994
+    ],
+    "pixels": [
+     400,
+     592
+    ],
+    "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712230_nw_10_060_20231007_20240209.tif",
+    "sha256": "f2e208fb381dfdd783e3b1bdd88e52c855e4b65e63626054f7500fa7394159cf"
+   },
+   "chip_sha256": "06874cd32f18f50a69cbd834f29a9883ffd806ad7d2f60fb3ae58f37df4d71e4",
+   "zone_outlines": {
+    "flood_river": {
+     "band": "flood_river:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.3268261735781,
+          47.56884856609468
+         ],
+         [
+          -122.3268261735781,
+          47.5659739571855
+         ],
+         [
+          -122.32377190161209,
+          47.5659739571855
+         ],
+         [
+          -122.32377190161209,
+          47.56884856609468
+         ],
+         [
+          -122.3268261735781,
+          47.56884856609468
+         ]
+        ]
+       ]
+      }
+     ]
+    },
+    "liquefaction": {
+     "band": "liquefaction:in_zone",
+     "threshold": "> 0.5",
+     "geometries": [
+      {
+       "type": "Polygon",
+       "coordinates": [
+        [
+         [
+          -122.3268261735781,
+          47.56884856609468
+         ],
+         [
+          -122.3268261735781,
+          47.5659739571855
+         ],
+         [
+          -122.32377190161209,
+          47.5659739571855
+         ],
+         [
+          -122.32377190161209,
+          47.56884856609468
+         ],
+         [
+          -122.3268261735781,
+          47.56884856609468
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   }
+  }
+ },
+ "hazard_inputs": {
+  "seattle_r0c1": {
+   "file": "data/toolkit/20261206T024921Z-export_grid-5a80f9/grid_20m_42493460.tif",
+   "sha256": "424934606be15a30eaf20e31f7b82b08bb15c086f9dd8c83efe7ced546910f95"
+  },
+  "seattle_r1c0": {
+   "file": "data/toolkit/20261206T024939Z-export_grid-79adf7/grid_20m_0a426e8a.tif",
+   "sha256": "0a426e8aed5383ac77c4d995d4c6fa10dade2bd263aca29a621b8ba0f8f6fbaf"
+  },
+  "seattle_r1c1": {
+   "file": "data/toolkit/20261206T024947Z-export_grid-499d30/grid_20m_cf34f077.tif",
+   "sha256": "cf34f07700959645165dc01a3b1d2b351fb405a7c4512a6ec57c0cefc795f23b"
+  },
+  "seattle_r1c2": {
+   "file": "data/toolkit/20261206T025005Z-export_grid-d87a0d/grid_20m_8a8927c6.tif",
+   "sha256": "8a8927c6e3bea61f1d2d853d43838b475d63885e77a113075bc1aacda91e22a8"
+  },
+  "seattle_r2c0": {
+   "file": "data/toolkit/20261206T025015Z-export_grid-7ecb13/grid_20m_257d5737.tif",
+   "sha256": "257d57371229c00241244ffc46ce2036380e8ca3fff80bc16ef69b6f71044b49"
+  },
+  "seattle_r0c2": {
+   "file": "data/toolkit/20261206T024931Z-export_grid-bab95b/grid_20m_bfb803ab.tif",
+   "sha256": "bfb803abf3976bf2854e2a1ed055ec8f47ec14aed47fdf8023efb8836c637fb4"
+  },
+  "seattle_r2c1": {
+   "file": "data/toolkit/20261206T025026Z-export_grid-799495/grid_20m_f3d85586.tif",
+   "sha256": "f3d85586219f77921a7134d379e8d17a14a8ac68506d693e33afeba8c7390862"
+  },
+  "seattle_r2c2": {
+   "file": "data/toolkit/20261206T025042Z-export_grid-c007e2/grid_20m_938666a4.tif",
+   "sha256": "938666a4a2f074ccef26d7bea31bf4dc96aacaa5957dc02ce40bbdaa3b705b43"
+  },
+  "seattle_r0c0": {
+   "file": "data/toolkit/20261206T024905Z-export_grid-41668e/grid_20m_865662e1.tif",
+   "sha256": "865662e13ccf5edcf930ac54ef1e7ca49dbea17ce1611a2906a8b9366ce7bc0f"
+  }
+ },
+ "pack_id": "seattle-fb22d8906272c915"
+}

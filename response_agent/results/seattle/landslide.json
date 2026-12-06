@@ -1,0 +1,181 @@
+{
+ "city": "Seattle",
+ "key": "seattle",
+ "style": "compact_sponge",
+ "style_title": "Compact sponge city",
+ "rain": {
+  "city": "seattle",
+  "ghcnd_id": "USW00024233",
+  "station": "Seattle-Tacoma International Airport",
+  "first": "1948-01-01",
+  "distance_note": "a stand-in: at the airport south of the city, outside its boundary; the USGS thresholds were built on 17 City of Seattle gauges inside the city, whose hourly records are not in this download",
+  "source_url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00024233&startDate=1948-01-01&endDate=2026-11-30&dataTypes=PRCP&units=metric&format=csv",
+  "source_sha256": "1c917e350b09185d4a8dbd49cd2a06e951247e11c98d3b17f6e98b7915901b7b",
+  "source_bytes": 953347,
+  "rows": 28816,
+  "gaps": 9,
+  "last": "2026-11-22",
+  "unit": "mm of precipitation per calendar day, local standard time"
+ },
+ "settings": {
+  "ct_mm": "P3 > 88.9 - 0.67 * P15, with rain in the 3 days",
+  "watch_within_mm": 23.1,
+  "watch_rule": "95% quantile of wet days, November to April, whole record",
+  "evacuate_day_mm": 54.73127468207317,
+  "evacuate_two_day_mm": 50.015160115622606,
+  "evacuate_hold_three_day_mm": 47.44711383116439,
+  "inspection_cycle_days": 365,
+  "orders": {
+   "watch": "tell every slope steward; inspect the overdue slopes first, largest first; check drains and culverts",
+   "advisory": "warn residents on the slopes; close the roads on the slopes to through traffic; crews on standby",
+   "evacuate": "residents of the slopes go to their shelter; roads on the slopes closed; inspect before return"
+  }
+ },
+ "backtest": {
+  "first_day": "1978-01-01",
+  "last_day": "2003-12-31",
+  "days": 9496,
+  "landslides": 577,
+  "landslide_days": 172,
+  "tiers": {
+   "none": {
+    "days": 8163,
+    "landslide_days": 75,
+    "days_with_3_or_more": 3,
+    "landslides": 89,
+    "share_of_days_with_a_landslide": 0.009187798603454611
+   },
+   "watch": {
+    "days": 808,
+    "landslide_days": 26,
+    "days_with_3_or_more": 1,
+    "landslides": 37,
+    "share_of_days_with_a_landslide": 0.03217821782178218
+   },
+   "advisory": {
+    "days": 435,
+    "landslide_days": 37,
+    "days_with_3_or_more": 3,
+    "landslides": 54,
+    "share_of_days_with_a_landslide": 0.08505747126436781
+   },
+   "evacuate": {
+    "days": 90,
+    "landslide_days": 34,
+    "days_with_3_or_more": 14,
+    "landslides": 397,
+    "share_of_days_with_a_landslide": 0.37777777777777777
+   }
+  },
+  "ct_exceeded": {
+   "days": 525,
+   "landslide_days": 71,
+   "share_of_days_with_a_landslide": 0.13523809523809524,
+   "share_of_landslide_days_caught": 0.4127906976744186,
+   "share_of_landslides_caught": 0.7816291161178509,
+   "days_with_3_or_more_caught": 17,
+   "days_with_3_or_more": 21,
+   "episodes": 89,
+   "episodes_with_a_watch_or_alert_the_day_before": 79
+  },
+  "largest_days": [
+   {
+    "date": "1997-01-01",
+    "landslides": 187,
+    "tier": "evacuate",
+    "tier_day_before": "evacuate",
+    "p3_mm": 60.89999999999996,
+    "p15_mm": 119.89999999999999
+   },
+   {
+    "date": "1986-01-18",
+    "landslides": 71,
+    "tier": "evacuate",
+    "tier_day_before": "watch",
+    "p3_mm": 96.79999999999995,
+    "p15_mm": 68.70000000000003
+   },
+   {
+    "date": "1997-03-19",
+    "landslides": 50,
+    "tier": "evacuate",
+    "tier_day_before": "evacuate",
+    "p3_mm": 84.09999999999997,
+    "p15_mm": 98.10000000000001
+   },
+   {
+    "date": "1996-12-31",
+    "landslides": 10,
+    "tier": "evacuate",
+    "tier_day_before": "evacuate",
+    "p3_mm": 98.79999999999995,
+    "p15_mm": 71.1
+   },
+   {
+    "date": "2001-12-16",
+    "landslides": 10,
+    "tier": "advisory",
+    "tier_day_before": "advisory",
+    "p3_mm": 43.89999999999997,
+    "p15_mm": 109.8
+   }
+  ]
+ },
+ "routine": {
+  "seasons": 78,
+  "first_season": 1949,
+  "last_season": 2026,
+  "watch_days_mean": 29.628205128205128,
+  "advisory_days_mean": 20.858974358974358,
+  "evacuate_days_mean": 3.2564102564102564,
+  "watch_days_max": 62,
+  "advisory_days_max": 57,
+  "evacuate_days_max": 11
+ },
+ "slopes": {
+  "residents_in_zone_plan": 0.0,
+  "residents_in_zone_today": 149575.2204117124,
+  "residents_on_touched_cells_plan": 0.0,
+  "residents_on_touched_cells_today": 166793.8291321094,
+  "count": 0,
+  "road_cells": 0,
+  "largest": [],
+  "overdue_today": 0
+ },
+ "latest": {
+  "date": "2026-11-22",
+  "tier": "none",
+  "p3_mm": 0.29999999999998933,
+  "p15_mm": 65.49999999999994,
+  "margin_mm": -44.71500000000005
+ },
+ "sources": {
+  "toolkit_files": [
+   "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+   "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+   "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+   "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+   "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+   "data/toolkit/20261206T024800Z-export_features-ea847c/substations_fc315b3e.geojson",
+   "data/toolkit/20261206T024759Z-export_features-6f56dd/railways_e69b56d7.geojson",
+   "data/toolkit/20261206T024800Z-export_features-69f304/roads_506b97b3.geojson",
+   "tools/styles.json",
+   "data/siting/seattle-shelters.geojson"
+  ],
+  "call_ids": [
+   "8057e9fd01d762ba",
+   "708d7abb87db6deb",
+   "9ea99f75ea2cd102",
+   "965543ae744133ee",
+   "e5c185c075cb8d35",
+   "dc92b3a3510442c8",
+   "534d8e077a8321ab",
+   "bf1b94835716bc61"
+  ],
+  "own_data": [
+   "response_agent/data/rain_seattle.csv.gz",
+   "response_agent/data/landslides_seattle_usgs.csv"
+  ],
+  "threshold": "USGS Open-File Report 2006-1064, https://pubs.usgs.gov/of/2006/1064/pdf/of2006-1064.pdf"
+ }
+}

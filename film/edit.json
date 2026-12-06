@@ -1,0 +1,20 @@
+{
+  "name": "seattle-60s-v1",
+  "team": "[TEAM NAME]",
+  "organisation": "[PANGEAI ORGANISATION]",
+  "fps": 60,
+  "shots": [
+    {"id": "intro", "seconds": 3, "brand": "intro.mp4"},
+    {"id": "hook", "seconds": 5, "source": "story-v1/downtown_golden.mp4", "act": "ACT I / A GOOD MORNING", "title": "Seattle, with room to live", "subtitle": "A proposed city for {population} residents"},
+    {"id": "morning", "seconds": 5, "source": "story-v1/story_morning.mp4", "act": "ACT I / A GOOD MORNING", "title": "An ordinary morning worth protecting", "subtitle": "Homes, green space, a city waking up"},
+    {"id": "homes", "seconds": 5, "source": "story-v2/plan_east.mp4", "act": "ACT I / A GOOD MORNING", "title": "Build the homes before people move", "subtitle": "2080 end state / phasing dates are planning assumptions"},
+    {"id": "storm", "seconds": 5, "source": "story-v1/story_turn.mp4", "before": "story-v1/story_turn-morning.mp4", "act": "ACT II / THE EARTH'S TURN", "title": "Then the sky changes", "subtitle": "Duwamish valley / weather is illustrative"},
+    {"id": "wave", "seconds": 6, "source": "story-v1/story_wave.mp4", "act": "ACT II / THE EARTH'S TURN", "title": "Give the water somewhere to go", "subtitle": "Floodable parks and wetlands; some industry remains", "note": "Illustrative arrival / timing assumed / final depth: toolkit 1-in-100-year river flood"},
+    {"id": "slopes", "seconds": 5, "source": "story-v1/story_slopes.mp4", "before": "story-v1/before/story_slopes.mp4", "gamma": 1.45, "act": "ACT III / DESIGN FOR THE EARTH", "title": "Almost nobody on the hazardous slopes", "subtitle": "{slide_today} today  ->  {slide_after} in the plan", "note": "Residents in the mapped landslide zone / rounded model counts / results/exposure.csv"},
+    {"id": "plan", "seconds": 5, "source": "film-v1/film_plan.mp4", "act": "ACT III / DESIGN FOR THE EARTH", "title": "Keep the people. Change the places", "subtitle": "The whole population stays inside Seattle", "note": "Illustrative architecture / mapped exposure is reduced, not eliminated"},
+    {"id": "proof", "seconds": 7, "card": "proof", "act": "THE NUMBERS / TODAY -> 2080 PLAN", "title": "Fewer residents in harm's way", "subtitle": "Our compact sponge model on PangeAI grids", "note": "Residents, rounded / results/exposure.csv / baseline receipt 91365d9e4bb2bf67"},
+    {"id": "resolve", "seconds": 5, "source": "story-v1/downtown_golden.mp4", "act": "ACT III / DESIGN FOR THE EARTH", "title": "A city designed to hold", "subtitle": "Room for water. More room for life", "note": "Proposal / exposure comparison is not a structural safety guarantee"},
+    {"id": "team", "seconds": 4, "card": "team", "act": "MOMENTUM / UTOPIA VS THE EARTH", "title": "{team}", "subtitle": "PangeAI organisation: {organisation}", "note": "FALLBACK CUT / replace bracketed names before hand-in"},
+    {"id": "outro", "seconds": 5, "brand": "outro.mp4"}
+  ]
+}

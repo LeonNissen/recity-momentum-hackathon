@@ -1,0 +1,83 @@
+{
+  "status": "parked for Florian by Felix; no new render queued",
+  "current_delivery_keys": ["flood", "landslide", "aftermath"],
+  "storm_approach_owner": "Codex: film scene storm-approach",
+  "scope_note": "Wave/flood, landslide and aftermath stay here; darkening sky and incoming front belong to storm-approach. Other scene keys are retained for reuse, outside current deliveries.",
+  "scene_keys": [
+    "storm",
+    "flood",
+    "landslide",
+    "aftermath",
+    "wildfire",
+    "earthquake"
+  ],
+  "producer_manifest": "/Users/felix/Code/momentum-resilient-city/runs/film/v4-scenes/prompt-reveal/shared-current-plan-0f29bc5e/model-source.json",
+  "current_model_commit": "0f29bc5ef65ac5963fcf021b7543e0bd56d770ba",
+  "current_model_id": "143201c2bd3d4142e02b459c3515f5e386350f65fb3e63a61281df12dad927ee",
+  "current_city": {
+    "path": "/Users/felix/Code/momentum-resilient-city/runs/film/v4-scenes/prompt-reveal/shared-current-plan-0f29bc5e/seattle-2080.glb",
+    "bytes": 1275362048,
+    "sha256": "8e1261eb3d42555942fb2d235df414ff1e0ce705e8cf924f020e82a16947505c",
+    "modelId": "143201c2bd3d4142e02b459c3515f5e386350f65fb3e63a61281df12dad927ee",
+    "planId": "72d209a458f6fc3ad3e1ecbe7059af397e79f5aec3129a390266af516b3844af"
+  },
+  "look_root": "film/modal_render",
+  "terrain": "/Users/felix/Code/momentum-resilient-city/runs/film/v4-scenes/modal-proof/terrain/seattle-horizon.npz",
+  "hdri": "/Users/felix/Code/momentum-resilient-city/runs/film/v4-scenes/modal-proof/input/kloofendal_overcast_puresky_4k.hdr",
+  "fps": 24,
+  "seconds": 5,
+  "native_width": 1920,
+  "samples": 64,
+  "delivery_fps": 60,
+  "utm_origin": [
+    549454.2532220489,
+    5272894.036786707
+  ],
+  "camera_notes": "README.md",
+  "old_plan_proof": {
+    "producer_model_commit": "1788abd986283f56e315165dc73e4074fa8b4ea6",
+    "stills": "stills/manifest.json",
+    "local_blend": "/Users/felix/Code/momentum-resilient-city/runs/film/v4-scenes/hazards-real-model/quality-v2/packed/storm.blend",
+    "local_farm_output": "/Users/felix/Code/momentum-resilient-city/runs/film/v4-scenes/hazards-real-model/quality-v2/farm-proof/storm-look-v1",
+    "app_id": "ap-Uksah9AYACvjtc0SKXvVuw",
+    "app_state": "stopped",
+    "tasks": 0,
+    "billing_before": {
+      "metered_cost": "51.33522305",
+      "billed_cost": "0E-8",
+      "adjustments": {
+        "reservation_adjustment": "-0E-8",
+        "plan_cost": "0E-8",
+        "network_egress_allowance": "-0.00361341",
+        "credits": "-51.26000000",
+        "free_storage": "-0.07160964"
+      },
+      "metered_cost_breakdown": {
+        "llm_tokens": "0E-8",
+        "ephemeral_apps": "51.26293772",
+        "network_egress": "0.00361341",
+        "volumes": "0.07160964"
+      }
+    },
+    "billing_after": {
+      "metered_cost": "51.82522305",
+      "billed_cost": "0E-8",
+      "adjustments": {
+        "plan_cost": "0E-8",
+        "free_storage": "-0.07160964",
+        "credits": "-51.75000000",
+        "reservation_adjustment": "-0E-8",
+        "network_egress_allowance": "-0.00361341"
+      },
+      "metered_cost_breakdown": {
+        "volumes": "0.07160964",
+        "ephemeral_apps": "51.75105581",
+        "network_egress": "0.00361341",
+        "llm_tokens": "0E-8"
+      }
+    },
+    "workspace_metered_delta_not_own_spend": "0.49000000"
+  },
+  "final_hazard_mp4": null,
+  "assembled_film": false
+}

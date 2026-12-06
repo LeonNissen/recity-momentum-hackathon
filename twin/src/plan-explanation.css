@@ -1,0 +1,29 @@
+.plan-why { position: relative; padding: 18px; color: #e9f1f0; background: #122322; border: 1px solid #45766c; border-radius: 10px; font: 13px/1.5 system-ui, sans-serif; text-align: left; }
+.plan-why h2 { font-size: 22px; line-height: 1.15; margin: 8px 28px 14px 0; color: #c5f6da; }
+.plan-why h3 { color: #9fc4bc; font-size: 11px; text-transform: uppercase; letter-spacing: .08em; margin: 18px 0 8px; }
+.plan-why p { margin: 8px 0; }
+.plan-why .why-eyebrow { font-size: 11px; color: #a5c4bf; }
+.plan-why .why-close { position: absolute; right: 12px; top: 9px; background: transparent; border: 0; color: #e9f1f0; font: 24px system-ui; cursor: pointer; padding: 0 4px; }
+.plan-why .why-counts { display: flex; align-items: center; gap: 15px; }
+.plan-why .why-counts div { flex: 1; }
+.plan-why .why-counts b { display: block; font-size: 26px; color: #fff; font-variant-numeric: tabular-nums; }
+.plan-why .why-counts span { display: block; color: #b8ccc8; font-size: 11px; }
+.plan-why .why-land { color: #b5efc8; }
+.plan-why table { width: 100%; border-collapse: collapse; font-size: 12px; }
+.plan-why td, .plan-why th { padding: 6px 0; border-bottom: 1px solid #2b433f; vertical-align: top; }
+.plan-why th { width: 31%; text-align: left; font-weight: 500; color: #cee1dc; }
+.plan-why small { display: block; color: #a5bdb7; font-size: 11px; }
+.plan-why .why-ref { color: #91dec8; font-size: 10px; text-decoration: underline; white-space: nowrap; }
+.plan-why .why-limit { font-size: 11px; color: #afc3bd; }
+.plan-why .why-mismatch { border-left: 3px solid #efc67a; padding: 8px; color: #ffe1a6; background: #493c2255; font-size: 12px; }
+.plan-why ul { padding-left: 16px; margin: 8px 0; }
+.plan-why li { margin: 8px 0; }
+.plan-why details { border-top: 1px solid #45766c; padding-top: 12px; margin-top: 15px; }
+.plan-why summary { cursor: pointer; color: #b5efc8; }
+.plan-why .why-sources { padding: 0; list-style: none; font-size: 10px; overflow-wrap: anywhere; }
+.plan-why code { font-size: 10px; overflow-wrap: anywhere; }
+.why-loading { padding: 16px; color: #c9e5dc; }
+#plan-why { position: absolute; top: 12px; right: 12px; width: 390px; max-width: calc(100% - 24px); max-height: calc(100% - 24px); overflow-y: auto; z-index: 5; box-shadow: 0 16px 45px #0008; border-radius: 10px; }
+#plan-why[hidden] { display: none; }
+#cell .plan-why { margin-top: 16px; }
+article:has(#cell .plan-why) { width: 410px; max-width: calc(100vw - 48px); }

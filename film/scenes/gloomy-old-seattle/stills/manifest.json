@@ -1,0 +1,40 @@
+{
+  "handover": "Parked for Florian by Felix, 2026-12-06 04:35 PT",
+  "current_plan_source": "current-plan-source.json",
+  "camera_source": "cameras.json",
+  "stills": [
+    {
+      "file": "stills/look-helicopter-1788abd9.jpg",
+      "purpose": "Higgsfield look/start-frame reference; regenerate from current plan before final production",
+      "source_plan_status": "OLDER PLAN: 1788abd9, before #i134",
+      "producer_model_commit": "1788abd986283f56e315165dc73e4074fa8b4ea6",
+      "model_id": "6177da47a7a22fa3052857b985ef07db5dc62363a482aa7acbc8a29b0a0e07f4",
+      "source_frame": 108,
+      "source_png_sha256": "29affcdc57c1f3b56afcbce1686eed2380199edcb1e765427d603b24b22d85b3",
+      "jpeg_sha256": "c5c6e099803e18603d38dea603719f675d502b9e15e21b1c28aef6bc5f02097e",
+      "width": 1920,
+      "height": 1080,
+      "samples": 64,
+      "hardware": "NVIDIA H100 80GB HBM3, 81559 MiB",
+      "blender": "4.5.17 LTS",
+      "colour": "AgX Medium High Contrast, unchanged from rendered source"
+    },
+    {
+      "file": "stills/look-water-1788abd9.jpg",
+      "purpose": "Higgsfield look/start-frame reference; regenerate from current plan before final production",
+      "source_plan_status": "OLDER PLAN: 1788abd9, before #i134",
+      "producer_model_commit": "1788abd986283f56e315165dc73e4074fa8b4ea6",
+      "model_id": "6177da47a7a22fa3052857b985ef07db5dc62363a482aa7acbc8a29b0a0e07f4",
+      "source_frame": 1,
+      "source_png_sha256": "adabba5b59bbf8ba3af104f8e241e673476cd5cfb75571d7477589d0c3f9983a",
+      "jpeg_sha256": "2497570c5704d5d792b75594dfd1c3aa220bb249a3e54eae0b53e79bee523dd3",
+      "width": 1920,
+      "height": 1080,
+      "samples": 64,
+      "hardware": "NVIDIA H100 80GB HBM3, 81559 MiB",
+      "blender": "4.5.17 LTS",
+      "colour": "AgX Medium High Contrast, unchanged from rendered source"
+    }
+  ],
+  "limits": "Look references only, not current-plan final frames; no scene assembly or publication"
+}

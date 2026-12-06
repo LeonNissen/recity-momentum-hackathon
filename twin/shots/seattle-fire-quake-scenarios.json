@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "name": "Wildfire and Seattle Fault · own scenario models",
+  "city": "seattle",
+  "coordinates": "local-enu",
+  "keyframes": [
+    {
+      "name": "Wildfire · today",
+      "position": [0, -12000, 22000], "target": [0, 0, 0], "fov": 50,
+      "duration": 2, "hold": 20, "easing": "smooth",
+      "state": {"phase": "today", "simulation": {"id": "wildfire_spread", "time": 0, "playing": true}},
+      "caption": "Our cell-based wildfire model · Toolkit classes, canopy, land cover and slope under an assumed dry east-wind event · Time is transferred from a published calibration, not a Seattle forecast"
+    },
+    {
+      "name": "Wildfire · plan and assumed planting",
+      "position": [0, -12000, 22000], "target": [0, 0, 0], "fov": 50,
+      "duration": 2, "hold": 20, "easing": "smooth",
+      "state": {"phase": "plan", "simulation": {"id": "wildfire_spread", "time": 0, "playing": true}},
+      "caption": "Same ignitions and wind with assumed maintained firebreak planting · No ember spotting or building-to-building ignition · The toolkit's scored wildfire zone stays fixed"
+    },
+    {
+      "name": "Seattle Fault loss · today",
+      "position": [0, -12000, 22000], "target": [0, 0, 0], "fov": 50,
+      "duration": 2, "hold": 20, "easing": "smooth",
+      "state": {"phase": "today", "simulation": {"id": "earthquake_loss", "time": 0, "playing": true}},
+      "caption": "Seattle Fault M7.2 scenario context · Loss estimate from the toolkit's probabilistic PGA as an explicit proxy, liquefaction and published fragilities with assumed building types · Slider shows intensity sensitivity, not wave propagation"
+    },
+    {
+      "name": "Seattle Fault loss · plan, high sensitivity held",
+      "position": [0, -12000, 22000], "target": [0, 0, 0], "fov": 50,
+      "duration": 0, "hold": 10, "easing": "smooth",
+      "state": {"phase": "plan", "simulation": {"id": "earthquake_loss", "time": 1, "playing": false}},
+      "caption": "High intensity sensitivity stays switched on · Own probabilistic loss estimate, no safety claim · New-city residents are counted; building comparison covers today's stock retained by the plan"
+    }
+  ]
+}

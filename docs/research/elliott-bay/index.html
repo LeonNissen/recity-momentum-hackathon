@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Elliott Bay · Seattle 2080</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background: #f5f4ee;
+      color: #173737;
+      font:
+        16px/1.5 system-ui,
+        sans-serif;
+    }
+    main {
+      width: min(1320px, 95%);
+      margin: auto;
+      padding: 24px 0;
+    }
+    header,
+    .bar,
+    footer {
+      display: flex;
+      gap: 14px;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+    h1 {
+      font: 500 clamp(30px, 4vw, 50px)/1.1 Georgia;
+      margin: 4px 0 18px;
+    }
+    small {
+      letter-spacing: 0.16em;
+      font-weight: 650;
+    }
+    button,
+    select,
+    a {
+      font: inherit;
+      color: inherit;
+    }
+    button,
+    select {
+      background: transparent;
+      border: 1px solid #92a19c;
+      border-radius: 7px;
+      padding: 7px 12px;
+    }
+    button {
+      cursor: pointer;
+    }
+    button[aria-pressed='true'] {
+      background: #184946;
+      color: white;
+    }
+    section {
+      position: relative;
+      margin: 16px 0 6px;
+      aspect-ratio: 1500/940;
+      max-height: 68vh;
+      max-width: calc(68vh * 1.59575);
+      background: #ccd9d6;
+      overflow: hidden;
+      border-radius: 7px;
+      touch-action: pan-y;
+    }
+    section img {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      inset: 0;
+      object-fit: cover;
+    }
+    #old {
+      clip-path: inset(0 calc(100% - var(--x)) 0 0);
+    }
+    #line {
+      position: absolute;
+      left: var(--x);
+      top: 0;
+      bottom: 0;
+      border-left: 2px solid white;
+      box-shadow: 0 0 4px #0006;
+    }
+    b {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      background: #143332dc;
+      padding: 4px 10px;
+      border-radius: 4px;
+      color: white;
+      font-size: 14px;
+    }
+    b + b {
+      left: auto;
+      right: 14px;
+    }
+    input {
+      width: 100%;
+      accent-color: #184946;
+    }
+    article {
+      max-width: calc(68vh * 1.59575);
+      margin: auto;
+    }
+    footer {
+      border-top: 1px solid #bac5bb;
+      padding-top: 14px;
+      font-size: 14px;
+    }
+    p {
+      max-width: 85ch;
+    }
+    a {
+      text-underline-offset: 3px;
+    }
+    #aerial {
+      display: none;
+    }
+    section.ref #aerial {
+      display: block;
+    }
+    section.ref b,
+    section.ref #line {
+      display: none;
+    }
+    @media (max-width: 650px) {
+      main {
+        padding-top: 14px;
+      }
+      button,
+      select {
+        padding: 6px 9px;
+      }
+      .bar {
+        gap: 9px;
+      }
+    }
+  </style>
+  <main>
+    <article>
+      <header>
+        <div>
+          <small>SEATTLE 2080 &nbsp; / &nbsp; 14 VIEWPOINTS</small>
+          <h1>Elliott Bay waterfront</h1>
+        </div>
+        <a id="live">Open this camera in the local model ↗</a>
+      </header>
+      <div class="bar">
+        <select aria-label="Viewpoint" id="site"></select>
+        <div><button id="today">Today</button> <button id="plan">Proposed</button></div>
+        <button id="photo">2023 aerial</button>
+      </div>
+      <section id="stage" style="--x: 40%">
+        <img id="updated" alt="Enhanced model" /><img id="old" alt="Original model" /><i id="line"></i
+        ><b>Before</b><b>After</b><img id="aerial" alt="North-up aerial reference" />
+      </section>
+      <input aria-label="Before and after split" type="range" id="split" value="40" />
+      <p id="caption"></p>
+      <footer>
+        <span id="hint">Drag the divider to compare the same camera and scenario.</span
+        ><span><a id="before">Original image</a> · <a id="after">Updated image</a></span>
+      </footer>
+      <p style="font-size: 14px">
+        The aerials show north-up USDA NAIP imagery from October 2023. The model uses oblique cameras. Vessel
+        positions, structures and landscaping are illustrative. Proposed follows the existing restoration
+        plan. Run make dev and open the local model on port 5273 to revisit a camera in Proposed. The images
+        compare the December 6 Seattle model at commit 6007fab2 with the harbour revision. Regional terrain
+        contains modified Copernicus Sentinel data (2025).
+      </p>
+      <footer>
+        <a
+          href="https://www.nwseaportalliance.com/cargo-operations/cameras-truck-turn-times/terminal-reference-maps"
+          >Terminal maps</a
+        ><a href="https://waterfrontparkseattle.org/the-park/">Waterfront Park</a
+        ><a
+          href="https://wsdot.wa.gov/construction-planning/search-projects/ferries-seattle-multimodal-terminal-colman-dock-project"
+          >Colman Dock</a
+        ><a href="https://www.portseattle.org/places/smith-cove-cruise-terminal-pier-91">Smith Cove</a>
+      </footer>
+    </article>
+  </main>
+  <script>
+    const sites = [
+        [
+          'Downtown',
+          'Central waterfront',
+          0,
+          -120,
+          1050,
+          'The timber piers run east\u2013west. Their clipped ends follow the diagonal shoreline. Today keeps the warehouse shells. Proposed retains the planned buildings.',
+        ],
+        [
+          'Wheel',
+          'Great Wheel',
+          -42,
+          -159,
+          310,
+          'The open frame replaces the solid survey block. Forty-two suspended cabins sit between the two rims.',
+        ],
+        [
+          'Aquarium',
+          'Aquarium and Overlook Walk',
+          -62,
+          25,
+          480,
+          'Today shows the Ocean Pavilion, roof garden and stepped connection. The aerial predates completion of the park. Proposed keeps the restored landscape.',
+        ],
+        [
+          'Pier62',
+          'Pier 62',
+          -195,
+          95,
+          460,
+          'The event deck narrows to a raised crossing beside the proposed salt marsh.',
+        ],
+        [
+          'Colman',
+          'Colman Dock',
+          184,
+          -566,
+          700,
+          'Three slip entrances face the bay. A double-ended ferry lies at the south ramp.',
+        ],
+        [
+          'Bell',
+          'Bell Harbor and Pier 66',
+          -560,
+          350,
+          850,
+          'The cruise berth parallels Alaskan Way. Smaller boats occupy the sheltered basin to the southeast.',
+        ],
+        [
+          'Park',
+          'Olympic Sculpture Park',
+          -1070,
+          1000,
+          680,
+          'A folded path descends toward the water past red steel sculpture and planted terraces.',
+        ],
+        [
+          'Marina',
+          'Elliott Bay Marina and Smith Cove',
+          -3560,
+          2390,
+          1670,
+          'Today shows parallel floats and the Pier 91 cruise berth. Proposed leaves Smith Cove open for restoration and keeps a smaller landing outside the marsh.',
+        ],
+        [
+          'Slips',
+          'Marina slips',
+          -3780,
+          2330,
+          510,
+          'The breakwater shelters staggered rows of boats. Switch scenarios to compare the tidal gardens.',
+        ],
+        [
+          'Terminals',
+          'Harbor Island and the terminals',
+          -840,
+          -2670,
+          3470,
+          'Terminal 5 faces the West Waterway. Terminals 18 and 30 face each other across the East Waterway.',
+        ],
+        [
+          'Berth',
+          'Terminal 18',
+          -306,
+          -2920,
+          590,
+          'The crane rails follow the quay. Working booms extend over a ship while other booms stand raised.',
+        ],
+        [
+          'Duwamish',
+          'Duwamish waterways',
+          -580,
+          -3970,
+          3100,
+          'The high bridge spans the low crossings. Working boats and barges continue upriver.',
+        ],
+        [
+          'West',
+          'West Seattle',
+          -2840,
+          -2180,
+          2730,
+          'The shoreline wraps around Duwamish Head to the Seacrest landing and the industrial West Waterway.',
+        ],
+        [
+          'Bay',
+          'Elliott Bay',
+          -1680,
+          -1250,
+          12500,
+          'The central crossing stays open. Larger vessels mark the ferry routes, the cruise berths and the container terminals.',
+        ],
+      ],
+      cameras = {
+        Wheel: [-161, -269, 79, -34, -149, 18],
+        Berth: [-86, -2745, 123, -295, -2920, 24],
+        Slips: [-3880, 2110, 97, -3770, 2330, 3],
+        Park: [-1310, 747, 151, -1050, 1010, 15],
+        Pier62: [-362, -61, 130, -128, 84, 6],
+        Downtown: [-525, -440, 273, 25, -63, 14],
+        Aquarium: [-340, 55, 139, -38, 7, 10],
+        Colman: [-215, -765, 178, 232, -570, 8],
+        Terminals: [-900, -1420, 655, -570, -2770, 15],
+        Marina: [-3980, 1520, 335, -3720, 2410, 7],
+        Bell: [-1160, 110, 251, -540, 345, 12],
+        Duwamish: [230, -4900, 480, -565, -3610, 10],
+        West: [-3930, -1000, 590, -2340, -2420, 12],
+        Bay: [-8800, -2300, 6100, -1150, -830, 0],
+      },
+      $ = (id) => document.getElementById(id);
+    let phase = 'today',
+      ref = false;
+    for (const [name, title] of sites) $('site').add(new Option(title, name));
+    function render() {
+      const name = $('site').value,
+        file = phase + '-' + name + '.webp';
+      $('old').src = $('before').href = 'baseline/' + file;
+      $('updated').src = $('after').href = 'after/' + file;
+      $('aerial').src = 'references/' + name + '.webp';
+      $('stage').classList.toggle('ref', ref);
+      $('split').disabled = ref;
+      $('live').href = 'http://localhost:5273/future.html#camera=' + cameras[name].join(',');
+      $('caption').textContent = sites.find((s) => s[0] === name)[5];
+      for (const key of ['today', 'plan']) $(key).setAttribute('aria-pressed', phase === key);
+      $('photo').setAttribute('aria-pressed', ref);
+      $('photo').textContent = ref ? 'Return to model' : '2023 aerial';
+      $('hint').textContent = ref
+        ? 'USDA NAIP · North is up'
+        : 'Drag the divider to compare the same camera and scenario.';
+    }
+    $('site').onchange = render;
+    for (const k of ['today', 'plan'])
+      $(k).onclick = () => {
+        phase = k;
+        ref = false;
+        render();
+      };
+    $('photo').onclick = () => {
+      ref = !ref;
+      render();
+    };
+    $('split').oninput = () => $('stage').style.setProperty('--x', $('split').value + '%');
+    function drag(e) {
+      if (ref) return;
+      const r = $('stage').getBoundingClientRect();
+      $('split').value = ((e.clientX - r.left) * 100) / r.width;
+      $('split').oninput();
+    }
+    $('stage').onpointerdown = (e) => {
+      e.preventDefault();
+      $('stage').setPointerCapture(e.pointerId);
+      drag(e);
+    };
+    $('stage').onpointermove = (e) => {
+      if ($('stage').hasPointerCapture(e.pointerId)) drag(e);
+    };
+    render();
+  </script>
+</html>

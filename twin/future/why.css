@@ -1,0 +1,54 @@
+/* Native to the 2080 viewer. Independent of article so paused presentation mode can inspect. */
+#future-why { position: fixed; z-index: 80; right: 28px; top: 28px; width: 550px; max-width: calc(100vw - 40px); max-height: calc(100dvh - 56px); overflow-y: auto; padding: 30px 32px 22px; border: 1px solid #ffffff35; border-radius: 20px; background: #0d222cf7; box-shadow: 0 12px 60px #031a2855; color: #f4f7f5; font: 18px/1.4 system-ui,sans-serif; }
+#future-why[hidden] { display: none; }
+#future-why .fw-eyebrow { font: 600 12px/1.3 ui-monospace,monospace; letter-spacing: .14em; color: #a1efd1; }
+#future-why .fw-eyebrow span { margin-left: 12px; color: #a6bcbf; font-weight: 400; letter-spacing: 0; }
+#future-why .fw-close { position: absolute; top: 12px; right: 12px; width: 42px; height: 42px; padding: 0; font-size: 30px; }
+#future-why h2 { font: 650 36px/1.08 system-ui,sans-serif; letter-spacing: -.035em; margin: 20px 18px 22px 0; }
+#future-why .fw-counts { display: grid; grid-template-columns: 1fr 24px 1fr; align-items: center; gap: 16px; }
+#future-why .fw-counts strong { display: block; font: 650 56px/1.1 system-ui,sans-serif; letter-spacing: -.045em; font-variant-numeric: tabular-nums; color: #fff; }
+#future-why .fw-counts div > span { display: block; margin-top: 5px; color: #b7ccd0; font-size: 16px; }
+#future-why .fw-arrow { color: #a1efd1; font-size: 23px; }
+#future-why .fw-land { color: #a1efd1; margin: 18px 0 22px; font-size: 18px; }
+#future-why .fw-hazards { border-top: 1px solid #ffffff25; border-bottom: 1px solid #ffffff25; }
+#future-why .fw-hazard { display: grid; grid-template-columns: minmax(145px,1fr) minmax(0,1fr) auto; gap: 12px; align-items: center; padding: 10px 0; font-size: 18px; }
+#future-why .fw-hazard + .fw-hazard { border-top: 1px solid #ffffff10; }
+#future-why .fw-value { color: #b7ccd0; font-size: 15px; text-align: right; }
+#future-why .fw-hazard b { color: #a1efd1; font-weight: 600; white-space: nowrap; }
+#future-why .fw-hazard b.fw-in { color: #ffca87; }
+#future-why .fw-reason { margin: 22px 0; font-size: 21px; line-height: 1.45; }
+#future-why [role='status'], #future-why [role='alert'] { position: static; inset: auto; transform: none; padding: 0; background: none; border: 0; box-shadow: none; }
+#future-why .fw-moves { padding-top: 17px; border-top: 1px solid #ffffff25; }
+#future-why h3 { font-size: 16px; font-weight: 600; margin: 0 0 12px; color: #a1efd1; }
+#future-why .fw-moves ul { list-style: none; padding: 0; margin: 0; }
+#future-why .fw-moves li { display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; margin: 10px 0; font-size: 18px; }
+#future-why .fw-moves small { grid-column: 1 / -1; color: #b7ccd0; font-size: 15px; }
+#future-why .fw-moves p { color: #b7ccd0; font-size: 14px; margin: 12px 0; }
+#future-why .fw-sources { margin-top: 18px; padding-top: 15px; border-top: 1px solid #ffffff25; font-size: 14px; }
+#future-why .fw-sources summary { color: #a1efd1; font-size: 16px; }
+#future-why .fw-sources ul { padding-left: 18px; }
+#future-why .fw-sources li { margin: 12px 0; }
+#future-why .fw-sources small { display: block; color: #b7ccd0; }
+#future-why .fw-sources a { text-decoration: underline; overflow-wrap: anywhere; }
+#future-why .fw-sources code { overflow-wrap: anywhere; font-size: 12px; }
+#future-why .fw-warning { border-left: 3px solid #efc67a; color: #ffdfae; padding-left: 10px; font-size: 16px; }
+#future-why .fw-demo { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 17px; }
+#future-why .fw-demo button { border: 1px solid #ffffff35; padding: 7px 10px; font-size: 13px; }
+#future-why-hint { position: fixed; right: 28px; bottom: 28px; z-index: 20; background: #0d222cef; border: 1px solid #ffffff35; font-size: 15px; box-shadow: 0 6px 28px #04142222; }
+#future-why-hint[hidden] { display: none; }
+body.clean #future-why-hint { display: none; }
+body.why-inspecting > aside, body.why-inspecting #fly-caption, body.why-inspecting #fly-scoreboard { display: none; }
+@media (max-height: 900px) and (min-width: 900px) {
+  #future-why { width: 500px; top: 18px; right: 18px; padding: 22px 26px 18px; max-height: calc(100dvh - 36px); }
+  #future-why h2 { font-size: 30px; margin: 16px 20px 16px 0; }
+  #future-why .fw-counts strong { font-size: 46px; }
+  #future-why .fw-hazard { padding: 7px 0; font-size: 16px; }
+  #future-why .fw-reason { font-size: 18px; margin: 16px 0; }
+  #future-why .fw-land { margin: 12px 0 16px; }
+}
+@media (max-width: 700px) {
+  #future-why { top: auto; right: 10px; bottom: 10px; width: calc(100vw - 20px); max-width: none; max-height: 72dvh; padding: 22px; }
+  #future-why h2 { font-size: 29px; }
+  #future-why .fw-counts strong { font-size: 44px; }
+  #future-why .fw-hazard { grid-template-columns: 1fr 1fr auto; font-size: 16px; }
+}

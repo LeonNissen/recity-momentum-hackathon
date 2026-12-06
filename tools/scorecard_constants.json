@@ -1,0 +1,19 @@
+{
+  "pv_roof_cooling_saved_kwh_th_per_m2": {
+    "value": 5.91, "unit": "kWh of cooling load a year per m2 of PV-covered roof", "status": "sourced",
+    "source": "Dominguez, Kleissl and Luvall, Effects of solar photovoltaic panels on roof heat transfer, Solar Energy 85 (2011), author manuscript p. 25",
+    "url": "https://escholarship.org/content/qt7jz967qq/qt7jz967qq.pdf",
+    "quote": "Total annual cooling load of the PV covered roof decreased 38% to 9.69 kWh m-2 from 15.6 kWh m-2 for the exposed roof. ... the annual cooling load reduction of 5.91 kWh m-2",
+    "scope": "One uninhabited, unventilated single-storey commercial building in San Diego, weather of 2009, the authors' 1-D roof heat-flux model. The 38% is the load through the roof, not the building's. The authors: 'this is a case study and the results for the impact of PV on the building cooling load may not be generally applicable', and call their estimate conservative for that building. Applied here per m2 of usable roof (energy.py covers all of it with modules), not scaled to the city's cooling degree days, divided by the air conditioners' seasonal efficiency of energy_constants.json"
+  },
+  "green_cell_tree_share": {
+    "value": 0.5, "unit": "share of a 100 m cell under tree cover (ESA WorldCover)", "status": "assumption",
+    "source": "none", "url": null, "quote": null,
+    "scope": "A cell counts as green within reach when at least half of it is tree cover. The 300 m distance is the WHO criterion verified in docs/research/rehousing-verification.md"
+  },
+  "park_if_built_freed_share": {
+    "value": 0.5, "unit": "share of a cell's built surface the design removes", "status": "assumption",
+    "source": "none", "url": null, "quote": null,
+    "scope": "A cell whose built surface the design halves or more becomes park or wetland (Christchurch red zone pattern, docs/research/city-adaptation.md) and counts as green within reach"
+  }
+}

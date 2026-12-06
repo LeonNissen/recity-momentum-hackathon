@@ -1,0 +1,33 @@
+{
+  "name": "resilient-city-data-explorer",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "future": "cd .. && uv run python tools/model3d/future.py && cd twin && npm run future:compress",
+    "future:portable": "node future/portable.mjs",
+    "future:compress": "node future/compress.mjs",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test 'src/*.test.js'"
+  },
+  "dependencies": {
+    "@deck.gl/geo-layers": "^9.4.2",
+    "@deck.gl/maplibre": "^9.4.2",
+    "3d-tiles-renderer": "^0.5.4",
+    "deck.gl": "^9.4.2",
+    "maplibre-gl": "^6.21.0",
+    "pmtiles": "^4.5.0",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "^4.5.1",
+    "@gltf-transform/extensions": "^4.5.1",
+    "@gltf-transform/functions": "^4.5.1",
+    "meshoptimizer": "^1.3.0",
+    "playwright-core": "^1.65.2",
+    "sharp": "^0.35.6",
+    "vite": "^8.4.1"
+  }
+}

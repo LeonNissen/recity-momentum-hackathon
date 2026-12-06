@@ -1,0 +1,349 @@
+{
+  "version": 1,
+  "name": "Seattle · three acts · 174s",
+  "city": "seattle",
+  "coordinates": "local-enu",
+  "note": "Acts: 0–48 Earth attacks; 48–110 the city moves, but barely; 110–174 worst case on. 174 seconds reserves six seconds below the pitch ceiling. Scoreboard reads results/numbers.json at build time. Zone edges reconstruct the toolkit cell shares; simultaneous source maps are not coupled physical failures. Light paths reconstruct illustrative nearest-capacity pairings from committed cell marginals, not the solver transport or street routes. Physical river arrival and closed-lock storm tide use the committed own hydraulic models. Toolkit RP500 is shown separately in acts one and three; final physical river is held at the declared fully forced worst-case frame, not the first exposure peak.",
+  "keyframes": [
+    {
+      "act": 1,
+      "name": "01 · The Earth has a claim",
+      "position": [
+        -900,
+        -4100,
+        22000
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "fov": 45,
+      "duration": 10,
+      "hold": 6,
+      "easing": "smoother",
+      "state": {
+        "phase": "today",
+        "layers": {
+          "moves": false,
+          "zones": false,
+          "ring": false,
+          "photos": true,
+          "court": true
+        },
+        "hazard": "",
+        "markers": "",
+        "simulation": {
+          "id": "physical_river",
+          "time": 0,
+          "playing": true
+        },
+        "weather": "storm",
+        "allHazards": true
+      },
+      "caption": "Today’s Seattle · Own hydraulic arrival with assumed forcing · Five toolkit scored zones remain the exposure reference"
+    },
+    {
+      "act": 1,
+      "name": "01 · River at its worst",
+      "position": [
+        1740,
+        -6950,
+        1200
+      ],
+      "target": [
+        1812,
+        -6474,
+        6
+      ],
+      "fov": 45,
+      "duration": 12,
+      "hold": 4,
+      "easing": "smoother",
+      "state": {
+        "phase": "today",
+        "layers": {
+          "moves": false,
+          "zones": true,
+          "ring": false,
+          "photos": true,
+          "court": true
+        },
+        "hazard": "flood_river",
+        "markers": "",
+        "simulation": {
+          "id": "river",
+          "time": 1,
+          "playing": false
+        },
+        "weather": "storm"
+      },
+      "caption": "500-year river flood · Toolkit source-map overlay, not a simulated water surface"
+    },
+    {
+      "act": 1,
+      "name": "01 · The slopes today",
+      "position": [
+        -1900,
+        -4700,
+        1800
+      ],
+      "target": [
+        -1000,
+        -4170,
+        120
+      ],
+      "fov": 45,
+      "duration": 8,
+      "hold": 8,
+      "easing": "smoother",
+      "state": {
+        "phase": "today",
+        "layers": {
+          "moves": false,
+          "zones": true,
+          "ring": false,
+          "photos": true,
+          "court": true
+        },
+        "hazard": "landslide",
+        "markers": "",
+        "simulation": {
+          "id": "off",
+          "time": 0,
+          "playing": false
+        },
+        "weather": "storm",
+        "allHazards": true
+      },
+      "caption": "Homes meet sliding slopes, liquefiable ground, fire and flood · Read the exposure scoreboard, hazard by hazard"
+    },
+    {
+      "act": 2,
+      "name": "02 · A short move",
+      "position": [
+        -1900,
+        -4700,
+        1800
+      ],
+      "target": [
+        -1000,
+        -4170,
+        120
+      ],
+      "fov": 45,
+      "duration": 18,
+      "hold": 4,
+      "easing": "smoother",
+      "state": {
+        "phase": "plan",
+        "layers": {
+          "moves": false,
+          "zones": false,
+          "ring": false,
+          "photos": true,
+          "court": true
+        },
+        "hazard": "",
+        "markers": "",
+        "simulation": {
+          "id": "off",
+          "time": 0,
+          "playing": false
+        },
+        "weather": "sunny",
+        "moveLights": true
+      },
+      "caption": "The city moves, but barely · Lights connect origin cells to receiving cells; group size is resident-weighted"
+    },
+    {
+      "act": 2,
+      "name": "02 · Stay in Seattle",
+      "position": [
+        -900,
+        -4100,
+        22000
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "fov": 45,
+      "duration": 15,
+      "hold": 5,
+      "easing": "smoother",
+      "state": {
+        "phase": "plan",
+        "layers": {
+          "moves": false,
+          "zones": false,
+          "ring": false,
+          "photos": true,
+          "court": true
+        },
+        "hazard": "",
+        "markers": "",
+        "simulation": {
+          "id": "off",
+          "time": 0,
+          "playing": false
+        },
+        "weather": "sunny",
+        "moveLights": true
+      },
+      "caption": "Same city, receiving neighbourhoods · Cell pairing and travel arcs illustrative; solver mean is a separate district-distance estimate"
+    },
+    {
+      "act": 2,
+      "name": "02 · Room for daily life",
+      "position": [
+        -1020,
+        1970,
+        1100
+      ],
+      "target": [
+        460,
+        -125,
+        100
+      ],
+      "fov": 45,
+      "duration": 12,
+      "hold": 8,
+      "easing": "smoother",
+      "state": {
+        "phase": "plan",
+        "layers": {
+          "moves": false,
+          "zones": false,
+          "ring": false,
+          "photos": true,
+          "court": true
+        },
+        "hazard": "",
+        "markers": "",
+        "simulation": {
+          "id": "off",
+          "time": 0,
+          "playing": false
+        },
+        "weather": "sunny"
+      },
+      "caption": "Receiving homes come first · Proposed end state, not a construction schedule · Architecture and planting illustrative"
+    },
+    {
+      "act": 3,
+      "name": "03 · Worst case on",
+      "position": [
+        -800,
+        -280,
+        1800
+      ],
+      "target": [
+        240,
+        720,
+        65
+      ],
+      "fov": 45,
+      "duration": 12,
+      "hold": 6,
+      "easing": "smoother",
+      "state": {
+        "phase": "plan",
+        "layers": {
+          "moves": false,
+          "zones": true,
+          "ring": false,
+          "photos": true,
+          "court": true
+        },
+        "hazard": "flood_coast",
+        "markers": "",
+        "simulation": {
+          "id": "physical_coast",
+          "time": 1,
+          "playing": false
+        },
+        "weather": "storm",
+        "allHazards": true
+      },
+      "caption": "All five scored zones stay on · Own hydraulic storm tide with closed Ballard Locks · Retained buildings still count as exposure"
+    },
+    {
+      "act": 3,
+      "name": "03 · Room for the Earth",
+      "position": [
+        1740,
+        -6950,
+        1600
+      ],
+      "target": [
+        1812,
+        -6474,
+        6
+      ],
+      "fov": 45,
+      "duration": 12,
+      "hold": 6,
+      "easing": "smoother",
+      "state": {
+        "phase": "plan",
+        "layers": {
+          "moves": false,
+          "zones": true,
+          "ring": false,
+          "photos": true,
+          "court": true
+        },
+        "hazard": "flood_river",
+        "markers": "",
+        "simulation": {
+          "id": "river",
+          "time": 1,
+          "playing": false
+        },
+        "weather": "storm",
+        "allHazards": true
+      },
+      "caption": "500-year river flood · Parks and wetlands are proposed floodable space · Retained-building uses require explicit evidence"
+    },
+    {
+      "act": 3,
+      "name": "03 · Seattle stays home",
+      "position": [
+        -900,
+        -4100,
+        22000
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ],
+      "fov": 45,
+      "duration": 0,
+      "hold": 28,
+      "easing": "smoother",
+      "state": {
+        "phase": "plan",
+        "layers": {
+          "moves": false,
+          "zones": true,
+          "ring": false,
+          "photos": true,
+          "court": true
+        },
+        "hazard": "flood_river",
+        "markers": "",
+        "simulation": {
+          "id": "physical_river",
+          "time": 1,
+          "playing": true
+        },
+        "weather": "storm",
+        "allHazards": true
+      },
+      "caption": "The Earth gets room. Seattle stays home. · Own 500-year comparison river scenario stays on; toolkit zones remain the scoring reference"
+    }
+  ]
+}

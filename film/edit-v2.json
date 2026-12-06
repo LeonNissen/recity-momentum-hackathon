@@ -1,0 +1,19 @@
+{
+  "name": "seattle-60s-v2-rough",
+  "fps": 60,
+  "render_fps": 8,
+  "shots": [
+    {"id":"intro","seconds":3,"brand":"intro.mp4"},
+    {"id":"night","seconds":5,"frames":"night","title":"High water / 6 h warning","note":"Illustrative alert / Seattle extreme-water forecast experiment"},
+    {"id":"morning","seconds":5,"source":"recovered/morning.mp4","title":"Morning, before the storm","note":"Seattle / proposed 2080 city / earlier architecture / cached crop"},
+    {"id":"connected","seconds":5,"frames":"connected","title":"Forecast / response","subtitle":"Shelters / transit / microgrids","note":"Historical forecast replay / real siting points / connections illustrated"},
+    {"id":"evacuation","seconds":5,"frames":"evacuation","title":"Move early","note":"Illustrative evacuation / routes and travel times not simulated"},
+    {"id":"storm","seconds":6,"frames":"storm","title":"","note":"Illustrative weather / district look study"},
+    {"id":"wave","seconds":3,"source":"recovered/wave.mp4","title":"","note":"River flood / toolkit 1-in-100-year extent / arrival timing assumed"},
+    {"id":"park","seconds":4,"frames":"park","offset":3,"title":"Room for water","note":"Schematic floodable park / not a hydraulic or structural simulation"},
+    {"id":"landslide","seconds":8,"frames":"landslide","title":"Almost nobody on hazardous slopes","subtitle":"{slide_today} today  ->  {slide_after} in the plan","note":"LANDSLIDE ILLUSTRATION / zone data, no slide simulation / ghosts: today's houses"},
+    {"id":"aftermath","seconds":6,"frames":"aftermath","title":"","note":"Illustrative rain court / occupied terraces above the basin"},
+    {"id":"cities","seconds":5,"card":"cities","title":"{cities} cities benchmarked","subtitle":"One reusable pipeline","note":"Common input / exposure benchmark; full agent comparison not yet run"},
+    {"id":"outro","seconds":5,"brand":"outro.mp4"}
+  ]
+}

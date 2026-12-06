@@ -1,0 +1,1805 @@
+[
+ {
+  "round": 1,
+  "kept": "integrator",
+  "proxy": {
+   "hazard": 23.0822200656032,
+   "smart": 11.779625419893895,
+   "sustainable": 15.0,
+   "stays_penalty": -0.0,
+   "total": 49.86184548549709
+  },
+  "entries": [
+   {
+    "role": "hazard",
+    "summary": "Widen the setback margin from 1 to 2 cells so the 6,052 residents still in landslide zones move out, and add three zero-hazard shelters for people who stay in landslide or liquefaction zones.",
+    "ok": false,
+    "refused_because": [
+     "flood_river: built m2 rises against the current plan",
+     "landslide: residents rise against the current plan (6,052 to 6,069)",
+     "landslide: built m2 rises against the current plan"
+    ],
+    "delta_proxy": 0.0334,
+    "proposal": {
+     "summary": "Widen the setback margin from 1 to 2 cells so the 6,052 residents still in landslide zones move out, and add three zero-hazard shelters for people who stay in landslide or liquefaction zones.",
+     "principles": [
+      "H7",
+      "H1",
+      "H2",
+      "H10"
+     ],
+     "expected_effect": "Landslide residents and built m2 should fall further, because the 2-cell dilation takes in the cells next to the zone. Liquefaction, river flood, coast flood and wildfire counts should stay at or below today's. The shelter share of zone residents should rise. Moved residents and move distance may rise slightly. Smart and Sustainable should change little. The hazard counts should not rise in any zone, since receive_outside is unchanged.",
+     "rules": {
+      "margin_cells": 2
+     },
+     "add_projects": [
+      {
+       "candidate": "shelter:10015",
+       "why": "Zero hazard share and the largest number of residents it adds. It gives shelter to residents who stay near landslide or liquefaction zones, and it sits outside every hazard layer.",
+       "principles": [
+        "H10",
+        "H1"
+       ]
+      },
+      {
+       "candidate": "shelter:16899",
+       "why": "Zero hazard share and a high number of residents added. It adds shelter coverage in a different part of the city from the first pick without placing a critical facility in any zone.",
+       "principles": [
+        "H10"
+       ]
+      },
+      {
+       "candidate": "shelter:19901",
+       "why": "Zero hazard share and a high number of residents added. It extends shelter coverage for zone residents who remain, on safe land.",
+       "principles": [
+        "H10"
+       ]
+      }
+     ]
+    },
+    "metrics": {
+     "residents_today": 709946.1,
+     "residents_plan": 709946.1,
+     "housed_share": 1.0,
+     "moved": 220858.4,
+     "mean_move_km": 0.5118,
+     "share_moved_within_3km": 0.9938,
+     "hazards": {
+      "flood_river": {
+       "residents_today": 11079.3,
+       "residents": 3.5841,
+       "built_m2_today": 6632921.5,
+       "built_m2": 4807134.3
+      },
+      "flood_coast": {
+       "residents_today": 2871.9,
+       "residents": 0.0,
+       "built_m2_today": 1944458.5,
+       "built_m2": 1472256.5
+      },
+      "liquefaction": {
+       "residents_today": 81020.4,
+       "residents": 653.7,
+       "built_m2_today": 9613132.9,
+       "built_m2": 4629965.3
+      },
+      "landslide": {
+       "residents_today": 149575.2,
+       "residents": 6069.0,
+       "built_m2_today": 12553120.2,
+       "built_m2": 2300685.3
+      },
+      "wildfire": {
+       "residents_today": 15836.4,
+       "residents": 16.4,
+       "built_m2_today": 1650794.4,
+       "built_m2": 180229.6
+      }
+     },
+     "cap_used": 320,
+     "floors_median": 8.0,
+     "floors_max": 8.0,
+     "cells_over_height_limit": 0,
+     "new_homes_ha": 916.5,
+     "trees_kept_on_new_ground_ha": 101.8,
+     "freed_built_ha": 1549.6,
+     "freed_cells": 10495,
+     "measures": {
+      "root forest with terraces": 6107,
+      "groundwater canals and ponds": 2419,
+      "wetland and pond chain": 718,
+      "park": 400,
+      "firebreak orchard and meadow": 520,
+      "tidal marsh": 294,
+      "salt marsh": 37
+     },
+     "power": {
+      "cooling_electricity_gwh_per_year": 489.7,
+      "peak_cooling_mw": 451.1,
+      "rooftop_mwp": 2615.9,
+      "rooftop_gwh_per_year": 3277.3,
+      "rooftop_mwp_outside_flood_zones": 2287.6,
+      "rooftop_gwh_outside_flood_zones": 2863.3,
+      "clean_over_cooling": 6.693,
+      "battery_mwh_for_cut": 5391.1,
+      "cooling_served_in_cut_without_battery": null
+     },
+     "green": {
+      "built_land_freed_ha": 1549.7,
+      "of_it_in_a_flood_zone_ha": 212.5,
+      "new_park_cells": 10495,
+      "biomass_mgc": 823117.7,
+      "tree_cover_ha": 9735.2
+     },
+     "shelter_share": 0.9479,
+     "zone_residents_shelter_share": 0.9328,
+     "stop_share": 0.1966,
+     "green_300m_share": 0.9675,
+     "rail_500m_share": 0.3177,
+     "solar_field_gwh": 0.0,
+     "solar_field_ha": 0.0,
+     "projects": {
+      "shelter": 89,
+      "transit_stop": 22,
+      "park": 0,
+      "solar_field": 0
+     },
+     "today": {
+      "tree_cover_ha": 9735.2,
+      "biomass_mgc": 823117.7
+     }
+    },
+    "proxy": {
+     "hazard": 23.082071067205728,
+     "smart": 11.67005163249216,
+     "sustainable": 15.0,
+     "stays_penalty": -0.0,
+     "total": 49.75212269969789
+    }
+   },
+   {
+    "role": "housing",
+    "summary": "No change: everyone is housed, moves are short, and the blocks are already mid-rise, so I am leaving the settings alone.",
+    "ok": true,
+    "refused_because": [],
+    "delta_proxy": 0.0,
+    "proposal": {
+     "summary": "No change: everyone is housed, moves are short, and the blocks are already mid-rise, so I am leaving the settings alone.",
+     "principles": [
+      "R1",
+      "R2",
+      "R5"
+     ],
+     "expected_effect": "No numbers should move. Housed share stays at 1.0 and stays_penalty stays at 0. Mean move distance, share moved within 3 km, and the number of people moved stay as they are. Blocks stay at a median and maximum of 8 storeys with no cells over the height limit."
+    },
+    "metrics": {
+     "residents_today": 709946.1,
+     "residents_plan": 709946.1,
+     "housed_share": 1.0,
+     "moved": 220858.4,
+     "mean_move_km": 0.4639,
+     "share_moved_within_3km": 0.9938,
+     "hazards": {
+      "flood_river": {
+       "residents_today": 11079.3,
+       "residents": 3.0974,
+       "built_m2_today": 6632921.5,
+       "built_m2": 4807057.8
+      },
+      "flood_coast": {
+       "residents_today": 2871.9,
+       "residents": 0.0,
+       "built_m2_today": 1944458.5,
+       "built_m2": 1472256.5
+      },
+      "liquefaction": {
+       "residents_today": 81020.4,
+       "residents": 653.7,
+       "built_m2_today": 9613132.9,
+       "built_m2": 4629965.3
+      },
+      "landslide": {
+       "residents_today": 149575.2,
+       "residents": 6052.2,
+       "built_m2_today": 12553120.2,
+       "built_m2": 2297624.6
+      },
+      "wildfire": {
+       "residents_today": 15836.4,
+       "residents": 18.8,
+       "built_m2_today": 1650794.4,
+       "built_m2": 180569.2
+      }
+     },
+     "cap_used": 320,
+     "floors_median": 8.0,
+     "floors_max": 8.0,
+     "cells_over_height_limit": 0,
+     "new_homes_ha": 921.6,
+     "trees_kept_on_new_ground_ha": 102.4,
+     "freed_built_ha": 1549.7,
+     "freed_cells": 10493,
+     "measures": {
+      "root forest with terraces": 6111,
+      "groundwater canals and ponds": 2419,
+      "wetland and pond chain": 718,
+      "park": 394,
+      "firebreak orchard and meadow": 520,
+      "tidal marsh": 294,
+      "salt marsh": 37
+     },
+     "power": {
+      "cooling_electricity_gwh_per_year": 489.7,
+      "peak_cooling_mw": 451.1,
+      "rooftop_mwp": 2616.4,
+      "rooftop_gwh_per_year": 3277.9,
+      "rooftop_mwp_outside_flood_zones": 2288.2,
+      "rooftop_gwh_outside_flood_zones": 2863.9,
+      "clean_over_cooling": 6.6943,
+      "battery_mwh_for_cut": 5387.7,
+      "cooling_served_in_cut_without_battery": null
+     },
+     "green": {
+      "built_land_freed_ha": 1549.8,
+      "of_it_in_a_flood_zone_ha": 212.5,
+      "new_park_cells": 10493,
+      "biomass_mgc": 823117.7,
+      "tree_cover_ha": 9735.2
+     },
+     "shelter_share": 0.9356,
+     "zone_residents_shelter_share": 0.9387,
+     "stop_share": 0.1996,
+     "green_300m_share": 0.9679,
+     "rail_500m_share": 0.3177,
+     "solar_field_gwh": 0.0,
+     "solar_field_ha": 0.0,
+     "projects": {
+      "shelter": 86,
+      "transit_stop": 22,
+      "park": 0,
+      "solar_field": 0
+     },
+     "today": {
+      "tree_cover_ha": 9735.2,
+      "biomass_mgc": 823117.7
+     }
+    },
+    "proxy": {
+     "hazard": 23.0822200656032,
+     "smart": 11.636465120827747,
+     "sustainable": 15.0,
+     "stays_penalty": -0.0,
+     "total": 49.718685186430946
+    }
+   },
+   {
+    "role": "smart",
+    "summary": "Add transit stops where the most residents are still beyond 500 m of one, and two shelters on hazard-free ground. Stop coverage (19.96%) is the weakest Smart number, while green within 300 m is already 96.79%, so I place no parks.",
+    "ok": true,
+    "refused_because": [],
+    "delta_proxy": 0.115,
+    "proposal": {
+     "summary": "Add transit stops where the most residents are still beyond 500 m of one, and two shelters on hazard-free ground. Stop coverage (19.96%) is the weakest Smart number, while green within 300 m is already 96.79%, so I place no parks.",
+     "principles": [
+      "Smart: People Near Frequent Transit (500 m)",
+      "Smart: Transit off the hazard footprint",
+      "Smart: Walk to safety in time (800 m)",
+      "Smart: Shelters outside every hazard",
+      "Smart: Corridors on density"
+     ],
+     "expected_effect": "stop_share (now 0.1996) should rise the most, followed by rail_500m_share (now 0.3177) where the stops are near rail. shelter_share (now 0.9356) and zone_residents_shelter_share (now 0.9387) should rise a little. green_300m_share should not change, and the hazard rows should not change because every site has zone_share_max 0.0. The smart score proxy (now 11.6) should rise.",
+     "add_projects": [
+      {
+       "candidate": "transit_stop:31547",
+       "why": "This is the candidate that adds the most residents in stop reach (4421.6). It has zone_share_max 0.0, so it sits outside every hazard zone. It targets stop_share of 0.1996.",
+       "principles": [
+        "Smart: People Near Frequent Transit (500 m)",
+        "Smart: Transit off the hazard footprint"
+       ]
+      },
+      {
+       "candidate": "transit_stop:27539",
+       "why": "It adds 4039.2 residents in reach in a different part of the city from the first stop, so the two do not overlap much. It has zone_share_max 0.0.",
+       "principles": [
+        "Smart: People Near Frequent Transit (500 m)",
+        "Smart: Transit off the hazard footprint"
+       ]
+      },
+      {
+       "candidate": "transit_stop:36877",
+       "why": "It adds 3712.7 residents in the south of the city, where the other chosen stops do not reach. It has zone_share_max 0.0.",
+       "principles": [
+        "Smart: People Near Frequent Transit (500 m)",
+        "Smart: Transit off the hazard footprint"
+       ]
+      },
+      {
+       "candidate": "transit_stop:28988",
+       "why": "It adds 3290.3 residents on the dense central corridor. It has zone_share_max 0.0.",
+       "principles": [
+        "Smart: Corridors on density",
+        "Smart: People Near Frequent Transit (500 m)"
+       ]
+      },
+      {
+       "candidate": "shelter:10015",
+       "why": "It adds 3237.4 residents within 800 m. It has zone_share_max 0.0, so it is outside every hazard zone. It targets shelter_share of 0.9356.",
+       "principles": [
+        "Smart: Walk to safety in time (800 m)",
+        "Smart: Shelters outside every hazard"
+       ]
+      },
+      {
+       "candidate": "shelter:16899",
+       "why": "It adds 3070.6 residents within 800 m in the west of the city. It has zone_share_max 0.0 and sits away from the first shelter.",
+       "principles": [
+        "Smart: Walk to safety in time (800 m)",
+        "Smart: Shelters outside every hazard"
+       ]
+      }
+     ]
+    },
+    "metrics": {
+     "residents_today": 709946.1,
+     "residents_plan": 709946.1,
+     "housed_share": 1.0,
+     "moved": 220858.4,
+     "mean_move_km": 0.4639,
+     "share_moved_within_3km": 0.9938,
+     "hazards": {
+      "flood_river": {
+       "residents_today": 11079.3,
+       "residents": 3.0974,
+       "built_m2_today": 6632921.5,
+       "built_m2": 4807057.8
+      },
+      "flood_coast": {
+       "residents_today": 2871.9,
+       "residents": 0.0,
+       "built_m2_today": 1944458.5,
+       "built_m2": 1472256.5
+      },
+      "liquefaction": {
+       "residents_today": 81020.4,
+       "residents": 653.7,
+       "built_m2_today": 9613132.9,
+       "built_m2": 4629965.3
+      },
+      "landslide": {
+       "residents_today": 149575.2,
+       "residents": 6052.2,
+       "built_m2_today": 12553120.2,
+       "built_m2": 2297624.6
+      },
+      "wildfire": {
+       "residents_today": 15836.4,
+       "residents": 18.8,
+       "built_m2_today": 1650794.4,
+       "built_m2": 180569.2
+      }
+     },
+     "cap_used": 320,
+     "floors_median": 8.0,
+     "floors_max": 8.0,
+     "cells_over_height_limit": 0,
+     "new_homes_ha": 921.6,
+     "trees_kept_on_new_ground_ha": 102.4,
+     "freed_built_ha": 1549.7,
+     "freed_cells": 10493,
+     "measures": {
+      "root forest with terraces": 6111,
+      "groundwater canals and ponds": 2419,
+      "wetland and pond chain": 718,
+      "park": 394,
+      "firebreak orchard and meadow": 520,
+      "tidal marsh": 294,
+      "salt marsh": 37
+     },
+     "power": {
+      "cooling_electricity_gwh_per_year": 489.7,
+      "peak_cooling_mw": 451.1,
+      "rooftop_mwp": 2616.4,
+      "rooftop_gwh_per_year": 3277.9,
+      "rooftop_mwp_outside_flood_zones": 2288.2,
+      "rooftop_gwh_outside_flood_zones": 2863.9,
+      "clean_over_cooling": 6.6943,
+      "battery_mwh_for_cut": 5387.7,
+      "cooling_served_in_cut_without_battery": null
+     },
+     "green": {
+      "built_land_freed_ha": 1549.8,
+      "of_it_in_a_flood_zone_ha": 212.5,
+      "new_park_cells": 10493,
+      "biomass_mgc": 823117.7,
+      "tree_cover_ha": 9735.2
+     },
+     "shelter_share": 0.9445,
+     "zone_residents_shelter_share": 0.9387,
+     "stop_share": 0.2214,
+     "green_300m_share": 0.9679,
+     "rail_500m_share": 0.3177,
+     "solar_field_gwh": 0.0,
+     "solar_field_ha": 0.0,
+     "projects": {
+      "shelter": 88,
+      "transit_stop": 26,
+      "park": 0,
+      "solar_field": 0
+     },
+     "today": {
+      "tree_cover_ha": 9735.2,
+      "biomass_mgc": 823117.7
+     }
+    },
+    "proxy": {
+     "hazard": 23.0822200656032,
+     "smart": 11.751465747304508,
+     "sustainable": 15.0,
+     "stays_penalty": -0.0,
+     "total": 49.8336858129077
+    }
+   },
+   {
+    "role": "sustainable",
+    "summary": "No change: the Sustainable score proxy is already at its 15.0 maximum, and the available solar-field and park candidates would add little.",
+    "ok": true,
+    "refused_because": [],
+    "delta_proxy": 0.0,
+    "proposal": {
+     "summary": "No change: the Sustainable score proxy is already at its 15.0 maximum, and the available solar-field and park candidates would add little.",
+     "principles": [
+      "S1",
+      "S5",
+      "S6",
+      "S7",
+      "S8"
+     ],
+     "expected_effect": "No numbers should move. Tree cover and biomass stay equal to today, and clean power stays well above cooling demand. The solar-field candidates each add under one hectare and would take land with no gain in score. The park candidates mainly serve access, which other agents cover, and the 96.8% of homes within 300 m of green space already meets S12.",
+     "add_projects": [],
+     "remove_projects": []
+    },
+    "metrics": {
+     "residents_today": 709946.1,
+     "residents_plan": 709946.1,
+     "housed_share": 1.0,
+     "moved": 220858.4,
+     "mean_move_km": 0.4639,
+     "share_moved_within_3km": 0.9938,
+     "hazards": {
+      "flood_river": {
+       "residents_today": 11079.3,
+       "residents": 3.0974,
+       "built_m2_today": 6632921.5,
+       "built_m2": 4807057.8
+      },
+      "flood_coast": {
+       "residents_today": 2871.9,
+       "residents": 0.0,
+       "built_m2_today": 1944458.5,
+       "built_m2": 1472256.5
+      },
+      "liquefaction": {
+       "residents_today": 81020.4,
+       "residents": 653.7,
+       "built_m2_today": 9613132.9,
+       "built_m2": 4629965.3
+      },
+      "landslide": {
+       "residents_today": 149575.2,
+       "residents": 6052.2,
+       "built_m2_today": 12553120.2,
+       "built_m2": 2297624.6
+      },
+      "wildfire": {
+       "residents_today": 15836.4,
+       "residents": 18.8,
+       "built_m2_today": 1650794.4,
+       "built_m2": 180569.2
+      }
+     },
+     "cap_used": 320,
+     "floors_median": 8.0,
+     "floors_max": 8.0,
+     "cells_over_height_limit": 0,
+     "new_homes_ha": 921.6,
+     "trees_kept_on_new_ground_ha": 102.4,
+     "freed_built_ha": 1549.7,
+     "freed_cells": 10493,
+     "measures": {
+      "root forest with terraces": 6111,
+      "groundwater canals and ponds": 2419,
+      "wetland and pond chain": 718,
+      "park": 394,
+      "firebreak orchard and meadow": 520,
+      "tidal marsh": 294,
+      "salt marsh": 37
+     },
+     "power": {
+      "cooling_electricity_gwh_per_year": 489.7,
+      "peak_cooling_mw": 451.1,
+      "rooftop_mwp": 2616.4,
+      "rooftop_gwh_per_year": 3277.9,
+      "rooftop_mwp_outside_flood_zones": 2288.2,
+      "rooftop_gwh_outside_flood_zones": 2863.9,
+      "clean_over_cooling": 6.6943,
+      "battery_mwh_for_cut": 5387.7,
+      "cooling_served_in_cut_without_battery": null
+     },
+     "green": {
+      "built_land_freed_ha": 1549.8,
+      "of_it_in_a_flood_zone_ha": 212.5,
+      "new_park_cells": 10493,
+      "biomass_mgc": 823117.7,
+      "tree_cover_ha": 9735.2
+     },
+     "shelter_share": 0.9356,
+     "zone_residents_shelter_share": 0.9387,
+     "stop_share": 0.1996,
+     "green_300m_share": 0.9679,
+     "rail_500m_share": 0.3177,
+     "solar_field_gwh": 0.0,
+     "solar_field_ha": 0.0,
+     "projects": {
+      "shelter": 86,
+      "transit_stop": 22,
+      "park": 0,
+      "solar_field": 0
+     },
+     "today": {
+      "tree_cover_ha": 9735.2,
+      "biomass_mgc": 823117.7
+     }
+    },
+    "proxy": {
+     "hazard": 23.0822200656032,
+     "smart": 11.636465120827747,
+     "sustainable": 15.0,
+     "stays_penalty": -0.0,
+     "total": 49.718685186430946
+    }
+   },
+   {
+    "role": "flair",
+    "summary": "Add two neighbourhood parks on hazard-free cells in the dense core, which are the best-loved places for the most residents, and leave block form and freed-land settings unchanged because they already pass every lock.",
+    "ok": true,
+    "refused_because": [],
+    "delta_proxy": 0.0282,
+    "proposal": {
+     "summary": "Add two neighbourhood parks on hazard-free cells in the dense core, which are the best-loved places for the most residents, and leave block form and freed-land settings unchanged because they already pass every lock.",
+     "principles": [
+      "F7",
+      "F9",
+      "F13",
+      "F4",
+      "F1"
+     ],
+     "expected_effect": "Green access within 300 m (green_300m_share) should edge up, with the most benefit in the dense core. Park count rises from 0. Hazard exposure should not change because both cells have zone_share_max 0. Housed share, cap use and floors should stay as they are.",
+     "add_projects": [
+      {
+       "candidate": "park:28464",
+       "why": "This is the highest-reach candidate. It has no hazard-zone share and low tree cover, so a new park adds the most shade and green to a dense, treeless area. Make it a sponge garden with a sunken rain basin, so it is a cloudburst park as well as a place to meet. It serves as a 15-minute-city node and a landmark for the area.",
+       "principles": [
+        "F7",
+        "F4",
+        "F13",
+        "F1"
+       ]
+      },
+      {
+       "candidate": "park:28111",
+       "why": "This cell is next to the first park and also hazard-free. Together they form a short green chain that works as a path in Lynch's sense, and it ties the dense blocks to the shared open space. It adds a second activity pocket within walking distance of many homes and doubles as quake-day open ground.",
+       "principles": [
+        "F9",
+        "F1",
+        "F6"
+       ]
+      }
+     ]
+    },
+    "metrics": {
+     "residents_today": 709946.1,
+     "residents_plan": 709946.1,
+     "housed_share": 1.0,
+     "moved": 220858.4,
+     "mean_move_km": 0.4639,
+     "share_moved_within_3km": 0.9938,
+     "hazards": {
+      "flood_river": {
+       "residents_today": 11079.3,
+       "residents": 3.0974,
+       "built_m2_today": 6632921.5,
+       "built_m2": 4807057.8
+      },
+      "flood_coast": {
+       "residents_today": 2871.9,
+       "residents": 0.0,
+       "built_m2_today": 1944458.5,
+       "built_m2": 1472256.5
+      },
+      "liquefaction": {
+       "residents_today": 81020.4,
+       "residents": 653.7,
+       "built_m2_today": 9613132.9,
+       "built_m2": 4629965.3
+      },
+      "landslide": {
+       "residents_today": 149575.2,
+       "residents": 6052.2,
+       "built_m2_today": 12553120.2,
+       "built_m2": 2297624.6
+      },
+      "wildfire": {
+       "residents_today": 15836.4,
+       "residents": 18.8,
+       "built_m2_today": 1650794.4,
+       "built_m2": 180569.2
+      }
+     },
+     "cap_used": 320,
+     "floors_median": 8.0,
+     "floors_max": 8.0,
+     "cells_over_height_limit": 0,
+     "new_homes_ha": 921.6,
+     "trees_kept_on_new_ground_ha": 102.4,
+     "freed_built_ha": 1549.7,
+     "freed_cells": 10493,
+     "measures": {
+      "root forest with terraces": 6111,
+      "groundwater canals and ponds": 2419,
+      "wetland and pond chain": 718,
+      "park": 394,
+      "firebreak orchard and meadow": 520,
+      "tidal marsh": 294,
+      "salt marsh": 37
+     },
+     "power": {
+      "cooling_electricity_gwh_per_year": 489.7,
+      "peak_cooling_mw": 451.1,
+      "rooftop_mwp": 2616.4,
+      "rooftop_gwh_per_year": 3277.9,
+      "rooftop_mwp_outside_flood_zones": 2288.2,
+      "rooftop_gwh_outside_flood_zones": 2863.9,
+      "clean_over_cooling": 6.6943,
+      "battery_mwh_for_cut": 5387.7,
+      "cooling_served_in_cut_without_battery": null
+     },
+     "green": {
+      "built_land_freed_ha": 1549.8,
+      "of_it_in_a_flood_zone_ha": 212.5,
+      "new_park_cells": 10493,
+      "biomass_mgc": 823117.7,
+      "tree_cover_ha": 9735.2
+     },
+     "shelter_share": 0.9356,
+     "zone_residents_shelter_share": 0.9387,
+     "stop_share": 0.1996,
+     "green_300m_share": 0.9754,
+     "rail_500m_share": 0.3177,
+     "solar_field_gwh": 0.0,
+     "solar_field_ha": 0.0,
+     "projects": {
+      "shelter": 86,
+      "transit_stop": 22,
+      "park": 2,
+      "solar_field": 0
+     },
+     "today": {
+      "tree_cover_ha": 9735.2,
+      "biomass_mgc": 823117.7
+     }
+    },
+    "proxy": {
+     "hazard": 23.0822200656032,
+     "smart": 11.664624793417135,
+     "sustainable": 15.0,
+     "stays_penalty": -0.0,
+     "total": 49.746844859020335
+    }
+   },
+   {
+    "role": "integrator",
+    "summary": "Add four transit stops and two shelters (from Smart) and two parks in the dense core (from Flair), all on hazard-free land, to raise transit, shelter and green access; drop the refused margin widening.",
+    "ok": true,
+    "refused_because": [],
+    "delta_proxy": 0.1432,
+    "proposal": {
+     "summary": "Add four transit stops and two shelters (from Smart) and two parks in the dense core (from Flair), all on hazard-free land, to raise transit, shelter and green access; drop the refused margin widening.",
+     "principles": [
+      "Smart: People Near Frequent Transit (500 m)",
+      "Smart: Transit off the hazard footprint",
+      "Smart: Walk to safety in time (800 m)",
+      "Smart: Shelters outside every hazard",
+      "Smart: Corridors on density",
+      "F7",
+      "F9",
+      "F13",
+      "F4",
+      "F1",
+      "F6"
+     ],
+     "expected_effect": "stop_share should rise the most, and rail_500m_share should rise too. shelter_share and zone_residents_shelter_share should rise a little, and green_300m_share should edge up. The Smart score proxy should rise. Hazard rows should stay the same because every site has zone_share_max 0. Sustainable, housing and stays_penalty should not change.",
+     "merged_from": [
+      "smart",
+      "flair"
+     ],
+     "conflicts": "Hazard's margin_cells 2 was refused because landslide residents and built m2, and river-flood built m2, rose, so I dropped it. Its shelters 10015 and 16899 are the same as Smart's, so I kept Smart's entries. I left out Hazard's shelter 19901 because it was only tested together with the refused margin change. Smart and Flair place different projects and each passed alone, so I combined them. Housing and Sustainable proposed no change.",
+     "add_projects": [
+      {
+       "candidate": "transit_stop:31547",
+       "why": "This is the candidate that adds the most residents in stop reach (4421.6). It has zone_share_max 0.0, so it sits outside every hazard zone. It targets stop_share of 0.1996.",
+       "principles": [
+        "Smart: People Near Frequent Transit (500 m)",
+        "Smart: Transit off the hazard footprint"
+       ]
+      },
+      {
+       "candidate": "transit_stop:27539",
+       "why": "It adds 4039.2 residents in reach in a different part of the city from the first stop, so the two do not overlap much. It has zone_share_max 0.0.",
+       "principles": [
+        "Smart: People Near Frequent Transit (500 m)",
+        "Smart: Transit off the hazard footprint"
+       ]
+      },
+      {
+       "candidate": "transit_stop:36877",
+       "why": "It adds 3712.7 residents in the south of the city, where the other chosen stops do not reach. It has zone_share_max 0.0.",
+       "principles": [
+        "Smart: People Near Frequent Transit (500 m)",
+        "Smart: Transit off the hazard footprint"
+       ]
+      },
+      {
+       "candidate": "transit_stop:28988",
+       "why": "It adds 3290.3 residents on the dense central corridor. It has zone_share_max 0.0.",
+       "principles": [
+        "Smart: Corridors on density",
+        "Smart: People Near Frequent Transit (500 m)"
+       ]
+      },
+      {
+       "candidate": "shelter:10015",
+       "why": "It adds 3237.4 residents within 800 m. It has zone_share_max 0.0, so it is outside every hazard zone. It targets shelter_share of 0.9356.",
+       "principles": [
+        "Smart: Walk to safety in time (800 m)",
+        "Smart: Shelters outside every hazard"
+       ]
+      },
+      {
+       "candidate": "shelter:16899",
+       "why": "It adds 3070.6 residents within 800 m in the west of the city. It has zone_share_max 0.0 and sits away from the first shelter.",
+       "principles": [
+        "Smart: Walk to safety in time (800 m)",
+        "Smart: Shelters outside every hazard"
+       ]
+      },
+      {
+       "candidate": "park:28464",
+       "why": "This is the highest-reach candidate. It has no hazard-zone share and low tree cover, so a new park adds the most shade and green to a dense, treeless area. Make it a sponge garden with a sunken rain basin, so it is a cloudburst park as well as a place to meet. It serves as a 15-minute-city node and a landmark for the area.",
+       "principles": [
+        "F7",
+        "F4",
+        "F13",
+        "F1"
+       ]
+      },
+      {
+       "candidate": "park:28111",
+       "why": "This cell is next to the first park and also hazard-free. Together they form a short green chain that works as a path in Lynch's sense, and it ties the dense blocks to the shared open space. It adds a second activity pocket within walking distance of many homes and doubles as quake-day open ground.",
+       "principles": [
+        "F9",
+        "F1",
+        "F6"
+       ]
+      }
+     ]
+    },
+    "metrics": {
+     "residents_today": 709946.1,
+     "residents_plan": 709946.1,
+     "housed_share": 1.0,
+     "moved": 220858.4,
+     "mean_move_km": 0.4639,
+     "share_moved_within_3km": 0.9938,
+     "hazards": {
+      "flood_river": {
+       "residents_today": 11079.3,
+       "residents": 3.0974,
+       "built_m2_today": 6632921.5,
+       "built_m2": 4807057.8
+      },
+      "flood_coast": {
+       "residents_today": 2871.9,
+       "residents": 0.0,
+       "built_m2_today": 1944458.5,
+       "built_m2": 1472256.5
+      },
+      "liquefaction": {
+       "residents_today": 81020.4,
+       "residents": 653.7,
+       "built_m2_today": 9613132.9,
+       "built_m2": 4629965.3
+      },
+      "landslide": {
+       "residents_today": 149575.2,
+       "residents": 6052.2,
+       "built_m2_today": 12553120.2,
+       "built_m2": 2297624.6
+      },
+      "wildfire": {
+       "residents_today": 15836.4,
+       "residents": 18.8,
+       "built_m2_today": 1650794.4,
+       "built_m2": 180569.2
+      }
+     },
+     "cap_used": 320,
+     "floors_median": 8.0,
+     "floors_max": 8.0,
+     "cells_over_height_limit": 0,
+     "new_homes_ha": 921.6,
+     "trees_kept_on_new_ground_ha": 102.4,
+     "freed_built_ha": 1549.7,
+     "freed_cells": 10493,
+     "measures": {
+      "root forest with terraces": 6111,
+      "groundwater canals and ponds": 2419,
+      "wetland and pond chain": 718,
+      "park": 394,
+      "firebreak orchard and meadow": 520,
+      "tidal marsh": 294,
+      "salt marsh": 37
+     },
+     "power": {
+      "cooling_electricity_gwh_per_year": 489.7,
+      "peak_cooling_mw": 451.1,
+      "rooftop_mwp": 2616.4,
+      "rooftop_gwh_per_year": 3277.9,
+      "rooftop_mwp_outside_flood_zones": 2288.2,
+      "rooftop_gwh_outside_flood_zones": 2863.9,
+      "clean_over_cooling": 6.6943,
+      "battery_mwh_for_cut": 5387.7,
+      "cooling_served_in_cut_without_battery": null
+     },
+     "green": {
+      "built_land_freed_ha": 1549.8,
+      "of_it_in_a_flood_zone_ha": 212.5,
+      "new_park_cells": 10493,
+      "biomass_mgc": 823117.7,
+      "tree_cover_ha": 9735.2
+     },
+     "shelter_share": 0.9445,
+     "zone_residents_shelter_share": 0.9387,
+     "stop_share": 0.2214,
+     "green_300m_share": 0.9754,
+     "rail_500m_share": 0.3177,
+     "solar_field_gwh": 0.0,
+     "solar_field_ha": 0.0,
+     "projects": {
+      "shelter": 88,
+      "transit_stop": 26,
+      "park": 2,
+      "solar_field": 0
+     },
+     "today": {
+      "tree_cover_ha": 9735.2,
+      "biomass_mgc": 823117.7
+     }
+    },
+    "proxy": {
+     "hazard": 23.0822200656032,
+     "smart": 11.779625419893895,
+     "sustainable": 15.0,
+     "stays_penalty": -0.0,
+     "total": 49.86184548549709
+    }
+   }
+  ]
+ },
+ {
+  "round": 2,
+  "kept": "integrator",
+  "proxy": {
+   "hazard": 23.0822200656032,
+   "smart": 11.895158373123948,
+   "sustainable": 15.0,
+   "stays_penalty": -0.0,
+   "total": 49.97737843872714
+  },
+  "entries": [
+   {
+    "role": "hazard",
+    "summary": "Leave the setback rules alone, since widening the margin was refused last round for raising landslide and flood_river numbers, and add two shelters on zero-hazard cells to serve residents who stay in landslide and liquefaction zones.",
+    "ok": true,
+    "refused_because": [],
+    "delta_proxy": 0.0187,
+    "proposal": {
+     "summary": "Leave the setback rules alone, since widening the margin was refused last round for raising landslide and flood_river numbers, and add two shelters on zero-hazard cells to serve residents who stay in landslide and liquefaction zones.",
+     "principles": [
+      "H1",
+      "H10",
+      "H11"
+     ],
+     "expected_effect": "Zone-resident shelter share (0.9387) and overall shelter share (0.9445) should rise slightly. Residents and built m2 in every hazard zone should stay unchanged, because the shelters sit on zero-hazard cells and no rule changes. Shelters do not lower the exposure count, so the 6,052 landslide and 654 liquefaction residents are not reduced.",
+     "add_projects": [
+      {
+       "candidate": "shelter:19901",
+       "why": "Zero-hazard cell (zone_share_max 0.0) with the largest number of added residents served, so it reaches more people who stay in landslide or liquefaction zones. It does not add a building to any zone.",
+       "principles": [
+        "H10",
+        "H1"
+       ]
+      },
+      {
+       "candidate": "shelter:18945",
+       "why": "Zero-hazard cell with no tree cover, so no trees are lost. It is the second-largest in residents served, and it adds capacity for zone residents without moving anyone into a hazard.",
+       "principles": [
+        "H10",
+        "H1"
+       ]
+      }
+     ]
+    },
+    "metrics": {
+     "residents_today": 709946.1,
+     "residents_plan": 709946.1,
+     "housed_share": 1.0,
+     "moved": 220858.4,
+     "mean_move_km": 0.4639,
+     "share_moved_within_3km": 0.9938,
+     "hazards": {
+      "flood_river": {
+       "residents_today": 11079.3,
+       "residents": 3.0974,
+       "built_m2_today": 6632921.5,
+       "built_m2": 4807057.8
+      },
+      "flood_coast": {
+       "residents_today": 2871.9,
+       "residents": 0.0,
+       "built_m2_today": 1944458.5,
+       "built_m2": 1472256.5
+      },
+      "liquefaction": {
+       "residents_today": 81020.4,
+       "residents": 653.7,
+       "built_m2_today": 9613132.9,
+       "built_m2": 4629965.3
+      },
+      "landslide": {
+       "residents_today": 149575.2,
+       "residents": 6052.2,
+       "built_m2_today": 12553120.2,
+       "built_m2": 2297624.6
+      },
+      "wildfire": {
+       "residents_today": 15836.4,
+       "residents": 18.8,
+       "built_m2_today": 1650794.4,
+       "built_m2": 180569.2
+      }
+     },
+     "cap_used": 320,
+     "floors_median": 8.0,
+     "floors_max": 8.0,
+     "cells_over_height_limit": 0,
+     "new_homes_ha": 921.6,
+     "trees_kept_on_new_ground_ha": 102.4,
+     "freed_built_ha": 1549.7,
+     "freed_cells": 10493,
+     "measures": {
+      "root forest with terraces": 6111,
+      "groundwater canals and ponds": 2419,
+      "wetland and pond chain": 718,
+      "park": 394,
+      "firebreak orchard and meadow": 520,
+      "tidal marsh": 294,
+      "salt marsh": 37
+     },
+     "power": {
+      "cooling_electricity_gwh_per_year": 489.7,
+      "peak_cooling_mw": 451.1,
+      "rooftop_mwp": 2616.4,
+      "rooftop_gwh_per_year": 3277.9,
+      "rooftop_mwp_outside_flood_zones": 2288.2,
+      "rooftop_gwh_outside_flood_zones": 2863.9,
+      "clean_over_cooling": 6.6943,
+      "battery_mwh_for_cut": 5387.7,
+      "cooling_served_in_cut_without_battery": null
+     },
+     "green": {
+      "built_land_freed_ha": 1549.8,
+      "of_it_in_a_flood_zone_ha": 212.5,
+      "new_park_cells": 10493,
+      "biomass_mgc": 823117.7,
+      "tree_cover_ha": 9735.2
+     },
+     "shelter_share": 0.9495,
+     "zone_residents_shelter_share": 0.9387,
+     "stop_share": 0.2214,
+     "green_300m_share": 0.9754,
+     "rail_500m_share": 0.3177,
+     "solar_field_gwh": 0.0,
+     "solar_field_ha": 0.0,
+     "projects": {
+      "shelter": 90,
+      "transit_stop": 26,
+      "park": 2,
+      "solar_field": 0
+     },
+     "today": {
+      "tree_cover_ha": 9735.2,
+      "biomass_mgc": 823117.7
+     }
+    },
+    "proxy": {
+     "hazard": 23.0822200656032,
+     "smart": 11.798299002331548,
+     "sustainable": 15.0,
+     "stays_penalty": -0.0,
+     "total": 49.88051906793475
+    }
+   },
+   {
+    "role": "housing",
+    "summary": "No change: everyone is housed, moves are short and the blocks are already mid-rise, so I am leaving the settings alone.",
+    "ok": true,
+    "refused_because": [],
+    "delta_proxy": 0.0,
+    "proposal": {
+     "summary": "No change: everyone is housed, moves are short and the blocks are already mid-rise, so I am leaving the settings alone.",
+     "principles": [
+      "R1",
+      "R2",
+      "R5"
+     ],
+     "expected_effect": "No numbers move. Housed share stays at 1.0, mean move distance stays short, and the share moved within 3 km stays near its current level. Blocks stay at 8 floors with no towers. The cap in force (320) is below the set cap (350). Raising it would need more floors or site coverage, which risks higher built area in hazard zones that the checker refused in round 1."
+    },
+    "metrics": {
+     "residents_today": 709946.1,
+     "residents_plan": 709946.1,
+     "housed_share": 1.0,
+     "moved": 220858.4,
+     "mean_move_km": 0.4639,
+     "share_moved_within_3km": 0.9938,
+     "hazards": {
+      "flood_river": {
+       "residents_today": 11079.3,
+       "residents": 3.0974,
+       "built_m2_today": 6632921.5,
+       "built_m2": 4807057.8
+      },
+      "flood_coast": {
+       "residents_today": 2871.9,
+       "residents": 0.0,
+       "built_m2_today": 1944458.5,
+       "built_m2": 1472256.5
+      },
+      "liquefaction": {
+       "residents_today": 81020.4,
+       "residents": 653.7,
+       "built_m2_today": 9613132.9,
+       "built_m2": 4629965.3
+      },
+      "landslide": {
+       "residents_today": 149575.2,
+       "residents": 6052.2,
+       "built_m2_today": 12553120.2,
+       "built_m2": 2297624.6
+      },
+      "wildfire": {
+       "residents_today": 15836.4,
+       "residents": 18.8,
+       "built_m2_today": 1650794.4,
+       "built_m2": 180569.2
+      }
+     },
+     "cap_used": 320,
+     "floors_median": 8.0,
+     "floors_max": 8.0,
+     "cells_over_height_limit": 0,
+     "new_homes_ha": 921.6,
+     "trees_kept_on_new_ground_ha": 102.4,
+     "freed_built_ha": 1549.7,
+     "freed_cells": 10493,
+     "measures": {
+      "root forest with terraces": 6111,
+      "groundwater canals and ponds": 2419,
+      "wetland and pond chain": 718,
+      "park": 394,
+      "firebreak orchard and meadow": 520,
+      "tidal marsh": 294,
+      "salt marsh": 37
+     },
+     "power": {
+      "cooling_electricity_gwh_per_year": 489.7,
+      "peak_cooling_mw": 451.1,
+      "rooftop_mwp": 2616.4,
+      "rooftop_gwh_per_year": 3277.9,
+      "rooftop_mwp_outside_flood_zones": 2288.2,
+      "rooftop_gwh_outside_flood_zones": 2863.9,
+      "clean_over_cooling": 6.6943,
+      "battery_mwh_for_cut": 5387.7,
+      "cooling_served_in_cut_without_battery": null
+     },
+     "green": {
+      "built_land_freed_ha": 1549.8,
+      "of_it_in_a_flood_zone_ha": 212.5,
+      "new_park_cells": 10493,
+      "biomass_mgc": 823117.7,
+      "tree_cover_ha": 9735.2
+     },
+     "shelter_share": 0.9445,
+     "zone_residents_shelter_share": 0.9387,
+     "stop_share": 0.2214,
+     "green_300m_share": 0.9754,
+     "rail_500m_share": 0.3177,
+     "solar_field_gwh": 0.0,
+     "solar_field_ha": 0.0,
+     "projects": {
+      "shelter": 88,
+      "transit_stop": 26,
+      "park": 2,
+      "solar_field": 0
+     },
+     "today": {
+      "tree_cover_ha": 9735.2,
+      "biomass_mgc": 823117.7
+     }
+    },
+    "proxy": {
+     "hazard": 23.0822200656032,
+     "smart": 11.779625419893895,
+     "sustainable": 15.0,
+     "stays_penalty": -0.0,
+     "total": 49.86184548549709
+    }
+   },
+   {
+    "role": "smart",
+    "summary": "Add five transit stops in the biggest uncovered clusters, since stop coverage (22.14%) is the weakest Smart number, plus three hazard-free shelters in separate areas. No parks, because green within 300 m is already 97.54%.",
+    "ok": true,
+    "refused_because": [],
+    "delta_proxy": 0.1014,
+    "proposal": {
+     "summary": "Add five transit stops in the biggest uncovered clusters, since stop coverage (22.14%) is the weakest Smart number, plus three hazard-free shelters in separate areas. No parks, because green within 300 m is already 97.54%.",
+     "principles": [
+      "Smart: ITDP People Near Frequent Transit (500 m)",
+      "Smart: Off the hazard footprint",
+      "Smart: Walk to safety in time (800 m)",
+      "Smart: 3-30-300"
+     ],
+     "expected_effect": "stop_share should rise from 22.14%. shelter_share (94.45%) and zone_residents_shelter_share (93.87%) should rise a little. green_300m_share (97.54%) should stay as it is. Hazard numbers should not change, because every candidate has zone_share_max 0.0.",
+     "add_projects": [
+      {
+       "candidate": "transit_stop:28453",
+       "why": "It adds the most residents of any stop candidate (2,987.0) and sits on hazard-free ground (zone_share_max 0.0).",
+       "principles": [
+        "Smart: ITDP People Near Frequent Transit",
+        "Smart: Off the hazard footprint"
+       ]
+      },
+      {
+       "candidate": "transit_stop:17469",
+       "why": "It adds 2,636.5 residents in the north-east, away from the downtown stop. Its zone_share_max is 0.0.",
+       "principles": [
+        "Smart: ITDP People Near Frequent Transit",
+        "Smart: Off the hazard footprint"
+       ]
+      },
+      {
+       "candidate": "transit_stop:24973",
+       "why": "It adds 2,100.7 residents in the mid-city. Its zone_share_max is 0.0.",
+       "principles": [
+        "Smart: ITDP People Near Frequent Transit",
+        "Smart: Off the hazard footprint"
+       ]
+      },
+      {
+       "candidate": "transit_stop:47789",
+       "why": "It adds 1,644.7 residents in the south, where no other candidate overlaps it. Its zone_share_max is 0.0.",
+       "principles": [
+        "Smart: ITDP People Near Frequent Transit",
+        "Smart: Off the hazard footprint"
+       ]
+      },
+      {
+       "candidate": "transit_stop:8622",
+       "why": "It adds 1,533.0 residents in the north. Its zone_share_max is 0.0.",
+       "principles": [
+        "Smart: ITDP People Near Frequent Transit",
+        "Smart: Off the hazard footprint"
+       ]
+      },
+      {
+       "candidate": "shelter:19901",
+       "why": "It adds 3,003.3 residents within 800 m on hazard-free ground (zone_share_max 0.0).",
+       "principles": [
+        "Smart: Walk to safety in time",
+        "Smart: Shelters outside every hazard"
+       ]
+      },
+      {
+       "candidate": "shelter:31526",
+       "why": "It adds 2,793.9 residents in the downtown core. Its zone_share_max is 0.0.",
+       "principles": [
+        "Smart: Walk to safety in time",
+        "Smart: Shelters outside every hazard"
+       ]
+      },
+      {
+       "candidate": "shelter:13288",
+       "why": "It adds 2,491.0 residents in the north-west, away from the other two shelters. Its zone_share_max is 0.0.",
+       "principles": [
+        "Smart: Walk to safety in time",
+        "Smart: Shelters outside every hazard"
+       ]
+      }
+     ]
+    },
+    "metrics": {
+     "residents_today": 709946.1,
+     "residents_plan": 709946.1,
+     "housed_share": 1.0,
+     "moved": 220858.4,
+     "mean_move_km": 0.4639,
+     "share_moved_within_3km": 0.9938,
+     "hazards": {
+      "flood_river": {
+       "residents_today": 11079.3,
+       "residents": 3.0974,
+       "built_m2_today": 6632921.5,
+       "built_m2": 4807057.8
+      },
+      "flood_coast": {
+       "residents_today": 2871.9,
+       "residents": 0.0,
+       "built_m2_today": 1944458.5,
+       "built_m2": 1472256.5
+      },
+      "liquefaction": {
+       "residents_today": 81020.4,
+       "residents": 653.7,
+       "built_m2_today": 9613132.9,
+       "built_m2": 4629965.3
+      },
+      "landslide": {
+       "residents_today": 149575.2,
+       "residents": 6052.2,
+       "built_m2_today": 12553120.2,
+       "built_m2": 2297624.6
+      },
+      "wildfire": {
+       "residents_today": 15836.4,
+       "residents": 18.8,
+       "built_m2_today": 1650794.4,
+       "built_m2": 180569.2
+      }
+     },
+     "cap_used": 320,
+     "floors_median": 8.0,
+     "floors_max": 8.0,
+     "cells_over_height_limit": 0,
+     "new_homes_ha": 921.6,
+     "trees_kept_on_new_ground_ha": 102.4,
+     "freed_built_ha": 1549.7,
+     "freed_cells": 10493,
+     "measures": {
+      "root forest with terraces": 6111,
+      "groundwater canals and ponds": 2419,
+      "wetland and pond chain": 718,
+      "park": 394,
+      "firebreak orchard and meadow": 520,
+      "tidal marsh": 294,
+      "salt marsh": 37
+     },
+     "power": {
+      "cooling_electricity_gwh_per_year": 489.7,
+      "peak_cooling_mw": 451.1,
+      "rooftop_mwp": 2616.4,
+      "rooftop_gwh_per_year": 3277.9,
+      "rooftop_mwp_outside_flood_zones": 2288.2,
+      "rooftop_gwh_outside_flood_zones": 2863.9,
+      "clean_over_cooling": 6.6943,
+      "battery_mwh_for_cut": 5387.7,
+      "cooling_served_in_cut_without_battery": null
+     },
+     "green": {
+      "built_land_freed_ha": 1549.8,
+      "of_it_in_a_flood_zone_ha": 212.5,
+      "new_park_cells": 10493,
+      "biomass_mgc": 823117.7,
+      "tree_cover_ha": 9735.2
+     },
+     "shelter_share": 0.9562,
+     "zone_residents_shelter_share": 0.9398,
+     "stop_share": 0.2367,
+     "green_300m_share": 0.9754,
+     "rail_500m_share": 0.3177,
+     "solar_field_gwh": 0.0,
+     "solar_field_ha": 0.0,
+     "projects": {
+      "shelter": 91,
+      "transit_stop": 31,
+      "park": 2,
+      "solar_field": 0
+     },
+     "today": {
+      "tree_cover_ha": 9735.2,
+      "biomass_mgc": 823117.7
+     }
+    },
+    "proxy": {
+     "hazard": 23.0822200656032,
+     "smart": 11.88098886118711,
+     "sustainable": 15.0,
+     "stays_penalty": -0.0,
+     "total": 49.96320892679031
+    }
+   },
+   {
+    "role": "sustainable",
+    "summary": "No change: the Sustainable proxy is already at its 15.0 maximum, tree cover and biomass equal today's, and the solar-field candidates are 0.7 ha each and would add almost nothing.",
+    "ok": true,
+    "refused_because": [],
+    "delta_proxy": 0.0,
+    "proposal": {
+     "summary": "No change: the Sustainable proxy is already at its 15.0 maximum, tree cover and biomass equal today's, and the solar-field candidates are 0.7 ha each and would add almost nothing.",
+     "principles": [
+      "S1",
+      "S5",
+      "S6",
+      "S8"
+     ],
+     "expected_effect": "No numbers move. Tree cover (9,735.2 ha) and biomass (823,117.7 MgC) stay at today's values, and clean power stays well above cooling demand."
+    },
+    "metrics": {
+     "residents_today": 709946.1,
+     "residents_plan": 709946.1,
+     "housed_share": 1.0,
+     "moved": 220858.4,
+     "mean_move_km": 0.4639,
+     "share_moved_within_3km": 0.9938,
+     "hazards": {
+      "flood_river": {
+       "residents_today": 11079.3,
+       "residents": 3.0974,
+       "built_m2_today": 6632921.5,
+       "built_m2": 4807057.8
+      },
+      "flood_coast": {
+       "residents_today": 2871.9,
+       "residents": 0.0,
+       "built_m2_today": 1944458.5,
+       "built_m2": 1472256.5
+      },
+      "liquefaction": {
+       "residents_today": 81020.4,
+       "residents": 653.7,
+       "built_m2_today": 9613132.9,
+       "built_m2": 4629965.3
+      },
+      "landslide": {
+       "residents_today": 149575.2,
+       "residents": 6052.2,
+       "built_m2_today": 12553120.2,
+       "built_m2": 2297624.6
+      },
+      "wildfire": {
+       "residents_today": 15836.4,
+       "residents": 18.8,
+       "built_m2_today": 1650794.4,
+       "built_m2": 180569.2
+      }
+     },
+     "cap_used": 320,
+     "floors_median": 8.0,
+     "floors_max": 8.0,
+     "cells_over_height_limit": 0,
+     "new_homes_ha": 921.6,
+     "trees_kept_on_new_ground_ha": 102.4,
+     "freed_built_ha": 1549.7,
+     "freed_cells": 10493,
+     "measures": {
+      "root forest with terraces": 6111,
+      "groundwater canals and ponds": 2419,
+      "wetland and pond chain": 718,
+      "park": 394,
+      "firebreak orchard and meadow": 520,
+      "tidal marsh": 294,
+      "salt marsh": 37
+     },
+     "power": {
+      "cooling_electricity_gwh_per_year": 489.7,
+      "peak_cooling_mw": 451.1,
+      "rooftop_mwp": 2616.4,
+      "rooftop_gwh_per_year": 3277.9,
+      "rooftop_mwp_outside_flood_zones": 2288.2,
+      "rooftop_gwh_outside_flood_zones": 2863.9,
+      "clean_over_cooling": 6.6943,
+      "battery_mwh_for_cut": 5387.7,
+      "cooling_served_in_cut_without_battery": null
+     },
+     "green": {
+      "built_land_freed_ha": 1549.8,
+      "of_it_in_a_flood_zone_ha": 212.5,
+      "new_park_cells": 10493,
+      "biomass_mgc": 823117.7,
+      "tree_cover_ha": 9735.2
+     },
+     "shelter_share": 0.9445,
+     "zone_residents_shelter_share": 0.9387,
+     "stop_share": 0.2214,
+     "green_300m_share": 0.9754,
+     "rail_500m_share": 0.3177,
+     "solar_field_gwh": 0.0,
+     "solar_field_ha": 0.0,
+     "projects": {
+      "shelter": 88,
+      "transit_stop": 26,
+      "park": 2,
+      "solar_field": 0
+     },
+     "today": {
+      "tree_cover_ha": 9735.2,
+      "biomass_mgc": 823117.7
+     }
+    },
+    "proxy": {
+     "hazard": 23.0822200656032,
+     "smart": 11.779625419893895,
+     "sustainable": 15.0,
+     "stays_penalty": -0.0,
+     "total": 49.86184548549709
+    }
+   },
+   {
+    "role": "flair",
+    "summary": "Add two more hazard-free parks in districts away from the dense core (north at park:15597, south-east at park:30791), so each neighbourhood gets its own loved node. Block form and freed-land settings stay as they are, because they already pass every lock.",
+    "ok": true,
+    "refused_because": [],
+    "delta_proxy": 0.0114,
+    "proposal": {
+     "summary": "Add two more hazard-free parks in districts away from the dense core (north at park:15597, south-east at park:30791), so each neighbourhood gets its own loved node. Block form and freed-land settings stay as they are, because they already pass every lock.",
+     "principles": [
+      "F1",
+      "F7",
+      "F10"
+     ],
+     "expected_effect": "Green within 300 m should rise slightly, because these cells serve residents who are not yet covered. Housing, hazard and stays numbers should not move, because both cells have zero zone share and no trees are lost.",
+     "add_projects": [
+      {
+       "candidate": "park:15597",
+       "why": "A northern park gives that district its own green node, and it is a hazard-free cell with no tree loss. Spreading parks beyond the core keeps the city from reading as one centre only.",
+       "principles": [
+        "F1",
+        "F7"
+       ]
+      },
+      {
+       "candidate": "park:30791",
+       "why": "A south-east park makes a neighbourhood common on hazard-free ground, so the nearby residents can reach green space on foot. It also works as open space after a quake.",
+       "principles": [
+        "F7",
+        "F6"
+       ]
+      }
+     ]
+    },
+    "metrics": {
+     "residents_today": 709946.1,
+     "residents_plan": 709946.1,
+     "housed_share": 1.0,
+     "moved": 220858.4,
+     "mean_move_km": 0.4639,
+     "share_moved_within_3km": 0.9938,
+     "hazards": {
+      "flood_river": {
+       "residents_today": 11079.3,
+       "residents": 3.0974,
+       "built_m2_today": 6632921.5,
+       "built_m2": 4807057.8
+      },
+      "flood_coast": {
+       "residents_today": 2871.9,
+       "residents": 0.0,
+       "built_m2_today": 1944458.5,
+       "built_m2": 1472256.5
+      },
+      "liquefaction": {
+       "residents_today": 81020.4,
+       "residents": 653.7,
+       "built_m2_today": 9613132.9,
+       "built_m2": 4629965.3
+      },
+      "landslide": {
+       "residents_today": 149575.2,
+       "residents": 6052.2,
+       "built_m2_today": 12553120.2,
+       "built_m2": 2297624.6
+      },
+      "wildfire": {
+       "residents_today": 15836.4,
+       "residents": 18.8,
+       "built_m2_today": 1650794.4,
+       "built_m2": 180569.2
+      }
+     },
+     "cap_used": 320,
+     "floors_median": 8.0,
+     "floors_max": 8.0,
+     "cells_over_height_limit": 0,
+     "new_homes_ha": 921.6,
+     "trees_kept_on_new_ground_ha": 102.4,
+     "freed_built_ha": 1549.7,
+     "freed_cells": 10493,
+     "measures": {
+      "root forest with terraces": 6111,
+      "groundwater canals and ponds": 2419,
+      "wetland and pond chain": 718,
+      "park": 394,
+      "firebreak orchard and meadow": 520,
+      "tidal marsh": 294,
+      "salt marsh": 37
+     },
+     "power": {
+      "cooling_electricity_gwh_per_year": 489.7,
+      "peak_cooling_mw": 451.1,
+      "rooftop_mwp": 2616.4,
+      "rooftop_gwh_per_year": 3277.9,
+      "rooftop_mwp_outside_flood_zones": 2288.2,
+      "rooftop_gwh_outside_flood_zones": 2863.9,
+      "clean_over_cooling": 6.6943,
+      "battery_mwh_for_cut": 5387.7,
+      "cooling_served_in_cut_without_battery": null
+     },
+     "green": {
+      "built_land_freed_ha": 1549.8,
+      "of_it_in_a_flood_zone_ha": 212.5,
+      "new_park_cells": 10493,
+      "biomass_mgc": 823117.7,
+      "tree_cover_ha": 9735.2
+     },
+     "shelter_share": 0.9445,
+     "zone_residents_shelter_share": 0.9387,
+     "stop_share": 0.2214,
+     "green_300m_share": 0.9784,
+     "rail_500m_share": 0.3177,
+     "solar_field_gwh": 0.0,
+     "solar_field_ha": 0.0,
+     "projects": {
+      "shelter": 88,
+      "transit_stop": 26,
+      "park": 4,
+      "solar_field": 0
+     },
+     "today": {
+      "tree_cover_ha": 9735.2,
+      "biomass_mgc": 823117.7
+     }
+    },
+    "proxy": {
+     "hazard": 23.0822200656032,
+     "smart": 11.790984904608703,
+     "sustainable": 15.0,
+     "stays_penalty": -0.0,
+     "total": 49.8732049702119
+    }
+   },
+   {
+    "role": "integrator",
+    "summary": "Add five hazard-free transit stops and four hazard-free shelters to lift the weakest Smart number (stop coverage) and shelter reach, plus two hazard-free parks outside the core, while leaving all style and rule settings unchanged.",
+    "ok": true,
+    "refused_because": [],
+    "delta_proxy": 0.1155,
+    "proposal": {
+     "summary": "Add five hazard-free transit stops and four hazard-free shelters to lift the weakest Smart number (stop coverage) and shelter reach, plus two hazard-free parks outside the core, while leaving all style and rule settings unchanged.",
+     "principles": [
+      "Smart: ITDP People Near Frequent Transit (500 m)",
+      "Smart: Off the hazard footprint",
+      "Smart: Walk to safety in time (800 m)",
+      "H1",
+      "H10",
+      "F1",
+      "F7"
+     ],
+     "expected_effect": "stop_share should rise. shelter_share and zone_residents_shelter_share should rise a little. Green within 300 m should rise slightly or hold. Hazard zone residents and built m2, housing, Sustainable and stays numbers should not move, because every added cell has zone_share_max 0.0 and no settings change. On its own the Smart set raised the total proxy to 50.0, and the shelter and park adds each passed with small positive deltas.",
+     "merged_from": [
+      "smart",
+      "hazard",
+      "flair"
+     ],
+     "conflicts": "Hazard and Smart both proposed shelter:19901. It is included once, using the Hazard wording. Housing and Sustainable proposed no change, so nothing from them conflicts. No proposal changed style or rules, so no setting values were disputed. All three kept proposals passed the checker on their own and touch different candidates, so they combine without overlap.",
+     "add_projects": [
+      {
+       "candidate": "transit_stop:28453",
+       "why": "It adds the most residents of any stop candidate (2,987.0) and sits on hazard-free ground (zone_share_max 0.0).",
+       "principles": [
+        "Smart: ITDP People Near Frequent Transit",
+        "Smart: Off the hazard footprint"
+       ]
+      },
+      {
+       "candidate": "transit_stop:17469",
+       "why": "It adds 2,636.5 residents in the north-east, away from the downtown stop. Its zone_share_max is 0.0.",
+       "principles": [
+        "Smart: ITDP People Near Frequent Transit",
+        "Smart: Off the hazard footprint"
+       ]
+      },
+      {
+       "candidate": "transit_stop:24973",
+       "why": "It adds 2,100.7 residents in the mid-city. Its zone_share_max is 0.0.",
+       "principles": [
+        "Smart: ITDP People Near Frequent Transit",
+        "Smart: Off the hazard footprint"
+       ]
+      },
+      {
+       "candidate": "transit_stop:47789",
+       "why": "It adds 1,644.7 residents in the south, where no other candidate overlaps it. Its zone_share_max is 0.0.",
+       "principles": [
+        "Smart: ITDP People Near Frequent Transit",
+        "Smart: Off the hazard footprint"
+       ]
+      },
+      {
+       "candidate": "transit_stop:8622",
+       "why": "It adds 1,533.0 residents in the north. Its zone_share_max is 0.0.",
+       "principles": [
+        "Smart: ITDP People Near Frequent Transit",
+        "Smart: Off the hazard footprint"
+       ]
+      },
+      {
+       "candidate": "shelter:19901",
+       "why": "Zero-hazard cell (zone_share_max 0.0) with the largest number of added residents served, so it reaches more people who stay in landslide or liquefaction zones. It does not add a building to any zone.",
+       "principles": [
+        "H10",
+        "H1"
+       ]
+      },
+      {
+       "candidate": "shelter:31526",
+       "why": "It adds 2,793.9 residents in the downtown core. Its zone_share_max is 0.0.",
+       "principles": [
+        "Smart: Walk to safety in time",
+        "Smart: Shelters outside every hazard"
+       ]
+      },
+      {
+       "candidate": "shelter:13288",
+       "why": "It adds 2,491.0 residents in the north-west, away from the other two shelters. Its zone_share_max is 0.0.",
+       "principles": [
+        "Smart: Walk to safety in time",
+        "Smart: Shelters outside every hazard"
+       ]
+      },
+      {
+       "candidate": "shelter:18945",
+       "why": "Zero-hazard cell with no tree cover, so no trees are lost. It is the second-largest in residents served, and it adds capacity for zone residents without moving anyone into a hazard.",
+       "principles": [
+        "H10",
+        "H1"
+       ]
+      },
+      {
+       "candidate": "park:15597",
+       "why": "A northern park gives that district its own green node, and it is a hazard-free cell with no tree loss. Spreading parks beyond the core keeps the city from reading as one centre only.",
+       "principles": [
+        "F1",
+        "F7"
+       ]
+      },
+      {
+       "candidate": "park:30791",
+       "why": "A south-east park makes a neighbourhood common on hazard-free ground, so the nearby residents can reach green space on foot. It also works as open space after a quake.",
+       "principles": [
+        "F7",
+        "F6"
+       ]
+      }
+     ]
+    },
+    "metrics": {
+     "residents_today": 709946.1,
+     "residents_plan": 709946.1,
+     "housed_share": 1.0,
+     "moved": 220858.4,
+     "mean_move_km": 0.4639,
+     "share_moved_within_3km": 0.9938,
+     "hazards": {
+      "flood_river": {
+       "residents_today": 11079.3,
+       "residents": 3.0974,
+       "built_m2_today": 6632921.5,
+       "built_m2": 4807057.8
+      },
+      "flood_coast": {
+       "residents_today": 2871.9,
+       "residents": 0.0,
+       "built_m2_today": 1944458.5,
+       "built_m2": 1472256.5
+      },
+      "liquefaction": {
+       "residents_today": 81020.4,
+       "residents": 653.7,
+       "built_m2_today": 9613132.9,
+       "built_m2": 4629965.3
+      },
+      "landslide": {
+       "residents_today": 149575.2,
+       "residents": 6052.2,
+       "built_m2_today": 12553120.2,
+       "built_m2": 2297624.6
+      },
+      "wildfire": {
+       "residents_today": 15836.4,
+       "residents": 18.8,
+       "built_m2_today": 1650794.4,
+       "built_m2": 180569.2
+      }
+     },
+     "cap_used": 320,
+     "floors_median": 8.0,
+     "floors_max": 8.0,
+     "cells_over_height_limit": 0,
+     "new_homes_ha": 921.6,
+     "trees_kept_on_new_ground_ha": 102.4,
+     "freed_built_ha": 1549.7,
+     "freed_cells": 10493,
+     "measures": {
+      "root forest with terraces": 6111,
+      "groundwater canals and ponds": 2419,
+      "wetland and pond chain": 718,
+      "park": 394,
+      "firebreak orchard and meadow": 520,
+      "tidal marsh": 294,
+      "salt marsh": 37
+     },
+     "power": {
+      "cooling_electricity_gwh_per_year": 489.7,
+      "peak_cooling_mw": 451.1,
+      "rooftop_mwp": 2616.4,
+      "rooftop_gwh_per_year": 3277.9,
+      "rooftop_mwp_outside_flood_zones": 2288.2,
+      "rooftop_gwh_outside_flood_zones": 2863.9,
+      "clean_over_cooling": 6.6943,
+      "battery_mwh_for_cut": 5387.7,
+      "cooling_served_in_cut_without_battery": null
+     },
+     "green": {
+      "built_land_freed_ha": 1549.8,
+      "of_it_in_a_flood_zone_ha": 212.5,
+      "new_park_cells": 10493,
+      "biomass_mgc": 823117.7,
+      "tree_cover_ha": 9735.2
+     },
+     "shelter_share": 0.9569,
+     "zone_residents_shelter_share": 0.9398,
+     "stop_share": 0.2367,
+     "green_300m_share": 0.9784,
+     "rail_500m_share": 0.3177,
+     "solar_field_gwh": 0.0,
+     "solar_field_ha": 0.0,
+     "projects": {
+      "shelter": 92,
+      "transit_stop": 31,
+      "park": 4,
+      "solar_field": 0
+     },
+     "today": {
+      "tree_cover_ha": 9735.2,
+      "biomass_mgc": 823117.7
+     }
+    },
+    "proxy": {
+     "hazard": 23.0822200656032,
+     "smart": 11.895158373123948,
+     "sustainable": 15.0,
+     "stays_penalty": -0.0,
+     "total": 49.97737843872714
+    }
+   }
+  ]
+ }
+]

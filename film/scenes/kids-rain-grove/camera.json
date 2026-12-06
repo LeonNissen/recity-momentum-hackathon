@@ -1,0 +1,64 @@
+{
+  "status": "Current-plan native 1920x1080/64-sample proof inspected at frames 1,72,168; corrected planting keeps children and canopy visible",
+  "fps": 24,
+  "frames": 168,
+  "path_index": 82,
+  "walk_speed_m_s": 0.72,
+  "surface_offset_m": 0.045,
+  "shots": [
+    {
+      "name": "low-canopy-hero",
+      "start": 1,
+      "end": 60,
+      "along": -7.8,
+      "side": -0.65,
+      "eye_height": 0.5,
+      "target_world": [
+        1153,
+        -2640,
+        39
+      ],
+      "lens_mm": 18,
+      "fstop": 8,
+      "focus_m": 12
+    },
+    {
+      "name": "backpacks",
+      "start": 61,
+      "end": 108,
+      "along": -4.4,
+      "side": 0.65,
+      "eye_height": 1.18,
+      "target_along": 0.8,
+      "target_height": 0.96,
+      "lens_mm": 40,
+      "fstop": 4.5,
+      "focus_m": 4.6
+    },
+    {
+      "name": "low-canopy-storm",
+      "start": 109,
+      "end": 168,
+      "along": -7.6,
+      "side": 0.5,
+      "eye_height": 0.46,
+      "target_world": [
+        1153,
+        -2640,
+        40
+      ],
+      "lens_mm": 18,
+      "fstop": 8,
+      "focus_m": 12
+    }
+  ],
+  "intent": "Low tracking lens, children in lower third, real Rain Grove crown above them; foliage frames rather than covers the architecture",
+  "coordinate_system": {
+    "axes": "x east, y north, z up; metres",
+    "crs": "EPSG:32610 offset",
+    "origin_utm": [
+      549454.2532220489,
+      5272894.036786707
+    ]
+  }
+}

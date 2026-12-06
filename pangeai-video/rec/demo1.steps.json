@@ -1,0 +1,23 @@
+[
+ {
+  "eval": "(async () => {\n  const sleep = (ms) => new Promise((r) => setTimeout(r, ms));\n  const until = async (ok, what) => { for (let i = 0; i < 900; i++) { if (ok()) return; await sleep(50); } throw new Error('timed out waiting for ' + what); };\n  await until(() => document.querySelectorAll('#tabs button').length > 1, 'city tabs');\n  [...document.querySelectorAll('#tabs button')].find((b) => b.textContent.includes('San Francisco')).click();\n  await until(() => window.explorer && window.explorer.map && window.explorer.map.loaded(), 'map');\n  await until(() => document.querySelector('#busy').hidden, 'data');\n  await until(() => window.explorer.map.areTilesLoaded(), 'tiles');\n  await sleep(300); const r = document.querySelector('#show-raster'); if (r.checked) r.click();\n})()"
+ },
+ {
+  "eval": "(async () => {\n  const sleep = (ms) => new Promise((r) => setTimeout(r, ms));\n  const until = async (ok, what) => { for (let i = 0; i < 900; i++) { if (ok()) return; await sleep(50); } throw new Error('timed out waiting for ' + what); };\n  await until(() => document.querySelector('#busy').hidden && window.explorer.map.areTilesLoaded(), 'redraw');\n  window.explorer.map.jumpTo({ center: [-122.3895, 37.7980], zoom: 15.8, pitch: 70, bearing: 219 });\n  await sleep(500);\n  await until(() => window.explorer.map.loaded() && window.explorer.map.areTilesLoaded(), 'skyline tiles');\n  await until(() => document.querySelector('#busy').hidden, 'buildings');\n  await sleep(800);\n})()"
+ },
+ {
+  "focus": "#stage"
+ },
+ {
+  "start": true
+ },
+ {
+  "wait": 0.4
+ },
+ {
+  "eval": "window.explorer.map.easeTo({ center: [-122.3990, 37.7900], zoom: 16.1, pitch: 73, bearing: 219, duration: 6500, easing: (t) => t })"
+ },
+ {
+  "wait": 6.8
+ }
+]

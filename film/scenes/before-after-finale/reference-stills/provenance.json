@@ -1,0 +1,177 @@
+{
+  "status": "Historical1788abd9 look/animation references, NOT current-i134 frames or accepted final look",
+  "source_model_commit": "1788abd986283f56e315165dc73e4074fa8b4ea6",
+  "source_model_sha256": "55205c0003dc8ffdec5566113aba9007575cd133b90b944a280f0c38820face0",
+  "rendered_camera": {
+    "eye": [
+      -3600,
+      -9300,
+      2200
+    ],
+    "target": [
+      800,
+      -4400,
+      50
+    ],
+    "lens_mm": 38
+  },
+  "source_worker_receipt": "/Users/felix/Code/momentum-resilient-city/runs/film/v4-scenes/before-after-finale/quality-v4/gpu-historical-proof-v1/receipt.json",
+  "native_source_resolution": [
+    1920,
+    1080
+  ],
+  "samples": 64,
+  "backend": "OPTIX",
+  "stills": [
+    {
+      "file": "historical-1788-frame-001.jpg",
+      "source_png": "/Users/felix/Code/momentum-resilient-city/runs/film/v4-scenes/before-after-finale/quality-v4/gpu-historical-proof-v1/frames/000001.png",
+      "source_sha256": "5bf878eb66d381be181ebb6d9298c6452bdea389abd9d9b5d4f08edd78502209",
+      "jpeg_sha256": "6db77928cd62fb8f17ab670b5481a3186c8b71aac3a2056fe0cbd0484aedbf1c"
+    },
+    {
+      "file": "historical-1788-frame-036.jpg",
+      "source_png": "/Users/felix/Code/momentum-resilient-city/runs/film/v4-scenes/before-after-finale/quality-v4/gpu-historical-proof-v1/frames/000036.png",
+      "source_sha256": "c1640105a3788e3fbf6adb920edcfe8f92caecec2e88fcdcdd216fad60d8b843",
+      "jpeg_sha256": "734f49de142a170da4635d02562c788b5ec1e21ac1058131743986b52d9e9ca8"
+    },
+    {
+      "file": "historical-1788-frame-072.jpg",
+      "source_png": "/Users/felix/Code/momentum-resilient-city/runs/film/v4-scenes/before-after-finale/quality-v4/gpu-historical-proof-v1/frames/000072.png",
+      "source_sha256": "0c80f17567bc464851356b7acf5df205cf02b6199e7d5c8589e7d2e7292f1463",
+      "jpeg_sha256": "1f7194ed638a685665606cb398b8037e0cfcefb87f2646914fb0568f9c18bc6e"
+    }
+  ],
+  "end_card": {
+    "file": "end-card-data-only.png",
+    "type": "Deterministic2D graphic; no city model rendered",
+    "sha256": "f19038c00d73a1af88e884c15438669ff1a9668c2cbface6ba18f6fb05d06181",
+    "source": {
+      "text": "A city that makes room\nMapped-zone residents / today  >  proposed\nRiver flood (500-year)     11,079  >  0\nCoastal flood     2,872  >  0\nLandslide     149,575  >  0\nLiquefaction     81,020  >  0\nWildfire     15,836  >  0\nBuildings remain exposed / no survival or casualty claim",
+      "source": "results/exposure.csv",
+      "revision": "d7dfb30bd629f88ab16fdad62de6bad292cde3b8",
+      "sha256": "20a96533718b3c0fa7993a2125995c9b693aaa519d4e5d6c878c8e92ea83f772",
+      "rows": [
+        {
+          "city": "seattle",
+          "design": "compact_sponge",
+          "hazard": "flood_river",
+          "scored": "yes",
+          "residents_today": "11079.263685180005",
+          "residents_after": "0.0",
+          "built_m2_today": "6632921.537123787",
+          "built_m2_after": "4806645.0",
+          "buildings_today": "8356.7",
+          "buildings_after": "3279.0",
+          "buildings_after_on_cells_without_residents": "3279.0",
+          "call_id_today": "91365d9e4bb2bf67",
+          "receipt_residents_today": "seattle.flood_river.residents",
+          "receipt_residents_after": "seattle.styles.compact_sponge.flood_river.residents",
+          "receipt_built_m2_today": "seattle.flood_river.built_m2",
+          "receipt_built_m2_after": "seattle.styles.compact_sponge.flood_river.built_m2",
+          "receipt_buildings_today": "seattle.exposure.flood_river.buildings_today",
+          "receipt_buildings_after": "seattle.exposure.compact_sponge.flood_river.buildings_after",
+          "after_is": "our model on toolkit grids (tools/designer.py)"
+        },
+        {
+          "city": "seattle",
+          "design": "compact_sponge",
+          "hazard": "flood_coast",
+          "scored": "yes",
+          "residents_today": "2871.886704864644",
+          "residents_after": "0.0",
+          "built_m2_today": "1944458.4647028635",
+          "built_m2_after": "1472256.5",
+          "buildings_today": "2021.6",
+          "buildings_after": "1108.4",
+          "buildings_after_on_cells_without_residents": "1108.4",
+          "call_id_today": "91365d9e4bb2bf67",
+          "receipt_residents_today": "seattle.flood_coast.residents",
+          "receipt_residents_after": "seattle.styles.compact_sponge.flood_coast.residents",
+          "receipt_built_m2_today": "seattle.flood_coast.built_m2",
+          "receipt_built_m2_after": "seattle.styles.compact_sponge.flood_coast.built_m2",
+          "receipt_buildings_today": "seattle.exposure.flood_coast.buildings_today",
+          "receipt_buildings_after": "seattle.exposure.compact_sponge.flood_coast.buildings_after",
+          "after_is": "our model on toolkit grids (tools/designer.py)"
+        },
+        {
+          "city": "seattle",
+          "design": "compact_sponge",
+          "hazard": "landslide",
+          "scored": "yes",
+          "residents_today": "149575.2203088627",
+          "residents_after": "0.0",
+          "built_m2_today": "12553120.152831024",
+          "built_m2_after": "1910315.8",
+          "buildings_today": "70240.7",
+          "buildings_after": "2638.3",
+          "buildings_after_on_cells_without_residents": "2638.3",
+          "call_id_today": "91365d9e4bb2bf67",
+          "receipt_residents_today": "seattle.landslide.residents",
+          "receipt_residents_after": "seattle.styles.compact_sponge.landslide.residents",
+          "receipt_built_m2_today": "seattle.landslide.built_m2",
+          "receipt_built_m2_after": "seattle.styles.compact_sponge.landslide.built_m2",
+          "receipt_buildings_today": "seattle.exposure.landslide.buildings_today",
+          "receipt_buildings_after": "seattle.exposure.compact_sponge.landslide.buildings_after",
+          "after_is": "our model on toolkit grids (tools/designer.py)"
+        },
+        {
+          "city": "seattle",
+          "design": "compact_sponge",
+          "hazard": "liquefaction",
+          "scored": "yes",
+          "residents_today": "81020.40165786896",
+          "residents_after": "0.0",
+          "built_m2_today": "9613132.885209339",
+          "built_m2_after": "4585901.1",
+          "buildings_today": "30330.0",
+          "buildings_after": "3250.0",
+          "buildings_after_on_cells_without_residents": "3250.0",
+          "call_id_today": "91365d9e4bb2bf67",
+          "receipt_residents_today": "seattle.liquefaction.residents",
+          "receipt_residents_after": "seattle.styles.compact_sponge.liquefaction.residents",
+          "receipt_built_m2_today": "seattle.liquefaction.built_m2",
+          "receipt_built_m2_after": "seattle.styles.compact_sponge.liquefaction.built_m2",
+          "receipt_buildings_today": "seattle.exposure.liquefaction.buildings_today",
+          "receipt_buildings_after": "seattle.exposure.compact_sponge.liquefaction.buildings_after",
+          "after_is": "our model on toolkit grids (tools/designer.py)"
+        },
+        {
+          "city": "seattle",
+          "design": "compact_sponge",
+          "hazard": "wildfire",
+          "scored": "yes",
+          "residents_today": "15836.355390386485",
+          "residents_after": "0.0",
+          "built_m2_today": "1650794.3663595945",
+          "built_m2_after": "178317.5",
+          "buildings_today": "9104.1",
+          "buildings_after": "653.7",
+          "buildings_after_on_cells_without_residents": "653.7",
+          "call_id_today": "91365d9e4bb2bf67",
+          "receipt_residents_today": "seattle.wildfire.residents",
+          "receipt_residents_after": "seattle.styles.compact_sponge.wildfire.residents",
+          "receipt_built_m2_today": "seattle.wildfire.built_m2",
+          "receipt_built_m2_after": "seattle.styles.compact_sponge.wildfire.built_m2",
+          "receipt_buildings_today": "seattle.exposure.wildfire.buildings_today",
+          "receipt_buildings_after": "seattle.exposure.compact_sponge.wildfire.buildings_after",
+          "after_is": "our model on toolkit grids (tools/designer.py)"
+        }
+      ]
+    }
+  },
+  "staged_camera_not_yet_rendered": {
+    "eye": [
+      -3600,
+      -9300,
+      700
+    ],
+    "target": [
+      800,
+      -4400,
+      50
+    ],
+    "lens": 38
+  },
+  "current_model_directory": "/Users/felix/Code/momentum-resilient-city/runs/film/v4-scenes/prompt-reveal/shared-current-plan-0f29bc5e"
+}

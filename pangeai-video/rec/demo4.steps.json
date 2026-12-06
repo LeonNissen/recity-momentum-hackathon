@@ -1,0 +1,38 @@
+[
+ {
+  "eval": "(async () => {\n  const sleep = (ms) => new Promise((r) => setTimeout(r, ms));\n  const until = async (ok, what) => { for (let i = 0; i < 900; i++) { if (ok()) return; await sleep(50); } throw new Error('timed out waiting for ' + what); };\n  await until(() => document.querySelectorAll('#tabs button').length > 1, 'city tabs');\n  [...document.querySelectorAll('#tabs button')].find((b) => b.textContent.includes('San Francisco')).click();\n  await until(() => window.explorer && window.explorer.map && window.explorer.map.loaded(), 'map');\n  await until(() => document.querySelector('#busy').hidden, 'data');\n  await until(() => window.explorer.map.areTilesLoaded(), 'tiles');\n  await sleep(300);\n})()"
+ },
+ {
+  "click": "#layers button.layer-name[data-layer=landslide]"
+ },
+ {
+  "eval": "(async () => {\n  const sleep = (ms) => new Promise((r) => setTimeout(r, ms));\n  const until = async (ok, what) => { for (let i = 0; i < 900; i++) { if (ok()) return; await sleep(50); } throw new Error('timed out waiting for ' + what); };\n  await until(() => document.querySelector('#busy').hidden && window.explorer.map.areTilesLoaded(), 'redraw'); await sleep(200);\n})()"
+ },
+ {
+  "focus": "#stage"
+ },
+ {
+  "start": true
+ },
+ {
+  "wait": 0.3
+ },
+ {
+  "click": "#building-color"
+ },
+ {
+  "wait": 0.5
+ },
+ {
+  "eval": "(() => { const s = document.querySelector('#building-color'); s.value = 'layer'; s.dispatchEvent(new Event('change', {bubbles: true})); s.blur(); })()"
+ },
+ {
+  "wait": 1.5
+ },
+ {
+  "eval": "window.explorer.map.easeTo({bearing: window.explorer.map.getBearing() + 40, pitch: 60, duration: 4000})"
+ },
+ {
+  "wait": 4.2
+ }
+]

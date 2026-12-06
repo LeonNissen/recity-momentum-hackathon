@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>PangeAI data explorer</title>
+  </head>
+  <body>
+    <header>
+      <h1>PangeAI data explorer <small>what the toolkit delivers, per candidate city</small></h1>
+      <nav id="tabs"></nav>
+      <a href="/" style="color:#ffd27a;white-space:nowrap">← Recity</a>
+      <a href="/future.html" style="color:#79ead2;white-space:nowrap">Seattle 2080 →</a>
+      <a href="/satellite.html" style="color:#5cc8ff;white-space:nowrap">Satellite model →</a>
+      <a href="/ml.html" style="color:#5cc8ff;white-space:nowrap">Disaster ML →</a>
+    </header>
+    <main id="workspace">
+      <aside id="left">
+        <section class="controls">
+          <label class="check"><input type="checkbox" id="show-raster" checked /> Layer on the map</label>
+          <label class="range">Opacity <input type="range" id="opacity" min="0.1" max="1" step="0.05" value="0.75" /></label>
+          <label class="check"><input type="checkbox" id="show-buildings" checked /> Buildings in 3D</label>
+          <label class="select">Which buildings
+            <select id="building-set"></select>
+          </label>
+          <label class="select">Colour buildings by
+            <select id="building-color">
+              <option value="source">where the height comes from</option>
+              <option value="height">height</option>
+              <option value="layer">the active layer</option>
+            </select>
+          </label>
+          <div class="fly">
+            <button data-fly="sample">Building sample</button>
+            <button data-fly="city">Whole city</button>
+            <button data-fly="path" id="fly-path" hidden>Fly-through</button>
+          </div>
+        </section>
+        <div id="overlays"></div>
+        <div id="layers"></div>
+      </aside>
+      <div id="stage">
+        <div id="map"></div>
+        <div id="plan-why" hidden></div>
+        <div id="legend"></div>
+        <div id="building-key" hidden></div>
+        <div id="model-key" hidden></div>
+        <div id="hover" hidden></div>
+        <div id="path-chip" hidden></div>
+        <div id="busy" hidden></div>
+        <div id="replay" hidden></div>
+      </div>
+      <aside id="right">
+        <div id="replay-facts"></div>
+        <div id="city"></div>
+        <div id="layer-facts"></div>
+        <div id="detail"></div>
+      </aside>
+    </main>
+    <div id="compare"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

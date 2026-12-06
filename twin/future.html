@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <script>
+      // A failed module import prevents the viewer's own error handler from running.
+      window.addEventListener('error', (event) => {
+        if (event.target instanceof HTMLScriptElement && event.target.type === 'module') {
+          document.documentElement.classList.add('unavailable');
+        }
+      }, true);
+    </script>
+    <title>Seattle 2080 · Compact Sponge</title>
+    <link rel="stylesheet" href="/future/view.css" />
+  </head>
+  <body>
+    <canvas tabindex="0" aria-label="Seattle in 3D" aria-describedby="navigation-help"></canvas>
+    <div id="pins"></div>
+    <header>
+      <a class="back" href="/explorer.html">← Map explorer</a>
+      <div class="switch" aria-label="Scenario">
+        <button id="today" aria-pressed="false">Today</button>
+        <button id="plan" aria-pressed="true">Proposed</button>
+      </div>
+      <a class="download" href="/data/seattle/seattle-2080-browser.glb" download="Seattle-2080-browser.glb">Browser GLB ↓</a>
+    </header>
+    <aside>
+      <div class="eyebrow">Seattle 2080 &nbsp; / &nbsp; Design study</div>
+      <h1>Compact Sponge</h1>
+      <p class="estimate" id="design-note">Citywide rebuild · illustrative building forms and heights</p>
+      <div id="summary"></div>
+      <button id="compare">Compare waterfront designs</button>
+      <button id="moves" aria-pressed="false">Show population change</button>
+      <button id="ring" aria-pressed="false" hidden>Show Ring City layer</button>
+      <div id="ring-info" hidden></div>
+      <div id="legend" hidden><i></i> More residents &nbsp; <i></i> Fewer residents</div>
+      <label for="hazard">Estimated zone edges</label>
+      <select id="hazard"><option value="">Hide lines</option></select>
+      <p class="estimate">Reconstructed from cell shares, own model</p>
+      <label for="systems">Planning sites</label>
+      <select id="systems"><option value="">Hide markers</option></select>
+      <select id="places" aria-label="Fly to a site" hidden></select>
+      <p id="reference" hidden>Markers show project studies in both views. Select one for its source.</p>
+      <label id="courtToggle" hidden><input type="checkbox" checked /> Include Rain court study</label>
+      <label id="photoToggle" hidden><input type="checkbox" checked /> Aerial and satellite imagery</label>
+      <p id="imagery-source" class="estimate"></p>
+      <details id="google-settings" hidden>
+        <summary>Google Maps imagery</summary>
+        <form id="google-form">
+          <p>Stream present-day Seattle around the Compact Sponge proposal. Uses your Google Map Tiles API project.</p>
+          <label for="maps-key">Map Tiles API key</label>
+          <input id="maps-key" type="password" autocomplete="off" spellcheck="false">
+          <button id="google-toggle" type="submit" aria-pressed="false">Show Google imagery</button>
+          <div id="google-message" aria-live="polite"></div>
+        </form>
+      </details>
+      <details>
+        <summary>How to read the model</summary>
+        <p>Roof finishes, equipment, façade details, street furniture, vehicles and extra planting illustrate scale in both views. Their exact locations are inferred. The browser adds these details as you approach. They do not affect planning totals or the downloaded model.</p>
+        <p>Estimated lines show how a boundary might cross a cell. The source can be much coarser than the line. Ambiguous areas can have no line. Restoration colours follow these estimates. The blue-green channels are landscape proposals. No flood depth or safety result is inferred.</p>
+        <p>Select a grid cell to see its population. Counts are rounded. Colours show the net change in each cell.</p>
+        <p>Seattle’s revised Compact Sponge plan moves residents out of every cell touching one of the five mapped zones. Liquefaction coverage is incomplete. Each 100 m cell containing mapped grassland is closed to new housing. Existing buildings can remain there. The model illustrates building forms, heights, planting and solar equipment.</p>
+        <p id="shore-guide" hidden>The proposal follows the City of Seattle shoreline survey. New buildings stay 35, 55 or 80 metres inland. Dry historic buildings and working harbour structures can remain. The model infers shed use from location and dimensions. Shared paths may stop at rail lines, wetlands or working yards. Public access and flood protection need site studies.</p>
+        <p>Counts are rounded. Dry historic buildings can remain. The competition scores use the allocation before waterfront transfers. The GLB includes the architectural study as a separate layer.</p>
+
+      </details>
+    </aside>
+    <section id="hazard-panel" aria-label="Hazards" hidden>
+      <div class="eyebrow">Hazard studio</div>
+      <div class="hz-title"><strong>Hazards</strong><button id="hazard-close" aria-label="Hide hazards · Z" title="Hide hazards · Z">×</button></div>
+      <p class="hz-help">Switch each hazard on or off and set its severity. Several can run at once. [ and ] step the one you touched last while you fly; Z hides this panel.</p>
+      <div id="hazard-list"></div>
+      <p class="estimate">Our scenarios, for showing, not the score: the judges count the toolkit's fixed worst-case zones.</p>
+    </section>
+    <article hidden><button id="close" aria-label="Close cell details">×</button><div id="cell"></div></article>
+    <dialog aria-labelledby="compareTitle">
+      <form method="dialog"><button aria-label="Close comparison">×</button></form>
+      <div class="eyebrow">Downtown waterfront &nbsp; / &nbsp; Same camera</div>
+      <h2 id="compareTitle">Two designs for the same population</h2>
+      <div class="comparison">
+        <img src="./future/shoreline-before.jpg" alt="Earlier Compact Sponge proposal at the central piers">
+        <img src="./future/shoreline-after.jpg" alt="Revised waterfront with open piers, planted promenades and the Great Wheel">
+        <span>Earlier proposal</span><span>Revised proposal</span>
+        <input type="range" min="0" max="100" value="50" aria-label="Share of earlier proposal shown on the left">
+      </div>
+      <p>The revised proposal adds waterfront paths and keeps the ferry terminal. Extra storeys inland replace the housing capacity lost along the shore. Competition scores use Compact Sponge before these transfers.</p>
+    </dialog>
+    <div role="status">Opening Seattle…</div>
+    <div class="fallback" role="alert">Showing a still image because the interactive model could not load. <a href="" onclick="location.reload(); return false">Try again</a></div>
+    <div id="google-credits" hidden><img alt="Google Maps"><span></span><div>Proposed areas · Compact Sponge model</div></div>
+    <footer>
+      <nav aria-label="Camera views">
+        <button id="north" aria-label="Face north" title="Face north">
+          <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
+            <text x="16" y="9" text-anchor="middle" fill="white" font-size="10" font-weight="700">N</text>
+            <path d="M16 11 22 25 16 21 10 25Z" fill="#8af1d2"/>
+            <path d="M16 11 22 25 16 21Z" fill="#39aa99"/>
+          </svg>
+        </button>
+        <button id="views-toggle" popovertarget="views">Views <span aria-hidden="true">▴</span></button>
+        <div id="views" popover aria-label="Saved views" role="group"></div>
+        <button id="hazards-toggle" aria-controls="hazard-panel" aria-expanded="false" hidden>Hazards · Z</button>
+        <button popovertarget="controls">Map controls</button>
+        <section id="controls" popover aria-label="Map controls">
+          <h2>Map controls</h2>
+          <dl id="navigation-help">
+            <dt>Move</dt><dd>Drag, use arrows or slide two fingers on a trackpad</dd>
+            <dt>Zoom</dt><dd>Wheel, pinch or double-click</dd>
+            <dt>Turn and tilt</dt><dd>Right-drag or hold Shift, Ctrl or Cmd while dragging. Twist two fingers on touchscreens to turn.</dd>
+            <dt>Inspect</dt><dd>Click or tap a cell</dd>
+            <dt>Face north</dt><dd>Select the compass</dd>
+            <dt>Fly</dt><dd>W A S D to move, E to climb, Q to descend. Hold Shift for speed.</dd>
+            <dt>Fly-through</dt><dd>F to open or close the editor</dd>
+            <dt>Hazard severity</dt><dd>Choose a hazard, then press [ or ] to move between modelled levels.</dd>
+            <dt>Panels</dt><dd>H to hide or show</dd>
+          </dl>
+          <label for="wheel-mode">Scrolling</label>
+          <select id="wheel-mode">
+            <option value="auto">Detect wheel or trackpad</option>
+            <option value="pan">Always pan</option>
+            <option value="zoom">Always zoom</option>
+          </select>
+          <p>Ctrl or Cmd with scroll always zooms.</p>
+        </section>
+      </nav>
+    </footer>
+    <script type="module" src="/future/view.js"></script>
+  </body>
+</html>

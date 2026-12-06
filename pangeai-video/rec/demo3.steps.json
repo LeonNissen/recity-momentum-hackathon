@@ -1,0 +1,32 @@
+[
+ {
+  "eval": "(async () => {\n  const sleep = (ms) => new Promise((r) => setTimeout(r, ms));\n  const until = async (ok, what) => { for (let i = 0; i < 900; i++) { if (ok()) return; await sleep(50); } throw new Error('timed out waiting for ' + what); };\n  await until(() => document.querySelectorAll('#tabs button').length > 1, 'city tabs');\n  [...document.querySelectorAll('#tabs button')].find((b) => b.textContent.includes('San Francisco')).click();\n  await until(() => window.explorer && window.explorer.map && window.explorer.map.loaded(), 'map');\n  await until(() => document.querySelector('#busy').hidden, 'data');\n  await until(() => window.explorer.map.areTilesLoaded(), 'tiles');\n  await sleep(300);\n})()"
+ },
+ {
+  "focus": "#stage"
+ },
+ {
+  "start": true
+ },
+ {
+  "wait": 0.3
+ },
+ {
+  "click": "#layers button.layer-name[data-layer=liquefaction]"
+ },
+ {
+  "wait": 1.8
+ },
+ {
+  "click": "button.mode[data-mode=zone]"
+ },
+ {
+  "wait": 1.2
+ },
+ {
+  "eval": "window.explorer.map.easeTo({bearing: window.explorer.map.getBearing() - 30, duration: 3500})"
+ },
+ {
+  "wait": 3.6
+ }
+]

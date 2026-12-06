@@ -1,0 +1,45 @@
+{
+  "note": "The landslide guardian's replay of Seattle as a film shot (#i100): 15 days of the winter 1996-97 rain in 14 seconds. Our model; the orders are what the rule proposes.",
+  "city": "seattle",
+  "seconds": 14,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "ease": "linear",
+  "labels": false,
+  "show": {
+    "buildingSet": "tiles",
+    "buildingColor": "height",
+    "showScene": false,
+    "showRaster": false
+  },
+  "keys": [
+    {
+      "t": 0,
+      "center": [
+        -122.335,
+        47.615
+      ],
+      "zoom": 11.0,
+      "pitch": 30,
+      "bearing": -6
+    },
+    {
+      "t": 14,
+      "center": [
+        -122.335,
+        47.61
+      ],
+      "zoom": 11.3,
+      "pitch": 40,
+      "bearing": 8
+    }
+  ],
+  "cues": [
+    {
+      "t": 0,
+      "sim": "guardian",
+      "rate": 1.05
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "status": "Parked for Florian by Felix, 2026-12-06 04:35 PT",
+  "coordinate_frame": "Seattle model metres: east, north, up; EPSG:32610 origin 549454.2532220489,5272894.036786707",
+  "seconds": 4.5,
+  "native_fps": 24,
+  "delivery_fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "minimum_samples": 64,
+  "title": "Seattle, Washington",
+  "shots": {
+    "helicopter": {
+      "start": [-1700, -1800, 225],
+      "end": [-1540, -1700, 235],
+      "target": [650, -50, 105],
+      "lens": 42
+    },
+    "water": {
+      "start": [-2300, 900, 12],
+      "end": [-2140, 850, 19],
+      "target": [700, -100, 100],
+      "lens": 36
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "seattle-film-v4b-rough",
+  "fps": 60,
+  "purpose": "Authorised experimental version B; mixed delivered previews and named stand-ins, not a homogeneous current-model final",
+  "shots": [
+    {"id":"intro","frames":180,"brand":"intro.mp4"},
+    {"id":"old-seattle","frames":180,"source":"v4-scenes/gloomy-old-seattle/preview-helicopter.mp4","beat":"gloomy-old-seattle","quality":"delivered preview"},
+    {"id":"prompt-reveal","frames":240,"source":"v4-scenes/prompt-reveal/matched/scout-prompt-reveal-4s.mp4","beat":"prompt-reveal","quality":"superseded look scout, timing reference","typed_prompt":"improve seattle, make no mistakes"},
+    {"id":"new-seattle","frames":180,"source":"v4-scenes/title-flyover/quality-v2/historical-look/skyline.mp4","beat":"title-flyover","quality":"historical-plan 64-sample look delivery"},
+    {"id":"forecast","frames":180,"source":"v4-scenes/opening-forecast/opening-forecast-crt-b-3s.mp4","beat":"opening-forecast","quality":"new delivered compact B: real measurements, native upper q0.9, warning"},
+    {"id":"kids-follow","frames":150,"source":"v4-scenes/kids-rain-grove/kids-rain-grove-preview-follow.mp4","beat":"kids-rain-grove","quality":"older-plan preview"},
+    {"id":"kids-backpacks","frames":120,"source":"v4-scenes/kids-rain-grove/kids-rain-grove-preview-backpacks.mp4","beat":"kids-rain-grove","quality":"older-plan preview"},
+    {"id":"kids-darkening","frames":150,"source":"v4-scenes/kids-rain-grove/kids-rain-grove-preview-storm.mp4","beat":"kids-rain-grove","quality":"older-plan preview"},
+    {"id":"storm","frames":210,"source":"v4-scenes/modal-proof/storm-current-plan/clip.mp4","beat":"storm-approach","quality":"delivered current #i134 plan storm proof"},
+    {"id":"boarding","frames":180,"source":"v4-scenes/train-boarding/train-boarding-preview-boarding-3s.mp4","beat":"train-boarding","quality":"older-plan timing preview"},
+    {"id":"departure","frames":150,"source":"v4-scenes/train-boarding/train-boarding-preview-departure-3s.mp4","beat":"train-boarding","quality":"older-plan timing preview"},
+    {"id":"river-comparison","frames":240,"in_frame":60,"source":"v4-scenes/old-vs-new-split/river-delivery.mp4","beat":"old-vs-new-split","quality":"older-plan comparison delivery; scenario labels retained"},
+    {"id":"landslide","frames":240,"in_frame":2160,"source":"seattle-60s-v4-trailer.mp4","stand_in":"Version A, 36–40 s: older-plan actual-terrain authored landslide, not current physical runout","evidence":"ROUGH STAND-IN / A older-plan landslide illustration"},
+    {"id":"aftermath","frames":180,"in_frame":2640,"source":"seattle-60s-v3-rough.mp4","stand_in":"v3, 44–47 s: older-plan actual wetland aftermath","evidence":"ROUGH STAND-IN / v3 older-plan wetland"},
+    {"id":"all-hazards","frames":240,"in_frame":60,"source":"v4-scenes/before-after-finale/02-all-hazards.mp4","beat":"before-after-finale","quality":"older-plan map preview, not coupled physics"},
+    {"id":"proof-card","frames":180,"still":"proof-card.png","card":"current-exposure"},
+    {"id":"bookend","frames":120,"source":"v4-scenes/kids-rain-grove/kids-rain-grove-preview-follow.mp4","beat":"kids-rain-grove","quality":"repeated illustrative proposal bookend","title":"The Earth gets room.\nSeattle stays home.","evidence":"Illustrative proposal bookend / not documentary recovery"},
+    {"id":"other-cities","frames":180,"in_frame":3000,"source":"seattle-60s-v4-trailer.mp4","stand_in":"Version A, 50–53 s: retained 20-city input/exposure benchmark constellation","evidence":"Retained benchmark card / not validated redesign outcomes"},
+    {"id":"outro","frames":300,"brand":"outro.mp4"}
+  ]
+}

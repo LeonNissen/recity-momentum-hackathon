@@ -1,0 +1,181 @@
+list,peril,metric,rank,metro_area,iso3,area_km2,population_mn,value,unit
+aggregate,all5,people_affected,1,Tokyo-Yokohama,JPN,,,57.1,mn people
+aggregate,all5,people_affected,2,Manila,PHL,,,34.6,mn people
+aggregate,all5,people_affected,3,Pearl River Delta,CHN,,,34.5,mn people
+aggregate,all5,people_affected,4,Osaka-Kobe,JPN,,,32.1,mn people
+aggregate,all5,people_affected,5,Jakarta,IDN,,,27.7,mn people
+aggregate,all5,people_affected,6,Nagoya,JPN,,,22.9,mn people
+aggregate,all5,people_affected,7,Kolkata,IND,,,17.9,mn people
+aggregate,all5,people_affected,8,Shanghai,CHN,,,16.7,mn people
+aggregate,all5,people_affected,9,Los Angeles,USA,,,16.4,mn people
+aggregate,all5,people_affected,10,Tehran,IRN,,,15.6,mn people
+aggregate,all5,wdl_global,1,Tokyo-Yokohama,JPN,,,4.50,index (max 5)
+aggregate,all5,wdl_global,2,Osaka-Kobe,JPN,,,2.71,index (max 5)
+aggregate,all5,wdl_global,3,Nagoya,JPN,,,2.69,index (max 5)
+aggregate,all5,wdl_global,4,Pearl River Delta,CHN,,,1.78,index (max 5)
+aggregate,all5,wdl_global,5,Amsterdam-Rotterdam,NLD,,,0.96,index (max 5)
+aggregate,all5,wdl_global,6,Los Angeles,USA,,,0.93,index (max 5)
+aggregate,all5,wdl_global,7,New York-Newark,USA,,,0.62,index (max 5)
+aggregate,all5,wdl_global,8,San Francisco,USA,,,0.47,index (max 5)
+aggregate,all5,wdl_global,9,Paris,FRA,,,0.46,index (max 5)
+aggregate,all5,wdl_global,10,Taipei,TWN,,,0.39,index (max 5)
+aggregate,all5,wdl_relative,1,Manila,PHL,,,1.95,index (max 5)
+aggregate,all5,wdl_relative,2,Amsterdam-Rotterdam,NLD,,,1.31,index (max 5)
+aggregate,all5,wdl_relative,3,Tokyo-Yokohama,JPN,,,1.29,index (max 5)
+aggregate,all5,wdl_relative,4,San Jose,CRI,,,1.26,index (max 5)
+aggregate,all5,wdl_relative,5,Guayaquil,ECU,,,1.20,index (max 5)
+aggregate,all5,wdl_relative,6,Taipei,TWN,,,1.02,index (max 5)
+aggregate,all5,wdl_relative,7,Ndjamena,TCD,,,1.00,index (max 5)
+aggregate,all5,wdl_relative,8,Nagoya,JPN,,,0.97,index (max 5)
+aggregate,all5,wdl_relative,9,Tainan-Kaohsiung,TWN,,,0.90,index (max 5)
+aggregate,all5,wdl_relative,10,Lima,PER,,,0.90,index (max 5)
+per_peril,earthquake,people_affected,1,Tokyo-Yokohama,JPN,16300,37.1,29.4,mn people
+per_peril,earthquake,people_affected,2,Jakarta,IDN,11600,33.1,17.7,mn people
+per_peril,earthquake,people_affected,3,Manila,PHL,2900,20.9,16.8,mn people
+per_peril,earthquake,people_affected,4,Los Angeles,USA,14400,15.4,14.7,mn people
+per_peril,earthquake,people_affected,5,Osaka-Kobe,JPN,13600,18.6,14.6,mn people
+per_peril,earthquake,people_affected,6,Tehran,IRN,11000,15.1,13.6,mn people
+per_peril,earthquake,people_affected,7,Nagoya,JPN,15600,11.6,9.4,mn people
+per_peril,earthquake,people_affected,8,Lima,PER,2600,8.9,8.9,mn people
+per_peril,earthquake,people_affected,9,Taipei,TWN,2100,8.1,8.0,mn people
+per_peril,earthquake,people_affected,10,Istanbul,TUR,4100,11.5,6.4,mn people
+per_peril,earthquake,wdl_global,1,Tokyo-Yokohama,JPN,16300,37.1,1.00,index 0-1
+per_peril,earthquake,wdl_global,2,Los Angeles,USA,14400,15.4,0.79,index 0-1
+per_peril,earthquake,wdl_global,3,San Francisco,USA,5300,5.0,0.40,index 0-1
+per_peril,earthquake,wdl_global,4,Osaka-Kobe,JPN,13600,18.6,0.32,index 0-1
+per_peril,earthquake,wdl_global,5,Nagoya,JPN,15600,11.6,0.24,index 0-1
+per_peril,earthquake,wdl_global,6,Taipei,TWN,2100,8.1,0.15,index 0-1
+per_peril,earthquake,wdl_global,7,Lima,PER,2600,8.9,0.10,index 0-1
+per_peril,earthquake,wdl_global,8,Shizuoka,JPN,2100,1.6,0.10,index 0-1
+per_peril,earthquake,wdl_global,9,Taichung,TWN,5700,5.8,0.09,index 0-1
+per_peril,earthquake,wdl_global,10,Istanbul,TUR,4100,11.5,0.09,index 0-1
+per_peril,earthquake,wdl_relative,1,San Jose,CRI,1000,2.2,1.00,index 0-1
+per_peril,earthquake,wdl_relative,2,Lima,PER,2600,8.9,0.73,index 0-1
+per_peril,earthquake,wdl_relative,3,Taipei,TWN,2100,8.1,0.41,index 0-1
+per_peril,earthquake,wdl_relative,4,Bishkek,KGZ,1600,1.0,0.36,index 0-1
+per_peril,earthquake,wdl_relative,5,Manila,PHL,2900,20.9,0.36,index 0-1
+per_peril,earthquake,wdl_relative,6,Yerevan,ARM,1800,1.4,0.34,index 0-1
+per_peril,earthquake,wdl_relative,7,Almaty,KAZ,2200,1.7,0.32,index 0-1
+per_peril,earthquake,wdl_relative,8,Santo Domingo,DOM,800,3.3,0.28,index 0-1
+per_peril,earthquake,wdl_relative,9,Santiago,CHL,3800,6.2,0.26,index 0-1
+per_peril,earthquake,wdl_relative,10,Taichung,TWN,5700,5.8,0.24,index 0-1
+per_peril,storm,people_affected,1,Pearl River Delta,CHN,20600,42.4,17.2,mn people
+per_peril,storm,people_affected,2,Tokyo-Yokohama,JPN,16300,37.1,14.1,mn people
+per_peril,storm,people_affected,3,Manila,PHL,2900,20.9,12.6,mn people
+per_peril,storm,people_affected,4,Osaka-Kobe,JPN,13600,18.6,7.8,mn people
+per_peril,storm,people_affected,5,Taipei,TWN,2100,8.1,5.4,mn people
+per_peril,storm,people_affected,6,Shantou,CHN,5200,10.0,5.1,mn people
+per_peril,storm,people_affected,7,Nagoya,JPN,15600,11.6,4.3,mn people
+per_peril,storm,people_affected,8,Mumbai,IND,2600,20.6,4.3,mn people
+per_peril,storm,people_affected,9,Chennai,IND,1600,8.5,4.0,mn people
+per_peril,storm,people_affected,10,Tainan-Kaohsiung,TWN,3100,5.1,4.0,mn people
+per_peril,storm,wdl_global,1,Tokyo-Yokohama,JPN,16300,37.1,1.00,index 0-1
+per_peril,storm,wdl_global,2,Osaka-Kobe,JPN,13600,18.6,0.49,index 0-1
+per_peril,storm,wdl_global,3,Pearl River Delta,CHN,20600,42.4,0.39,index 0-1
+per_peril,storm,wdl_global,4,Nagoya,JPN,15600,11.6,0.30,index 0-1
+per_peril,storm,wdl_global,5,Taipei,TWN,2100,8.1,0.18,index 0-1
+per_peril,storm,wdl_global,6,Manila,PHL,2900,20.9,0.17,index 0-1
+per_peril,storm,wdl_global,7,Tainan-Kaohsiung,TWN,3100,5.1,0.15,index 0-1
+per_peril,storm,wdl_global,8,Fukuoka,JPN,2900,3.9,0.14,index 0-1
+per_peril,storm,wdl_global,9,Taichung,TWN,5700,5.8,0.12,index 0-1
+per_peril,storm,wdl_global,10,Busan,KOR,2500,5.0,0.11,index 0-1
+per_peril,storm,wdl_relative,1,Manila,PHL,2900,20.9,1.00,index 0-1
+per_peril,storm,wdl_relative,2,Taipei,TWN,2100,8.1,0.46,index 0-1
+per_peril,storm,wdl_relative,3,Tainan-Kaohsiung,TWN,3100,5.1,0.38,index 0-1
+per_peril,storm,wdl_relative,4,Port-au-Prince,HTI,300,2.0,0.38,index 0-1
+per_peril,storm,wdl_relative,5,Havana,CUB,500,2.0,0.34,index 0-1
+per_peril,storm,wdl_relative,6,Santo Domingo,DOM,800,3.3,0.32,index 0-1
+per_peril,storm,wdl_relative,7,Taichung,TWN,5700,5.8,0.31,index 0-1
+per_peril,storm,wdl_relative,8,Tokyo-Yokohama,JPN,16300,37.1,0.19,index 0-1
+per_peril,storm,wdl_relative,9,Busan,KOR,2500,5.0,0.12,index 0-1
+per_peril,storm,wdl_relative,10,Osaka-Kobe,JPN,13600,,0.10,index 0-1
+per_peril,river_flood,people_affected,1,Pearl River Delta,CHN,20600,42.4,12.0,mn people
+per_peril,river_flood,people_affected,2,Shanghai,CHN,8000,17.6,11.7,mn people
+per_peril,river_flood,people_affected,3,Kolkata,IND,3200,19.1,10.5,mn people
+per_peril,river_flood,people_affected,4,Jakarta,IDN,10600,33.1,10.0,mn people
+per_peril,river_flood,people_affected,5,Delhi,IND,5700,21.9,8.9,mn people
+per_peril,river_flood,people_affected,6,Tokyo-Yokohama,JPN,16300,37.1,8.9,mn people
+per_peril,river_flood,people_affected,7,Bangkok,THA,3500,9.5,7.1,mn people
+per_peril,river_flood,people_affected,8,Mexico City,MEX,4500,19.6,6.1,mn people
+per_peril,river_flood,people_affected,9,Cairo,EGY,3500,17.7,5.5,mn people
+per_peril,river_flood,people_affected,10,Tianjin,CHN,2600,5.8,5.5,mn people
+per_peril,river_flood,wdl_global,1,Tokyo-Yokohama,JPN,16300,37.1,1.00,index 0-1
+per_peril,river_flood,wdl_global,2,Nagoya,JPN,15600,11.6,0.64,index 0-1
+per_peril,river_flood,wdl_global,3,Osaka-Kobe,JPN,13500,18.6,0.48,index 0-1
+per_peril,river_flood,wdl_global,4,Paris,FRA,13600,11.2,0.42,index 0-1
+per_peril,river_flood,wdl_global,5,Pearl River Delta,CHN,20600,42.4,0.40,index 0-1
+per_peril,river_flood,wdl_global,6,Shanghai,CHN,8000,17.6,0.28,index 0-1
+per_peril,river_flood,wdl_global,7,Mexico City,MEX,4500,19.6,0.20,index 0-1
+per_peril,river_flood,wdl_global,8,Bangkok,THA,4500,9.5,0.20,index 0-1
+per_peril,river_flood,wdl_global,9,Amsterdam-Rotterdam,NLD,10800,5.4,0.20,index 0-1
+per_peril,river_flood,wdl_global,10,Milan,ITA,14900,7.3,0.20,index 0-1
+per_peril,river_flood,wdl_relative,1,Ndjamena,TCD,800,1.2,1.00,index 0-1
+per_peril,river_flood,wdl_relative,2,Phnom Penh,KHM,500,1.6,0.81,index 0-1
+per_peril,river_flood,wdl_relative,3,Bangkok,THA,4500,9.5,0.80,index 0-1
+per_peril,river_flood,wdl_relative,4,Doha,QAT,1000,1.4,0.52,index 0-1
+per_peril,river_flood,wdl_relative,5,Manila,PHL,2900,20.9,0.46,index 0-1
+per_peril,river_flood,wdl_relative,6,Khartoum,SDN,2600,5.6,0.45,index 0-1
+per_peril,river_flood,wdl_relative,7,Yerevan,ARM,1800,1.4,0.43,index 0-1
+per_peril,river_flood,wdl_relative,8,Baghdad,IRQ,4500,8.0,0.41,index 0-1
+per_peril,river_flood,wdl_relative,9,Ulaanbaatar,MNG,1000,0.9,0.35,index 0-1
+per_peril,river_flood,wdl_relative,10,Cairo,EGY,3500,17.7,0.29,index 0-1
+per_peril,storm_surge,people_affected,1,Pearl River Delta,CHN,20600,42.4,5.3,mn people
+per_peril,storm_surge,people_affected,2,Osaka-Kobe,JPN,13500,18.6,3.0,mn people
+per_peril,storm_surge,people_affected,3,Mumbai,IND,2600,20.6,2.6,mn people
+per_peril,storm_surge,people_affected,4,Tokyo-Yokohama,JPN,16300,37.1,2.3,mn people
+per_peril,storm_surge,people_affected,5,Amsterdam-Rotterdam,NLD,10800,5.4,1.8,mn people
+per_peril,storm_surge,people_affected,6,Nagoya,JPN,15600,11.6,1.7,mn people
+per_peril,storm_surge,people_affected,7,Shanghai,CHN,8000,17.6,1.4,mn people
+per_peril,storm_surge,people_affected,8,Kolkata,IND,3200,19.1,1.4,mn people
+per_peril,storm_surge,people_affected,9,Ho Chi Minh,VNM,2000,9.1,1.3,mn people
+per_peril,storm_surge,people_affected,10,New York-Newark,USA,11900,16.5,1.1,mn people
+per_peril,storm_surge,wdl_global,1,Pearl River Delta,CHN,20600,42.4,1.00,index 0-1
+per_peril,storm_surge,wdl_global,2,Amsterdam-Rotterdam,NLD,10800,5.4,0.73,index 0-1
+per_peril,storm_surge,wdl_global,3,Osaka-Kobe,JPN,13500,18.6,0.73,index 0-1
+per_peril,storm_surge,wdl_global,4,Tokyo-Yokohama,JPN,16300,37.1,0.61,index 0-1
+per_peril,storm_surge,wdl_global,5,Nagoya,JPN,15600,11.6,0.51,index 0-1
+per_peril,storm_surge,wdl_global,6,New York-Newark,USA,11900,16.5,0.46,index 0-1
+per_peril,storm_surge,wdl_global,7,New Orleans,USA,2700,1.0,0.18,index 0-1
+per_peril,storm_surge,wdl_global,8,Hamburg,DEU,6000,2.3,0.09,index 0-1
+per_peril,storm_surge,wdl_global,9,Shanghai,CHN,8000,17.6,0.07,index 0-1
+per_peril,storm_surge,wdl_global,10,Fukuoka,JPN,3000,3.9,0.06,index 0-1
+per_peril,storm_surge,wdl_relative,1,Amsterdam-Rotterdam,NLD,10800,5.4,1.00,index 0-1
+per_peril,storm_surge,wdl_relative,2,Ho Chi Minh,VNM,2000,9.1,0.32,index 0-1
+per_peril,storm_surge,wdl_relative,3,Pearl River Delta,CHN,20600,42.4,0.20,index 0-1
+per_peril,storm_surge,wdl_relative,4,Osaka-Kobe,JPN,13500,18.6,0.15,index 0-1
+per_peril,storm_surge,wdl_relative,5,Tokyo-Yokohama,JPN,16300,37.1,0.13,index 0-1
+per_peril,storm_surge,wdl_relative,6,Manila,PHL,2900,20.9,0.13,index 0-1
+per_peril,storm_surge,wdl_relative,7,Nagoya,JPN,15600,11.6,0.11,index 0-1
+per_peril,storm_surge,wdl_relative,8,Rangoon,MMR,1100,4.2,0.10,index 0-1
+per_peril,storm_surge,wdl_relative,9,Bangkok,THA,3500,9.5,0.09,index 0-1
+per_peril,storm_surge,wdl_relative,10,Havana,CUB,500,2.0,0.08,index 0-1
+per_peril,tsunami,people_affected,1,Tokyo-Yokohama,JPN,16300,37.1,2.4,mn people
+per_peril,tsunami,people_affected,2,Nagoya,JPN,15600,11.6,2.4,mn people
+per_peril,tsunami,people_affected,3,Osaka-Kobe,JPN,13500,18.6,1.8,mn people
+per_peril,tsunami,people_affected,4,Shantou,CHN,5200,10.0,0.7,mn people
+per_peril,tsunami,people_affected,5,Kolkata,IND,3200,19.1,0.6,mn people
+per_peril,tsunami,people_affected,6,Dhaka,BGD,1800,12.9,0.4,mn people
+per_peril,tsunami,people_affected,7,Izmir,TUR,1400,2.7,0.4,mn people
+per_peril,tsunami,people_affected,8,Jiaojing,CHN,2700,3.1,0.3,mn people
+per_peril,tsunami,people_affected,9,Guayaquil,ECU,900,2.4,0.3,mn people
+per_peril,tsunami,people_affected,10,Chennai,IND,1600,8.5,0.2,mn people
+per_peril,tsunami,wdl_global,1,Nagoya,JPN,15600,11.6,1.00,index 0-1
+per_peril,tsunami,wdl_global,2,Tokyo-Yokohama,JPN,16300,37.1,0.88,index 0-1
+per_peril,tsunami,wdl_global,3,Osaka-Kobe,JPN,13500,18.6,0.68,index 0-1
+per_peril,tsunami,wdl_global,4,Busan,KOR,2500,5.0,0.06,index 0-1
+per_peril,tsunami,wdl_global,5,Izmir,TUR,1400,2.7,0.06,index 0-1
+per_peril,tsunami,wdl_global,6,Kagoshima,JPN,500,0.6,0.04,index 0-1
+per_peril,tsunami,wdl_global,7,Shizuoka,JPN,2100,1.6,0.04,index 0-1
+per_peril,tsunami,wdl_global,8,Shantou,CHN,5200,10.0,0.04,index 0-1
+per_peril,tsunami,wdl_global,9,Tainan-Kaohsiung,TWN,3100,5.1,0.03,index 0-1
+per_peril,tsunami,wdl_global,10,Istanbul,TUR,4100,11.5,0.02,index 0-1
+per_peril,tsunami,wdl_relative,1,Guayaquil,ECU,900,2.4,1.00,index 0-1
+per_peril,tsunami,wdl_relative,2,Nagoya,JPN,15600,11.6,0.63,index 0-1
+per_peril,tsunami,wdl_relative,3,Tokyo-Yokohama,JPN,16300,37.1,0.55,index 0-1
+per_peril,tsunami,wdl_relative,4,Osaka-Kobe,JPN,13500,18.6,0.43,index 0-1
+per_peril,tsunami,wdl_relative,5,Panama City,PAN,600,1.1,0.33,index 0-1
+per_peril,tsunami,wdl_relative,6,Izmir,TUR,1400,2.7,0.28,index 0-1
+per_peril,tsunami,wdl_relative,7,Busan,KOR,2500,5.0,0.21,index 0-1
+per_peril,tsunami,wdl_relative,8,Tainan-Kaohsiung,TWN,3100,5.1,0.21,index 0-1
+per_peril,tsunami,wdl_relative,9,Jaffna,LKA,800,0.7,0.15,index 0-1
+per_peril,tsunami,wdl_relative,10,Dhaka,BGD,1800,12.9,0.13,index 0-1

@@ -1,0 +1,4243 @@
+{
+ "type": "FeatureCollection",
+ "links": [
+  {
+   "rel": "root",
+   "type": "application/json",
+   "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+  },
+  {
+   "rel": "self",
+   "type": "application/geo+json",
+   "href": "https://planetarycomputer.microsoft.com/api/stac/v1/search?collections=naip"
+  }
+ ],
+ "features": [
+  {
+   "id": "wa_m_4712239_nw_10_060_20231007_20240209",
+   "bbox": [
+    -122.253578,
+    47.43527,
+    -122.183808,
+    47.502246
+   ],
+   "type": "Feature",
+   "links": [
+    {
+     "rel": "collection",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+     "rel": "parent",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+     "rel": "root",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+    },
+    {
+     "rel": "self",
+     "type": "application/geo+json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/wa_m_4712239_nw_10_060_20231007_20240209"
+    },
+    {
+     "rel": "preview",
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/map?collection=naip&item=wa_m_4712239_nw_10_060_20231007_20240209",
+     "type": "text/html",
+     "title": "Map of item"
+    }
+   ],
+   "assets": {
+    "image": {
+     "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712239_nw_10_060_20231007_20240209.tif",
+     "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+     "roles": [
+      "data"
+     ],
+     "title": "RGBIR COG tile",
+     "eo:bands": [
+      {
+       "name": "Red",
+       "common_name": "red"
+      },
+      {
+       "name": "Green",
+       "common_name": "green"
+      },
+      {
+       "name": "Blue",
+       "common_name": "blue"
+      },
+      {
+       "name": "NIR",
+       "common_name": "nir",
+       "description": "near-infrared"
+      }
+     ]
+    },
+    "tilejson": {
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json?collection=naip&item=wa_m_4712239_nw_10_060_20231007_20240209&assets=image&asset_bidx=image%7C1%2C2%2C3",
+     "type": "application/json",
+     "roles": [
+      "tiles"
+     ],
+     "title": "TileJSON with default rendering"
+    },
+    "thumbnail": {
+     "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712239_nw_10_060_20231007_20240209.200.jpg",
+     "type": "image/jpeg",
+     "roles": [
+      "thumbnail"
+     ],
+     "title": "Thumbnail"
+    },
+    "rendered_preview": {
+     "rel": "preview",
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=naip&item=wa_m_4712239_nw_10_060_20231007_20240209&assets=image&asset_bidx=image%7C1%2C2%2C3",
+     "type": "image/png",
+     "roles": [
+      "overview"
+     ],
+     "title": "Rendered preview"
+    }
+   },
+   "_msft:ts": "2026-10-17T15:58:59.746178Z",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.184837,
+       47.43527
+      ],
+      [
+       -122.183808,
+       47.501777
+      ],
+      [
+       -122.252636,
+       47.502246
+      ],
+      [
+       -122.253578,
+       47.435738
+      ],
+      [
+       -122.184837,
+       47.43527
+      ]
+     ]
+    ]
+   },
+   "_msft:etag": "6f0d950e-0a89-4813-a6d5-d02d85b2f0c2",
+   "collection": "naip",
+   "properties": {
+    "gsd": 0.6,
+    "datetime": "2023-10-07T16:00:00Z",
+    "naip:year": 2023,
+    "proj:bbox": [
+     556284.0,
+     5253858.0,
+     561468.0,
+     5261250.0
+    ],
+    "proj:epsg": 26910,
+    "providers": [
+     {
+      "url": "https://www.fsa.usda.gov/programs-and-services/aerial-photography/imagery-programs/naip-imagery/",
+      "name": "USDA Farm Service Agency",
+      "roles": [
+       "producer",
+       "licensor"
+      ]
+     }
+    ],
+    "naip:state": "wa",
+    "proj:shape": [
+     12320,
+     8640
+    ],
+    "proj:centroid": {
+     "lat": 47.46876,
+     "lon": -122.21871
+    },
+    "proj:transform": [
+     0.6,
+     0.0,
+     556284.0,
+     0.0,
+     -0.6,
+     5261250.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   },
+   "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/projection/v1.0.0/schema.json"
+   ],
+   "stac_version": "1.0.0"
+  },
+  {
+   "id": "wa_m_4712238_nw_10_060_20231007_20240209",
+   "bbox": [
+    -122.378425,
+    47.435335,
+    -122.30897,
+    47.502183
+   ],
+   "type": "Feature",
+   "links": [
+    {
+     "rel": "collection",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+     "rel": "parent",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+     "rel": "root",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+    },
+    {
+     "rel": "self",
+     "type": "application/geo+json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/wa_m_4712238_nw_10_060_20231007_20240209"
+    },
+    {
+     "rel": "preview",
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/map?collection=naip&item=wa_m_4712238_nw_10_060_20231007_20240209",
+     "type": "text/html",
+     "title": "Map of item"
+    }
+   ],
+   "assets": {
+    "image": {
+     "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712238_nw_10_060_20231007_20240209.tif",
+     "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+     "roles": [
+      "data"
+     ],
+     "title": "RGBIR COG tile",
+     "eo:bands": [
+      {
+       "name": "Red",
+       "common_name": "red"
+      },
+      {
+       "name": "Green",
+       "common_name": "green"
+      },
+      {
+       "name": "Blue",
+       "common_name": "blue"
+      },
+      {
+       "name": "NIR",
+       "common_name": "nir",
+       "description": "near-infrared"
+      }
+     ]
+    },
+    "tilejson": {
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json?collection=naip&item=wa_m_4712238_nw_10_060_20231007_20240209&assets=image&asset_bidx=image%7C1%2C2%2C3",
+     "type": "application/json",
+     "roles": [
+      "tiles"
+     ],
+     "title": "TileJSON with default rendering"
+    },
+    "thumbnail": {
+     "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712238_nw_10_060_20231007_20240209.200.jpg",
+     "type": "image/jpeg",
+     "roles": [
+      "thumbnail"
+     ],
+     "title": "Thumbnail"
+    },
+    "rendered_preview": {
+     "rel": "preview",
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=naip&item=wa_m_4712238_nw_10_060_20231007_20240209&assets=image&asset_bidx=image%7C1%2C2%2C3",
+     "type": "image/png",
+     "roles": [
+      "overview"
+     ],
+     "title": "Rendered preview"
+    }
+   },
+   "_msft:ts": "2026-10-17T15:59:00.153318Z",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.30984,
+       47.435335
+      ],
+      [
+       -122.30897,
+       47.501789
+      ],
+      [
+       -122.377641,
+       47.502183
+      ],
+      [
+       -122.378425,
+       47.435727
+      ],
+      [
+       -122.30984,
+       47.435335
+      ]
+     ]
+    ]
+   },
+   "_msft:etag": "b6e53449-4d6f-4bff-98d1-f399f41e1b44",
+   "collection": "naip",
+   "properties": {
+    "gsd": 0.6,
+    "datetime": "2023-10-07T16:00:00Z",
+    "naip:year": 2023,
+    "proj:bbox": [
+     546870.0,
+     5253774.0,
+     552042.0,
+     5261160.0
+    ],
+    "proj:epsg": 26910,
+    "providers": [
+     {
+      "url": "https://www.fsa.usda.gov/programs-and-services/aerial-photography/imagery-programs/naip-imagery/",
+      "name": "USDA Farm Service Agency",
+      "roles": [
+       "producer",
+       "licensor"
+      ]
+     }
+    ],
+    "naip:state": "wa",
+    "proj:shape": [
+     12310,
+     8620
+    ],
+    "proj:centroid": {
+     "lat": 47.46877,
+     "lon": -122.34372
+    },
+    "proj:transform": [
+     0.6,
+     0.0,
+     546870.0,
+     0.0,
+     -0.6,
+     5261160.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   },
+   "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/projection/v1.0.0/schema.json"
+   ],
+   "stac_version": "1.0.0"
+  },
+  {
+   "id": "wa_m_4712238_ne_10_060_20231007_20240209",
+   "bbox": [
+    -122.316042,
+    47.435266,
+    -122.246429,
+    47.502205
+   ],
+   "type": "Feature",
+   "links": [
+    {
+     "rel": "collection",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+     "rel": "parent",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+     "rel": "root",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+    },
+    {
+     "rel": "self",
+     "type": "application/geo+json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/wa_m_4712238_ne_10_060_20231007_20240209"
+    },
+    {
+     "rel": "preview",
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/map?collection=naip&item=wa_m_4712238_ne_10_060_20231007_20240209",
+     "type": "text/html",
+     "title": "Map of item"
+    }
+   ],
+   "assets": {
+    "image": {
+     "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712238_ne_10_060_20231007_20240209.tif",
+     "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+     "roles": [
+      "data"
+     ],
+     "title": "RGBIR COG tile",
+     "eo:bands": [
+      {
+       "name": "Red",
+       "common_name": "red"
+      },
+      {
+       "name": "Green",
+       "common_name": "green"
+      },
+      {
+       "name": "Blue",
+       "common_name": "blue"
+      },
+      {
+       "name": "NIR",
+       "common_name": "nir",
+       "description": "near-infrared"
+      }
+     ]
+    },
+    "tilejson": {
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json?collection=naip&item=wa_m_4712238_ne_10_060_20231007_20240209&assets=image&asset_bidx=image%7C1%2C2%2C3",
+     "type": "application/json",
+     "roles": [
+      "tiles"
+     ],
+     "title": "TileJSON with default rendering"
+    },
+    "thumbnail": {
+     "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712238_ne_10_060_20231007_20240209.200.jpg",
+     "type": "image/jpeg",
+     "roles": [
+      "thumbnail"
+     ],
+     "title": "Thumbnail"
+    },
+    "rendered_preview": {
+     "rel": "preview",
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=naip&item=wa_m_4712238_ne_10_060_20231007_20240209&assets=image&asset_bidx=image%7C1%2C2%2C3",
+     "type": "image/png",
+     "roles": [
+      "overview"
+     ],
+     "title": "Rendered preview"
+    }
+   },
+   "_msft:ts": "2026-10-17T15:59:00.132459Z",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.247379,
+       47.435266
+      ],
+      [
+       -122.246429,
+       47.501773
+      ],
+      [
+       -122.315178,
+       47.502205
+      ],
+      [
+       -122.316042,
+       47.435696
+      ],
+      [
+       -122.247379,
+       47.435266
+      ]
+     ]
+    ]
+   },
+   "_msft:etag": "16065b2d-f321-4dcc-8906-caed966f17f2",
+   "collection": "naip",
+   "properties": {
+    "gsd": 0.6,
+    "datetime": "2023-10-07T16:00:00Z",
+    "naip:year": 2023,
+    "proj:bbox": [
+     551574.0,
+     5253810.0,
+     556752.0,
+     5261202.0
+    ],
+    "proj:epsg": 26910,
+    "providers": [
+     {
+      "url": "https://www.fsa.usda.gov/programs-and-services/aerial-photography/imagery-programs/naip-imagery/",
+      "name": "USDA Farm Service Agency",
+      "roles": [
+       "producer",
+       "licensor"
+      ]
+     }
+    ],
+    "naip:state": "wa",
+    "proj:shape": [
+     12320,
+     8630
+    ],
+    "proj:centroid": {
+     "lat": 47.46874,
+     "lon": -122.28126
+    },
+    "proj:transform": [
+     0.6,
+     0.0,
+     551574.0,
+     0.0,
+     -0.6,
+     5261202.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   },
+   "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/projection/v1.0.0/schema.json"
+   ],
+   "stac_version": "1.0.0"
+  },
+  {
+   "id": "wa_m_4712237_nw_10_060_20231007_20240209",
+   "bbox": [
+    -122.503271,
+    47.435371,
+    -122.434132,
+    47.502091
+   ],
+   "type": "Feature",
+   "links": [
+    {
+     "rel": "collection",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+     "rel": "parent",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+     "rel": "root",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+    },
+    {
+     "rel": "self",
+     "type": "application/geo+json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/wa_m_4712237_nw_10_060_20231007_20240209"
+    },
+    {
+     "rel": "preview",
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/map?collection=naip&item=wa_m_4712237_nw_10_060_20231007_20240209",
+     "type": "text/html",
+     "title": "Map of item"
+    }
+   ],
+   "assets": {
+    "image": {
+     "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712237_nw_10_060_20231007_20240209.tif",
+     "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+     "roles": [
+      "data"
+     ],
+     "title": "RGBIR COG tile",
+     "eo:bands": [
+      {
+       "name": "Red",
+       "common_name": "red"
+      },
+      {
+       "name": "Green",
+       "common_name": "green"
+      },
+      {
+       "name": "Blue",
+       "common_name": "blue"
+      },
+      {
+       "name": "NIR",
+       "common_name": "nir",
+       "description": "near-infrared"
+      }
+     ]
+    },
+    "tilejson": {
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json?collection=naip&item=wa_m_4712237_nw_10_060_20231007_20240209&assets=image&asset_bidx=image%7C1%2C2%2C3",
+     "type": "application/json",
+     "roles": [
+      "tiles"
+     ],
+     "title": "TileJSON with default rendering"
+    },
+    "thumbnail": {
+     "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712237_nw_10_060_20231007_20240209.200.jpg",
+     "type": "image/jpeg",
+     "roles": [
+      "thumbnail"
+     ],
+     "title": "Thumbnail"
+    },
+    "rendered_preview": {
+     "rel": "preview",
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=naip&item=wa_m_4712237_nw_10_060_20231007_20240209&assets=image&asset_bidx=image%7C1%2C2%2C3",
+     "type": "image/png",
+     "roles": [
+      "overview"
+     ],
+     "title": "Rendered preview"
+    }
+   },
+   "_msft:ts": "2026-10-17T15:58:59.684978Z",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.434844,
+       47.435371
+      ],
+      [
+       -122.434132,
+       47.501774
+      ],
+      [
+       -122.502645,
+       47.502091
+      ],
+      [
+       -122.503271,
+       47.435688
+      ],
+      [
+       -122.434844,
+       47.435371
+      ]
+     ]
+    ]
+   },
+   "_msft:etag": "0ceae827-c71b-43bc-9f80-4f4f336e25df",
+   "collection": "naip",
+   "properties": {
+    "gsd": 0.6,
+    "datetime": "2023-10-07T16:00:00Z",
+    "naip:year": 2023,
+    "proj:bbox": [
+     537456.0,
+     5253702.0,
+     542616.0,
+     5261082.0
+    ],
+    "proj:epsg": 26910,
+    "providers": [
+     {
+      "url": "https://www.fsa.usda.gov/programs-and-services/aerial-photography/imagery-programs/naip-imagery/",
+      "name": "USDA Farm Service Agency",
+      "roles": [
+       "producer",
+       "licensor"
+      ]
+     }
+    ],
+    "naip:state": "wa",
+    "proj:shape": [
+     12300,
+     8600
+    ],
+    "proj:centroid": {
+     "lat": 47.46874,
+     "lon": -122.46872
+    },
+    "proj:transform": [
+     0.6,
+     0.0,
+     537456.0,
+     0.0,
+     -0.6,
+     5261082.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   },
+   "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/projection/v1.0.0/schema.json"
+   ],
+   "stac_version": "1.0.0"
+  },
+  {
+   "id": "wa_m_4712237_ne_10_060_20231007_20240209",
+   "bbox": [
+    -122.440887,
+    47.43537,
+    -122.371591,
+    47.502127
+   ],
+   "type": "Feature",
+   "links": [
+    {
+     "rel": "collection",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+     "rel": "parent",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+     "rel": "root",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+    },
+    {
+     "rel": "self",
+     "type": "application/geo+json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/wa_m_4712237_ne_10_060_20231007_20240209"
+    },
+    {
+     "rel": "preview",
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/map?collection=naip&item=wa_m_4712237_ne_10_060_20231007_20240209",
+     "type": "text/html",
+     "title": "Map of item"
+    }
+   ],
+   "assets": {
+    "image": {
+     "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712237_ne_10_060_20231007_20240209.tif",
+     "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+     "roles": [
+      "data"
+     ],
+     "title": "RGBIR COG tile",
+     "eo:bands": [
+      {
+       "name": "Red",
+       "common_name": "red"
+      },
+      {
+       "name": "Green",
+       "common_name": "green"
+      },
+      {
+       "name": "Blue",
+       "common_name": "blue"
+      },
+      {
+       "name": "NIR",
+       "common_name": "nir",
+       "description": "near-infrared"
+      }
+     ]
+    },
+    "tilejson": {
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json?collection=naip&item=wa_m_4712237_ne_10_060_20231007_20240209&assets=image&asset_bidx=image%7C1%2C2%2C3",
+     "type": "application/json",
+     "roles": [
+      "tiles"
+     ],
+     "title": "TileJSON with default rendering"
+    },
+    "thumbnail": {
+     "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712237_ne_10_060_20231007_20240209.200.jpg",
+     "type": "image/jpeg",
+     "roles": [
+      "thumbnail"
+     ],
+     "title": "Thumbnail"
+    },
+    "rendered_preview": {
+     "rel": "preview",
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=naip&item=wa_m_4712237_ne_10_060_20231007_20240209&assets=image&asset_bidx=image%7C1%2C2%2C3",
+     "type": "image/png",
+     "roles": [
+      "overview"
+     ],
+     "title": "Rendered preview"
+    }
+   },
+   "_msft:ts": "2026-10-17T15:58:59.315715Z",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.372382,
+       47.43537
+      ],
+      [
+       -122.371591,
+       47.501772
+      ],
+      [
+       -122.440183,
+       47.502127
+      ],
+      [
+       -122.440887,
+       47.435725
+      ],
+      [
+       -122.372382,
+       47.43537
+      ]
+     ]
+    ]
+   },
+   "_msft:etag": "3b36f5d1-330c-4b98-8fd6-010e815b40f0",
+   "collection": "naip",
+   "properties": {
+    "gsd": 0.6,
+    "datetime": "2023-10-07T16:00:00Z",
+    "naip:year": 2023,
+    "proj:bbox": [
+     542160.0,
+     5253738.0,
+     547326.0,
+     5261118.0
+    ],
+    "proj:epsg": 26910,
+    "providers": [
+     {
+      "url": "https://www.fsa.usda.gov/programs-and-services/aerial-photography/imagery-programs/naip-imagery/",
+      "name": "USDA Farm Service Agency",
+      "roles": [
+       "producer",
+       "licensor"
+      ]
+     }
+    ],
+    "naip:state": "wa",
+    "proj:shape": [
+     12300,
+     8610
+    ],
+    "proj:centroid": {
+     "lat": 47.46876,
+     "lon": -122.40626
+    },
+    "proj:transform": [
+     0.6,
+     0.0,
+     542160.0,
+     0.0,
+     -0.6,
+     5261118.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   },
+   "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/projection/v1.0.0/schema.json"
+   ],
+   "stac_version": "1.0.0"
+  },
+  {
+   "id": "wa_m_4712231_sw_10_060_20231007_20240209",
+   "bbox": [
+    -122.25357,
+    47.497735,
+    -122.183874,
+    47.564764
+   ],
+   "type": "Feature",
+   "links": [
+    {
+     "rel": "collection",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+     "rel": "parent",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+     "rel": "root",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+    },
+    {
+     "rel": "self",
+     "type": "application/geo+json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/wa_m_4712231_sw_10_060_20231007_20240209"
+    },
+    {
+     "rel": "preview",
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/map?collection=naip&item=wa_m_4712231_sw_10_060_20231007_20240209",
+     "type": "text/html",
+     "title": "Map of item"
+    }
+   ],
+   "assets": {
+    "image": {
+     "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712231_sw_10_060_20231007_20240209.tif",
+     "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+     "roles": [
+      "data"
+     ],
+     "title": "RGBIR COG tile",
+     "eo:bands": [
+      {
+       "name": "Red",
+       "common_name": "red"
+      },
+      {
+       "name": "Green",
+       "common_name": "green"
+      },
+      {
+       "name": "Blue",
+       "common_name": "blue"
+      },
+      {
+       "name": "NIR",
+       "common_name": "nir",
+       "description": "near-infrared"
+      }
+     ]
+    },
+    "tilejson": {
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json?collection=naip&item=wa_m_4712231_sw_10_060_20231007_20240209&assets=image&asset_bidx=image%7C1%2C2%2C3",
+     "type": "application/json",
+     "roles": [
+      "tiles"
+     ],
+     "title": "TileJSON with default rendering"
+    },
+    "thumbnail": {
+     "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712231_sw_10_060_20231007_20240209.200.jpg",
+     "type": "image/jpeg",
+     "roles": [
+      "thumbnail"
+     ],
+     "title": "Thumbnail"
+    },
+    "rendered_preview": {
+     "rel": "preview",
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=naip&item=wa_m_4712231_sw_10_060_20231007_20240209&assets=image&asset_bidx=image%7C1%2C2%2C3",
+     "type": "image/png",
+     "roles": [
+      "overview"
+     ],
+     "title": "Rendered preview"
+    }
+   },
+   "_msft:ts": "2026-10-17T15:58:59.116588Z",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.184906,
+       47.497735
+      ],
+      [
+       -122.183874,
+       47.564295
+      ],
+      [
+       -122.252625,
+       47.564764
+      ],
+      [
+       -122.25357,
+       47.498203
+      ],
+      [
+       -122.184906,
+       47.497735
+      ]
+     ]
+    ]
+   },
+   "_msft:etag": "ff611665-3f1c-4a01-bc06-a05437b60642",
+   "collection": "naip",
+   "properties": {
+    "gsd": 0.6,
+    "datetime": "2023-10-07T16:00:00Z",
+    "naip:year": 2023,
+    "proj:bbox": [
+     556218.0,
+     5260800.0,
+     561390.0,
+     5268198.0
+    ],
+    "proj:epsg": 26910,
+    "providers": [
+     {
+      "url": "https://www.fsa.usda.gov/programs-and-services/aerial-photography/imagery-programs/naip-imagery/",
+      "name": "USDA Farm Service Agency",
+      "roles": [
+       "producer",
+       "licensor"
+      ]
+     }
+    ],
+    "naip:state": "wa",
+    "proj:shape": [
+     12330,
+     8620
+    ],
+    "proj:centroid": {
+     "lat": 47.53126,
+     "lon": -122.21874
+    },
+    "proj:transform": [
+     0.6,
+     0.0,
+     556218.0,
+     0.0,
+     -0.6,
+     5268198.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   },
+   "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/projection/v1.0.0/schema.json"
+   ],
+   "stac_version": "1.0.0"
+  },
+  {
+   "id": "wa_m_4712231_nw_10_060_20231007_20240209",
+   "bbox": [
+    -122.25356,
+    47.560253,
+    -122.18386,
+    47.627227
+   ],
+   "type": "Feature",
+   "links": [
+    {
+     "rel": "collection",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+     "rel": "parent",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+     "rel": "root",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+    },
+    {
+     "rel": "self",
+     "type": "application/geo+json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/wa_m_4712231_nw_10_060_20231007_20240209"
+    },
+    {
+     "rel": "preview",
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/map?collection=naip&item=wa_m_4712231_nw_10_060_20231007_20240209",
+     "type": "text/html",
+     "title": "Map of item"
+    }
+   ],
+   "assets": {
+    "image": {
+     "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712231_nw_10_060_20231007_20240209.tif",
+     "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+     "roles": [
+      "data"
+     ],
+     "title": "RGBIR COG tile",
+     "eo:bands": [
+      {
+       "name": "Red",
+       "common_name": "red"
+      },
+      {
+       "name": "Green",
+       "common_name": "green"
+      },
+      {
+       "name": "Blue",
+       "common_name": "blue"
+      },
+      {
+       "name": "NIR",
+       "common_name": "nir",
+       "description": "near-infrared"
+      }
+     ]
+    },
+    "tilejson": {
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json?collection=naip&item=wa_m_4712231_nw_10_060_20231007_20240209&assets=image&asset_bidx=image%7C1%2C2%2C3",
+     "type": "application/json",
+     "roles": [
+      "tiles"
+     ],
+     "title": "TileJSON with default rendering"
+    },
+    "thumbnail": {
+     "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712231_nw_10_060_20231007_20240209.200.jpg",
+     "type": "image/jpeg",
+     "roles": [
+      "thumbnail"
+     ],
+     "title": "Thumbnail"
+    },
+    "rendered_preview": {
+     "rel": "preview",
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=naip&item=wa_m_4712231_nw_10_060_20231007_20240209&assets=image&asset_bidx=image%7C1%2C2%2C3",
+     "type": "image/png",
+     "roles": [
+      "overview"
+     ],
+     "title": "Rendered preview"
+    }
+   },
+   "_msft:ts": "2026-10-17T15:58:59.010731Z",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.184894,
+       47.560253
+      ],
+      [
+       -122.18386,
+       47.626759
+      ],
+      [
+       -122.252613,
+       47.627227
+      ],
+      [
+       -122.25356,
+       47.560721
+      ],
+      [
+       -122.184894,
+       47.560253
+      ]
+     ]
+    ]
+   },
+   "_msft:etag": "d6c7ad93-09e2-4dd8-b780-af400ef8cf76",
+   "collection": "naip",
+   "properties": {
+    "gsd": 0.6,
+    "datetime": "2023-10-07T16:00:00Z",
+    "naip:year": 2023,
+    "proj:bbox": [
+     556152.0,
+     5267748.0,
+     561318.0,
+     5275140.0
+    ],
+    "proj:epsg": 26910,
+    "providers": [
+     {
+      "url": "https://www.fsa.usda.gov/programs-and-services/aerial-photography/imagery-programs/naip-imagery/",
+      "name": "USDA Farm Service Agency",
+      "roles": [
+       "producer",
+       "licensor"
+      ]
+     }
+    ],
+    "naip:state": "wa",
+    "proj:shape": [
+     12320,
+     8610
+    ],
+    "proj:centroid": {
+     "lat": 47.59375,
+     "lon": -122.21873
+    },
+    "proj:transform": [
+     0.6,
+     0.0,
+     556152.0,
+     0.0,
+     -0.6,
+     5275140.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   },
+   "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/projection/v1.0.0/schema.json"
+   ],
+   "stac_version": "1.0.0"
+  },
+  {
+   "id": "wa_m_4712230_sw_10_060_20231007_20240209",
+   "bbox": [
+    -122.378405,
+    47.4978,
+    -122.309025,
+    47.5647
+   ],
+   "type": "Feature",
+   "links": [
+    {
+     "rel": "collection",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+     "rel": "parent",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+     "rel": "root",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+    },
+    {
+     "rel": "self",
+     "type": "application/geo+json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/wa_m_4712230_sw_10_060_20231007_20240209"
+    },
+    {
+     "rel": "preview",
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/map?collection=naip&item=wa_m_4712230_sw_10_060_20231007_20240209",
+     "type": "text/html",
+     "title": "Map of item"
+    }
+   ],
+   "assets": {
+    "image": {
+     "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712230_sw_10_060_20231007_20240209.tif",
+     "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+     "roles": [
+      "data"
+     ],
+     "title": "RGBIR COG tile",
+     "eo:bands": [
+      {
+       "name": "Red",
+       "common_name": "red"
+      },
+      {
+       "name": "Green",
+       "common_name": "green"
+      },
+      {
+       "name": "Blue",
+       "common_name": "blue"
+      },
+      {
+       "name": "NIR",
+       "common_name": "nir",
+       "description": "near-infrared"
+      }
+     ]
+    },
+    "tilejson": {
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json?collection=naip&item=wa_m_4712230_sw_10_060_20231007_20240209&assets=image&asset_bidx=image%7C1%2C2%2C3",
+     "type": "application/json",
+     "roles": [
+      "tiles"
+     ],
+     "title": "TileJSON with default rendering"
+    },
+    "thumbnail": {
+     "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712230_sw_10_060_20231007_20240209.200.jpg",
+     "type": "image/jpeg",
+     "roles": [
+      "thumbnail"
+     ],
+     "title": "Thumbnail"
+    },
+    "rendered_preview": {
+     "rel": "preview",
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=naip&item=wa_m_4712230_sw_10_060_20231007_20240209&assets=image&asset_bidx=image%7C1%2C2%2C3",
+     "type": "image/png",
+     "roles": [
+      "overview"
+     ],
+     "title": "Rendered preview"
+    }
+   },
+   "_msft:ts": "2026-10-17T15:58:59.667037Z",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.309898,
+       47.4978
+      ],
+      [
+       -122.309025,
+       47.564308
+      ],
+      [
+       -122.377618,
+       47.5647
+      ],
+      [
+       -122.378405,
+       47.498192
+      ],
+      [
+       -122.309898,
+       47.4978
+      ]
+     ]
+    ]
+   },
+   "_msft:etag": "2c506234-b266-4113-afaf-4cf01b7aa879",
+   "collection": "naip",
+   "properties": {
+    "gsd": 0.6,
+    "datetime": "2023-10-07T16:00:00Z",
+    "naip:year": 2023,
+    "proj:bbox": [
+     546816.0,
+     5260716.0,
+     551976.0,
+     5268108.0
+    ],
+    "proj:epsg": 26910,
+    "providers": [
+     {
+      "url": "https://www.fsa.usda.gov/programs-and-services/aerial-photography/imagery-programs/naip-imagery/",
+      "name": "USDA Farm Service Agency",
+      "roles": [
+       "producer",
+       "licensor"
+      ]
+     }
+    ],
+    "naip:state": "wa",
+    "proj:shape": [
+     12320,
+     8600
+    ],
+    "proj:centroid": {
+     "lat": 47.53126,
+     "lon": -122.34374
+    },
+    "proj:transform": [
+     0.6,
+     0.0,
+     546816.0,
+     0.0,
+     -0.6,
+     5268108.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   },
+   "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/projection/v1.0.0/schema.json"
+   ],
+   "stac_version": "1.0.0"
+  },
+  {
+   "id": "wa_m_4712230_se_10_060_20231007_20240209",
+   "bbox": [
+    -122.316027,
+    47.497784,
+    -122.24641,
+    47.564722
+   ],
+   "type": "Feature",
+   "links": [
+    {
+     "rel": "collection",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+     "rel": "parent",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+     "rel": "root",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+    },
+    {
+     "rel": "self",
+     "type": "application/geo+json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/wa_m_4712230_se_10_060_20231007_20240209"
+    },
+    {
+     "rel": "preview",
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/map?collection=naip&item=wa_m_4712230_se_10_060_20231007_20240209",
+     "type": "text/html",
+     "title": "Map of item"
+    }
+   ],
+   "assets": {
+    "image": {
+     "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712230_se_10_060_20231007_20240209.tif",
+     "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+     "roles": [
+      "data"
+     ],
+     "title": "RGBIR COG tile",
+     "eo:bands": [
+      {
+       "name": "Red",
+       "common_name": "red"
+      },
+      {
+       "name": "Green",
+       "common_name": "green"
+      },
+      {
+       "name": "Blue",
+       "common_name": "blue"
+      },
+      {
+       "name": "NIR",
+       "common_name": "nir",
+       "description": "near-infrared"
+      }
+     ]
+    },
+    "tilejson": {
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json?collection=naip&item=wa_m_4712230_se_10_060_20231007_20240209&assets=image&asset_bidx=image%7C1%2C2%2C3",
+     "type": "application/json",
+     "roles": [
+      "tiles"
+     ],
+     "title": "TileJSON with default rendering"
+    },
+    "thumbnail": {
+     "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712230_se_10_060_20231007_20240209.200.jpg",
+     "type": "image/jpeg",
+     "roles": [
+      "thumbnail"
+     ],
+     "title": "Thumbnail"
+    },
+    "rendered_preview": {
+     "rel": "preview",
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=naip&item=wa_m_4712230_se_10_060_20231007_20240209&assets=image&asset_bidx=image%7C1%2C2%2C3",
+     "type": "image/png",
+     "roles": [
+      "overview"
+     ],
+     "title": "Rendered preview"
+    }
+   },
+   "_msft:ts": "2026-10-17T15:58:59.917163Z",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.247362,
+       47.497784
+      ],
+      [
+       -122.24641,
+       47.564291
+      ],
+      [
+       -122.315162,
+       47.564722
+      ],
+      [
+       -122.316027,
+       47.498215
+      ],
+      [
+       -122.247362,
+       47.497784
+      ]
+     ]
+    ]
+   },
+   "_msft:etag": "9bd828cc-dc98-49a8-ba52-2bca983aab43",
+   "collection": "naip",
+   "properties": {
+    "gsd": 0.6,
+    "datetime": "2023-10-07T16:00:00Z",
+    "naip:year": 2023,
+    "proj:bbox": [
+     551514.0,
+     5260758.0,
+     556686.0,
+     5268150.0
+    ],
+    "proj:epsg": 26910,
+    "providers": [
+     {
+      "url": "https://www.fsa.usda.gov/programs-and-services/aerial-photography/imagery-programs/naip-imagery/",
+      "name": "USDA Farm Service Agency",
+      "roles": [
+       "producer",
+       "licensor"
+      ]
+     }
+    ],
+    "naip:state": "wa",
+    "proj:shape": [
+     12320,
+     8620
+    ],
+    "proj:centroid": {
+     "lat": 47.53126,
+     "lon": -122.28124
+    },
+    "proj:transform": [
+     0.6,
+     0.0,
+     551514.0,
+     0.0,
+     -0.6,
+     5268150.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   },
+   "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/projection/v1.0.0/schema.json"
+   ],
+   "stac_version": "1.0.0"
+  },
+  {
+   "id": "wa_m_4712230_nw_10_060_20231007_20240209",
+   "bbox": [
+    -122.378463,
+    47.560318,
+    -122.309001,
+    47.627164
+   ],
+   "type": "Feature",
+   "links": [
+    {
+     "rel": "collection",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+     "rel": "parent",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+     "rel": "root",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+    },
+    {
+     "rel": "self",
+     "type": "application/geo+json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/wa_m_4712230_nw_10_060_20231007_20240209"
+    },
+    {
+     "rel": "preview",
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/map?collection=naip&item=wa_m_4712230_nw_10_060_20231007_20240209",
+     "type": "text/html",
+     "title": "Map of item"
+    }
+   ],
+   "assets": {
+    "image": {
+     "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712230_nw_10_060_20231007_20240209.tif",
+     "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+     "roles": [
+      "data"
+     ],
+     "title": "RGBIR COG tile",
+     "eo:bands": [
+      {
+       "name": "Red",
+       "common_name": "red"
+      },
+      {
+       "name": "Green",
+       "common_name": "green"
+      },
+      {
+       "name": "Blue",
+       "common_name": "blue"
+      },
+      {
+       "name": "NIR",
+       "common_name": "nir",
+       "description": "near-infrared"
+      }
+     ]
+    },
+    "tilejson": {
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json?collection=naip&item=wa_m_4712230_nw_10_060_20231007_20240209&assets=image&asset_bidx=image%7C1%2C2%2C3",
+     "type": "application/json",
+     "roles": [
+      "tiles"
+     ],
+     "title": "TileJSON with default rendering"
+    },
+    "thumbnail": {
+     "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712230_nw_10_060_20231007_20240209.200.jpg",
+     "type": "image/jpeg",
+     "roles": [
+      "thumbnail"
+     ],
+     "title": "Thumbnail"
+    },
+    "rendered_preview": {
+     "rel": "preview",
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=naip&item=wa_m_4712230_nw_10_060_20231007_20240209&assets=image&asset_bidx=image%7C1%2C2%2C3",
+     "type": "image/png",
+     "roles": [
+      "overview"
+     ],
+     "title": "Rendered preview"
+    }
+   },
+   "_msft:ts": "2026-10-17T15:59:00.026951Z",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.309875,
+       47.560318
+      ],
+      [
+       -122.309001,
+       47.626771
+      ],
+      [
+       -122.377676,
+       47.627164
+      ],
+      [
+       -122.378463,
+       47.56071
+      ],
+      [
+       -122.309875,
+       47.560318
+      ]
+     ]
+    ]
+   },
+   "_msft:etag": "89f02c04-359f-423e-b315-8c2f5c9e0cb1",
+   "collection": "naip",
+   "properties": {
+    "gsd": 0.6,
+    "datetime": "2023-10-07T16:00:00Z",
+    "naip:year": 2023,
+    "proj:bbox": [
+     546756.0,
+     5267664.0,
+     551916.0,
+     5275050.0
+    ],
+    "proj:epsg": 26910,
+    "providers": [
+     {
+      "url": "https://www.fsa.usda.gov/programs-and-services/aerial-photography/imagery-programs/naip-imagery/",
+      "name": "USDA Farm Service Agency",
+      "roles": [
+       "producer",
+       "licensor"
+      ]
+     }
+    ],
+    "naip:state": "wa",
+    "proj:shape": [
+     12310,
+     8600
+    ],
+    "proj:centroid": {
+     "lat": 47.59375,
+     "lon": -122.34375
+    },
+    "proj:transform": [
+     0.6,
+     0.0,
+     546756.0,
+     0.0,
+     -0.6,
+     5275050.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   },
+   "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/projection/v1.0.0/schema.json"
+   ],
+   "stac_version": "1.0.0"
+  },
+  {
+   "id": "wa_m_4712230_ne_10_060_20231007_20240209",
+   "bbox": [
+    -122.316011,
+    47.560302,
+    -122.24639,
+    47.62724
+   ],
+   "type": "Feature",
+   "links": [
+    {
+     "rel": "collection",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+     "rel": "parent",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+     "rel": "root",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+    },
+    {
+     "rel": "self",
+     "type": "application/geo+json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/wa_m_4712230_ne_10_060_20231007_20240209"
+    },
+    {
+     "rel": "preview",
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/map?collection=naip&item=wa_m_4712230_ne_10_060_20231007_20240209",
+     "type": "text/html",
+     "title": "Map of item"
+    }
+   ],
+   "assets": {
+    "image": {
+     "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712230_ne_10_060_20231007_20240209.tif",
+     "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+     "roles": [
+      "data"
+     ],
+     "title": "RGBIR COG tile",
+     "eo:bands": [
+      {
+       "name": "Red",
+       "common_name": "red"
+      },
+      {
+       "name": "Green",
+       "common_name": "green"
+      },
+      {
+       "name": "Blue",
+       "common_name": "blue"
+      },
+      {
+       "name": "NIR",
+       "common_name": "nir",
+       "description": "near-infrared"
+      }
+     ]
+    },
+    "tilejson": {
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json?collection=naip&item=wa_m_4712230_ne_10_060_20231007_20240209&assets=image&asset_bidx=image%7C1%2C2%2C3",
+     "type": "application/json",
+     "roles": [
+      "tiles"
+     ],
+     "title": "TileJSON with default rendering"
+    },
+    "thumbnail": {
+     "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712230_ne_10_060_20231007_20240209.200.jpg",
+     "type": "image/jpeg",
+     "roles": [
+      "thumbnail"
+     ],
+     "title": "Thumbnail"
+    },
+    "rendered_preview": {
+     "rel": "preview",
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=naip&item=wa_m_4712230_ne_10_060_20231007_20240209&assets=image&asset_bidx=image%7C1%2C2%2C3",
+     "type": "image/png",
+     "roles": [
+      "overview"
+     ],
+     "title": "Rendered preview"
+    }
+   },
+   "_msft:ts": "2026-10-17T15:58:59.785510Z",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.247344,
+       47.560302
+      ],
+      [
+       -122.24639,
+       47.626809
+      ],
+      [
+       -122.315144,
+       47.62724
+      ],
+      [
+       -122.316011,
+       47.560732
+      ],
+      [
+       -122.247344,
+       47.560302
+      ]
+     ]
+    ]
+   },
+   "_msft:etag": "1ced2a67-8fd1-4889-b73a-a62afa418e31",
+   "collection": "naip",
+   "properties": {
+    "gsd": 0.6,
+    "datetime": "2023-10-07T16:00:00Z",
+    "naip:year": 2023,
+    "proj:bbox": [
+     551454.0,
+     5267706.0,
+     556620.0,
+     5275098.0
+    ],
+    "proj:epsg": 26910,
+    "providers": [
+     {
+      "url": "https://www.fsa.usda.gov/programs-and-services/aerial-photography/imagery-programs/naip-imagery/",
+      "name": "USDA Farm Service Agency",
+      "roles": [
+       "producer",
+       "licensor"
+      ]
+     }
+    ],
+    "naip:state": "wa",
+    "proj:shape": [
+     12320,
+     8610
+    ],
+    "proj:centroid": {
+     "lat": 47.59378,
+     "lon": -122.28122
+    },
+    "proj:transform": [
+     0.6,
+     0.0,
+     551454.0,
+     0.0,
+     -0.6,
+     5275098.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   },
+   "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/projection/v1.0.0/schema.json"
+   ],
+   "stac_version": "1.0.0"
+  },
+  {
+   "id": "wa_m_4712229_sw_10_060_20231007_20240209",
+   "bbox": [
+    -122.503319,
+    47.49789,
+    -122.434176,
+    47.564609
+   ],
+   "type": "Feature",
+   "links": [
+    {
+     "rel": "collection",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+     "rel": "parent",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+     "rel": "root",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+    },
+    {
+     "rel": "self",
+     "type": "application/geo+json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/wa_m_4712229_sw_10_060_20231007_20240209"
+    },
+    {
+     "rel": "preview",
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/map?collection=naip&item=wa_m_4712229_sw_10_060_20231007_20240209",
+     "type": "text/html",
+     "title": "Map of item"
+    }
+   ],
+   "assets": {
+    "image": {
+     "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712229_sw_10_060_20231007_20240209.tif",
+     "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+     "roles": [
+      "data"
+     ],
+     "title": "RGBIR COG tile",
+     "eo:bands": [
+      {
+       "name": "Red",
+       "common_name": "red"
+      },
+      {
+       "name": "Green",
+       "common_name": "green"
+      },
+      {
+       "name": "Blue",
+       "common_name": "blue"
+      },
+      {
+       "name": "NIR",
+       "common_name": "nir",
+       "description": "near-infrared"
+      }
+     ]
+    },
+    "tilejson": {
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json?collection=naip&item=wa_m_4712229_sw_10_060_20231007_20240209&assets=image&asset_bidx=image%7C1%2C2%2C3",
+     "type": "application/json",
+     "roles": [
+      "tiles"
+     ],
+     "title": "TileJSON with default rendering"
+    },
+    "thumbnail": {
+     "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712229_sw_10_060_20231007_20240209.200.jpg",
+     "type": "image/jpeg",
+     "roles": [
+      "thumbnail"
+     ],
+     "title": "Thumbnail"
+    },
+    "rendered_preview": {
+     "rel": "preview",
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=naip&item=wa_m_4712229_sw_10_060_20231007_20240209&assets=image&asset_bidx=image%7C1%2C2%2C3",
+     "type": "image/png",
+     "roles": [
+      "overview"
+     ],
+     "title": "Rendered preview"
+    }
+   },
+   "_msft:ts": "2026-10-17T15:58:59.637055Z",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.43489,
+       47.49789
+      ],
+      [
+       -122.434176,
+       47.564292
+      ],
+      [
+       -122.502691,
+       47.564609
+      ],
+      [
+       -122.503319,
+       47.498207
+      ],
+      [
+       -122.43489,
+       47.49789
+      ]
+     ]
+    ]
+   },
+   "_msft:etag": "4e300397-66c8-46af-b286-26546cb51029",
+   "collection": "naip",
+   "properties": {
+    "gsd": 0.6,
+    "datetime": "2023-10-07T16:00:00Z",
+    "naip:year": 2023,
+    "proj:bbox": [
+     537408.0,
+     5260650.0,
+     542562.0,
+     5268030.0
+    ],
+    "proj:epsg": 26910,
+    "providers": [
+     {
+      "url": "https://www.fsa.usda.gov/programs-and-services/aerial-photography/imagery-programs/naip-imagery/",
+      "name": "USDA Farm Service Agency",
+      "roles": [
+       "producer",
+       "licensor"
+      ]
+     }
+    ],
+    "naip:state": "wa",
+    "proj:shape": [
+     12300,
+     8590
+    ],
+    "proj:centroid": {
+     "lat": 47.53126,
+     "lon": -122.46877
+    },
+    "proj:transform": [
+     0.6,
+     0.0,
+     537408.0,
+     0.0,
+     -0.6,
+     5268030.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   },
+   "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/projection/v1.0.0/schema.json"
+   ],
+   "stac_version": "1.0.0"
+  },
+  {
+   "id": "wa_m_4712229_se_10_060_20231007_20240209",
+   "bbox": [
+    -122.440862,
+    47.497835,
+    -122.371561,
+    47.564645
+   ],
+   "type": "Feature",
+   "links": [
+    {
+     "rel": "collection",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+     "rel": "parent",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+     "rel": "root",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+    },
+    {
+     "rel": "self",
+     "type": "application/geo+json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/wa_m_4712229_se_10_060_20231007_20240209"
+    },
+    {
+     "rel": "preview",
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/map?collection=naip&item=wa_m_4712229_se_10_060_20231007_20240209",
+     "type": "text/html",
+     "title": "Map of item"
+    }
+   ],
+   "assets": {
+    "image": {
+     "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712229_se_10_060_20231007_20240209.tif",
+     "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+     "roles": [
+      "data"
+     ],
+     "title": "RGBIR COG tile",
+     "eo:bands": [
+      {
+       "name": "Red",
+       "common_name": "red"
+      },
+      {
+       "name": "Green",
+       "common_name": "green"
+      },
+      {
+       "name": "Blue",
+       "common_name": "blue"
+      },
+      {
+       "name": "NIR",
+       "common_name": "nir",
+       "description": "near-infrared"
+      }
+     ]
+    },
+    "tilejson": {
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json?collection=naip&item=wa_m_4712229_se_10_060_20231007_20240209&assets=image&asset_bidx=image%7C1%2C2%2C3",
+     "type": "application/json",
+     "roles": [
+      "tiles"
+     ],
+     "title": "TileJSON with default rendering"
+    },
+    "thumbnail": {
+     "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712229_se_10_060_20231007_20240209.200.jpg",
+     "type": "image/jpeg",
+     "roles": [
+      "thumbnail"
+     ],
+     "title": "Thumbnail"
+    },
+    "rendered_preview": {
+     "rel": "preview",
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=naip&item=wa_m_4712229_se_10_060_20231007_20240209&assets=image&asset_bidx=image%7C1%2C2%2C3",
+     "type": "image/png",
+     "roles": [
+      "overview"
+     ],
+     "title": "Rendered preview"
+    }
+   },
+   "_msft:ts": "2026-10-17T15:58:59.185604Z",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.372354,
+       47.497835
+      ],
+      [
+       -122.371561,
+       47.56429
+      ],
+      [
+       -122.440155,
+       47.564645
+      ],
+      [
+       -122.440862,
+       47.498189
+      ],
+      [
+       -122.372354,
+       47.497835
+      ]
+     ]
+    ]
+   },
+   "_msft:etag": "567adc44-5de7-445b-821e-27c3c722ba5c",
+   "collection": "naip",
+   "properties": {
+    "gsd": 0.6,
+    "datetime": "2023-10-07T16:00:00Z",
+    "naip:year": 2023,
+    "proj:bbox": [
+     542112.0,
+     5260680.0,
+     547272.0,
+     5268066.0
+    ],
+    "proj:epsg": 26910,
+    "providers": [
+     {
+      "url": "https://www.fsa.usda.gov/programs-and-services/aerial-photography/imagery-programs/naip-imagery/",
+      "name": "USDA Farm Service Agency",
+      "roles": [
+       "producer",
+       "licensor"
+      ]
+     }
+    ],
+    "naip:state": "wa",
+    "proj:shape": [
+     12310,
+     8600
+    ],
+    "proj:centroid": {
+     "lat": 47.53125,
+     "lon": -122.40623
+    },
+    "proj:transform": [
+     0.6,
+     0.0,
+     542112.0,
+     0.0,
+     -0.6,
+     5268066.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   },
+   "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/projection/v1.0.0/schema.json"
+   ],
+   "stac_version": "1.0.0"
+  },
+  {
+   "id": "wa_m_4712229_nw_10_060_20231007_20240209",
+   "bbox": [
+    -122.503286,
+    47.560408,
+    -122.434141,
+    47.627126
+   ],
+   "type": "Feature",
+   "links": [
+    {
+     "rel": "collection",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+     "rel": "parent",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+     "rel": "root",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+    },
+    {
+     "rel": "self",
+     "type": "application/geo+json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/wa_m_4712229_nw_10_060_20231007_20240209"
+    },
+    {
+     "rel": "preview",
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/map?collection=naip&item=wa_m_4712229_nw_10_060_20231007_20240209",
+     "type": "text/html",
+     "title": "Map of item"
+    }
+   ],
+   "assets": {
+    "image": {
+     "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712229_nw_10_060_20231007_20240209.tif",
+     "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+     "roles": [
+      "data"
+     ],
+     "title": "RGBIR COG tile",
+     "eo:bands": [
+      {
+       "name": "Red",
+       "common_name": "red"
+      },
+      {
+       "name": "Green",
+       "common_name": "green"
+      },
+      {
+       "name": "Blue",
+       "common_name": "blue"
+      },
+      {
+       "name": "NIR",
+       "common_name": "nir",
+       "description": "near-infrared"
+      }
+     ]
+    },
+    "tilejson": {
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json?collection=naip&item=wa_m_4712229_nw_10_060_20231007_20240209&assets=image&asset_bidx=image%7C1%2C2%2C3",
+     "type": "application/json",
+     "roles": [
+      "tiles"
+     ],
+     "title": "TileJSON with default rendering"
+    },
+    "thumbnail": {
+     "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712229_nw_10_060_20231007_20240209.200.jpg",
+     "type": "image/jpeg",
+     "roles": [
+      "thumbnail"
+     ],
+     "title": "Thumbnail"
+    },
+    "rendered_preview": {
+     "rel": "preview",
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=naip&item=wa_m_4712229_nw_10_060_20231007_20240209&assets=image&asset_bidx=image%7C1%2C2%2C3",
+     "type": "image/png",
+     "roles": [
+      "overview"
+     ],
+     "title": "Rendered preview"
+    }
+   },
+   "_msft:ts": "2026-10-17T15:58:59.437071Z",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.434856,
+       47.560408
+      ],
+      [
+       -122.434141,
+       47.626809
+      ],
+      [
+       -122.502658,
+       47.627126
+      ],
+      [
+       -122.503286,
+       47.560725
+      ],
+      [
+       -122.434856,
+       47.560408
+      ]
+     ]
+    ]
+   },
+   "_msft:etag": "ba82dbb6-dfe8-43b6-a289-2affc342f9bd",
+   "collection": "naip",
+   "properties": {
+    "gsd": 0.6,
+    "datetime": "2023-10-07T16:00:00Z",
+    "naip:year": 2023,
+    "proj:bbox": [
+     537366.0,
+     5267598.0,
+     542514.0,
+     5274978.0
+    ],
+    "proj:epsg": 26910,
+    "providers": [
+     {
+      "url": "https://www.fsa.usda.gov/programs-and-services/aerial-photography/imagery-programs/naip-imagery/",
+      "name": "USDA Farm Service Agency",
+      "roles": [
+       "producer",
+       "licensor"
+      ]
+     }
+    ],
+    "naip:state": "wa",
+    "proj:shape": [
+     12300,
+     8580
+    ],
+    "proj:centroid": {
+     "lat": 47.59377,
+     "lon": -122.46874
+    },
+    "proj:transform": [
+     0.6,
+     0.0,
+     537366.0,
+     0.0,
+     -0.6,
+     5274978.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   },
+   "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/projection/v1.0.0/schema.json"
+   ],
+   "stac_version": "1.0.0"
+  },
+  {
+   "id": "wa_m_4712229_ne_10_060_20231007_20240209",
+   "bbox": [
+    -122.440835,
+    47.560353,
+    -122.371531,
+    47.627162
+   ],
+   "type": "Feature",
+   "links": [
+    {
+     "rel": "collection",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+     "rel": "parent",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+     "rel": "root",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+    },
+    {
+     "rel": "self",
+     "type": "application/geo+json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/wa_m_4712229_ne_10_060_20231007_20240209"
+    },
+    {
+     "rel": "preview",
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/map?collection=naip&item=wa_m_4712229_ne_10_060_20231007_20240209",
+     "type": "text/html",
+     "title": "Map of item"
+    }
+   ],
+   "assets": {
+    "image": {
+     "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712229_ne_10_060_20231007_20240209.tif",
+     "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+     "roles": [
+      "data"
+     ],
+     "title": "RGBIR COG tile",
+     "eo:bands": [
+      {
+       "name": "Red",
+       "common_name": "red"
+      },
+      {
+       "name": "Green",
+       "common_name": "green"
+      },
+      {
+       "name": "Blue",
+       "common_name": "blue"
+      },
+      {
+       "name": "NIR",
+       "common_name": "nir",
+       "description": "near-infrared"
+      }
+     ]
+    },
+    "tilejson": {
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json?collection=naip&item=wa_m_4712229_ne_10_060_20231007_20240209&assets=image&asset_bidx=image%7C1%2C2%2C3",
+     "type": "application/json",
+     "roles": [
+      "tiles"
+     ],
+     "title": "TileJSON with default rendering"
+    },
+    "thumbnail": {
+     "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712229_ne_10_060_20231007_20240209.200.jpg",
+     "type": "image/jpeg",
+     "roles": [
+      "thumbnail"
+     ],
+     "title": "Thumbnail"
+    },
+    "rendered_preview": {
+     "rel": "preview",
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=naip&item=wa_m_4712229_ne_10_060_20231007_20240209&assets=image&asset_bidx=image%7C1%2C2%2C3",
+     "type": "image/png",
+     "roles": [
+      "overview"
+     ],
+     "title": "Rendered preview"
+    }
+   },
+   "_msft:ts": "2026-10-17T15:58:59.727769Z",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.372326,
+       47.560353
+      ],
+      [
+       -122.371531,
+       47.626807
+      ],
+      [
+       -122.440127,
+       47.627162
+      ],
+      [
+       -122.440835,
+       47.560707
+      ],
+      [
+       -122.372326,
+       47.560353
+      ]
+     ]
+    ]
+   },
+   "_msft:etag": "a87535c5-a8f9-4eed-9dca-d39058455f8c",
+   "collection": "naip",
+   "properties": {
+    "gsd": 0.6,
+    "datetime": "2023-10-07T16:00:00Z",
+    "naip:year": 2023,
+    "proj:bbox": [
+     542064.0,
+     5267628.0,
+     547218.0,
+     5275014.0
+    ],
+    "proj:epsg": 26910,
+    "providers": [
+     {
+      "url": "https://www.fsa.usda.gov/programs-and-services/aerial-photography/imagery-programs/naip-imagery/",
+      "name": "USDA Farm Service Agency",
+      "roles": [
+       "producer",
+       "licensor"
+      ]
+     }
+    ],
+    "naip:state": "wa",
+    "proj:shape": [
+     12310,
+     8590
+    ],
+    "proj:centroid": {
+     "lat": 47.59376,
+     "lon": -122.4062
+    },
+    "proj:transform": [
+     0.6,
+     0.0,
+     542064.0,
+     0.0,
+     -0.6,
+     5275014.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   },
+   "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/projection/v1.0.0/schema.json"
+   ],
+   "stac_version": "1.0.0"
+  },
+  {
+   "id": "wa_m_4712223_sw_10_060_20231007_20240209",
+   "bbox": [
+    -122.253628,
+    47.622771,
+    -122.183845,
+    47.689744
+   ],
+   "type": "Feature",
+   "links": [
+    {
+     "rel": "collection",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+     "rel": "parent",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+     "rel": "root",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+    },
+    {
+     "rel": "self",
+     "type": "application/geo+json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/wa_m_4712223_sw_10_060_20231007_20240209"
+    },
+    {
+     "rel": "preview",
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/map?collection=naip&item=wa_m_4712223_sw_10_060_20231007_20240209",
+     "type": "text/html",
+     "title": "Map of item"
+    }
+   ],
+   "assets": {
+    "image": {
+     "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712223_sw_10_060_20231007_20240209.tif",
+     "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+     "roles": [
+      "data"
+     ],
+     "title": "RGBIR COG tile",
+     "eo:bands": [
+      {
+       "name": "Red",
+       "common_name": "red"
+      },
+      {
+       "name": "Green",
+       "common_name": "green"
+      },
+      {
+       "name": "Blue",
+       "common_name": "blue"
+      },
+      {
+       "name": "NIR",
+       "common_name": "nir",
+       "description": "near-infrared"
+      }
+     ]
+    },
+    "tilejson": {
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json?collection=naip&item=wa_m_4712223_sw_10_060_20231007_20240209&assets=image&asset_bidx=image%7C1%2C2%2C3",
+     "type": "application/json",
+     "roles": [
+      "tiles"
+     ],
+     "title": "TileJSON with default rendering"
+    },
+    "thumbnail": {
+     "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712223_sw_10_060_20231007_20240209.200.jpg",
+     "type": "image/jpeg",
+     "roles": [
+      "thumbnail"
+     ],
+     "title": "Thumbnail"
+    },
+    "rendered_preview": {
+     "rel": "preview",
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=naip&item=wa_m_4712223_sw_10_060_20231007_20240209&assets=image&asset_bidx=image%7C1%2C2%2C3",
+     "type": "image/png",
+     "roles": [
+      "overview"
+     ],
+     "title": "Rendered preview"
+    }
+   },
+   "_msft:ts": "2026-10-17T15:58:59.029588Z",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.184881,
+       47.622771
+      ],
+      [
+       -122.183845,
+       47.689275
+      ],
+      [
+       -122.25268,
+       47.689744
+      ],
+      [
+       -122.253628,
+       47.623239
+      ],
+      [
+       -122.184881,
+       47.622771
+      ]
+     ]
+    ]
+   },
+   "_msft:etag": "7f9e317d-9c32-49c3-8ace-574145f8ba6e",
+   "collection": "naip",
+   "properties": {
+    "gsd": 0.6,
+    "datetime": "2023-10-07T16:00:00Z",
+    "naip:year": 2023,
+    "proj:bbox": [
+     556080.0,
+     5274696.0,
+     561246.0,
+     5282088.0
+    ],
+    "proj:epsg": 26910,
+    "providers": [
+     {
+      "url": "https://www.fsa.usda.gov/programs-and-services/aerial-photography/imagery-programs/naip-imagery/",
+      "name": "USDA Farm Service Agency",
+      "roles": [
+       "producer",
+       "licensor"
+      ]
+     }
+    ],
+    "naip:state": "wa",
+    "proj:shape": [
+     12320,
+     8610
+    ],
+    "proj:centroid": {
+     "lat": 47.65626,
+     "lon": -122.21876
+    },
+    "proj:transform": [
+     0.6,
+     0.0,
+     556080.0,
+     0.0,
+     -0.6,
+     5282088.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   },
+   "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/projection/v1.0.0/schema.json"
+   ],
+   "stac_version": "1.0.0"
+  },
+  {
+   "id": "wa_m_4712223_nw_10_060_20231007_20240209",
+   "bbox": [
+    -122.253617,
+    47.685234,
+    -122.183828,
+    47.75226
+   ],
+   "type": "Feature",
+   "links": [
+    {
+     "rel": "collection",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+     "rel": "parent",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+     "rel": "root",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+    },
+    {
+     "rel": "self",
+     "type": "application/geo+json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/wa_m_4712223_nw_10_060_20231007_20240209"
+    },
+    {
+     "rel": "preview",
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/map?collection=naip&item=wa_m_4712223_nw_10_060_20231007_20240209",
+     "type": "text/html",
+     "title": "Map of item"
+    }
+   ],
+   "assets": {
+    "image": {
+     "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712223_nw_10_060_20231007_20240209.tif",
+     "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+     "roles": [
+      "data"
+     ],
+     "title": "RGBIR COG tile",
+     "eo:bands": [
+      {
+       "name": "Red",
+       "common_name": "red"
+      },
+      {
+       "name": "Green",
+       "common_name": "green"
+      },
+      {
+       "name": "Blue",
+       "common_name": "blue"
+      },
+      {
+       "name": "NIR",
+       "common_name": "nir",
+       "description": "near-infrared"
+      }
+     ]
+    },
+    "tilejson": {
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json?collection=naip&item=wa_m_4712223_nw_10_060_20231007_20240209&assets=image&asset_bidx=image%7C1%2C2%2C3",
+     "type": "application/json",
+     "roles": [
+      "tiles"
+     ],
+     "title": "TileJSON with default rendering"
+    },
+    "thumbnail": {
+     "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712223_nw_10_060_20231007_20240209.200.jpg",
+     "type": "image/jpeg",
+     "roles": [
+      "thumbnail"
+     ],
+     "title": "Thumbnail"
+    },
+    "rendered_preview": {
+     "rel": "preview",
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=naip&item=wa_m_4712223_nw_10_060_20231007_20240209&assets=image&asset_bidx=image%7C1%2C2%2C3",
+     "type": "image/png",
+     "roles": [
+      "overview"
+     ],
+     "title": "Rendered preview"
+    }
+   },
+   "_msft:ts": "2026-10-17T15:58:59.349258Z",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.184867,
+       47.685234
+      ],
+      [
+       -122.183828,
+       47.751791
+      ],
+      [
+       -122.252666,
+       47.75226
+      ],
+      [
+       -122.253617,
+       47.685701
+      ],
+      [
+       -122.184867,
+       47.685234
+      ]
+     ]
+    ]
+   },
+   "_msft:etag": "fde76fef-8c2f-47b8-b5c9-28c764350a4d",
+   "collection": "naip",
+   "properties": {
+    "gsd": 0.6,
+    "datetime": "2023-10-07T16:00:00Z",
+    "naip:year": 2023,
+    "proj:bbox": [
+     556014.0,
+     5281638.0,
+     561174.0,
+     5289036.0
+    ],
+    "proj:epsg": 26910,
+    "providers": [
+     {
+      "url": "https://www.fsa.usda.gov/programs-and-services/aerial-photography/imagery-programs/naip-imagery/",
+      "name": "USDA Farm Service Agency",
+      "roles": [
+       "producer",
+       "licensor"
+      ]
+     }
+    ],
+    "naip:state": "wa",
+    "proj:shape": [
+     12330,
+     8600
+    ],
+    "proj:centroid": {
+     "lat": 47.71875,
+     "lon": -122.21874
+    },
+    "proj:transform": [
+     0.6,
+     0.0,
+     556014.0,
+     0.0,
+     -0.6,
+     5289036.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   },
+   "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/projection/v1.0.0/schema.json"
+   ],
+   "stac_version": "1.0.0"
+  },
+  {
+   "id": "wa_m_4712222_sw_10_060_20231007_20240209",
+   "bbox": [
+    -122.378441,
+    47.622835,
+    -122.308975,
+    47.68968
+   ],
+   "type": "Feature",
+   "links": [
+    {
+     "rel": "collection",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+     "rel": "parent",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+     "rel": "root",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+    },
+    {
+     "rel": "self",
+     "type": "application/geo+json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/wa_m_4712222_sw_10_060_20231007_20240209"
+    },
+    {
+     "rel": "preview",
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/map?collection=naip&item=wa_m_4712222_sw_10_060_20231007_20240209",
+     "type": "text/html",
+     "title": "Map of item"
+    }
+   ],
+   "assets": {
+    "image": {
+     "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712222_sw_10_060_20231007_20240209.tif",
+     "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+     "roles": [
+      "data"
+     ],
+     "title": "RGBIR COG tile",
+     "eo:bands": [
+      {
+       "name": "Red",
+       "common_name": "red"
+      },
+      {
+       "name": "Green",
+       "common_name": "green"
+      },
+      {
+       "name": "Blue",
+       "common_name": "blue"
+      },
+      {
+       "name": "NIR",
+       "common_name": "nir",
+       "description": "near-infrared"
+      }
+     ]
+    },
+    "tilejson": {
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json?collection=naip&item=wa_m_4712222_sw_10_060_20231007_20240209&assets=image&asset_bidx=image%7C1%2C2%2C3",
+     "type": "application/json",
+     "roles": [
+      "tiles"
+     ],
+     "title": "TileJSON with default rendering"
+    },
+    "thumbnail": {
+     "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712222_sw_10_060_20231007_20240209.200.jpg",
+     "type": "image/jpeg",
+     "roles": [
+      "thumbnail"
+     ],
+     "title": "Thumbnail"
+    },
+    "rendered_preview": {
+     "rel": "preview",
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=naip&item=wa_m_4712222_sw_10_060_20231007_20240209&assets=image&asset_bidx=image%7C1%2C2%2C3",
+     "type": "image/png",
+     "roles": [
+      "overview"
+     ],
+     "title": "Rendered preview"
+    }
+   },
+   "_msft:ts": "2026-10-17T15:59:00.000392Z",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.309851,
+       47.622835
+      ],
+      [
+       -122.308975,
+       47.689287
+      ],
+      [
+       -122.377652,
+       47.68968
+      ],
+      [
+       -122.378441,
+       47.623227
+      ],
+      [
+       -122.309851,
+       47.622835
+      ]
+     ]
+    ]
+   },
+   "_msft:etag": "b3113681-eff3-4a8c-aab9-ac3a4065a599",
+   "collection": "naip",
+   "properties": {
+    "gsd": 0.6,
+    "datetime": "2023-10-07T16:00:00Z",
+    "naip:year": 2023,
+    "proj:bbox": [
+     546702.0,
+     5274612.0,
+     551856.0,
+     5281998.0
+    ],
+    "proj:epsg": 26910,
+    "providers": [
+     {
+      "url": "https://www.fsa.usda.gov/programs-and-services/aerial-photography/imagery-programs/naip-imagery/",
+      "name": "USDA Farm Service Agency",
+      "roles": [
+       "producer",
+       "licensor"
+      ]
+     }
+    ],
+    "naip:state": "wa",
+    "proj:shape": [
+     12310,
+     8590
+    ],
+    "proj:centroid": {
+     "lat": 47.65626,
+     "lon": -122.34373
+    },
+    "proj:transform": [
+     0.6,
+     0.0,
+     546702.0,
+     0.0,
+     -0.6,
+     5281998.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   },
+   "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/projection/v1.0.0/schema.json"
+   ],
+   "stac_version": "1.0.0"
+  },
+  {
+   "id": "wa_m_4712222_se_10_060_20231007_20240209",
+   "bbox": [
+    -122.315995,
+    47.622766,
+    -122.24637,
+    47.689702
+   ],
+   "type": "Feature",
+   "links": [
+    {
+     "rel": "collection",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+     "rel": "parent",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+     "rel": "root",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+    },
+    {
+     "rel": "self",
+     "type": "application/geo+json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/wa_m_4712222_se_10_060_20231007_20240209"
+    },
+    {
+     "rel": "preview",
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/map?collection=naip&item=wa_m_4712222_se_10_060_20231007_20240209",
+     "type": "text/html",
+     "title": "Map of item"
+    }
+   ],
+   "assets": {
+    "image": {
+     "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712222_se_10_060_20231007_20240209.tif",
+     "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+     "roles": [
+      "data"
+     ],
+     "title": "RGBIR COG tile",
+     "eo:bands": [
+      {
+       "name": "Red",
+       "common_name": "red"
+      },
+      {
+       "name": "Green",
+       "common_name": "green"
+      },
+      {
+       "name": "Blue",
+       "common_name": "blue"
+      },
+      {
+       "name": "NIR",
+       "common_name": "nir",
+       "description": "near-infrared"
+      }
+     ]
+    },
+    "tilejson": {
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json?collection=naip&item=wa_m_4712222_se_10_060_20231007_20240209&assets=image&asset_bidx=image%7C1%2C2%2C3",
+     "type": "application/json",
+     "roles": [
+      "tiles"
+     ],
+     "title": "TileJSON with default rendering"
+    },
+    "thumbnail": {
+     "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712222_se_10_060_20231007_20240209.200.jpg",
+     "type": "image/jpeg",
+     "roles": [
+      "thumbnail"
+     ],
+     "title": "Thumbnail"
+    },
+    "rendered_preview": {
+     "rel": "preview",
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=naip&item=wa_m_4712222_se_10_060_20231007_20240209&assets=image&asset_bidx=image%7C1%2C2%2C3",
+     "type": "image/png",
+     "roles": [
+      "overview"
+     ],
+     "title": "Rendered preview"
+    }
+   },
+   "_msft:ts": "2026-10-17T15:58:59.175394Z",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.247327,
+       47.622766
+      ],
+      [
+       -122.24637,
+       47.689271
+      ],
+      [
+       -122.315126,
+       47.689702
+      ],
+      [
+       -122.315995,
+       47.623196
+      ],
+      [
+       -122.247327,
+       47.622766
+      ]
+     ]
+    ]
+   },
+   "_msft:etag": "1a406e19-721f-4d7d-9dcb-3040bcb13efd",
+   "collection": "naip",
+   "properties": {
+    "gsd": 0.6,
+    "datetime": "2023-10-07T16:00:00Z",
+    "naip:year": 2023,
+    "proj:bbox": [
+     551394.0,
+     5274648.0,
+     556554.0,
+     5282040.0
+    ],
+    "proj:epsg": 26910,
+    "providers": [
+     {
+      "url": "https://www.fsa.usda.gov/programs-and-services/aerial-photography/imagery-programs/naip-imagery/",
+      "name": "USDA Farm Service Agency",
+      "roles": [
+       "producer",
+       "licensor"
+      ]
+     }
+    ],
+    "naip:state": "wa",
+    "proj:shape": [
+     12320,
+     8600
+    ],
+    "proj:centroid": {
+     "lat": 47.65624,
+     "lon": -122.2812
+    },
+    "proj:transform": [
+     0.6,
+     0.0,
+     551394.0,
+     0.0,
+     -0.6,
+     5282040.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   },
+   "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/projection/v1.0.0/schema.json"
+   ],
+   "stac_version": "1.0.0"
+  },
+  {
+   "id": "wa_m_4712222_nw_10_060_20231007_20240209",
+   "bbox": [
+    -122.378419,
+    47.685298,
+    -122.308948,
+    47.752196
+   ],
+   "type": "Feature",
+   "links": [
+    {
+     "rel": "collection",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+     "rel": "parent",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+     "rel": "root",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+    },
+    {
+     "rel": "self",
+     "type": "application/geo+json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/wa_m_4712222_nw_10_060_20231007_20240209"
+    },
+    {
+     "rel": "preview",
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/map?collection=naip&item=wa_m_4712222_nw_10_060_20231007_20240209",
+     "type": "text/html",
+     "title": "Map of item"
+    }
+   ],
+   "assets": {
+    "image": {
+     "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712222_nw_10_060_20231007_20240209.tif",
+     "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+     "roles": [
+      "data"
+     ],
+     "title": "RGBIR COG tile",
+     "eo:bands": [
+      {
+       "name": "Red",
+       "common_name": "red"
+      },
+      {
+       "name": "Green",
+       "common_name": "green"
+      },
+      {
+       "name": "Blue",
+       "common_name": "blue"
+      },
+      {
+       "name": "NIR",
+       "common_name": "nir",
+       "description": "near-infrared"
+      }
+     ]
+    },
+    "tilejson": {
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json?collection=naip&item=wa_m_4712222_nw_10_060_20231007_20240209&assets=image&asset_bidx=image%7C1%2C2%2C3",
+     "type": "application/json",
+     "roles": [
+      "tiles"
+     ],
+     "title": "TileJSON with default rendering"
+    },
+    "thumbnail": {
+     "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712222_nw_10_060_20231007_20240209.200.jpg",
+     "type": "image/jpeg",
+     "roles": [
+      "thumbnail"
+     ],
+     "title": "Thumbnail"
+    },
+    "rendered_preview": {
+     "rel": "preview",
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=naip&item=wa_m_4712222_nw_10_060_20231007_20240209&assets=image&asset_bidx=image%7C1%2C2%2C3",
+     "type": "image/png",
+     "roles": [
+      "overview"
+     ],
+     "title": "Rendered preview"
+    }
+   },
+   "_msft:ts": "2026-10-17T15:58:59.061825Z",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.309827,
+       47.685298
+      ],
+      [
+       -122.308948,
+       47.751803
+      ],
+      [
+       -122.377627,
+       47.752196
+      ],
+      [
+       -122.378419,
+       47.68569
+      ],
+      [
+       -122.309827,
+       47.685298
+      ]
+     ]
+    ]
+   },
+   "_msft:etag": "117d703b-cc27-4fb2-b7b1-79381a1e9e21",
+   "collection": "naip",
+   "properties": {
+    "gsd": 0.6,
+    "datetime": "2023-10-07T16:00:00Z",
+    "naip:year": 2023,
+    "proj:bbox": [
+     546648.0,
+     5281554.0,
+     551796.0,
+     5288946.0
+    ],
+    "proj:epsg": 26910,
+    "providers": [
+     {
+      "url": "https://www.fsa.usda.gov/programs-and-services/aerial-photography/imagery-programs/naip-imagery/",
+      "name": "USDA Farm Service Agency",
+      "roles": [
+       "producer",
+       "licensor"
+      ]
+     }
+    ],
+    "naip:state": "wa",
+    "proj:shape": [
+     12320,
+     8580
+    ],
+    "proj:centroid": {
+     "lat": 47.71875,
+     "lon": -122.34371
+    },
+    "proj:transform": [
+     0.6,
+     0.0,
+     546648.0,
+     0.0,
+     -0.6,
+     5288946.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   },
+   "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/projection/v1.0.0/schema.json"
+   ],
+   "stac_version": "1.0.0"
+  },
+  {
+   "id": "wa_m_4712222_ne_10_060_20231007_20240209",
+   "bbox": [
+    -122.316058,
+    47.685283,
+    -122.246429,
+    47.752218
+   ],
+   "type": "Feature",
+   "links": [
+    {
+     "rel": "collection",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+     "rel": "parent",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+     "rel": "root",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+    },
+    {
+     "rel": "self",
+     "type": "application/geo+json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/wa_m_4712222_ne_10_060_20231007_20240209"
+    },
+    {
+     "rel": "preview",
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/map?collection=naip&item=wa_m_4712222_ne_10_060_20231007_20240209",
+     "type": "text/html",
+     "title": "Map of item"
+    }
+   ],
+   "assets": {
+    "image": {
+     "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712222_ne_10_060_20231007_20240209.tif",
+     "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+     "roles": [
+      "data"
+     ],
+     "title": "RGBIR COG tile",
+     "eo:bands": [
+      {
+       "name": "Red",
+       "common_name": "red"
+      },
+      {
+       "name": "Green",
+       "common_name": "green"
+      },
+      {
+       "name": "Blue",
+       "common_name": "blue"
+      },
+      {
+       "name": "NIR",
+       "common_name": "nir",
+       "description": "near-infrared"
+      }
+     ]
+    },
+    "tilejson": {
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json?collection=naip&item=wa_m_4712222_ne_10_060_20231007_20240209&assets=image&asset_bidx=image%7C1%2C2%2C3",
+     "type": "application/json",
+     "roles": [
+      "tiles"
+     ],
+     "title": "TileJSON with default rendering"
+    },
+    "thumbnail": {
+     "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712222_ne_10_060_20231007_20240209.200.jpg",
+     "type": "image/jpeg",
+     "roles": [
+      "thumbnail"
+     ],
+     "title": "Thumbnail"
+    },
+    "rendered_preview": {
+     "rel": "preview",
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=naip&item=wa_m_4712222_ne_10_060_20231007_20240209&assets=image&asset_bidx=image%7C1%2C2%2C3",
+     "type": "image/png",
+     "roles": [
+      "overview"
+     ],
+     "title": "Rendered preview"
+    }
+   },
+   "_msft:ts": "2026-10-17T15:58:59.380181Z",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.247387,
+       47.685283
+      ],
+      [
+       -122.246429,
+       47.751788
+      ],
+      [
+       -122.315187,
+       47.752218
+      ],
+      [
+       -122.316058,
+       47.685713
+      ],
+      [
+       -122.247387,
+       47.685283
+      ]
+     ]
+    ]
+   },
+   "_msft:etag": "0c2adaff-efd4-4a5a-9504-25eb0692e171",
+   "collection": "naip",
+   "properties": {
+    "gsd": 0.6,
+    "datetime": "2023-10-07T16:00:00Z",
+    "naip:year": 2023,
+    "proj:bbox": [
+     551328.0,
+     5281596.0,
+     556482.0,
+     5288988.0
+    ],
+    "proj:epsg": 26910,
+    "providers": [
+     {
+      "url": "https://www.fsa.usda.gov/programs-and-services/aerial-photography/imagery-programs/naip-imagery/",
+      "name": "USDA Farm Service Agency",
+      "roles": [
+       "producer",
+       "licensor"
+      ]
+     }
+    ],
+    "naip:state": "wa",
+    "proj:shape": [
+     12320,
+     8590
+    ],
+    "proj:centroid": {
+     "lat": 47.71876,
+     "lon": -122.28127
+    },
+    "proj:transform": [
+     0.6,
+     0.0,
+     551328.0,
+     0.0,
+     -0.6,
+     5288988.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   },
+   "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/projection/v1.0.0/schema.json"
+   ],
+   "stac_version": "1.0.0"
+  },
+  {
+   "id": "wa_m_4712221_sw_10_060_20231007_20240209",
+   "bbox": [
+    -122.503254,
+    47.622871,
+    -122.434105,
+    47.689588
+   ],
+   "type": "Feature",
+   "links": [
+    {
+     "rel": "collection",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+     "rel": "parent",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+     "rel": "root",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+    },
+    {
+     "rel": "self",
+     "type": "application/geo+json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/wa_m_4712221_sw_10_060_20231007_20240209"
+    },
+    {
+     "rel": "preview",
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/map?collection=naip&item=wa_m_4712221_sw_10_060_20231007_20240209",
+     "type": "text/html",
+     "title": "Map of item"
+    }
+   ],
+   "assets": {
+    "image": {
+     "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712221_sw_10_060_20231007_20240209.tif",
+     "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+     "roles": [
+      "data"
+     ],
+     "title": "RGBIR COG tile",
+     "eo:bands": [
+      {
+       "name": "Red",
+       "common_name": "red"
+      },
+      {
+       "name": "Green",
+       "common_name": "green"
+      },
+      {
+       "name": "Blue",
+       "common_name": "blue"
+      },
+      {
+       "name": "NIR",
+       "common_name": "nir",
+       "description": "near-infrared"
+      }
+     ]
+    },
+    "tilejson": {
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json?collection=naip&item=wa_m_4712221_sw_10_060_20231007_20240209&assets=image&asset_bidx=image%7C1%2C2%2C3",
+     "type": "application/json",
+     "roles": [
+      "tiles"
+     ],
+     "title": "TileJSON with default rendering"
+    },
+    "thumbnail": {
+     "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712221_sw_10_060_20231007_20240209.200.jpg",
+     "type": "image/jpeg",
+     "roles": [
+      "thumbnail"
+     ],
+     "title": "Thumbnail"
+    },
+    "rendered_preview": {
+     "rel": "preview",
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=naip&item=wa_m_4712221_sw_10_060_20231007_20240209&assets=image&asset_bidx=image%7C1%2C2%2C3",
+     "type": "image/png",
+     "roles": [
+      "overview"
+     ],
+     "title": "Rendered preview"
+    }
+   },
+   "_msft:ts": "2026-10-17T15:58:59.847088Z",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.434822,
+       47.622871
+      ],
+      [
+       -122.434105,
+       47.689271
+      ],
+      [
+       -122.502624,
+       47.689588
+      ],
+      [
+       -122.503254,
+       47.623188
+      ],
+      [
+       -122.434822,
+       47.622871
+      ]
+     ]
+    ]
+   },
+   "_msft:etag": "518cc71c-b410-447e-9663-dd434f9fed96",
+   "collection": "naip",
+   "properties": {
+    "gsd": 0.6,
+    "datetime": "2023-10-07T16:00:00Z",
+    "naip:year": 2023,
+    "proj:bbox": [
+     537324.0,
+     5274540.0,
+     542466.0,
+     5281920.0
+    ],
+    "proj:epsg": 26910,
+    "providers": [
+     {
+      "url": "https://www.fsa.usda.gov/programs-and-services/aerial-photography/imagery-programs/naip-imagery/",
+      "name": "USDA Farm Service Agency",
+      "roles": [
+       "producer",
+       "licensor"
+      ]
+     }
+    ],
+    "naip:state": "wa",
+    "proj:shape": [
+     12300,
+     8570
+    ],
+    "proj:centroid": {
+     "lat": 47.65624,
+     "lon": -122.4687
+    },
+    "proj:transform": [
+     0.6,
+     0.0,
+     537324.0,
+     0.0,
+     -0.6,
+     5281920.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   },
+   "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/projection/v1.0.0/schema.json"
+   ],
+   "stac_version": "1.0.0"
+  },
+  {
+   "id": "wa_m_4712221_se_10_060_20231007_20240209",
+   "bbox": [
+    -122.440887,
+    47.62287,
+    -122.37158,
+    47.689625
+   ],
+   "type": "Feature",
+   "links": [
+    {
+     "rel": "collection",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+     "rel": "parent",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+     "rel": "root",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+    },
+    {
+     "rel": "self",
+     "type": "application/geo+json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/wa_m_4712221_se_10_060_20231007_20240209"
+    },
+    {
+     "rel": "preview",
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/map?collection=naip&item=wa_m_4712221_se_10_060_20231007_20240209",
+     "type": "text/html",
+     "title": "Map of item"
+    }
+   ],
+   "assets": {
+    "image": {
+     "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712221_se_10_060_20231007_20240209.tif",
+     "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+     "roles": [
+      "data"
+     ],
+     "title": "RGBIR COG tile",
+     "eo:bands": [
+      {
+       "name": "Red",
+       "common_name": "red"
+      },
+      {
+       "name": "Green",
+       "common_name": "green"
+      },
+      {
+       "name": "Blue",
+       "common_name": "blue"
+      },
+      {
+       "name": "NIR",
+       "common_name": "nir",
+       "description": "near-infrared"
+      }
+     ]
+    },
+    "tilejson": {
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json?collection=naip&item=wa_m_4712221_se_10_060_20231007_20240209&assets=image&asset_bidx=image%7C1%2C2%2C3",
+     "type": "application/json",
+     "roles": [
+      "tiles"
+     ],
+     "title": "TileJSON with default rendering"
+    },
+    "thumbnail": {
+     "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712221_se_10_060_20231007_20240209.200.jpg",
+     "type": "image/jpeg",
+     "roles": [
+      "thumbnail"
+     ],
+     "title": "Thumbnail"
+    },
+    "rendered_preview": {
+     "rel": "preview",
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=naip&item=wa_m_4712221_se_10_060_20231007_20240209&assets=image&asset_bidx=image%7C1%2C2%2C3",
+     "type": "image/png",
+     "roles": [
+      "overview"
+     ],
+     "title": "Rendered preview"
+    }
+   },
+   "_msft:ts": "2026-10-17T15:58:58.976776Z",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.372377,
+       47.62287
+      ],
+      [
+       -122.37158,
+       47.689269
+      ],
+      [
+       -122.440178,
+       47.689625
+      ],
+      [
+       -122.440887,
+       47.623225
+      ],
+      [
+       -122.372377,
+       47.62287
+      ]
+     ]
+    ]
+   },
+   "_msft:etag": "85392cc2-4fc5-4a06-9c70-14ef645398b2",
+   "collection": "naip",
+   "properties": {
+    "gsd": 0.6,
+    "datetime": "2023-10-07T16:00:00Z",
+    "naip:year": 2023,
+    "proj:bbox": [
+     542010.0,
+     5274576.0,
+     547158.0,
+     5281956.0
+    ],
+    "proj:epsg": 26910,
+    "providers": [
+     {
+      "url": "https://www.fsa.usda.gov/programs-and-services/aerial-photography/imagery-programs/naip-imagery/",
+      "name": "USDA Farm Service Agency",
+      "roles": [
+       "producer",
+       "licensor"
+      ]
+     }
+    ],
+    "naip:state": "wa",
+    "proj:shape": [
+     12300,
+     8580
+    ],
+    "proj:centroid": {
+     "lat": 47.65625,
+     "lon": -122.40626
+    },
+    "proj:transform": [
+     0.6,
+     0.0,
+     542010.0,
+     0.0,
+     -0.6,
+     5281956.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   },
+   "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/projection/v1.0.0/schema.json"
+   ],
+   "stac_version": "1.0.0"
+  },
+  {
+   "id": "wa_m_4712221_nw_10_060_20231007_20240209",
+   "bbox": [
+    -122.5033,
+    47.685388,
+    -122.434148,
+    47.752104
+   ],
+   "type": "Feature",
+   "links": [
+    {
+     "rel": "collection",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+     "rel": "parent",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+     "rel": "root",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+    },
+    {
+     "rel": "self",
+     "type": "application/geo+json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/wa_m_4712221_nw_10_060_20231007_20240209"
+    },
+    {
+     "rel": "preview",
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/map?collection=naip&item=wa_m_4712221_nw_10_060_20231007_20240209",
+     "type": "text/html",
+     "title": "Map of item"
+    }
+   ],
+   "assets": {
+    "image": {
+     "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712221_nw_10_060_20231007_20240209.tif",
+     "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+     "roles": [
+      "data"
+     ],
+     "title": "RGBIR COG tile",
+     "eo:bands": [
+      {
+       "name": "Red",
+       "common_name": "red"
+      },
+      {
+       "name": "Green",
+       "common_name": "green"
+      },
+      {
+       "name": "Blue",
+       "common_name": "blue"
+      },
+      {
+       "name": "NIR",
+       "common_name": "nir",
+       "description": "near-infrared"
+      }
+     ]
+    },
+    "tilejson": {
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json?collection=naip&item=wa_m_4712221_nw_10_060_20231007_20240209&assets=image&asset_bidx=image%7C1%2C2%2C3",
+     "type": "application/json",
+     "roles": [
+      "tiles"
+     ],
+     "title": "TileJSON with default rendering"
+    },
+    "thumbnail": {
+     "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712221_nw_10_060_20231007_20240209.200.jpg",
+     "type": "image/jpeg",
+     "roles": [
+      "thumbnail"
+     ],
+     "title": "Thumbnail"
+    },
+    "rendered_preview": {
+     "rel": "preview",
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=naip&item=wa_m_4712221_nw_10_060_20231007_20240209&assets=image&asset_bidx=image%7C1%2C2%2C3",
+     "type": "image/png",
+     "roles": [
+      "overview"
+     ],
+     "title": "Rendered preview"
+    }
+   },
+   "_msft:ts": "2026-10-17T15:59:00.194226Z",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.434867,
+       47.685388
+      ],
+      [
+       -122.434148,
+       47.751787
+      ],
+      [
+       -122.502669,
+       47.752104
+      ],
+      [
+       -122.5033,
+       47.685704
+      ],
+      [
+       -122.434867,
+       47.685388
+      ]
+     ]
+    ]
+   },
+   "_msft:etag": "a120eaa8-81a5-4283-9373-5144c66c3801",
+   "collection": "naip",
+   "properties": {
+    "gsd": 0.6,
+    "datetime": "2023-10-07T16:00:00Z",
+    "naip:year": 2023,
+    "proj:bbox": [
+     537276.0,
+     5281488.0,
+     542412.0,
+     5288868.0
+    ],
+    "proj:epsg": 26910,
+    "providers": [
+     {
+      "url": "https://www.fsa.usda.gov/programs-and-services/aerial-photography/imagery-programs/naip-imagery/",
+      "name": "USDA Farm Service Agency",
+      "roles": [
+       "producer",
+       "licensor"
+      ]
+     }
+    ],
+    "naip:state": "wa",
+    "proj:shape": [
+     12300,
+     8560
+    ],
+    "proj:centroid": {
+     "lat": 47.71875,
+     "lon": -122.46875
+    },
+    "proj:transform": [
+     0.6,
+     0.0,
+     537276.0,
+     0.0,
+     -0.6,
+     5288868.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   },
+   "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/projection/v1.0.0/schema.json"
+   ],
+   "stac_version": "1.0.0"
+  },
+  {
+   "id": "wa_m_4712221_ne_10_060_20231007_20240209",
+   "bbox": [
+    -122.44086,
+    47.685333,
+    -122.371548,
+    47.75214
+   ],
+   "type": "Feature",
+   "links": [
+    {
+     "rel": "collection",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+     "rel": "parent",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip"
+    },
+    {
+     "rel": "root",
+     "type": "application/json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+    },
+    {
+     "rel": "self",
+     "type": "application/geo+json",
+     "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/wa_m_4712221_ne_10_060_20231007_20240209"
+    },
+    {
+     "rel": "preview",
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/map?collection=naip&item=wa_m_4712221_ne_10_060_20231007_20240209",
+     "type": "text/html",
+     "title": "Map of item"
+    }
+   ],
+   "assets": {
+    "image": {
+     "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712221_ne_10_060_20231007_20240209.tif",
+     "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+     "roles": [
+      "data"
+     ],
+     "title": "RGBIR COG tile",
+     "eo:bands": [
+      {
+       "name": "Red",
+       "common_name": "red"
+      },
+      {
+       "name": "Green",
+       "common_name": "green"
+      },
+      {
+       "name": "Blue",
+       "common_name": "blue"
+      },
+      {
+       "name": "NIR",
+       "common_name": "nir",
+       "description": "near-infrared"
+      }
+     ]
+    },
+    "tilejson": {
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json?collection=naip&item=wa_m_4712221_ne_10_060_20231007_20240209&assets=image&asset_bidx=image%7C1%2C2%2C3",
+     "type": "application/json",
+     "roles": [
+      "tiles"
+     ],
+     "title": "TileJSON with default rendering"
+    },
+    "thumbnail": {
+     "href": "https://naipeuwest.blob.core.windows.net/naip/v002/wa/2023/wa_060cm_2023/47122/m_4712221_ne_10_060_20231007_20240209.200.jpg",
+     "type": "image/jpeg",
+     "roles": [
+      "thumbnail"
+     ],
+     "title": "Thumbnail"
+    },
+    "rendered_preview": {
+     "rel": "preview",
+     "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=naip&item=wa_m_4712221_ne_10_060_20231007_20240209&assets=image&asset_bidx=image%7C1%2C2%2C3",
+     "type": "image/png",
+     "roles": [
+      "overview"
+     ],
+     "title": "Rendered preview"
+    }
+   },
+   "_msft:ts": "2026-10-17T15:58:59.648161Z",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.372347,
+       47.685333
+      ],
+      [
+       -122.371548,
+       47.751785
+      ],
+      [
+       -122.440148,
+       47.75214
+      ],
+      [
+       -122.44086,
+       47.685687
+      ],
+      [
+       -122.372347,
+       47.685333
+      ]
+     ]
+    ]
+   },
+   "_msft:etag": "6c7ac45b-8acb-4e51-8bd1-76cf1776d871",
+   "collection": "naip",
+   "properties": {
+    "gsd": 0.6,
+    "datetime": "2023-10-07T16:00:00Z",
+    "naip:year": 2023,
+    "proj:bbox": [
+     541962.0,
+     5281518.0,
+     547104.0,
+     5288904.0
+    ],
+    "proj:epsg": 26910,
+    "providers": [
+     {
+      "url": "https://www.fsa.usda.gov/programs-and-services/aerial-photography/imagery-programs/naip-imagery/",
+      "name": "USDA Farm Service Agency",
+      "roles": [
+       "producer",
+       "licensor"
+      ]
+     }
+    ],
+    "naip:state": "wa",
+    "proj:shape": [
+     12310,
+     8570
+    ],
+    "proj:centroid": {
+     "lat": 47.71874,
+     "lon": -122.40623
+    },
+    "proj:transform": [
+     0.6,
+     0.0,
+     541962.0,
+     0.0,
+     -0.6,
+     5288904.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   },
+   "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/projection/v1.0.0/schema.json"
+   ],
+   "stac_version": "1.0.0"
+  }
+ ],
+ "numberReturned": 25
+}

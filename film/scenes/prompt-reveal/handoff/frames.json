@@ -1,0 +1,46 @@
+{
+  "status": "parked for Florian",
+  "accepted_current_plan_clip": false,
+  "scene": "prompt-reveal",
+  "frames": {
+    "older-plan-today-look.jpg": {
+      "source_png_sha256": "196f8201eb783cba336f70fb7933f1a610474bec1a6da280ca74e0cbf854299e",
+      "source_size": [
+        2560,
+        1440
+      ],
+      "size": [
+        1920,
+        1080
+      ],
+      "model_commit": "1788abd986283f56e315165dc73e4074fa8b4ea6",
+      "samples": 64,
+      "renderer": "Cycles CPU",
+      "use": "Older-plan lighting/style reference; not current-plan footage; contains DEM spike fixed in current script"
+    },
+    "older-plan-proposed-look.jpg": {
+      "source_png_sha256": "59478e87a63afebfd9c564783eeffa2a72a32fde7c4bd8d40910813346ce0704",
+      "source_size": [
+        2560,
+        1440
+      ],
+      "size": [
+        1920,
+        1080
+      ],
+      "model_commit": "1788abd986283f56e315165dc73e4074fa8b4ea6",
+      "samples": 128,
+      "renderer": "Cycles OptiX / NVIDIA H100",
+      "use": "Older-plan lighting/style reference; not current-plan footage; contains DEM spike fixed in current script"
+    },
+    "typed-prompt-look.jpg": {
+      "derived_from": "older-plan-today-look.jpg",
+      "prompt": "improve seattle, make no mistakes",
+      "use": "Exact prompt/cursor treatment and possible Higgsfield input; older-plan background"
+    }
+  },
+  "current_plan_model_commit": "0f29bc5ef65ac5963fcf021b7543e0bd56d770ba",
+  "current_plan_model_manifest": "current-plan-export.json",
+  "old_clip_status": "16-sample matched/clip superseded; quality-v2 old-plan look proof also superseded after#i134",
+  "geometry_and_safety": "Planning illustration; no casualty or structure-survival claims"
+}

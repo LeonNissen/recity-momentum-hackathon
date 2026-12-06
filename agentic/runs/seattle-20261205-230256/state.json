@@ -1,0 +1,1099 @@
+{
+ "style": {
+  "cap": 350,
+  "site_coverage": 0.5,
+  "max_floors": 8,
+  "green_reserve": 0.1,
+  "freed_land_becomes": "wetland",
+  "freed_dry_land_becomes": "park"
+ },
+ "rules": {
+  "receive_outside": [
+   "flood_river",
+   "flood_coast",
+   "liquefaction",
+   "landslide",
+   "wildfire"
+  ],
+  "margin_cells": 1,
+  "edge_m": 300
+ },
+ "projects": [
+  {
+   "id": "S01",
+   "kind": "shelter",
+   "cell": 29508,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S02",
+   "kind": "shelter",
+   "cell": 16960,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S03",
+   "kind": "shelter",
+   "cell": 27731,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S04",
+   "kind": "shelter",
+   "cell": 48234,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S05",
+   "kind": "shelter",
+   "cell": 18419,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S06",
+   "kind": "shelter",
+   "cell": 27389,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S07",
+   "kind": "shelter",
+   "cell": 42631,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S08",
+   "kind": "shelter",
+   "cell": 30250,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S09",
+   "kind": "shelter",
+   "cell": 37208,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S10",
+   "kind": "shelter",
+   "cell": 42955,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S11",
+   "kind": "shelter",
+   "cell": 14032,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S12",
+   "kind": "shelter",
+   "cell": 36659,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S13",
+   "kind": "shelter",
+   "cell": 50149,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S14",
+   "kind": "shelter",
+   "cell": 16483,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S15",
+   "kind": "shelter",
+   "cell": 22716,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S16",
+   "kind": "shelter",
+   "cell": 3179,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S17",
+   "kind": "shelter",
+   "cell": 8160,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S18",
+   "kind": "shelter",
+   "cell": 19640,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S19",
+   "kind": "shelter",
+   "cell": 46172,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S20",
+   "kind": "shelter",
+   "cell": 21042,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S21",
+   "kind": "shelter",
+   "cell": 14832,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S22",
+   "kind": "shelter",
+   "cell": 31551,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S23",
+   "kind": "shelter",
+   "cell": 10970,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S24",
+   "kind": "shelter",
+   "cell": 44989,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S25",
+   "kind": "shelter",
+   "cell": 13072,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S26",
+   "kind": "shelter",
+   "cell": 10203,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S27",
+   "kind": "shelter",
+   "cell": 2061,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S28",
+   "kind": "shelter",
+   "cell": 24928,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S29",
+   "kind": "shelter",
+   "cell": 4291,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S30",
+   "kind": "shelter",
+   "cell": 41610,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S31",
+   "kind": "shelter",
+   "cell": 51001,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S32",
+   "kind": "shelter",
+   "cell": 25192,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S33",
+   "kind": "shelter",
+   "cell": 9315,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S34",
+   "kind": "shelter",
+   "cell": 20759,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S35",
+   "kind": "shelter",
+   "cell": 15907,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S36",
+   "kind": "shelter",
+   "cell": 7706,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S37",
+   "kind": "shelter",
+   "cell": 20268,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S38",
+   "kind": "shelter",
+   "cell": 13382,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S39",
+   "kind": "shelter",
+   "cell": 11046,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S40",
+   "kind": "shelter",
+   "cell": 6538,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S41",
+   "kind": "shelter",
+   "cell": 7114,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S42",
+   "kind": "shelter",
+   "cell": 13501,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S43",
+   "kind": "shelter",
+   "cell": 10993,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S44",
+   "kind": "shelter",
+   "cell": 5044,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S45",
+   "kind": "shelter",
+   "cell": 603,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S46",
+   "kind": "shelter",
+   "cell": 6515,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S47",
+   "kind": "shelter",
+   "cell": 47051,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S48",
+   "kind": "shelter",
+   "cell": 39660,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S49",
+   "kind": "shelter",
+   "cell": 28666,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S50",
+   "kind": "shelter",
+   "cell": 53163,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S51",
+   "kind": "shelter",
+   "cell": 50007,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S52",
+   "kind": "shelter",
+   "cell": 24359,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S53",
+   "kind": "shelter",
+   "cell": 27368,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S54",
+   "kind": "shelter",
+   "cell": 1235,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S55",
+   "kind": "shelter",
+   "cell": 14377,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S56",
+   "kind": "shelter",
+   "cell": 45840,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S57",
+   "kind": "shelter",
+   "cell": 26771,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S58",
+   "kind": "shelter",
+   "cell": 21674,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S59",
+   "kind": "shelter",
+   "cell": 33761,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S60",
+   "kind": "shelter",
+   "cell": 39310,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S61",
+   "kind": "shelter",
+   "cell": 53533,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S62",
+   "kind": "shelter",
+   "cell": 45653,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S63",
+   "kind": "shelter",
+   "cell": 49443,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S64",
+   "kind": "shelter",
+   "cell": 3889,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S65",
+   "kind": "shelter",
+   "cell": 8882,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S66",
+   "kind": "shelter",
+   "cell": 22583,
+   "by": "siting.py (#i17)",
+   "why": "coverage of all residents",
+   "principles": []
+  },
+  {
+   "id": "S67",
+   "kind": "shelter",
+   "cell": 24967,
+   "by": "siting.py (#i17)",
+   "why": "residents who stay in the landslide or liquefaction zone",
+   "principles": []
+  },
+  {
+   "id": "S68",
+   "kind": "shelter",
+   "cell": 38509,
+   "by": "siting.py (#i17)",
+   "why": "residents who stay in the landslide or liquefaction zone",
+   "principles": []
+  },
+  {
+   "id": "S69",
+   "kind": "shelter",
+   "cell": 24508,
+   "by": "siting.py (#i17)",
+   "why": "residents who stay in the landslide or liquefaction zone",
+   "principles": []
+  },
+  {
+   "id": "S70",
+   "kind": "shelter",
+   "cell": 51722,
+   "by": "siting.py (#i17)",
+   "why": "residents who stay in the landslide or liquefaction zone",
+   "principles": []
+  },
+  {
+   "id": "S71",
+   "kind": "shelter",
+   "cell": 30440,
+   "by": "siting.py (#i17)",
+   "why": "residents who stay in the landslide or liquefaction zone",
+   "principles": []
+  },
+  {
+   "id": "S72",
+   "kind": "shelter",
+   "cell": 39959,
+   "by": "siting.py (#i17)",
+   "why": "residents who stay in the landslide or liquefaction zone",
+   "principles": []
+  },
+  {
+   "id": "S73",
+   "kind": "shelter",
+   "cell": 35717,
+   "by": "siting.py (#i17)",
+   "why": "residents who stay in the landslide or liquefaction zone",
+   "principles": []
+  },
+  {
+   "id": "S74",
+   "kind": "shelter",
+   "cell": 7470,
+   "by": "siting.py (#i17)",
+   "why": "residents who stay in the landslide or liquefaction zone",
+   "principles": []
+  },
+  {
+   "id": "S75",
+   "kind": "shelter",
+   "cell": 44432,
+   "by": "siting.py (#i17)",
+   "why": "residents who stay in the landslide or liquefaction zone",
+   "principles": []
+  },
+  {
+   "id": "S76",
+   "kind": "shelter",
+   "cell": 44019,
+   "by": "siting.py (#i17)",
+   "why": "residents who stay in the landslide or liquefaction zone",
+   "principles": []
+  },
+  {
+   "id": "S77",
+   "kind": "shelter",
+   "cell": 53283,
+   "by": "siting.py (#i17)",
+   "why": "residents who stay in the landslide or liquefaction zone",
+   "principles": []
+  },
+  {
+   "id": "S78",
+   "kind": "shelter",
+   "cell": 4524,
+   "by": "siting.py (#i17)",
+   "why": "residents who stay in the landslide or liquefaction zone",
+   "principles": []
+  },
+  {
+   "id": "S79",
+   "kind": "shelter",
+   "cell": 17512,
+   "by": "siting.py (#i17)",
+   "why": "residents who stay in the landslide or liquefaction zone",
+   "principles": []
+  },
+  {
+   "id": "S80",
+   "kind": "shelter",
+   "cell": 5436,
+   "by": "siting.py (#i17)",
+   "why": "residents who stay in the landslide or liquefaction zone",
+   "principles": []
+  },
+  {
+   "id": "S81",
+   "kind": "shelter",
+   "cell": 23152,
+   "by": "siting.py (#i17)",
+   "why": "residents who stay in the landslide or liquefaction zone",
+   "principles": []
+  },
+  {
+   "id": "S82",
+   "kind": "shelter",
+   "cell": 41026,
+   "by": "siting.py (#i17)",
+   "why": "residents who stay in the landslide or liquefaction zone",
+   "principles": []
+  },
+  {
+   "id": "S83",
+   "kind": "shelter",
+   "cell": 25825,
+   "by": "siting.py (#i17)",
+   "why": "residents who stay in the landslide or liquefaction zone",
+   "principles": []
+  },
+  {
+   "id": "S84",
+   "kind": "shelter",
+   "cell": 19107,
+   "by": "siting.py (#i17)",
+   "why": "residents who stay in the landslide or liquefaction zone",
+   "principles": []
+  },
+  {
+   "id": "S85",
+   "kind": "shelter",
+   "cell": 10322,
+   "by": "siting.py (#i17)",
+   "why": "residents who stay in the landslide or liquefaction zone",
+   "principles": []
+  },
+  {
+   "id": "S86",
+   "kind": "shelter",
+   "cell": 10439,
+   "by": "siting.py (#i17)",
+   "why": "residents who stay in the landslide or liquefaction zone",
+   "principles": []
+  },
+  {
+   "id": "T01",
+   "kind": "transit_stop",
+   "cell": 30413,
+   "by": "siting.py (#i17)",
+   "why": "greedy maximal coverage",
+   "principles": []
+  },
+  {
+   "id": "T02",
+   "kind": "transit_stop",
+   "cell": 28268,
+   "by": "siting.py (#i17)",
+   "why": "greedy maximal coverage",
+   "principles": []
+  },
+  {
+   "id": "T03",
+   "kind": "transit_stop",
+   "cell": 16187,
+   "by": "siting.py (#i17)",
+   "why": "greedy maximal coverage",
+   "principles": []
+  },
+  {
+   "id": "T04",
+   "kind": "transit_stop",
+   "cell": 27758,
+   "by": "siting.py (#i17)",
+   "why": "greedy maximal coverage",
+   "principles": []
+  },
+  {
+   "id": "T05",
+   "kind": "transit_stop",
+   "cell": 49087,
+   "by": "siting.py (#i17)",
+   "why": "greedy maximal coverage",
+   "principles": []
+  },
+  {
+   "id": "T06",
+   "kind": "transit_stop",
+   "cell": 29154,
+   "by": "siting.py (#i17)",
+   "why": "greedy maximal coverage",
+   "principles": []
+  },
+  {
+   "id": "T07",
+   "kind": "transit_stop",
+   "cell": 36656,
+   "by": "siting.py (#i17)",
+   "why": "greedy maximal coverage",
+   "principles": []
+  },
+  {
+   "id": "T08",
+   "kind": "transit_stop",
+   "cell": 18706,
+   "by": "siting.py (#i17)",
+   "why": "greedy maximal coverage",
+   "principles": []
+  },
+  {
+   "id": "T09",
+   "kind": "transit_stop",
+   "cell": 46919,
+   "by": "siting.py (#i17)",
+   "why": "greedy maximal coverage",
+   "principles": []
+  },
+  {
+   "id": "T10",
+   "kind": "transit_stop",
+   "cell": 27557,
+   "by": "siting.py (#i17)",
+   "why": "greedy maximal coverage",
+   "principles": []
+  },
+  {
+   "id": "T11",
+   "kind": "transit_stop",
+   "cell": 42281,
+   "by": "siting.py (#i17)",
+   "why": "greedy maximal coverage",
+   "principles": []
+  },
+  {
+   "id": "T12",
+   "kind": "transit_stop",
+   "cell": 26015,
+   "by": "siting.py (#i17)",
+   "why": "greedy maximal coverage",
+   "principles": []
+  },
+  {
+   "id": "T13",
+   "kind": "transit_stop",
+   "cell": 5067,
+   "by": "siting.py (#i17)",
+   "why": "greedy maximal coverage",
+   "principles": []
+  },
+  {
+   "id": "T14",
+   "kind": "transit_stop",
+   "cell": 11783,
+   "by": "siting.py (#i17)",
+   "why": "greedy maximal coverage",
+   "principles": []
+  },
+  {
+   "id": "T15",
+   "kind": "transit_stop",
+   "cell": 44542,
+   "by": "siting.py (#i17)",
+   "why": "greedy maximal coverage",
+   "principles": []
+  },
+  {
+   "id": "T16",
+   "kind": "transit_stop",
+   "cell": 13848,
+   "by": "siting.py (#i17)",
+   "why": "greedy maximal coverage",
+   "principles": []
+  },
+  {
+   "id": "T17",
+   "kind": "transit_stop",
+   "cell": 23254,
+   "by": "siting.py (#i17)",
+   "why": "greedy maximal coverage",
+   "principles": []
+  },
+  {
+   "id": "T18",
+   "kind": "transit_stop",
+   "cell": 10018,
+   "by": "siting.py (#i17)",
+   "why": "greedy maximal coverage",
+   "principles": []
+  },
+  {
+   "id": "T19",
+   "kind": "transit_stop",
+   "cell": 3523,
+   "by": "siting.py (#i17)",
+   "why": "greedy maximal coverage",
+   "principles": []
+  },
+  {
+   "id": "T20",
+   "kind": "transit_stop",
+   "cell": 20142,
+   "by": "siting.py (#i17)",
+   "why": "greedy maximal coverage",
+   "principles": []
+  },
+  {
+   "id": "T21",
+   "kind": "transit_stop",
+   "cell": 6906,
+   "by": "siting.py (#i17)",
+   "why": "greedy maximal coverage",
+   "principles": []
+  },
+  {
+   "id": "T22",
+   "kind": "transit_stop",
+   "cell": 33966,
+   "by": "siting.py (#i17)",
+   "why": "greedy maximal coverage",
+   "principles": []
+  },
+  {
+   "id": "r1-merge-1",
+   "kind": "transit_stop",
+   "cell": 31547,
+   "by": "integrator:smart+flair",
+   "why": "This is the candidate that adds the most residents in stop reach (4421.6). It has zone_share_max 0.0, so it sits outside every hazard zone. It targets stop_share of 0.1996.",
+   "principles": [
+    "Smart: People Near Frequent Transit (500 m)",
+    "Smart: Transit off the hazard footprint"
+   ]
+  },
+  {
+   "id": "r1-merge-2",
+   "kind": "transit_stop",
+   "cell": 27539,
+   "by": "integrator:smart+flair",
+   "why": "It adds 4039.2 residents in reach in a different part of the city from the first stop, so the two do not overlap much. It has zone_share_max 0.0.",
+   "principles": [
+    "Smart: People Near Frequent Transit (500 m)",
+    "Smart: Transit off the hazard footprint"
+   ]
+  },
+  {
+   "id": "r1-merge-3",
+   "kind": "transit_stop",
+   "cell": 36877,
+   "by": "integrator:smart+flair",
+   "why": "It adds 3712.7 residents in the south of the city, where the other chosen stops do not reach. It has zone_share_max 0.0.",
+   "principles": [
+    "Smart: People Near Frequent Transit (500 m)",
+    "Smart: Transit off the hazard footprint"
+   ]
+  },
+  {
+   "id": "r1-merge-4",
+   "kind": "transit_stop",
+   "cell": 28988,
+   "by": "integrator:smart+flair",
+   "why": "It adds 3290.3 residents on the dense central corridor. It has zone_share_max 0.0.",
+   "principles": [
+    "Smart: Corridors on density",
+    "Smart: People Near Frequent Transit (500 m)"
+   ]
+  },
+  {
+   "id": "r1-merge-5",
+   "kind": "shelter",
+   "cell": 10015,
+   "by": "integrator:smart+flair",
+   "why": "It adds 3237.4 residents within 800 m. It has zone_share_max 0.0, so it is outside every hazard zone. It targets shelter_share of 0.9356.",
+   "principles": [
+    "Smart: Walk to safety in time (800 m)",
+    "Smart: Shelters outside every hazard"
+   ]
+  },
+  {
+   "id": "r1-merge-6",
+   "kind": "shelter",
+   "cell": 16899,
+   "by": "integrator:smart+flair",
+   "why": "It adds 3070.6 residents within 800 m in the west of the city. It has zone_share_max 0.0 and sits away from the first shelter.",
+   "principles": [
+    "Smart: Walk to safety in time (800 m)",
+    "Smart: Shelters outside every hazard"
+   ]
+  },
+  {
+   "id": "r1-merge-7",
+   "kind": "park",
+   "cell": 28464,
+   "by": "integrator:smart+flair",
+   "why": "This is the highest-reach candidate. It has no hazard-zone share and low tree cover, so a new park adds the most shade and green to a dense, treeless area. Make it a sponge garden with a sunken rain basin, so it is a cloudburst park as well as a place to meet. It serves as a 15-minute-city node and a landmark for the area.",
+   "principles": [
+    "F7",
+    "F4",
+    "F13",
+    "F1"
+   ]
+  },
+  {
+   "id": "r1-merge-8",
+   "kind": "park",
+   "cell": 28111,
+   "by": "integrator:smart+flair",
+   "why": "This cell is next to the first park and also hazard-free. Together they form a short green chain that works as a path in Lynch's sense, and it ties the dense blocks to the shared open space. It adds a second activity pocket within walking distance of many homes and doubles as quake-day open ground.",
+   "principles": [
+    "F9",
+    "F1",
+    "F6"
+   ]
+  },
+  {
+   "id": "r2-merge-1",
+   "kind": "transit_stop",
+   "cell": 28453,
+   "by": "integrator:smart+hazard+flair",
+   "why": "It adds the most residents of any stop candidate (2,987.0) and sits on hazard-free ground (zone_share_max 0.0).",
+   "principles": [
+    "Smart: ITDP People Near Frequent Transit",
+    "Smart: Off the hazard footprint"
+   ]
+  },
+  {
+   "id": "r2-merge-2",
+   "kind": "transit_stop",
+   "cell": 17469,
+   "by": "integrator:smart+hazard+flair",
+   "why": "It adds 2,636.5 residents in the north-east, away from the downtown stop. Its zone_share_max is 0.0.",
+   "principles": [
+    "Smart: ITDP People Near Frequent Transit",
+    "Smart: Off the hazard footprint"
+   ]
+  },
+  {
+   "id": "r2-merge-3",
+   "kind": "transit_stop",
+   "cell": 24973,
+   "by": "integrator:smart+hazard+flair",
+   "why": "It adds 2,100.7 residents in the mid-city. Its zone_share_max is 0.0.",
+   "principles": [
+    "Smart: ITDP People Near Frequent Transit",
+    "Smart: Off the hazard footprint"
+   ]
+  },
+  {
+   "id": "r2-merge-4",
+   "kind": "transit_stop",
+   "cell": 47789,
+   "by": "integrator:smart+hazard+flair",
+   "why": "It adds 1,644.7 residents in the south, where no other candidate overlaps it. Its zone_share_max is 0.0.",
+   "principles": [
+    "Smart: ITDP People Near Frequent Transit",
+    "Smart: Off the hazard footprint"
+   ]
+  },
+  {
+   "id": "r2-merge-5",
+   "kind": "transit_stop",
+   "cell": 8622,
+   "by": "integrator:smart+hazard+flair",
+   "why": "It adds 1,533.0 residents in the north. Its zone_share_max is 0.0.",
+   "principles": [
+    "Smart: ITDP People Near Frequent Transit",
+    "Smart: Off the hazard footprint"
+   ]
+  },
+  {
+   "id": "r2-merge-6",
+   "kind": "shelter",
+   "cell": 19901,
+   "by": "integrator:smart+hazard+flair",
+   "why": "Zero-hazard cell (zone_share_max 0.0) with the largest number of added residents served, so it reaches more people who stay in landslide or liquefaction zones. It does not add a building to any zone.",
+   "principles": [
+    "H10",
+    "H1"
+   ]
+  },
+  {
+   "id": "r2-merge-7",
+   "kind": "shelter",
+   "cell": 31526,
+   "by": "integrator:smart+hazard+flair",
+   "why": "It adds 2,793.9 residents in the downtown core. Its zone_share_max is 0.0.",
+   "principles": [
+    "Smart: Walk to safety in time",
+    "Smart: Shelters outside every hazard"
+   ]
+  },
+  {
+   "id": "r2-merge-8",
+   "kind": "shelter",
+   "cell": 13288,
+   "by": "integrator:smart+hazard+flair",
+   "why": "It adds 2,491.0 residents in the north-west, away from the other two shelters. Its zone_share_max is 0.0.",
+   "principles": [
+    "Smart: Walk to safety in time",
+    "Smart: Shelters outside every hazard"
+   ]
+  },
+  {
+   "id": "r2-merge-9",
+   "kind": "shelter",
+   "cell": 18945,
+   "by": "integrator:smart+hazard+flair",
+   "why": "Zero-hazard cell with no tree cover, so no trees are lost. It is the second-largest in residents served, and it adds capacity for zone residents without moving anyone into a hazard.",
+   "principles": [
+    "H10",
+    "H1"
+   ]
+  },
+  {
+   "id": "r2-merge-10",
+   "kind": "park",
+   "cell": 15597,
+   "by": "integrator:smart+hazard+flair",
+   "why": "A northern park gives that district its own green node, and it is a hazard-free cell with no tree loss. Spreading parks beyond the core keeps the city from reading as one centre only.",
+   "principles": [
+    "F1",
+    "F7"
+   ]
+  },
+  {
+   "id": "r2-merge-11",
+   "kind": "park",
+   "cell": 30791,
+   "by": "integrator:smart+hazard+flair",
+   "why": "A south-east park makes a neighbourhood common on hazard-free ground, so the nearby residents can reach green space on foot. It also works as open space after a quake.",
+   "principles": [
+    "F7",
+    "F6"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "seattle_fault": {
+  "typical": [
+   {
+    "t_s": 0.0,
+    "event": "message in; every action starts"
+   },
+   {
+    "t_s": 0.0,
+    "event": "strong shaking starts",
+    "train_speed_kmh": 80.0,
+    "unfinished": [
+     "announce",
+     "open_fire_station_doors",
+     "close_gas_valves",
+     "stop_trains",
+     "hold_substations"
+    ]
+   }
+  ],
+  "best": [
+   {
+    "t_s": 0.0,
+    "event": "message in; every action starts"
+   },
+   {
+    "t_s": 0.0,
+    "event": "strong shaking starts",
+    "train_speed_kmh": 80.0,
+    "unfinished": [
+     "announce",
+     "open_fire_station_doors",
+     "close_gas_valves",
+     "stop_trains",
+     "hold_substations"
+    ]
+   }
+  ]
+ },
+ "deep_intraslab": {
+  "typical": [
+   {
+    "t_s": 0.0,
+    "event": "message in; every action starts"
+   },
+   {
+    "t_s": 1.0,
+    "event": "announce finished"
+   },
+   {
+    "t_s": 2.0,
+    "event": "hold_substations finished"
+   },
+   {
+    "t_s": 7.0,
+    "event": "strong shaking starts",
+    "train_speed_kmh": 47.2,
+    "unfinished": [
+     "open_fire_station_doors",
+     "close_gas_valves",
+     "stop_trains"
+    ]
+   }
+  ],
+  "best": [
+   {
+    "t_s": 0.0,
+    "event": "message in; every action starts"
+   },
+   {
+    "t_s": 1.0,
+    "event": "announce finished"
+   },
+   {
+    "t_s": 2.0,
+    "event": "hold_substations finished"
+   },
+   {
+    "t_s": 10.0,
+    "event": "open_fire_station_doors finished"
+   },
+   {
+    "t_s": 10.0,
+    "event": "close_gas_valves finished"
+   },
+   {
+    "t_s": 12.0,
+    "event": "strong shaking starts",
+    "train_speed_kmh": 23.8,
+    "unfinished": [
+     "stop_trains"
+    ]
+   }
+  ]
+ },
+ "cascadia_m9": {
+  "typical": [
+   {
+    "t_s": 0.0,
+    "event": "message in; every action starts"
+   },
+   {
+    "t_s": 1.0,
+    "event": "announce finished"
+   },
+   {
+    "t_s": 2.0,
+    "event": "hold_substations finished"
+   },
+   {
+    "t_s": 10.0,
+    "event": "open_fire_station_doors finished"
+   },
+   {
+    "t_s": 10.0,
+    "event": "close_gas_valves finished"
+   },
+   {
+    "t_s": 17.094017094017094,
+    "event": "stop_trains finished"
+   },
+   {
+    "t_s": 27.0,
+    "event": "strong shaking starts",
+    "train_speed_kmh": 0.0,
+    "unfinished": []
+   }
+  ],
+  "best": [
+   {
+    "t_s": 0.0,
+    "event": "message in; every action starts"
+   },
+   {
+    "t_s": 1.0,
+    "event": "announce finished"
+   },
+   {
+    "t_s": 2.0,
+    "event": "hold_substations finished"
+   },
+   {
+    "t_s": 10.0,
+    "event": "open_fire_station_doors finished"
+   },
+   {
+    "t_s": 10.0,
+    "event": "close_gas_valves finished"
+   },
+   {
+    "t_s": 17.094017094017094,
+    "event": "stop_trains finished"
+   },
+   {
+    "t_s": 47.0,
+    "event": "strong shaking starts",
+    "train_speed_kmh": 0.0,
+    "unfinished": []
+   }
+  ]
+ }
+}

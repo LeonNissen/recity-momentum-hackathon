@@ -1,0 +1,34 @@
+{
+  "status": "HISTORICAL LOOK/CAMERA REFERENCES; NOT CURRENT #i134 GEOMETRY",
+  "model_commit": "1788abd986283f56e315165dc73e4074fa8b4ea6",
+  "source_glb_sha256": "55205c0003dc8ffdec5566113aba9007575cd133b90b944a280f0c38820face0",
+  "width": 1920,
+  "height": 1080,
+  "samples": 64,
+  "native_fps": 24,
+  "backend": "H100 / OPTIX",
+  "purpose": "Camera/style start-frame references for Florian; use current-plan source for geometry-faithful new footage",
+  "files": [
+    {
+      "file": "historical-plan1788-start.jpg",
+      "frame": 1,
+      "jpeg_sha256": "cfa0945fdcd047b2a5ad94c23c49a5a929e92595401e352a06c8f2e94525ab9d",
+      "bytes": 309523,
+      "source_png_sha256": "344fbfa391ee675510b87ce6f9ff5a4574053858ebb69bfae8637238af813d9a"
+    },
+    {
+      "file": "historical-plan1788-mid.jpg",
+      "frame": 36,
+      "jpeg_sha256": "ce768e6000c758a2333d782f07dd7fc5a767c74b7bfd1f910eb7bad8458f4b53",
+      "bytes": 378624,
+      "source_png_sha256": "11ad57316dbae50111482e4f02df33474ee97dcdd71822ff7a4194ee6995042e"
+    },
+    {
+      "file": "historical-plan1788-end.jpg",
+      "frame": 72,
+      "jpeg_sha256": "6b038416290b6c0625c4d72703c15317f50edb151957521e2bba3fda6fe01322",
+      "bytes": 459209,
+      "source_png_sha256": "75a01eb0b58d9f49cbe3c568411d9830f6e8899ef75e3fe6822f1de1d683a281"
+    }
+  ]
+}

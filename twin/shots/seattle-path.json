@@ -1,0 +1,41 @@
+{
+  "note": "The recorded camera path over Seattle (#i97): the explorer's Fly-through button plays it live, `make film CITY=seattle FILM_ARGS=\"--path\"` renders it. Cues switch the simulations (#i94) and the today/plan view; `show.style` is the style the plan stops, the Fly-through and the explorer show for this city: compact sponge, the team's decision of 5 December (docs/decisions.md); `--style <id>` renders another.",
+  "city": "seattle",
+  "seconds": 180,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "ease": "linear",
+  "labels": false,
+  "show": {
+    "buildingSet": "tiles",
+    "buildingColor": "height",
+    "showScene": false,
+    "showRaster": false,
+    "plan": "today",
+    "style": "compact_sponge"
+  },
+  "keys": [
+    {"t": 0, "name": "Seattle today", "center": [-122.335, 47.61], "zoom": 10.6, "pitch": 30, "bearing": 0},
+    {"t": 20, "name": "Downtown", "center": [-122.335, 47.607], "zoom": 14.2, "pitch": 58, "bearing": -20},
+    {"t": 40, "name": "Duwamish valley: river flood, 1 in 500 years", "center": [-122.325, 47.535], "zoom": 13.4, "pitch": 55, "bearing": 20},
+    {"t": 62, "name": "The same valley in the plan", "center": [-122.32, 47.53], "zoom": 14.3, "pitch": 60, "bearing": 60},
+    {"t": 85, "name": "New homes on safer ground", "center": [-122.283, 47.532], "zoom": 14.3, "pitch": 60, "bearing": 100},
+    {"t": 105, "name": "Evacuation by car to 3 shelters", "center": [-122.341, 47.545], "zoom": 12.9, "pitch": 45, "bearing": 30},
+    {"t": 128, "name": "Evacuation by car to 3 shelters", "center": [-122.341, 47.548], "zoom": 13.1, "pitch": 48, "bearing": 50},
+    {"t": 140, "name": "Grid loss: worst double loss, today", "center": [-122.34, 47.64], "zoom": 11.2, "pitch": 35, "bearing": 10},
+    {"t": 150, "name": "The same loss with seven microgrids", "center": [-122.34, 47.645], "zoom": 11.3, "pitch": 38, "bearing": 0},
+    {"t": 166, "name": "Landslide guardian: the rain of winter 1996-97, day by day", "center": [-122.338, 47.625], "zoom": 11.1, "pitch": 34, "bearing": -6},
+    {"t": 180, "name": "Seattle", "center": [-122.335, 47.61], "zoom": 10.6, "pitch": 30, "bearing": 0}
+  ],
+  "cues": [
+    {"t": 30, "sim": "river", "step": 2},
+    {"t": 54, "sim": null},
+    {"t": 58, "plan": "plan"},
+    {"t": 98, "sim": "evacuation", "run": 0, "rate": 190},
+    {"t": 130, "sim": "grid", "caseIndex": 1, "side": "today"},
+    {"t": 148, "side": "design"},
+    {"t": 162, "sim": "guardian", "rate": 0.9},
+    {"t": 178, "plan": "plan", "sim": "river", "step": 2}
+  ]
+}

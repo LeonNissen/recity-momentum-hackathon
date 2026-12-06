@@ -1,0 +1,282 @@
+{
+  "handoff": "Current-plan native-quality seven-second Blender clip complete after explicit resume; reusable start frames and scripts for Florian, no Felix approval claimed",
+  "no_current_plan_64_sample_start_frame_completed": false,
+  "references": [
+    {
+      "file": "historical-layout-1080-16spp.png",
+      "width": 1920,
+      "height": 1080,
+      "samples": 16,
+      "sha256": "622ca3d28146661706afa3093988ce3a1c4ba6738665f35a4b3880c442111156",
+      "status": "Historical older-plan layout only; toy figures and earlier camera, not the requested final",
+      "approved_start_frame": false,
+      "source_crop": {
+        "source": "/Users/felix/Code/momentum-resilient-city/runs/film/v4-scenes/kids-rain-grove/source/seattle-2080-film.glb",
+        "source_sha256": "76ab0b28643563ee2dcbd0d31b7b929a02aa06f8877b74eb93c77af77a40b166",
+        "centre_model_m": [
+          1200,
+          -2700
+        ],
+        "radius_m": 680,
+        "triangles": 343663,
+        "meshes": 61,
+        "output": "/Users/felix/Code/momentum-resilient-city/runs/film/v4-scenes/kids-rain-grove/model/rain-grove.glb",
+        "bytes": 21316696,
+        "geometry": "Original intersecting triangles and vertex attributes, no invented replacement buildings"
+      }
+    },
+    {
+      "file": "character-rig-scout-640-4spp.png",
+      "width": 640,
+      "height": 360,
+      "samples": 4,
+      "sha256": "b19dd48c3e7bdde43c024f45eff4e0530b3ea8fc9f1b7a95af6b55ed10e3be6e",
+      "status": "Internal normal-proportion fully clothed rig scout; not an approved user-quality frame",
+      "approved_start_frame": false
+    },
+    {
+      "file": "rejected-occlusion-scout-960-2spp.png",
+      "width": 960,
+      "height": 540,
+      "samples": 2,
+      "sha256": "a3db10d3e2c34d66c1b21590d056e7ed9d15176e4dbc67b6f3e1ea90a929199f",
+      "status": "REJECTED: foliage blocks architecture/people and darkens the view; later clearance correction is not rerendered",
+      "approved_start_frame": false,
+      "source_crop": {
+        "source": "/Users/felix/Code/momentum-resilient-city/runs/film/v4-scenes/prompt-reveal/quality-v2/model/seattle-2080.glb",
+        "source_sha256": "55205c0003dc8ffdec5566113aba9007575cd133b90b944a280f0c38820face0",
+        "centre_model_m": [
+          1200,
+          -2700
+        ],
+        "radius_m": 680,
+        "triangles": 316689,
+        "meshes": 62,
+        "output": "/Users/felix/Code/momentum-resilient-city/runs/film/v4-scenes/kids-rain-grove/model-latest/rain-grove.glb",
+        "bytes": 19354044,
+        "geometry": "Original intersecting triangles and vertex attributes, no invented replacement buildings"
+      }
+    },
+    {
+      "file": "current-plan-hero-1080-64spp.jpg",
+      "width": 1920,
+      "height": 1080,
+      "samples": 64,
+      "frame": 1,
+      "sha256": "c90afebd10168bd8a7f05a84080dc87477725363eba2c3587ba863525534130a",
+      "native_png_sha256": "a509c9f18e6a0f4d24b4c9068653b20511243886bb5e524cb192d90303c70c6b",
+      "status": "Current-plan native-quality proof, inspected by this session; JPEG conversion without resize, available to Florian",
+      "approved_start_frame": false,
+      "approval_note": "Quality and composition inspected by Codex; Felix approval not claimed"
+    },
+    {
+      "file": "current-plan-backpacks-1080-64spp.jpg",
+      "width": 1920,
+      "height": 1080,
+      "samples": 64,
+      "frame": 72,
+      "sha256": "fd9e85d8c6e90112632059821bb9ab5e1352e55ae314ab84ff33ded6f482f0ff",
+      "native_png_sha256": "ec6dfa4add7074ad7b02c114a1c1821bd9e8c8fd36bb46a7382a6ba5d49aca01",
+      "status": "Current-plan native-quality proof, inspected by this session; JPEG conversion without resize, available to Florian",
+      "approved_start_frame": false,
+      "approval_note": "Quality and composition inspected by Codex; Felix approval not claimed"
+    },
+    {
+      "file": "current-plan-storm-1080-64spp.jpg",
+      "width": 1920,
+      "height": 1080,
+      "samples": 64,
+      "frame": 168,
+      "sha256": "6548a555897884448c31a3c634f5da5817594eb47c46309a67fa7f7dc3940977",
+      "native_png_sha256": "f11439cd8ddd2282b62c46a99db04641de71b6871184fee1c568f3f6a8e7b6ee",
+      "status": "Current-plan native-quality proof, inspected by this session; JPEG conversion without resize, available to Florian",
+      "approved_start_frame": false,
+      "approval_note": "Quality and composition inspected by Codex; Felix approval not claimed"
+    }
+  ],
+  "model_commit": "0f29bc5ef65ac5963fcf021b7543e0bd56d770ba",
+  "proof_request": {
+    "run_id": "kids-rain-grove-proof-v1-20261206T051459-870000",
+    "scene": "kids-rain-grove-proof-v1",
+    "script": "",
+    "blend": "/vol/assets/e93c57dedc75abb04138f5a92be4833cb6542641b69749dda5f82120ac82ab39/kids-packed.blend",
+    "source": "",
+    "width": 1920,
+    "height": 1080,
+    "samples": 64,
+    "fps": 24,
+    "timeout": 1200,
+    "asset_root": "/vol/inputs/kids-rain-grove-proof-v1-20261206T051459-870000",
+    "frames": [
+      1,
+      72,
+      168
+    ],
+    "app_id": "ap-X7Ad5Q3tnL8byBcCDbHZgF",
+    "compute_ceiling_usd": 1.6414666666666669
+  },
+  "proof_receipt": {
+    "run_id": "kids-rain-grove-proof-v1-20261206T051459-870000",
+    "frames": 3,
+    "width": 1920,
+    "height": 1080,
+    "samples": 64,
+    "fps": 24,
+    "wall_seconds": 74.11539887500112,
+    "compute_ceiling_usd": 1.6414666666666669,
+    "batches": [
+      {
+        "batch": 0,
+        "blender": "4.5.17 LTS",
+        "backend": "OPTIX",
+        "denoiser": "OPENIMAGEDENOISE",
+        "devices": [
+          "NVIDIA H100 80GB HBM3"
+        ],
+        "hardware": "NVIDIA H100 80GB HBM3, 81559 MiB",
+        "build_seconds": 1.5011609140000002,
+        "objects": 789,
+        "frames": [
+          {
+            "frame": 1,
+            "seconds": 22.165725692000002,
+            "sha256": "a509c9f18e6a0f4d24b4c9068653b20511243886bb5e524cb192d90303c70c6b",
+            "bytes": 3402923
+          },
+          {
+            "frame": 72,
+            "seconds": 21.960891784,
+            "sha256": "ec6dfa4add7074ad7b02c114a1c1821bd9e8c8fd36bb46a7382a6ba5d49aca01",
+            "bytes": 3164991
+          },
+          {
+            "frame": 168,
+            "seconds": 17.527973533999997,
+            "sha256": "f11439cd8ddd2282b62c46a99db04641de71b6871184fee1c568f3f6a8e7b6ee",
+            "bytes": 2992657
+          }
+        ],
+        "shared_look": {
+          "model_commit": "0f29bc5ef65ac5963fcf021b7543e0bd56d770ba",
+          "mode": "proposed",
+          "water_materials": [
+            "pond",
+            "water"
+          ],
+          "terrain": {
+            "object": "Georeferenced Olympics Cascades Rainier / USGS via Mapzen",
+            "faces": 585385,
+            "heading_degrees_clockwise_from_UTM_north": 5.450184609595473,
+            "geography": "Olympics west, Cascades east, Rainier southeast; all fixed at surveyed lon/lat, no camera-relative mountains"
+          },
+          "near_camera_meshes_smoothed": 51,
+          "fuller_tree_instances_at_original_centres": 0,
+          "aa": "Blackman-Harris 1.5px, >=64 full samples, Cycles denoising",
+          "samples": 64
+        },
+        "model_source_commit": "0f29bc5ef65ac5963fcf021b7543e0bd56d770ba",
+        "batch_wall_seconds": 67.036,
+        "kernel_cache_snapshot": "/vol/kernel-cache/opening-forecast-crt-b-20261206T050548-443000-3"
+      }
+    ]
+  },
+  "sequence": {
+    "output": "/Users/felix/Code/momentum-resilient-city/runs/film/v4-scenes/kids-rain-grove/kids-current-plan-native1080-64.mp4",
+    "sha256": "2f8a9b87cb3604438c1d4b196d663ff5b7ff3b276ff95dc0908ac3802c057bdc",
+    "source_frames": 168,
+    "native_width": 1920,
+    "native_height": 1080,
+    "native_samples": 64,
+    "native_fps": 24,
+    "delivery_fps": 60,
+    "delivery_frames": 420,
+    "duration_seconds": 7,
+    "full_decode_errors": 0,
+    "all_native_png_dimensions_verified": true,
+    "inspected_native_frames": [
+      1,
+      61,
+      72,
+      109,
+      168
+    ],
+    "encoded_contact_sheet_inspected": true,
+    "angles": [
+      {
+        "name": "follow",
+        "start": 0,
+        "seconds": 2.5,
+        "path": "/Users/felix/Code/momentum-resilient-city/runs/film/v4-scenes/kids-rain-grove/kids-current-plan-native1080-64-follow.mp4"
+      },
+      {
+        "name": "backpacks",
+        "start": 2.5,
+        "seconds": 2,
+        "path": "/Users/felix/Code/momentum-resilient-city/runs/film/v4-scenes/kids-rain-grove/kids-current-plan-native1080-64-backpacks.mp4"
+      },
+      {
+        "name": "storm",
+        "start": 4.5,
+        "seconds": 2.5,
+        "path": "/Users/felix/Code/momentum-resilient-city/runs/film/v4-scenes/kids-rain-grove/kids-current-plan-native1080-64-storm.mp4"
+      }
+    ],
+    "farm_run_id": "kids-rain-grove-current-v1-20261206T051734-127000",
+    "compute_ceiling_usd": 6.565866666666667,
+    "batches": [
+      {
+        "batch": 0,
+        "hardware": "NVIDIA H100 80GB HBM3, 81559 MiB",
+        "backend": "OPTIX",
+        "blender": "4.5.17 LTS",
+        "batch_wall_seconds": 821.095,
+        "model_source_commit": "0f29bc5ef65ac5963fcf021b7543e0bd56d770ba",
+        "frames": 42
+      },
+      {
+        "batch": 1,
+        "hardware": "NVIDIA H100 80GB HBM3, 81559 MiB",
+        "backend": "OPTIX",
+        "blender": "4.5.17 LTS",
+        "batch_wall_seconds": 851.22,
+        "model_source_commit": "0f29bc5ef65ac5963fcf021b7543e0bd56d770ba",
+        "frames": 42
+      },
+      {
+        "batch": 2,
+        "hardware": "NVIDIA H100 80GB HBM3, 81559 MiB",
+        "backend": "OPTIX",
+        "blender": "4.5.17 LTS",
+        "batch_wall_seconds": 949.178,
+        "model_source_commit": "0f29bc5ef65ac5963fcf021b7543e0bd56d770ba",
+        "frames": 42
+      },
+      {
+        "batch": 3,
+        "hardware": "NVIDIA H100 80GB HBM3, 81559 MiB",
+        "backend": "OPTIX",
+        "blender": "4.5.17 LTS",
+        "batch_wall_seconds": 950.212,
+        "model_source_commit": "0f29bc5ef65ac5963fcf021b7543e0bd56d770ba",
+        "frames": 42
+      }
+    ],
+    "cost": {
+      "recorded_at": "2026-12-06T05:38:00.440867",
+      "workspace_metered_usd_after": 62.78,
+      "workspace_billed_usd_after": 0,
+      "workspace_metered_usd_before": 56.95,
+      "scope": "Workspace includes peers and billing reconciliation; delta is not an attributed own-job charge",
+      "own_proof_and_sequence_batch_compute_estimate_usd": 4.977393383444444,
+      "estimate_scope": "Measured batch wall seconds times verified H100+CPU+memory rate, excludes startup/storage/transfer/build/lag; not a metered invoice",
+      "own_compute_ceiling_usd": 8.207333333333334,
+      "aggregate_authorized_cap_usd": 170,
+      "own_apps": {
+        "ap-X7Ad5Q3tnL8byBcCDbHZgF": "stopped,0tasks",
+        "ap-UDEtvOEeUDq3OKAb50AbNf": "stopped,0tasks"
+      }
+    },
+    "shared_edit_changed": false,
+    "felix_approval_claimed": false
+  }
+}

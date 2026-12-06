@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "name": "Seattle · sunny morning, storm, city holds · 60s",
+  "city": "seattle",
+  "coordinates": "local-enu",
+  "note": "Felix's sunny morning → storm → nearly overtopping water → city holds storyline (docs/film-storyline.md), adapted to the actual twin. No children or moving landslide exist in the model. Weather is illustrative; hydraulic timing uses assumed forcing and water uncertainty stays explicit. This camera path is a recording setup, not a rendered film or a certification of protection.",
+  "keyframes": [
+    {
+      "name": "Sunny school morning",
+      "position": [2630, -145, 700], "target": [3450, 740, 70], "fov": 45,
+      "duration": 9, "hold": 3, "easing": "smoother",
+      "state": {"phase": "plan", "layers": {"moves": false, "zones": false, "ring": false, "photos": true, "court": true}, "hazard": "", "markers": "", "simulation": {"id": "off", "time": 0, "playing": false}, "weather": "sunny"},
+      "caption": "A sunny Seattle morning · Homes, trees and shared space · Schoolchildren are imagined; this model contains no people"
+    },
+    {
+      "name": "The storm comes",
+      "position": [1300, -2800, 1600], "target": [1600, -5200, 50], "fov": 45,
+      "duration": 10, "hold": 0, "easing": "smoother",
+      "state": {"phase": "plan", "layers": {"moves": false, "zones": false, "ring": false, "photos": true, "court": true}, "hazard": "", "markers": "", "simulation": {"id": "physical_river", "time": 0, "playing": true}, "weather": "storm"},
+      "caption": "The weather turns · Storm appearance is illustrative; flood arrival is an own hydraulic scenario with assumed forcing, not a forecast"
+    },
+    {
+      "name": "Water approaches the neighbourhoods",
+      "position": [950, -5650, 1540], "target": [1270, -5380, 12], "fov": 45,
+      "duration": 9, "hold": 4, "easing": "smoother",
+      "state": {"phase": "plan", "layers": {"moves": false, "zones": true, "ring": false, "photos": true, "court": true}, "hazard": "flood_river", "markers": "", "simulation": {"id": "physical_river", "time": 0.5, "playing": true}, "weather": "storm"},
+      "caption": "The water arrives · Our hydraulic model is compared with the toolkit's 500-year river map · Parks take water; some industry remains exposed"
+    },
+    {
+      "name": "Nearly overtopping — the story's tension",
+      "position": [2030, -6280, 650], "target": [1812, -6474, 6], "fov": 45,
+      "duration": 8, "hold": 0, "easing": "smoother",
+      "state": {"phase": "plan", "layers": {"moves": false, "zones": true, "ring": false, "photos": true, "court": true}, "hazard": "flood_river", "markers": "", "simulation": {"id": "physical_river", "time": 1, "playing": false}, "weather": "storm"},
+      "caption": "Water presses against inhabited ground · Near-overtopping is the story, not a measured freeboard result · No defence performance is certified"
+    },
+    {
+      "name": "Explicit worst case",
+      "position": [1740, -6950, 950], "target": [1812, -6474, 6], "fov": 45,
+      "duration": 5, "hold": 2, "easing": "smoother",
+      "state": {"phase": "plan", "layers": {"moves": false, "zones": true, "ring": false, "photos": true, "court": true}, "hazard": "flood_river", "markers": "", "simulation": {"id": "river", "time": 1, "playing": false}, "weather": "storm"},
+      "caption": "Now the required 500-year river map · Separate from the own hydraulic arrival scenario · The proposal makes room for water around homes"
+    },
+    {
+      "name": "The city holds, with residual risk",
+      "position": [-1900, -4700, 1000], "target": [-1000, -4170, 120], "fov": 45,
+      "duration": 5, "hold": 0, "easing": "smoother",
+      "state": {"phase": "plan", "layers": {"moves": true, "zones": true, "ring": false, "photos": true, "court": true}, "hazard": "landslide", "markers": "", "simulation": {"id": "river", "time": 1, "playing": false}, "weather": "storm"},
+      "caption": "The plan moves everyone out of the mapped landslide zone · The planted slopes illustrate restoration"
+    },
+    {
+      "name": "Room for people and water",
+      "position": [950, -5650, 1540], "target": [1270, -5380, 12], "fov": 45,
+      "duration": 0, "hold": 5, "easing": "smoother",
+      "state": {"phase": "plan", "layers": {"moves": false, "zones": true, "ring": false, "photos": true, "court": true}, "hazard": "flood_river", "markers": "", "simulation": {"id": "physical_river", "time": 1, "playing": true}, "weather": "storm"},
+      "caption": "Room for people and water · Physical 500-year river scenario stays on; toolkit map remains the scoring reference · Proposal and uncertainty remain visible"
+    }
+  ]
+}

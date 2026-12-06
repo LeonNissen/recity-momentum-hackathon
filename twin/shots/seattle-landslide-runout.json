@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "name": "Seattle · Pigeon Point physical runout · today and plan",
+  "city": "seattle",
+  "coordinates": "local-enu",
+  "note": "Separate local runout study (#i137). Camera focus projected from the selected toolkit location -122.3818929005,47.5890606600 to EPSG:32610 relative to the Seattle model origin -122.3420077019,47.6075659548. This is an own physical model with assumed release/friction, not the scored susceptibility map. The 240-second solver clock is compressed into 20 path seconds; the displayed frame clock is model time. Final state holds runout on. Source/film rasters have no vertical exaggeration; the viewer shows a terrain-draped overlay, not a moving 3D soil mesh.",
+  "keyframes": [
+    {
+      "name": "Real Pigeon Point slope today",
+      "position": [-3200, -2400, 430], "target": [-2981.3494, -2081.2872, 75], "fov": 42,
+      "duration": 1, "hold": 20, "easing": "smoother",
+      "state": {"phase": "today", "layers": {"moves": false, "zones": true, "ring": false, "photos": true, "court": false}, "hazard": "landslide", "markers": "", "simulation": {"id": "runout", "time": 0, "playing": true}, "weather": "storm"},
+      "caption": "Pigeon Point · High-mobility physical sensitivity on real terrain · Release and friction assumed, not a forecast · Residents/buildings reached are local model counts"
+    },
+    {
+      "name": "Same slope and runout under the plan",
+      "position": [-3200, -2400, 430], "target": [-2981.3494, -2081.2872, 75], "fov": 42,
+      "duration": 0, "hold": 8, "easing": "smoother",
+      "state": {"phase": "plan", "layers": {"moves": false, "zones": true, "ring": false, "photos": true, "court": false}, "hazard": "landslide", "markers": "", "simulation": {"id": "runout", "time": 1, "playing": false}, "weather": "storm"},
+      "caption": "Same terrain and moving mass, current plan residents · Retained buildings can remain exposed · Separate from the citywide scored susceptibility-zone count · No safety claim"
+    }
+  ]
+}

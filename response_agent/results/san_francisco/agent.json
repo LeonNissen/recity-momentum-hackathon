@@ -1,0 +1,185 @@
+{
+ "city": "san_francisco",
+ "mode": "rule defaults and templates, no model call",
+ "usage": null,
+ "decisions": [
+  {
+   "case_id": 1,
+   "case": "residents without a walking route on the mapped roads",
+   "facts": {
+    "zone": "zone 1",
+    "residents_without_route": 6,
+    "zone_ordered_at_hour": null,
+    "first_road_closure_at_hour": 22
+   },
+   "options": [
+    {
+     "id": "order_and_flag",
+     "what": "order the zone with the others and flag these residents for transport",
+     "rule_default": true
+    },
+    {
+     "id": "pickup_before_closure",
+     "what": "send a vehicle for these residents when the zone is ordered, before the first road closes"
+    }
+   ],
+   "chosen": "order_and_flag",
+   "what": "order the zone with the others and flag these residents for transport",
+   "decided_by": "rule default",
+   "differs_from_rule_default": false,
+   "reason": "no model was asked"
+  },
+  {
+   "case_id": 2,
+   "case": "residents without a walking route on the mapped roads",
+   "facts": {
+    "zone": "zone 3",
+    "residents_without_route": 1,
+    "zone_ordered_at_hour": 48,
+    "first_road_closure_at_hour": 22
+   },
+   "options": [
+    {
+     "id": "order_and_flag",
+     "what": "order the zone with the others and flag these residents for transport",
+     "rule_default": true
+    },
+    {
+     "id": "pickup_before_closure",
+     "what": "send a vehicle for these residents when the zone is ordered, before the first road closes"
+    }
+   ],
+   "chosen": "order_and_flag",
+   "what": "order the zone with the others and flag these residents for transport",
+   "decided_by": "rule default",
+   "differs_from_rule_default": false,
+   "reason": "no model was asked"
+  },
+  {
+   "case_id": 3,
+   "case": "observed level above the upper forecast made one hour before",
+   "facts": {
+    "hours_above_the_upper_forecast": 25,
+    "hours_checked": 84,
+    "share_expected_above_a_calibrated_margin_percent": 10,
+    "margin_levels_percent": [
+     90,
+     99
+    ],
+    "lead_hours": [
+     1,
+     6,
+     12,
+     24
+    ],
+    "narrow_margin_m_by_lead_hour": [
+     0.089,
+     0.152,
+     0.167,
+     0.196
+    ],
+    "wide_margin_m_by_lead_hour": [
+     0.186,
+     0.347,
+     0.438,
+     0.535
+    ]
+   },
+   "options": [
+    {
+     "id": "keep_q90",
+     "what": "keep the 90% error margin on the forecast",
+     "rule_default": true
+    },
+    {
+     "id": "widen_to_q99",
+     "what": "use the 99% error margin for the rest of the event: orders come earlier, false alarms rise"
+    }
+   ],
+   "chosen": "keep_q90",
+   "what": "keep the 90% error margin on the forecast",
+   "decided_by": "rule default",
+   "differs_from_rule_default": false,
+   "reason": "no model was asked"
+  },
+  {
+   "case_id": 4,
+   "case": "the two forecast models disagree at 6 hours by more than twice the q90 margin",
+   "facts": {
+    "hours_in_disagreement": 25,
+    "largest_gap_m": 0.853,
+    "disagreement_measured_at_lead_hours": 6,
+    "backtest_lead_hours": [
+     1,
+     3,
+     6,
+     12,
+     24
+    ],
+    "mean_absolute_error_m_by_lead_hour": {
+     "lightgbm": [
+      0.013,
+      0.0217,
+      0.0244,
+      0.0292,
+      0.0348
+     ],
+     "chronos_bolt_small": [
+      0.0168,
+      0.0274,
+      0.0316,
+      0.0362,
+      0.0393
+     ]
+    }
+   },
+   "options": [
+    {
+     "id": "follow_lightgbm",
+     "what": "follow the LightGBM forecast, the one with the smaller backtest error",
+     "rule_default": true
+    },
+    {
+     "id": "take_the_higher",
+     "what": "act on the higher of the two forecasts while they disagree"
+    }
+   ],
+   "chosen": "follow_lightgbm",
+   "what": "follow the LightGBM forecast, the one with the smaller backtest error",
+   "decided_by": "rule default",
+   "differs_from_rule_default": false,
+   "reason": "no model was asked"
+  }
+ ],
+ "messages": [
+  {
+   "target": "zone 2",
+   "ordered_at_utc": "2019-02-13 07:00:00+00:00",
+   "text": "Water is expected in zone 2 in about 3 hours. Leave now on foot for shelter 611 or shelter 182.",
+   "written_by": "template"
+  },
+  {
+   "target": "zone 3",
+   "ordered_at_utc": "2019-02-13 10:00:00+00:00",
+   "text": "Water is expected in zone 3 in about 1 hours. Leave now on foot for shelter 611 or shelter 182.",
+   "written_by": "template"
+  },
+  {
+   "target": "zone 4",
+   "ordered_at_utc": "2019-02-14 08:00:00+00:00",
+   "text": "Water is expected in zone 4 in about 3 hours. Leave now on foot for shelter 611 or shelter 1151.",
+   "written_by": "template"
+  },
+  {
+   "target": "zone 5",
+   "ordered_at_utc": "2019-02-14 10:00:00+00:00",
+   "text": "Water is expected in zone 5 in about 2 hours. Leave now on foot for shelter 611 or shelter 1151.",
+   "written_by": "template"
+  }
+ ],
+ "briefing": null,
+ "replaced_by_the_checks": {
+  "options_not_on_the_list": 0,
+  "texts_with_unknown_numbers": 0
+ }
+}

@@ -1,0 +1,262 @@
+# Group 3 city fact sheets: quake-led cities (Tokyo, Christchurch, Mexico City, Istanbul, Medellín)
+
+Source key (URLs in each Sources list). "(from memory)" = not backed by a page I saw. Search tool returned summaries; I did not open full pages, so numbers are as reported by the summaries.
+
+---
+
+## Tokyo, Japan
+- **Residents / area**: 14,200,331 (Tokyo Metropolitan Government estimate, 1 Dec 2024, via search result metro.tokyo.lg.jp press 2024/12) / area not found (about 2,194 km² prefecture, from memory). 23 wards about 628 km² (from memory).
+- **Toolkit hazards present**:
+  - **quake/liquefaction**: Worst-case M7.3 estimate in 2012 review: at least 300,000 buildings destroyed, 9,600 dead, fire the worst threat in dense wooden districts (UPI 2012). Newer estimate: up to 6,100 dead, helped by quake-resistant housing rising from 81% to 92% by 2020 (inform.kz report, date unconfirmed). Defining event: 2011 Tohoku quake caused liquefaction from Shinkiba (Tokyo) through Urayasu; about 85% of Urayasu liquefied, more than 9,000 private houses affected, about ¥73.4 billion repair cost (WCEE2012 papers, Japan Times 2011).
+  - **river flood**: Arakawa basin 2,940 km², about 10 million people (search summary of Metropolis/Japan Times). Worst case: most of the five eastern wards (Adachi, Katsushika, Koto, Sumida, Edogawa) submerged, 2.5 million people, over 90% of their population (Japan Times 2022).
+  - **storm tide / sea level**: "Zero-metre zones" cover about 20% of the 23 wards, about 124 km², 1.5 million residents, caused partly by groundwater-pumping subsidence (Tokyo Metropolitan Government pages). Defining event: Isewan typhoon 1959 (from memory, not in sources seen).
+  - heat: present, not researched. wildfire: no. landslide: minor, not researched.
+- **Measures**:
+  - [Hazard-proof] DEFENCE: Super levees (wide, buildable-on levees) on the lower Arakawa. 1987 plan for 58.2 km, said to be only 15% of the planned upgrade length (Next City / New Statesman); still under way. Tidal barriers and floodgates along the bay (Tokyo Updates).
+  - [Hazard-proof] DEFENCE: Metropolitan Area Outer Underground Discharge Channel (Kasukabe), cost ¥230 billion, about US$2 billion; takes overflow of small and mid-size rivers and is said to have reduced flood damage on more than 100 occasions (Bloomberg 2023, nippon.com).
+  - [Hazard-proof] LOCATION plus DEFENCE: Redevelopment of "Development Districts" of dense old wooden housing. 8,600 ha of such areas in 2020, target to reduce to zero in the 2040s (Japan Times 2023). Quake-resistant housing share 81% to 92% by 2020.
+  - [Smart] Region-wide evacuation study 2020 to 2021 for large floods (Japan white paper 2021). Securing evacuation spaces in redevelopment.
+  - [Sustainable] Super levee tops are built as riverside urban development (Tokyo metro construction bureau page); no carbon figures found.
+  - [Flair] Riverside redevelopment on top of the levees (Tokyo metro bureau). Not researched further.
+- **Tested by a real event?** 2011 Tohoku: liquefaction in reclaimed land (Urayasu), damage heavy where ground was not improved; Disneyland, with ground compacted before building, had much less damage (NPR 2011). Typhoon Hagibis 2019: underground channel operated and is credited with sparing the metropolitan area (JICA paper abstract: damage "would have been even greater"; I did not confirm specific volumes). The super levees themselves: no event has tested them against a worst case.
+- **GOOD**:
+  - Underground channel operated in Hagibis 2019 and in over 100 events (nippon.com; JICA 2021 paper).
+  - Quake-resistant housing rose from 81% to 92% (2020) and projected deaths fell from 9,600 (2012) to 6,100 (newer estimate) (UPI; inform.kz).
+  - Soil improvement works: Disneyland on compacted reclaimed land had much less liquefaction damage than Urayasu (NPR 2011).
+  - Super levee design avoids a wall: levee top can be built on and landscaped, so it is multi-use (Next City).
+  - Long-term target to eliminate dense wooden districts by 2040s, with a count of 8,600 ha to track (Japan Times 2023).
+- **BAD**:
+  - Super levees are slow: 58.2 km planned in 1987, said to be only 15% of the planned length; an Abe adviser said in 2018 it is "too slow" (Next City, Reuters via search summary).
+  - Cost and disruption: residents paid to relocate for up to four years; critics ask whether the system is needed at all (New Statesman 2018).
+  - 1.5 million people still live in zero-metre zones; worst case 2.5 million affected and flooding lasting more than a week (Japan Times; Gulf News survey). Defence-only approach leaves them in place.
+  - Dense wooden districts remain; 2012 review said many are out of reach of fire equipment, and elderly residents resist change (UPI 2012).
+  - Liquefaction on reclaimed bay land hit housing and pipes in 2011; about ¥73.4 billion in Urayasu alone (Japan Times 2011).
+- **Transferable lesson**: Treat the low delta as a defence-plus-evacuation problem only where people already live; for new districts, keep homes off zero-metre ground and build the levee and discharge capacity before the housing, because retrofitting defences around 1.5 million residents took decades and is still unfinished.
+- **Proposed scores 0 to 3**:
+  - Hazard-proof 2: large built defences and retrofit, mostly DEFENCE; partly proven (Hagibis), worst case untested.
+  - Smart 3: Nationwide quake early warning and detailed hazard mapping exist (from memory; not verified here), plus evacuation studies. Score rests partly on memory; 2 if only sourced items count.
+  - Sustainable 1: levee-top development and green space exist but no carbon or nature-based evidence found.
+  - Flair 2: levee-top riverside redevelopment is multi-use; no iconic public-space evidence checked.
+- **Fit as a hackathon pick**: ≥100k residents? Yes, 14.2 million. ≥2 toolkit hazards affecting ≥10,000? Yes: quake plus river flood plus storm tide (1.5 million in zero-metre zones). Safe ground to rehouse? Yes, higher ground west of the lowlands, but not inside the flood zone (from memory). Sun/wind: not found. 3D flythrough: strong skyline and river geometry (judgement).
+- **Sources**:
+  - https://nextcity.org/daily/entry/tokyo-is-building-enormous-super-levees-to-hold-back-its-river
+  - https://www.kensetsu.metro.tokyo.lg.jp/english/jigyo/river/04.html
+  - https://www.tokyoupdates.metro.tokyo.lg.jp/en/post-976
+  - https://www.japantimes.co.jp/life/2022/02/09/environment/arakawa-river-flooding
+  - https://www.newstatesman.com/world/2018/02/how-japan-preparing-great-flood
+  - https://www.bloomberg.com/news/features/2023-11-13/ambitious-tokyo-flood-tunnels-tested-by-worsening-natural-disasters
+  - https://nippon.com/en/views/b06302
+  - https://www.jica.go.jp/english/jica_ri/publication/other/20210401_01.html
+  - https://www.upi.com/Top_News/World-News/2012/06/07/Japan-Tokyo-earthquake-would-kill-9600/UPI-57021339098035/
+  - https://www.japantimes.co.jp/news/2023/08/20/japan/society/tokyo-wooden-houses/
+  - https://www.inform.kz/en/up-to-6-100-in-tokyo-predicted-to-die-in-worst-case-quake-scenario_a3936968
+  - https://www.npr.org/2011/04/07/135181474/in-japan-shaken-soil-turned-soft-after-quake
+  - https://japantimes.co.jp/news/2011/04/08/national/urayasu-still-dealing-with-liquefaction
+  - https://www.metro.tokyo.lg.jp/information/press/2024/12/2024122609
+  - https://www.bousai.go.jp/en/documentation/white_paper/pdf/2021/PI1-3.pdf
+  - Isewan typhoon 1959, city area figures: (from memory)
+
+---
+
+## Christchurch, New Zealand
+- **Residents / area**: about 390,000 (from memory, not confirmed; my population search failed) / about 1,400 km² district (from memory). Red zone corridor 602 ha (CCC/DPMC pages).
+- **Toolkit hazards present**:
+  - **quake/liquefaction**: 22 Feb 2011 M6.3 quake killed 185 (NZ Police; UNDRR gives 184), liquefaction far more extensive than in Sept 2010, several thousand homes demolished, large eastern area likely never reoccupied (Te Ara). Rebuild cost estimated NZ$40 billion in April 2013 (NZ Police).
+  - **river flood / sea level**: Corridor land along the Avon is low and flood-prone after the quakes (EQC criticism: land "more vulnerable to flooding or liquefaction", RNZ); council plans stormwater work in the corridor (CCC). Sea-level rise projection for the corridor: not found.
+  - heat, storm tide, wildfire, landslide: Port Hills landslide red zone exists (CCC Jul 2021 transfer); others not researched.
+- **Measures**:
+  - [Hazard-proof] LOCATION: Residential red zone. Land judged infeasible to rebuild on was declared from 24 June 2011; the Crown bought and removed over 8,000 properties overall, almost 5,500 in the Ōtākaro Avon River Corridor; about 80% of red-zone owners took a government option, usually a buyout (LINZ, UNDRR). Explicit no-build rule.
+  - [Hazard-proof] LOCATION: Land transferred back to the council in stages, last in June 2023, 600 ha (LINZ, CCC).
+  - [Smart] Hazard-mapped zoning (red/green zones from land damage maps) is the data-driven element; stormwater projects in corridor (CCC). No power or transit data found.
+  - [Sustainable] Regeneration plan approved 23 Aug 2019 for a 602 ha green corridor; council committed $316 million in its 2024 Long Term Plan (CCC LTP 2024 to 2034 summary via search). Nature-based flood and recreation space.
+  - [Flair] Dallington Landing, Avon Park $5.5 million redevelopment (2024, CCC). Not iconic yet.
+- **Tested by a real event?** The red zone was created after the event, so no later quake has tested it. Evidence from 2010 to 2011: liquefaction damage defined the zone. Whether the corridor floods without houses: not found.
+- **GOOD**:
+  - Buyouts took people out of the worst ground: about 80% of red-zone owners accepted an option (UNDRR); almost 5,500 properties in the corridor (CCC).
+  - Land is publicly owned again and fully transferred to the city by June 2023 (LINZ/CCC).
+  - Insured, promptly paid businesses recovered much better (PreventionWeb research summary), a case for fast insurance settlement.
+  - Official lessons report exists with red-zone, insurance and legislation sections (NZ DPMC 2017).
+- **BAD**:
+  - Inequity: the Supreme Court majority found offers to uninsured owners ("Quake Outcasts") unlawful (NZ Law Society, 2015 NZSC 27).
+  - Delay: insurers and EQC settlements delayed for thousands (RNZ, Newsroom); delayed payment gave no better recovery than no insurance (PreventionWeb).
+  - Liquefaction gap: EQC land cover built around landslip, not liquefaction or flooding (RNZ).
+  - Slow regeneration: 2019 council staff report was scathing about the plan; a 2021 RNZ item reports critics frustrated by slow progress; the 2019 plan was also called "unachievable, unviable and undesirable" in an RNZ headline (RNZ). Years of abandoned buildings attracted squatters and crime (Wikipedia, residential red zone).
+  - Cost of buyouts: not found. Academic view calls the overall rebuild often "worst-practice recovery" (Matthewman & Byrd 2022).
+- **Transferable lesson**: Decide the no-build line from mapped ground damage right after the first event, pay for it fast and fairly regardless of insurance, and fund the future use of the cleared land at the same time as the buyout.
+- **Proposed scores 0 to 3**:
+  - Hazard-proof 3: location-based buyout built and held for 2010/11 ground; only caveat is that no new quake has tested it.
+  - Smart 1: zoning from damage maps, but little on warning, power or transit found.
+  - Sustainable 2: 602 ha green corridor underway, funded $316 million, only partly built.
+  - Flair 1: plan and a few projects (Avon Park, Dallington Landing); not yet iconic.
+- **Fit as a hackathon pick**: ≥100k residents? Yes, about 390,000 (from memory). ≥2 toolkit hazards ≥10,000? Quake/liquefaction yes (thousands of homes); flood plausible but not sourced. Safe ground to rehouse? Yes, green-zone western and northern suburbs (judgement). Sun/wind: not found. 3D flythrough: river corridor plus flat grid, moderate.
+- **Sources**:
+  - https://www.linz.govt.nz/our-work/crown-property-management/christchurch-residential-red-zones
+  - https://ccc.govt.nz/parks-and-gardens/regenerationareas/otakaro-avon-river-corridor/history-and-background
+  - https://www.dpmc.govt.nz/OARCplan
+  - https://www.rnz.co.nz/news/national/436810/critics-frustrated-by-slow-progress-to-restore-christchurch-s-red-zone
+  - https://www.rnz.co.nz/news/national/402276/plan-to-restore-christchurch-s-red-zone-blasted-as-unachievable-unviable-and-undesirable
+  - https://www.rnz.co.nz/news/national/297089/five-years-on,-why-is-chch-still-waiting
+  - https://www.lawsociety.org.nz/news/newsroom/the-canterbury-earthquakes-and-their-legal-aftermath/
+  - https://courtsofnz.govt.nz/assets/cases/2015/2015-NZSC-27.pdf
+  - https://www.police.govt.nz/major-events/previous/christchurch-earthquake
+  - https://teara.govt.nz/en/historic-earthquakes/13
+  - https://undrr.org/quick/9542
+  - https://www.preventionweb.net/quick/23596
+  - https://openjournals.library.sydney.edu.au/SWPS/article/view/17908/15258
+  - https://www.dpmc.govt.nz/sites/default/files/2017-07/whole-of-government-report-lessons-from-the-canterbury-earthquake-sequence.pdf
+  - https://www.ccc.govt.nz/assets/Documents/The-Council/Plans-Strategies-Policies-Bylaws/Plans/Long-Term-Plan/LTP2024/Activity-Plans/OARC-Activity-Plan-LTP-2024-34.pdf
+  - Population and district area: (from memory)
+
+---
+
+## Mexico City, Mexico
+- **Residents / area**: not found in sources seen; about 9.2 million city, about 21 million metro (from memory, 2020 census) / about 1,485 km² (from memory).
+- **Toolkit hazards present**:
+  - **quake/liquefaction**: The city sits on a former lakebed; sediments amplify shaking, natural period about 2.5 s (Berkeley Seismo Blog). 1985 M8.0 to 8.1 quake: at least 5,000 dead (Wikipedia) up to at least 9,500 (EBSCO) depending on source; over 400 buildings destroyed (EBSCO); most damaged buildings were 6 to 15 storeys. 2017 M7.1: 44 buildings collapsed in the city (mayor, NPR), 342 dead nationally (search summary of Wikipedia; another source says 369 in the area, so unsettled).
+  - **river flood**: sinking land and flooding reinforce each other (Eos). Severity numbers not found.
+  - Subsidence (not a toolkit hazard but drives flood and building risk): estimates range 8 to 12 cm per year (El Universal quote) to about 35 cm (satellite) to almost 50 cm per year (Chaussard et al. 2021) (Eos).
+  - heat, storm tide, sea level, landslide, wildfire: not researched.
+- **Measures**:
+  - [Hazard-proof] DEFENCE: Building code tightened after 1985; UNDRR forensic study found most collapsed 2017 buildings predated the 1987 code (UNDRR).
+  - [Hazard-proof] LOCATION: no relocation or no-build programme found.
+  - [Smart] SASMEX quake early warning: lead time 12 to 48 s across cities; about 20 s for some Mexico City residents, others got alarms only as shaking began in 2017 (Eos, Wikipedia SASMEX).
+  - [Sustainable] Not researched; groundwater pumping is the opposite (see BAD).
+  - [Flair] Not researched.
+- **Tested by a real event?** Yes, twice. 1985 (code failed, thousands dead). 2017: 44 buildings collapsed in the city, most pre-1987, so post-1985 rules mostly held for newer buildings; SASMEX gave some warning (UNDRR; NPR; Eos). It was the only quake to cause deaths in the city since 1985 (Wikipedia SASMEX).
+- **GOOD**:
+  - Post-1985 code "recognised worldwide as exemplary" (100 Resilient Cities / search summary); most 2017 collapses were pre-1987 buildings (UNDRR).
+  - SASMEX gave 12 to 48 s lead time across cities in 2017 (Eos), and no deaths in the city between 1985 and 2017 (Wikipedia SASMEX).
+  - The 2017 death toll (hundreds) was far below 1985 (thousands) despite a bigger population (NPR; Wikipedia; mixed sources).
+  - Forensic analysis exists (UNDRR), which lets rules be improved.
+- **BAD**:
+  - Corruption: an NGO investigation (Mexicanos Contra la Corrupción y la Impunidad) found corruption caused collapse of more than 40 buildings in 2017; works-director certification "perverted" (PreventionWeb, Mexico News Daily).
+  - Enforcement gap: the code was good, enforcement was not (100 Resilient Cities summary).
+  - Early warning timing: in the capital some got 20 s, some got none; the epicentre was close (Wikipedia SASMEX, Eos).
+  - Reconstruction: a year later few citizens "feel whole"; some repairs cosmetic (NPR 2018). A damaged building was cleared within about a day with no investigation (NPR).
+  - Subsidence: ground sinks irreversibly with groundwater pumping, damaging buildings, sewers, water lines; nearly half of supply lost to leaks; officials accused of opacity on data (Eos, summary).
+- **Transferable lesson**: A building code is only as safe as its inspection: certify and audit buildings through independent bodies, and do not pump groundwater under a lakebed city, because the ground itself becomes the hazard.
+- **Proposed scores 0 to 3**:
+  - Hazard-proof 2: code and retrofit work in part (tested 1985 and 2017) but defence-only and corruption weakened it.
+  - Smart 2: SASMEX built and tested, but lead time short in the capital.
+  - Sustainable 0: subsidence and leaks signal the opposite; nothing positive found (not researched).
+  - Flair 1: not researched; give a placeholder only.
+- **Fit as a hackathon pick**: ≥100k residents? Yes. ≥2 toolkit hazards ≥10,000? Quake yes; flood plausible but not sourced. Safe ground to rehouse? Hill zone to the west is firmer (from memory, not sourced). Sun/wind: not found. 3D flythrough: strong, basin plus volcanoes (judgement).
+- **Sources**:
+  - https://eos.org/features/lessons-from-mexicos-earthquake-early-warning-system
+  - https://en.wikipedia.com/wiki/SASMEX
+  - https://www.npr.org/sections/thetwo-way/2017/09/19/552141609/powerful-earthquake-shakes-mexico-on-32nd-anniversary-of-deadly-temblor.html
+  - https://www.undrr.org/quick/88887
+  - https://en.wikipedia.org/wiki/1985_Mexico_City_earthquake
+  - https://www.ebsco.com/research-starters/earth-and-atmospheric-sciences/earthquake-devastates-mexico-city
+  - https://earthquakes.berkeley.edu/blog/2008/09/19/mexico-city-1985.html
+  - https://preventionweb.net/quick/23547
+  - https://www.npr.org/2018/09/19/649471192/a-year-after-deadly-mexico-earthquake-corruption-negligence-and-forgotten-victim
+  - https://mexiconewsdaily.com/news/buildings-fell-during-earthquake-due-to-corruption
+  - https://100r.org/2018/02/mexico-city/
+  - https://eos.org/research-spotlights/the-looming-crisis-of-sinking-ground-in-mexico-city
+  - https://eos.org/articles/groundwater-pumping-is-causing-mexico-city-to-sink
+  - https://www.eluniversal.com.mx/english/mexico-citys-subsidence-puts-the-buildings-risk/
+  - Population and area: (from memory)
+
+---
+
+## Istanbul, Türkiye
+- **Residents / area**: not confirmed; about 15.5 million city proper (unsourced list in search results), official end-2015 figures about 14.7 million (Wikipedia talk page cited in a search result); NPR 2017 said about 14 million. Area about 5,400 km² province (from memory).
+- **Toolkit hazards present**:
+  - **quake/liquefaction**: Experts put a 65% probability of an M7+ quake within 30 years (Al Jazeera 2014, via search summary). An M7.0 to 7.5 could damage more than 500,000 buildings (engineers' association, Daily Sabah). Defining past event: 1999 Marmara/Izmit quake (death toll not in sources seen). Estimated serious collapse risk about 90,000 buildings (Frontiers paper).
+  - heat, river flood, storm tide, landslide, wildfire: not researched.
+- **Measures**:
+  - [Hazard-proof] DEFENCE/LOCATION: Law 6306 (2012) lets the ministry designate "risky areas" and "risky structures," suspend building, expropriate and buy out (climate-laws.org). By Nov 2025, 924,000+ housing units transformed in Istanbul incl. 78,000 via "Half from Us" subsidy (Daily Sabah/AA). Nationally, 2.3 million units included since 2012; 291 high-risk areas and 1,063 reserve zones (Daily Sabah Aug 2025). TOKI planned 155,663 social units in Istanbul, 88,213 delivered.
+  - [Hazard-proof] Tightened building rules after 1999: of 29,997 buildings inspected under the new rules in Hatay, only 98 collapsed (search summary, source not opened).
+  - [Smart] Evacuation green spaces were designated but being lost to development (NPR 2017). Early warning system: not researched.
+  - [Sustainable] not found.
+  - [Flair] not found.
+- **Tested by a real event?** Istanbul itself: not since 1999. Lesson from Kahramanmaraş 6 Feb 2023: about 50,000 to 53,500 dead in Türkiye depending on source (Springer 50,783; Baker Institute 53,537 Türkiye plus 8,476 Syria; HRW 53,000+). Post-1999 code held where enforced (Hatay figures). The urban transformation itself has not been tested in Istanbul.
+- **GOOD**:
+  - Scale: 924,000+ units transformed in Istanbul since 2012 (Daily Sabah, Nov 2025).
+  - Post-1999 rules showed results in Hatay: 98 collapses out of 29,997 inspected (search summary).
+  - Law 7471 (Nov 2023) speeds the process (Mondaq).
+  - After 2023, trials of 883 private builders and technical staff were under way (HRW, Feb 2024).
+- **BAD**:
+  - 317,000 Istanbul buildings used the 2018 construction amnesty (Istanbul mayor, 15 Feb 2023, Frontiers). An engineers' union called the amnesty "murder" (2021). Causal link to the 2023 deaths is a hypothesis, not shown (Middle East Eye).
+  - Remaining need: about 600,000 residential buildings need urgent transformation, about a third of 1.5 million at-risk buildings (Minister Kurum / TRT, Daily Sabah). Istanbul's 2025 budget has only TL 3.7 billion of TL 415 billion for urban transformation (Daily Sabah critique).
+  - Motives and displacement: critics say risk is a pretext for redevelopment; Sulukule and Tarlabaşı cited (Al Jazeera 2014); CHP lawmakers say the 2023 amendment serves speculation, and notices are now posted rather than sent to owners (Turkish Minute / Mondaq).
+  - Evacuation green space lost to apartments and malls (NPR 2017). Architects' union estimated 2 million unsafe buildings in Istanbul (same source).
+  - Accountability: HRW says no criminal proceedings against municipal officials (HRW 2024). Transformation lags in some of the riskiest districts (Bianet).
+- **Transferable lesson**: Do not sell amnesty for unsafe buildings, ring-fence evacuation open space by law, and fund rebuilding of the riskiest districts first, because a code without enforcement and a safety programme driven by property value both fail the people at risk.
+- **Proposed scores 0 to 3**:
+  - Hazard-proof 1: large programme in progress, but the Marmara quake has not happened, 600,000 urgent buildings remain, and amnesty undermined it.
+  - Smart 1: hazard maps of risky areas exist; evacuation space eroded; early warning not found.
+  - Sustainable 0: nothing found.
+  - Flair 0: nothing found.
+- **Fit as a hackathon pick**: ≥100k residents? Yes. ≥2 toolkit hazards ≥10,000? Quake yes; others not researched. Safe ground to rehouse? Mixed; some rock-based districts, Marmara-fault proximity (from memory). Sun/wind: not found. 3D flythrough: strong (Bosphorus, hills).
+- **Sources**:
+  - https://www.dailysabah.com/turkiye/istanbul-leads-turkiyes-urban-transformation-with-nearly-1m-units/news
+  - https://www.dailysabah.com/turkiye/turkiye-continues-urban-renewal-26-years-after-marmara-earthquake/news
+  - https://www.dailysabah.com/turkiye/istanbul-needs-swift-action-for-600000-risky-homes-after-quake/news
+  - https://bianet.org/haber/urban-transformation-lags-in-one-of-istanbul-s-most-risky-districts-321392
+  - https://www.aljazeera.com/news/2014/4/19/turkey-braces-for-next-major-earthquake
+  - https://www.npr.org/sections/parallels/2017/09/07/547608828/turkey
+  - https://climate-laws.org/geographies/turkey/laws/law-no-6306-on-restructuring-of-areas-under-risk-of-natural-disasters
+  - https://webiis08.mondaq.com/turkey/real-estate/1408616/what-did-the-urban-transformation-law-change
+  - https://turkishminute.com/?p=138885
+  - https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2024.1376924/pdf
+  - https://HRW.ORG/news/2024/03/27/turkiye-stonewalling-charges-officials-earthquake-deaths
+  - https://bakerinstitute.org/research/lessons-2023-kahramanmaras-earthquake
+  - https://link.springer.com/article/10.1007/s10518-024-01867-3
+  - https://acquiaprod.middleeasteye.net/node/279711
+  - 1999 Marmara toll, area: (from memory)
+
+---
+
+## Medellín, Colombia
+- **Residents / area**: about 2.5 million (Eos article on SIATA, via search summary) / area not found (about 380 km², from memory).
+- **Toolkit hazards present**:
+  - **landslide**: Villatina, 27 Sept 1987: about 500 dead (local outlets, prosecutor), 562 in a landslide database (AGU Landslide Blog); one CBS item says nearly 200, so unsettled. Dec 2010 La Niña rains: slide buried nearly 200 (Eos). June 2025 Granizal slide (Bello/Medellín hillside): 27 dead, about 50 houses buried, 1,000+ displaced (Springer abstract).
+  - **heat**: Urban heat island; green corridors targeted it (see below). Severity numbers not found.
+  - **river flood**: flash floods and extreme rainfall continue (Eos). Figures not found.
+  - quake: moderate hazard (from memory, not sourced). sea level, storm tide, wildfire: no / not researched.
+- **Measures**:
+  - [Hazard-proof] LOCATION: Moravia: hill on former dump declared a public-calamity site in 2006; about 1,700 families relocated by 2013 (reports in search results). DEFENCE: not found.
+  - [Smart] SIATA early-warning system (created after the 2010 disaster): about 1,200 sensors, most looked after by residents, alerts for floods, landslides, fires, lightning, air quality (Eos). A 2025 SIATA study: in the larger of two held-out 2025 landslide events, 78% of evaluated slope units with slides had reached High or Very high before the report (Copernicus preprint).
+  - [Smart] Metrocable (2004), the world's first aerial tram serving hillside slums, at least 38,000 passengers per day; trip from two hours to 30 minutes (WRI, search summaries).
+  - [Sustainable] Green corridors: urban "forest" planting; city hall says heat island reduced by 2 °C since 2018. Other sources: air temperature 31.6 to 27.1 °C or to 28.1 °C (3.5 °C); surface 40.5 to 30.2 °C in corridor locations (city/programme-linked sources; search summary). No independent peer-reviewed study found.
+  - [Flair] Moravia Garden: dump turned into community-managed botanical space; Metrocable as iconic transport (WRI; Lee Kuan Yew prize pages).
+- **Tested by a real event?** SIATA and 2025 slides: a partial test (78% of slope units flagged High or Very high before the larger event) but the Granizal slide still killed 27 (Springer; Copernicus preprint). Green corridors: no extreme-heat event test found. Moravia relocation: eviction in 2022 halted by a court, with people returning to rebuild (El Tiempo, Infobae).
+- **GOOD**:
+  - Early warning with community sensors: fatalities from covered hazards "can be counted on one hand" in the Eos telling (Eos; contradicted partly by the 27 deaths in 2025 in a neighbouring-municipality hillside).
+  - Corridors measured: surface temperature 40.5 to 30.2 °C (programme data; treat with caution).
+  - Metrocable cut travel time from 2 hours to 30 minutes (WRI).
+  - Moravia: dump to garden, 1,700 families relocated (search summaries).
+  - Community involvement in sensing and gardening gives local ownership (Eos; WRI).
+- **BAD**:
+  - Landslide deaths continue: 27 dead in June 2025 Granizal slide (Springer); researchers link it to socio-spatial segregation of informal hillside housing. Formal neighbourhoods also carry high landslide risk (PreventionWeb).
+  - Moravia: 2022 eviction suspended by court; families fear homelessness; people rebuild after eviction (Infobae, El Tiempo).
+  - Green corridor criticism: city council asked for clarity (El Colombiano); plant theft; hillside slums still lack vegetation and parks (UNEP Colombia head); numbers come mostly from city or programme sources (search summary).
+  - Metrocable gentrification/displacement: not found, only crime and travel benefits.
+  - Villatina 1987 shows historic failure to keep people off unstable slopes (about 500 deaths).
+- **Transferable lesson**: Pair hillside risk with local sensing and a community alert chain, and put transit and cooling green on the hillside edge where the poorest live, but still relocate people off the steepest slopes because warnings alone did not stop 2025 deaths.
+- **Proposed scores 0 to 3**:
+  - Hazard-proof 1: relocation partial and contested; deaths continue.
+  - Smart 3: SIATA built and tested by events (partial hit rate), plus Metrocable.
+  - Sustainable 2: green corridors built, measured by city sources; not independently validated.
+  - Flair 3: Metrocable, Moravia Garden and corridors are widely recognised (Lee Kuan Yew prize pages, WRI).
+- **Fit as a hackathon pick**: ≥100k residents? Yes. ≥2 toolkit hazards ≥10,000? Landslide and heat plausible; flood too; exact exposed counts not found. Safe ground to rehouse? Valley floor flat ground exists but is narrow (judgement). Sun/wind: not found. 3D flythrough: very strong (valley, cable cars, terraced hillsides).
+- **Sources**:
+  - https://eos.org/articles/colombian-city-pioneers-path-to-early-warnings-for-all
+  - https://www.preventionweb.net/quick/78952
+  - https://egusphere.copernicus.org/preprints/2026/egusphere-2026-6736/egusphere-2026-6736.pdf
+  - https://link.springer.com/article/10.1007/s10346-025-02680-y
+  - https://www.preventionweb.net/news/shifting-pattern-landslide-risk-cities-interesting-case-study-medellin
+  - https://www.eltiempo.com/colombia/medellin/medellin-frenan-desalojo-de-350-personas-del-barrio-moravia-629821
+  - https://www.infobae.com/en/2022/04/15/resume-eviction-in-moravian-hill-families-fear-of-homelessness
+  - https://www.weforum.org/stories/2021/08/colombias-medellin-plants-green-corridors-to-beat-rising-heat/
+  - https://www.dailymaverick.co.za/article/2024-05-13-how-a-colombian-city-cooled-dramatically-in-just-three-years.md
+  - https://www.medellin.gov.co/es/secretaria-medio-ambiente/medellin-biodiversa/corredores-y-muros-verdes/
+  - https://www.elcolombiano.com/antioquia/obras/concejo-de-medellin-lanza-duras-criticas-sobre-corredor-verde-de-la-oriental-JP11698212
+  - https://www.wri.org/insights/urban-transformations-medellin-metrocable-connects-people-more-ways-one
+  - https://urbantransformations.biomedcentral.com/articles/10.1186/s42854-020-00008-8
+  - https://www.leekuanyewworldcityprize.gov.sg/resources/features/reaching-high-moving-up/
+  - https://blogs.agu.org/landslideblog/2022/04/07/fatal-landslides-in-colombia-1/
+  - https://www.elcolombiano.com/medellin/como-fue-la-tragedia-villatina-1987-EG27476332
+  - Area, quake hazard: (from memory)

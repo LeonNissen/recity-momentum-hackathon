@@ -1,0 +1,294 @@
+# City lessons: five candidates (Hamburg, San Francisco, Lisbon, Wellington, Kōchi)
+
+> Written before the Seattle decision of 5 December: current Seattle numbers are in [docs/research/seattle-design.md](../seattle-design.md) and [README.md](../../../README.md)
+
+Desk research, 5 December 2026. Facts carried over from `docs/research/city-adaptation.md` (call it [adapt]) and `docs/research/city-candidates.md` ([cand]) are marked so; new facts come from web search summaries made in this session (not full page reads). "Toolkit" numbers are the PangeAI live numbers recorded in [cand] (data version 2026-12-02b). "(from memory)" = no source seen. Heat is "not counted" in all toolkit runs (0 residents with 30+ days above 35 °C).
+
+---
+
+## Hamburg, Germany
+- **Residents / area**: 1,804,556 (toolkit 2025, [cand]; about 1.9 million from memory in the desk table) / 981 km² (toolkit boundary = the state incl. Neuwerk island, [cand])
+- **Toolkit hazards present**:
+  - **Storm tide**: severe historically; 1962 flood put one sixth of the city under water, 60,000 homeless (Land Schleswig-Holstein, [cand]); 1962 also flooded Wilhelmsburg completely despite its dike ring (environmentandsociety.org, search summary). Toolkit: not modelled for 99.99% of residents (station 28.8 km away), 141 residents counted
+  - **Sea level**: same `flood_coast` layer as storm tide; design water level raised by about 0.80 m in 2012 (search summary, Hamburg tidal Elbe sources)
+  - **River flood**: 289,234 residents (16%) in the 1-in-500-year zone (toolkit, [cand]). No 2013 Elbe flood fact found
+  - **Heat**: modest. Toolkit 0 residents in the 30+ days above 35 °C zone. City Stadtklimaanalyse maps hot districts; Altstadt named as a hotspot (blog citing Correctiv, see BAD)
+  - **Landslide**: 1,377 residents (toolkit). **Wildfire**: 1,133,230 (63%) (toolkit, one of "not the six")
+  - Quake: 0
+- **Measures**:
+  - [Hazard-proof] **DEFENCE + raised ground.** HafenCity: artificial terrace about 7.8 to 8.5 m above sea level, floodable promenades, waterproofed buildings, +8.3 m design level ([adapt]). HafenCity lies outside the main dike line; protection comes from raised terrain and developer-financed on-parcel protection (deutschland.de quote via search). Public system 103 km of dikes, walls, pumping stations (search summary); cumulative spending 1959 to 2007 about €6 billion (search summary of a paper)
+  - [Hazard-proof] **DEFENCE.** Dike raising in Wilhelmsburg and Harburg started in March 2024 (hamburg.de press release, search summary)
+  - [Hazard-proof] **LOCATION (small).** Kreetsand pilot gives the Elbe extra room on the east side of Wilhelmsburg (IBA Hamburg page, search summary)
+  - [Smart] Residential blocks run flood gates and test them yearly ([adapt]). Heat action plan (Hitzeaktionsplan, initiated 2023, health focus), "Kühle Orte" map, heat phone line 040 115 (hamburg.de, search summary). Stadtklimaanalyse uses sealing, land use and building height to map hot districts
+  - [Sustainable] Green roof strategy 2014: 100 ha target, 70% of new and suitable flat roofs; about 168 ha metro or 138 ha city dataset 2018 ([adapt]). RISA rainwater strategy ([adapt])
+  - [Flair] HafenCity promenades built to flood; district is the showcase ([adapt]; Bloomberg and Yale e360 in sources)
+- **Tested by a real event?** Yes. 2007 surge: HafenCity stayed dry (search summary of an article); January 2022 storm Zeynep, surge of 3.75 m, no serious damage there ([adapt]). 1962 was the failure that created the system (above)
+- **GOOD**:
+  - HafenCity stayed dry in the 2007 surge and Zeynep 2022 (see above; sources in [adapt])
+  - After 1962, sustained investment, about €6 billion 1959 to 2007 (search summary of a paper; source not read in full)
+  - Flood protection is shared: developers finance parcel-level defence and block associations run gates ([adapt]; deutschland.de)
+  - Green roof stock exceeds the 100 ha target by one count: 138 to 168 ha ([adapt])
+  - A planner argues for flexible protection because bigger dikes eat urban space (search summary of a Hamburg planner quote), which is a design principle the city acts on
+- **BAD**:
+  - Sealing keeps rising: about 14 km² more sealed surface 2018 to 2024, up in 56 of 63 Stadtteile, a negative record in a national comparison (Correctiv study cited by entwicklungsstadt.de; secondary source)
+  - Heat plan was late: taz criticised Hamburg and Bremen for lagging, plan expected not before mid-2024 (taz, search summary); the plan itself calls heat a still underestimated health risk (hamburg.de)
+  - Climate advisory board (Klimabeirat) says the city must treat water and heat more systematically than so far (taz, search summary)
+  - Cost side: a commercial analysis warns rising flood protection and insurance costs may worsen housing affordability (Climate-X, a commercial source, weak). No audit or official cost criticism found (searched; not found)
+  - Dike upgrades in the city are constrained by space and environmental trade-offs (search summary of a government paper); HafenCity protection holds "for this century" per city officials, faster rise after 2100 ([adapt])
+- **Transferable lesson**: Raise the ground and let promenades flood instead of walling the water out, and make every developer pay for on-parcel protection; but cap new sealing at the same time, or heat undoes the gain.
+- **Proposed scores 0 to 3**:
+  - Hazard-proof **3**: HafenCity and the dike system held in 2007 and 2022 (defence, by event); note it works by defence, not location
+  - Smart **2**: gates, heat map, cool places built; storm-tide early warning not found
+  - Sustainable **2**: green roofs above target by one count, but sealing rose 14 km² in six years
+  - Flair **3**: HafenCity is a built, recognised showcase (judgement; HafenCity architecture detail from memory)
+- **Fit as a hackathon pick**:
+  - ≥100k residents? Yes, 1.8 million (toolkit)
+  - ≥2 toolkit hazards with ≥10,000 residents? No: only river flood passes of the six; wildfire passes but is not one of the six; storm tide not modelled (toolkit, [cand])
+  - Safe ground inside the boundary? Yes: higher ground north and south of the Elbe marsh (from memory)
+  - Sun / wind: strong wind, modest sun (from memory)
+  - Flythrough: harbour, Elbe, HafenCity; flat; only 18% of sample buildings have heights (toolkit, [cand]); city LoD2 model exists, licence not confirmed
+- **Sources**:
+  - https://www.deutschland.de/en/topic/life/hamburger-hafencity-four-facts-flooding-concept
+  - https://hakaimagazine.com/news/hamburgs-half-billion-dollar-bet/
+  - https://climate-x.com/articles/industry/hamburg-flood-risk-management-hafencity-climate-resilience
+  - https://www.environmentandsociety.org/arcadia/great-flood-1962-hamburg
+  - https://www.hamburg.de/politik-und-verwaltung/behoerden/bukea/aktuelles/pressemeldungen/2024-03-28-bukea-deicherhoehung-harburg-802148
+  - https://www.iba-hamburg.de/en/projects/elbe-islands-dyke-park/pilot-project-kreetsand/projekt/pilot-project-kreetsand.html
+  - https://www.hamburg.de/politik-und-verwaltung/behoerden/sozialbehoerde/themen/gesundheit/gesundheitsfoerderung/hitzeschutz/hitzeaktionsplan-hamburg-1061706
+  - https://taz.de/Klimaanpassung-in-Hamburg-und-Bremen/!5942463
+  - https://taz.de/Hamburger-Klimabeirat-gibt-Empfehlungen/!6023163
+  - https://www.entwicklungsstadt.de/mehr-grau-statt-gruen-die-zunehmende-versiegelung-der-hamburger-innenstadt/
+  - Carried over from [adapt]/[cand]: PreventionWeb HafenCity case study, Yale e360, Bloomberg 2021-12-18, Climate-ADAPT green roof strategy, hamburg.de Gründachstrategie, schleswig-holstein.de storm flood page
+  - Coverage note: searches were summaries; no source seen for the 2013 Elbe flood or storm-tide early warning.
+
+---
+
+## San Francisco, USA
+- **Residents / area**: 832,183 (toolkit 2025, [cand]) / 601 km² boundary in the toolkit (city and county, mostly water; about 121 km² land from memory, [cand])
+- **Toolkit hazards present**:
+  - **Quake / liquefaction**: shaking all 832,183; liquefaction 92,675 (11%) (toolkit, [cand]). Defining event: 1989 Loma Prieta M7.1 destroyed 35 buildings in the Marina District, about 83% of liquefaction occurrences were in artificial fill (USGS, search summary); Treasure Island liquefied at 0.16 g PGA (USGS, search summary); losses $6 billion (CGS poster, search summary)
+  - **Landslide**: 318,480 (38%) (toolkit, 1 km classes)
+  - **Sea level / storm tide**: 2,292 residents in the toolkit zone; city assessment 2020: about 37,200 residents in the 100-year flood zone with 66 inches of sea level rise ([cand])
+  - **River flood**: 43. **Heat**: not in zone. **Wildfire**: 86,158 (10%) (toolkit)
+- **Measures**:
+  - [Hazard-proof] **DEFENCE (retrofit).** Mandatory soft-story ordinance 2013; the city reports over 4,700 wood-frame buildings retrofitted (sf.gov ESIP page via search) out of about 6,700 soft-story buildings counted in a 2016 report (ABAG-cited); a city press release says 92% of vulnerable soft-story buildings housing over 110,000 people are done (sf.gov, undated in the summary)
+  - [Hazard-proof] **DEFENCE (seawall).** Waterfront Resilience Program, 7.5 miles; Army Corps draft plan Jan 2024, $13.6 billion; a later Port slide deck puts it at $17.8 billion in 2026 dollars; staged for 1.5 and then 3.5 ft of sea level rise with monitoring triggers ([adapt] plus search summaries)
+  - [Hazard-proof] **DEFENCE (ground improvement).** Improved soil near Pier 1 on Treasure Island performed well in 1989 while unimproved adjacent ground failed (USGS, search summary). No liquefaction ordinance for existing buildings found (not found)
+  - [Smart] Adaptation stages decided by a monitoring plan ([adapt]); soft-story programme tiers and database by building (DBI, search summary)
+  - [Sustainable] not found for hazard measures in this session (nothing sourced)
+  - [Flair] Embarcadero waterfront and the seawall as public realm; Early Projects brochure exists (Port of SF, in results; contents not read)
+- **Tested by a real event?** Yes, partly. 1989 Loma Prieta tested the old city: Marina District fill failed (35 buildings destroyed), Treasure Island improved ground held (USGS). The 2013 retrofit programme has not been tested by a large quake (no such event found)
+- **GOOD**:
+  - Retrofit programme delivered at scale: over 4,700 buildings (sf.gov ESIP page)
+  - Enforcement worked: two years in, almost all targeted owners inspected, only 18 scofflaws left (KQED/SF Public Press, search summary; date unconfirmed, about 2015)
+  - Seawall plan is staged against sea level rise with a monitoring plan, avoiding one big bet ([adapt])
+  - Ground improvement proven on Treasure Island 1989 (USGS)
+  - Largest soft-story share of any Bay Area city, so the programme covers the real tail risk (ABAG, search summary)
+- **BAD**:
+  - Millennium Tower: 58-storey tower on piles that stop in bay mud and sand, not bedrock; sank and tilted; NBC Bay Area says the trouble could have been avoided had city officials heeded expert warnings; a $100 million fix reportedly continued when it should have stopped; sinking reported faster than the engineers' limit (NBC Bay Area, CBS, search summaries). A city-ordered review said it can still resist strong quakes (secondary aggregator, not verified)
+  - Seawall cost climbed from $13.6 billion (2024) to $17.8 billion (2026 dollars); federal share (65%) not guaranteed, Corps needs 35% design first (search summaries)
+  - Retrofit uptake is uneven: a 2022 study found older, larger buildings on expensive land and lower-rent neighbourhoods retrofit less ([adapt], NIST-indexed); the ordinance targets structure, not soil ([adapt]). Tier 3 table (undated): 3,398 buildings, 1,306 completed, 144 non-compliant (Structure magazine, search summary; do not combine with other counts)
+  - Mission Bay, a new fill community, is reported as "already sinking" with no end in sight (NBC Bay Area headline in search results; article not read)
+  - Seawall bond was held up by a legal challenge before money was approved (search summary)
+- **Transferable lesson**: Do not build on liquefiable fill; where it exists, improve the ground under every new block and retrofit the old stock by tier with a hard deadline and enforcement, and stage sea defences against measured sea level rise.
+- **Proposed scores 0 to 3**:
+  - Hazard-proof **2**: thousands of retrofits built, 1989 tested the old city, but seawall unbuilt and liquefaction left to fill that still fails; defence rather than location
+  - Smart **2**: staged plan with monitoring triggers, tiered programme database; early warning not researched
+  - Sustainable **1**: nothing sourced on hazard-linked green or renewables
+  - Flair **2**: iconic city and waterfront; resilience-specific public space still plans
+- **Fit as a hackathon pick**:
+  - ≥100k residents? Yes
+  - ≥2 hazards ≥10,000 / 5%? Yes: liquefaction 92,675, landslide 318,480 (toolkit)
+  - Safe ground inside the boundary? Yes: the hills (rock, from memory)
+  - Sun / wind: good sun, moderate wind (from memory)
+  - Flythrough: iconic, hilly; 94% of sample buildings have heights (toolkit, [cand])
+- **Sources**:
+  - https://www.sf.gov/earthquake-safety-implementation-program-esip
+  - https://sfdbi.org/SOFTSTORY
+  - https://www.structuremag.org/article/the-san-francisco-soft-story-ordinance/
+  - https://kqed.org/news/10436483/san-franciscos-seismic-retrofit-program-finds-some-success
+  - https://www.nist.gov/node/1841271
+  - https://abag.ca.gov/technical-assistance/bay-area-soft-story-ordinances-additional-documents
+  - https://www.kqed.org/news/12094522/san-franciscos-waterfront-could-get-a-17-billion-climate-makeover
+  - https://abc7news.com/post/embarcadero-san-francisco-waterfront-climate-change-install-flood-barrier/14363705/
+  - https://media.api.sf.gov/documents/2018SeawallBondGOBOCPresentation_2025_2.pdf
+  - https://sfport.com/wrp
+  - https://www.nbcbayarea.com/news/local/Troubles-Plaguing-Leaning-Sinking-Millennium-Tower-Could-Have-Been-Avoided-New-Documents-Show-391468911.html
+  - https://www.npr.org/2017/01/04/508241969/san-franciscos-leaning-tower-has-residents-fuming
+  - https://pubs.usgs.gov/pp/pp1551/pp1551b/pp1551b.pdf
+  - https://conservation.ca.gov/cgs/Documents/Melange/Marina%20Poster.pdf
+  - Carried over: SF SLR assessment 2020 (default.sfplanning.org), Port Embarcadero resilience page
+  - Coverage note: no soft-story completion number is dated in the sources seen; the 92% and 4,700 figures should be checked on the live DBI page before use. Mission Bay liquefaction performance not found.
+
+---
+
+## Lisbon, Portugal
+- **Residents / area**: 584,017 (toolkit 2025, [cand]); 548,703 (2022, Wikipedia via [cand]) / 87 km² toolkit boundary ([cand]); 100 km² ([cand], Wikipedia)
+- **Toolkit hazards present**:
+  - **Quake / liquefaction**: shaking city-wide, 584,017; liquefaction 8,851 (toolkit, under threshold). 1755: 85% of buildings destroyed ([cand])
+  - **River flood (flash flood)**: 7,144 residents in the 1-in-500 layer (toolkit). The 1967 flash flood killed about 700 ([adapt])
+  - **Storm tide / sea level**: 249 residents; not modelled for 35% (toolkit)
+  - **Landslide**: 173,895 (30%) (toolkit)
+  - **Heat**: Toolkit 0 in the 30+ days above 35 °C zone; a Lisbon-side headline projects up to 50 days a year above 35 °C (DN headline in search results, article not read). Heat island adds 2 to 3 °C locally (search summary). 3 to 6 July 2026: 313 excess deaths in Portugal during an alert period (Euronews, 2026-07-15, search summary; national, not city)
+  - **Wildfire**: 238,237 (41%) (toolkit)
+- **Measures**:
+  - [Hazard-proof] **DEFENCE (drainage).** Drainage Master Plan: about €250 million, tunnel Monsanto to Santa Apolónia about 5 km, up to 175 m³/s, plus Chelas to Beato about 1 km ([adapt]); boring machine reached Santa Apolónia after about 18 months, tunnel hoped to be collecting water in winter 2026 (Rádio Renascença, July 2025, search summary)
+  - [Hazard-proof] **DEFENCE (retrofit), weak.** ReSist programme (created 2021): seismic vulnerability assessed in 1,593 residential buildings in municipal housing estates; private-building technical support programme slated to start in 2026, start unconfirmed (ECO, 2025-06-17, search summary). Pombaline timber frame (gaiola) is the original anti-seismic design ([adapt]); no private retrofit mandate found
+  - [Smart] Rapid seismic risk indicator to rank buildings for intervention (MDPI study, search summary); a proposal for a national climate-shelter network from 11 groups (Euronews 2026, a demand, not a built system)
+  - [Sustainable] Sponge city: infiltration basins and permeable soils ([adapt]); LIFE LUNGS has planted over 100,000 trees and shrubs (CINEA, search summary); Monsanto Green Corridor listed (Lisbon council presentation, search summary)
+  - [Flair] not found as a measure; hills and river are natural assets (from memory)
+- **Tested by a real event?** Quake measures: no (last big event 1755). Drainage: not yet (tunnel under construction). Pombaline frame: survived by design logic of 1755 reconstruction, but no recent test found
+- **GOOD**:
+  - Pombaline gaiola was a deliberate quake design after 1755 ([adapt]; esg.pt paper in results)
+  - Drainage plan is large and being built: €250 million, TBM drove tunnel in about 18 months to Santa Apolónia (Euronews; RR)
+  - Green and blue space cut heat mortality: within 4 km of water, heat-related mortality rise was 2.1% vs higher elsewhere (Lisbon elderly study, PMC4937850)
+  - Over 100,000 trees planted under LIFE LUNGS (CINEA)
+  - Mayor considers the tunnel projects cost-effective (Euronews, search summary)
+- **BAD**:
+  - Tunnel is late and over budget risk: six months behind, new date October 27 of that year; opposition PS said delays and costs would be larger than announced; council blamed land law changes and archaeology (Portugal Resident, undated summary)
+  - Tunnels will not fix everything: Time Out Lisboa argues some flooding, e.g. in Algés, remains (Time Out, search summary); one article claims tunnels solve about 80% (Portugal Resident, weak)
+  - No private-building retrofit mandate found; city oversight of rehabilitation works is "not done in most cases" although seismic norms exist since 1958 (DN/Lusa interview, search summary). Many interventions in Pombaline buildings ignored the original anti-seismic principles (research note, search summary)
+  - Private-building seismic support not started as of June 2025 (ECO)
+  - Heat: environmental groups say residents of neighbourhoods with little green space and excess paving are most exposed (Euronews 2026-07-15, search summary). Gentrification or displacement angle: nothing found (searched; not found)
+- **Transferable lesson**: Keep the old quake-resistant fabric but legally require a seismic check whenever a building is rehabilitated, and pair underground drainage with permeable surface so the tunnel is the backstop, not the whole plan.
+- **Proposed scores 0 to 3**:
+  - Hazard-proof **1**: tunnels partly built, retrofit mostly study stage, no event test
+  - Smart **1**: risk-ranking tools exist; shelters are a demand
+  - Sustainable **2**: 100,000+ trees, permeable soil in place
+  - Flair **1**: nothing sourced as designed public space for hazards
+- **Fit as a hackathon pick**:
+  - ≥100k residents? Yes
+  - ≥2 toolkit hazards ≥10,000 / 5%? Yes by count: landslide 173,895 passes; quake via liquefaction 8,851 does not compare; [cand] says 2 of 6 pass (quake shaking, landslide)
+  - Safe ground inside the boundary? Yes, hills (from memory)
+  - Sun / wind: strong sun (from memory)
+  - Flythrough: hills and river, striking; only 2% of sample buildings have heights (toolkit, [cand])
+- **Sources**:
+  - https://www.euronews.com/green/2025/09/24/permeable-soils-and-giant-tunnels-lisbon-is-becoming-a-sponge-city
+  - https://stg.portugalresident.com/construction-of-drainage-tunnels-in-lisbon-six-months-behind-schedule/
+  - https://rr.pt/noticia/pais/2025/07/22/plano-de-drenagem-de-lisboa-devera-ter-um-tunel-a-funcionar-em-2026/433653/
+  - https://timeout.pt/lisboa/pt/coisas-para-fazer/city-under-construction-but-it-wont-stop-the-floods
+  - https://eco.sapo.pt/2025/06/17/camara-de-lisboa-avaliou-a-vulnerabilidade-sismica-de-1-593-edificios
+  - https://www.dn.pt/lusa/interior/especialistas-defendem-que-reabilitacao-urbana-em-lisboa-deve-incluir-reforco-antissismico-9237941.html
+  - https://www.mdpi.com/2071-1050/17/13/6027
+  - https://www.euronews.com/2026/07/15/lisbon-is-not-a-sauna-environmental-groups-demand-measures-to-adapt-cities-to-heat
+  - https://pmc.ncbi.nlm.nih.gov/articles/PMC4937850
+  - https://cinea.ec.europa.eu/news-events/news/breathing-life-lisbon-through-enhanced-urban-green-infrastructure-2025-06-12_en
+  - https://www.dn.pt/sociedade/lisboa-arrisca-ter-50-dias-por-ano-com-mais-de-35-graus-é-preciso-transformá-la-numa-cidade-esponja
+  - Carried over: EU Green Forum drainage plan, EIB project 20160412, Wikipedia Lisbon, ThinkHazard Lisboa
+  - Coverage note: whether the Monsanto tunnel opened in 2026 not found; 2022 Lisbon heat mortality not found.
+
+---
+
+## Wellington, New Zealand
+- **Residents / area**: 203,000 to 215,000 / 290 km² ([cand], Te Ara, WREMO). No toolkit numbers: only the 15,941 km² region resolves, over the 10,000 km² limit ([cand])
+- **Toolkit hazards present** (no live run; from desk sources):
+  - **Quake / liquefaction**: over 75% of residents within 10 km of the Wellington Fault ([cand]). Defining event: 2016 Kaikōura: Statistics House (CentrePort, built 2005, six-storey) partly collapsed, floors failed; it was not classed earthquake-prone, assessed at about 90% of new-building standard vs 34% threshold (MBIE, search summary); demolished from late 2017 to 2018
+  - **Landslide**: multiple rain-induced slips a year (NIWA, search summary); 195 slips reported in July and 148 in August of an unconfirmed year (GeoNet); July 2025 Island Bay slip injured a resident (RNZ); modified ground slips more than natural slopes (RNZ)
+  - **Sea level / storm tide**: low-lying parts, Kilbirnie, southern coast; no dated event found
+  - **River flood, heat, wildfire**: not found
+- **Measures**:
+  - [Hazard-proof] **LOCATION/DEFENCE.** Earthquake-prone buildings: 598 in June 2022, about 570 later; 228 to 229 owners with notices expiring 2027 ([adapt]; NZ Herald summary); national government extended deadlines by 4 years in 2024 (RNZ 2024-04-18, search summary). Works by retrofit (defence) or demolition. About 20% heritage ([adapt]); heritage Category 1 deadline 2043 (NZ Herald summary)
+  - [Hazard-proof] **LOCATION.** District Plan and Regional Policy Statement discourage new development in high-hazard areas, sea level rise included ([adapt]). Landslide-specific overlay in Wellington City's plan: not found (neighbours Upper Hutt PC47 and Hutt City do have slope overlays: High Slope Hazard overlay bans hazard-sensitive development, search summary)
+  - [Hazard-proof] **DEFENCE.** Retaining walls on public slips: about NZ$4 to 5 million a year; Mortimer Terrace retaining wall June to September 2025 (council pages, search summary). Sea walls such as Island Bay (rebuild vs relocate options, council project plan 2014); catalogue of about 50 adaptation options for flooding, coastal and landslide (council, search summary)
+  - [Smart] WREMO hazard info and resilience strategy ([adapt]); nothing more sourced
+  - [Sustainable] **2022 Spatial Plan**: 30-year blueprint, up to 80,000 more people, 219 ha freed for development, character protection cut by almost three-quarters (NZ Herald and others, search summary); council rejected 11 panel recommendations; High Court confirmed the character-housing cutback in April 2025 (RNZ 2025-04-17). Carbon or hazard link of the plan not found
+  - [Flair] not found
+- **Tested by a real event?** Yes: 2016 Kaikōura. Most buildings held; but several modern post-1990 buildings (Statistics House, Customs House, BNZ Harbour Quays) failed despite low-risk ratings (Springer article via MBIE page, search summary). Landslide measures are tested every year by rain with slips continuing
+- **GOOD**:
+  - Strong regulation of old buildings: a legal deadline-driven earthquake-prone programme with public register ([adapt])
+  - Failure was investigated and rules revised: MBIE's expert panel, addendum with three added recommendations (MBIE, search summary)
+  - Heritage Resilience and Regeneration Fund and Built Heritage Incentive Fund, e.g. NZ$269,500 to 13 applications, 85% for seismic strengthening (search summary)
+  - Council keeps an explicit, structured options catalogue (about 50 options) for coast, flood, slip ([search summary])
+  - District Plan discourages building in high-hazard areas ([adapt])
+- **BAD**:
+  - Deadline slipped: 2024 national extension of 4 years; 229 owners' deadlines had been bunched in 2027; owners warned some Category 2 heritage buildings cannot be done in 20 years (RNZ; NZ Herald; Property Council quote, search summaries)
+  - Modern buildings failed in 2016: Statistics House, called "unacceptable" by the then building minister (RNZ and MBIE, search summaries)
+  - Landslides are a recurring cost: NZ$4 to 5 million a year on walls; a homeowner hit with a NZ$300,000 bill after slips (NZ Herald headline in results; article not read)
+  - The Spatial Plan raised conflict: heritage groups called it unacceptable, High Court case, Kilbirnie intensification made subject to consultation first (NZ Herald, RNZ, search summaries). No source linking intensification to hazard maps found, so whether people are steered out of slip and flood zones is not shown
+  - No national managed-retreat law or precedent; retreat needs regional and district plan changes (Kāpiti council paper, search summary)
+- **Transferable lesson**: Put a dated legal deadline on weak old buildings and fund the heritage ones, but make the growth plan itself exclude slip and low-lying sites; a seismic rating does not protect against ground and floor failure, so rate by performance, not only a percentage.
+- **Proposed scores 0 to 3**:
+  - Hazard-proof **2**: Kaikōura tested; programme running but deadlines slipped; landslide not covered by a found policy
+  - Smart **1**: hazard info only; nothing sourced for placement by maps
+  - Sustainable **1**: growth plan only; no hazard-linked green found
+  - Flair **1**: nothing sourced
+- **Fit as a hackathon pick**:
+  - ≥100k residents? Yes, about 200,000 (not toolkit-checked; no city boundary resolves)
+  - ≥2 toolkit hazards ≥10,000 / 5%? Unknown: no live run (quake, landslide plausible, from [cand])
+  - Safe ground inside the boundary? Yes but steep ([cand])
+  - Sun / wind: very strong wind (from memory)
+  - Flythrough: harbour and hills, striking; no toolkit data
+- **Sources**:
+  - https://wellington.govt.nz/services/rates-and-property/earthquake-prone-buildings/improving-earthquake-resilience
+  - https://wellington.govt.nz/arts-and-culture/heritage/seismic-strengthening
+  - https://wellington.govt.nz/your-council/plans-policies-and-bylaws/policies/spatial-plan
+  - https://wellington.govt.nz/-/media/environment-and-sustainability/climate-change/files/climate-adaptations-options.pdf
+  - https://wellington.govt.nz/~/media/your-council/meetings/committees/environment-committee/2014/09/project-plan-for-island-bay-sea-wall-v-1-7.pdf
+  - https://wellington.govt.nz/your-council/projects/slip-repair-works/mortimer-terrace-retaining-wall-construction
+  - https://www.mbie.govt.nz/building-and-energy/building/investigations-and-reviews-for-safer-buildings/building-failure-investigations/statistics-house-investigation
+  - https://www.rnz.co.nz/news/national/514564/owners-of-earthquake-prone-buildings-given-four-extra-years-to-complete-strengthening
+  - https://www.rnz.co.nz/news/national/558488/high-court-confirms-wellington-cutback-on-character-housing-protections-in-district-plan
+  - https://www.rnz.co.nz/news/national/472654/wellington-s-modified-ground-more-at-risk-of-landslips-than-natural-slopes
+  - https://www.rnz.co.nz/news/top/566168/landslide-hits-well-known-island-bay-house
+  - https://nzherald.co.nz/nz/hundreds-of-earthquake-strengthening-deadlines-to-expire-in-wellington/LI5QWFAWRXAPPBGZOYSVDS636I
+  - https://niwa.co.nz/node/102524
+  - https://upperhutt.govt.nz/files/assets/public/v/1/districtplan/pc-47/indicative-natural-hazard-provisions.pdf
+  - https://www.kapiticoast.govt.nz/media/tidb4twa/caa-shortlisted-pathways-with-mcda-commentary-for-regulatory-consenting-and-policy-risk.pdf
+  - Carried over: resilience strategy goal 2 PDF, 2016 disaster plan (The Post), WREMO, Te Ara
+  - Coverage note: Wellington City's own landslide policy and flood overlay were not found; Spatial Plan 2022 adoption detail comes from news summaries, not the plan text.
+
+---
+
+## Kōchi, Japan
+- **Residents / area**: 293,207 (toolkit 2025, [cand]); 309,383 (2025 census, preliminary; citypopulation.de via search; 2020: 326,545) / 576 km² toolkit boundary incl. sea ([cand]); about 309 km² (from memory)
+- **Toolkit hazards present**:
+  - **Quake / liquefaction**: shaking all 293,207; liquefaction 190,798 (65%) (toolkit). Nankai Trough; 1946 Showa Nankai: ground sank, levees broke, tsunami flooded downtown for a long time; prefecture counts 679 dead or missing ([adapt]); the ground also sank about 1 m in 1854 and 1946 ([adapt])
+  - **River flood**: 190,122 (65%) in the 1-in-500 zone (toolkit, 90 m). Events: September 1998 heavy rain (Kokubu design basis) and August 2014 Typhoon 12 (Kagami design basis) (Kōchi Prefecture plan, search summary)
+  - **Storm tide / sea level**: 35,446 (12%) (toolkit, 30 m)
+  - **Landslide**: 127,374 (43%) (toolkit). **Wildfire**: 228,003 (78%) (toolkit). **Heat**: not in zone
+  - Long-term inundation after a Nankai quake without dikes: about 1.5 months, 2,800 ha, 120,000 long-term evacuees (prefecture materials, search summary in Japanese)
+- **Measures**:
+  - [Hazard-proof] **DEFENCE (rivers).** Kagami system being upgraded to pass an August 2014 Typhoon 12-scale flood; Kokubu system to pass a September 1998-scale rain; basin-wide plan, described as a draft (Kōchi Prefecture, kagami_kokubu_P.pdf, search summary). Costs and progress: not found
+  - [Hazard-proof] **DEFENCE (Urado Bay).** "Triple protection" (三重防護) of Urado Bay: overall progress 69% at end of FY2025 (line 1: 88%; lines 2 and 3: 44%); completion target FY2031 / Reiwa 13 (Kōchi Prefecture 2026 policy document, search summary in Japanese)
+  - [Hazard-proof] **LOCATION/Smart.** Tsunami evacuation: Kōchi city had 9 evacuation towers and 3 evacuation centres in a council record, likely FY2013 to FY2015 (search summary; outdated); the prefecture list had 109 towers as of April 2018 (Kagawa Univ. report, search summary), target 115 by 2015 ([adapt]). Tsunami evacuation buildings to be stocked with water, simple toilets and thermal sheets to hold people until rescue (Kōchi city document, search summary)
+  - [Smart] Drainage plan for long-term inundation: pump routes by road opening and priority regions (JSCE 2019); prefectural study March 2013, target FY2031 (search summary). Kōchi city has a third-phase disaster plan (revised December 2025; only cover found, [adapt]); prefecture plan in Phase 6 FY2025 to 2027 ([adapt])
+  - [Sustainable] not found
+  - [Flair] not found
+- **Tested by a real event?** 1946 tested the old city and it failed (long inundation, deaths). Current measures: the Nankai quake has not recurred; river measures face rain events (1998, 2014) but whether the upgraded works held was not found. 2025 report: some towers below revised wave heights (example Tōyō 7.1 m vs 7.9 m, outside the city) ([adapt])
+- **GOOD**:
+  - Triple protection progress is measured and public: 69% overall, 88% on line 1 (prefecture, search summary)
+  - The city plans for the long-term inundation problem explicitly, with pump-route simulation (JSCE 2019) and an official long-inundation study (2013)
+  - Evacuation buildings to be equipped to hold people for the rescue wait (Kōchi city document)
+  - Damage estimates and plan phases are updated on a schedule (Phase 6, FY2025 to 2027, [adapt])
+  - Tower programme covers the prefecture coast: 109 by April 2018 (Kagawa Univ.)
+- **BAD**:
+  - Towers: some were built below revised tsunami heights (The Star, 2025-12-23 via [adapt]); city count found only from an older record
+  - Defences incomplete: triple protection second and third lines at 44%; completion not before FY2031 (prefecture); without them inundation lasts about 1.5 months (prefecture)
+  - Natural drainage after a quake is difficult (JSCE 2019 simulation, search summary), so recovery depends on pumps and open roads
+  - Depopulation and ageing: city fell from 326,545 to 309,383 between 2020 and 2025 census (preliminary); nearby Tosa 37.1% and Aki 42.5% over-65 (citypopulation.de and local pages, search summary); Kōchi city's own ageing rate not found. Evacuation difficulty for the elderly in Kōchi city: not found
+  - River plans are described as drafts; Kagami and Kokubu costs and completion not found (search summary)
+- **Transferable lesson**: Plan for how the ground floods and how long it stays flooded, not only for the wave: build the dike lines and the pump and road-opening routes together, and put refuge buildings stocked for days on the safe ground.
+- **Proposed scores 0 to 3**:
+  - Hazard-proof **2**: triple protection 69% built, towers built; not event-tested since 1946
+  - Smart **2**: tower network and long-inundation drainage plans exist, drainage not shown built
+  - Sustainable **1**: nothing sourced (sun "good", from memory)
+  - Flair **1**: nothing sourced; city not widely known ([cand])
+- **Fit as a hackathon pick**:
+  - ≥100k residents? Yes, 293,207 (toolkit)
+  - ≥2 hazards ≥10,000 / 5%? Yes: 4 of 6 pass (river flood 190,122; coastal 35,446; liquefaction 190,798; landslide 127,374, toolkit)
+  - Safe ground inside the boundary? Limited: the centre sits in the delta; hills north (from memory; to be checked with `export_grid`)
+  - Sun / wind: good sun (from memory)
+  - Flythrough: not widely known; 0% of sample buildings have heights (toolkit, [cand]); PLATEAU not checked
+- **Sources**:
+  - https://www.pref.kochi.lg.jp/doc/2021080200034/file_contents/kagami_kokubu_P.pdf
+  - https://www.pref.kochi.lg.jp/doc/2025080100127/file_contents/file_2025815134043_1.pdf
+  - https://www.pref.kochi.lg.jp/doc/2026072800186/file_contents/file_202673041508_43.pdf
+  - https://www.pref.kochi.lg.jp/doc/kochicity24chokishinsui/file_contents/00_all.pdf
+  - https://www.pref.kochi.lg.jp/doc/kochicity24chokishinsui/file_contents/000_gaiyo.pdf
+  - https://confit.atlas.jp/guide/event/jsce2019/subject/II-179/category
+  - https://tokushima-u.repo.nii.ac.jp/record/2011492/files/jdr_12_4_741.pdf
+  - https://www.city.kochi.kochi.jp/uploaded/attachment/44473.pdf
+  - https://www.kagawa-u.ac.jp/files/8915/5262/2682/tiikiwoshiru_tower4.pdf
+  - https://www.citypopulation.de/en/japan/kochi/_/39201__k%C5%8Dchi/
+  - Carried over: prefecture Nankai Trough English PDF, The Star 2025-12-23, HERP 1946 subsidence, JSCE levee paper, prefecture 1946 record
+  - Coverage note: the Japanese results were summarised by the search tool, figures (69%, 44%, 2,800 ha, 120,000, 1.5 months) were not read on the page; the document date of the 9-tower figure is uncertain; number of towers inside Kōchi city today not found. Searches for Kōchi city flood history at the July 2018 event returned nothing.

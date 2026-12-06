@@ -1,0 +1,40 @@
+/* The live scenario switch stays in the viewer, with room for the shell controls on both sides. */
+header {
+  height: calc(64px + env(safe-area-inset-top));
+  padding: env(safe-area-inset-top) 0 0;
+  display: flex;
+  justify-content: center;
+  background: rgb(10 27 36 / 60%);
+  -webkit-backdrop-filter: saturate(180%) blur(22px);
+  backdrop-filter: saturate(180%) blur(22px);
+  border-bottom: 1px solid #ffffff25;
+  z-index: 4;
+}
+header a, aside > .eyebrow, aside > h1, #design-note, #summary { display: none; }
+.switch { background: #071a2380; padding: 3px; border-color: #ffffff28; }
+.switch button { padding: 7px 19px; font-weight: 550; }
+footer nav {
+  background: rgb(11 30 39 / 80%);
+  -webkit-backdrop-filter: saturate(160%) blur(18px);
+  backdrop-filter: saturate(160%) blur(18px);
+  box-shadow: 0 4px 20px #00121b33;
+}
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  header { background: #10232bf5; }
+}
+@media (max-width: 720px) {
+  header { height: calc(56px + env(safe-area-inset-top)); }
+  .switch { position: absolute; top: calc(100% + 10px); background: #10232bf2; }
+  aside, article, #hazard-panel, #fly-panel {
+    top: calc(122px + env(safe-area-inset-top));
+    max-height: calc(100dvh - 206px - env(safe-area-inset-top));
+  }
+  footer nav { padding: 2px; }
+  .shortcut { display: none; }
+  footer nav button { padding: 5px clamp(4px, 1.5vw, 10px); }
+}
+@media (max-width: 390px) {
+  footer nav { flex-wrap: wrap; justify-content: center; }
+  footer nav button { padding-inline: 3px; }
+  #views-toggle span { display: none; }
+}

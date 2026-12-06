@@ -1,0 +1,128 @@
+{
+  "roof_usable_share": {
+    "value": 0.32, "unit": "share of total roof area", "status": "sourced",
+    "source": "Gagnon et al., Rooftop Solar Photovoltaic Technical Potential in the United States, NREL/TP-6A20-65298, 2016",
+    "url": "https://docs.nlr.gov/docs/fy16osti/65298.pdf",
+    "quote": "Across all building sizes, 32% of total rooftop area is suitable for PV deployment.",
+    "scope": "United States, lidar of 128 cities; 26% for small, 49% for medium, 66% for large buildings. Applied here to the toolkit's built surface (footprint), in every country."
+  },
+  "pv_kwp_per_m2": {
+    "value": 0.2, "unit": "kWp per m2 of module", "status": "sourced",
+    "source": "Gagnon et al. 2016, sensitivity case; their base case is 160 W/m2",
+    "url": "https://docs.nlr.gov/docs/fy16osti/65298.pdf",
+    "quote": "If a power density of 200 W/m2 were assumed instead, corresponding to a module efficiency of approximately 20%",
+    "scope": "Fraunhofer ISE Photovoltaics Report (1 Dec 2026) gives 17% to just under 25% for commercial monocrystalline modules; 20% sits inside that range. Applied to the usable roof area as if fully covered by modules."
+  },
+  "ground_pv_mwp_per_km2": {
+    "value": 86.0, "unit": "MWdc per km2", "status": "derived",
+    "source": "Bolinger and Bolinger, Land Requirements for Utility-Scale PV, IEEE Journal of Photovoltaics 2022; read in the LBNL slide summary, not the article",
+    "url": "https://eta-publications.lbl.gov/sites/default/files/land_requirements_for_utility-scale_pv.pdf",
+    "quote": "Power density: 0.35 MWDC/acre (2.8 acres/MWDC) for fixed-tilt and 0.24 MWDC/acre (4.2 acres/MWDC) for tracking",
+    "scope": "US plants over 5 MWac that came online in 2019, fixed tilt. Derived: 0.35 x 247.1 acres per km2 = 86."
+  },
+  "wind_mw_per_km2": {
+    "value": 3.0, "unit": "MW per km2 of project area", "status": "sourced",
+    "source": "Denholm et al., Land-Use Requirements of Modern Wind Power Plants in the United States, NREL/TP-6A2-45834, 2009",
+    "url": "https://docs.nlr.gov/docs/fy09osti/45834.pdf",
+    "quote": "average value for the total project area was about 34 ± 22 hectares/MW, equal to a capacity density of 3.0 ± 1.7 MW/km2",
+    "scope": "United States, 161 projects built before 2009."
+  },
+  "wind_min_speed_ms": {
+    "value": 6.0, "unit": "m/s mean at hub height", "status": "sourced",
+    "source": "University of Michigan, Center for Sustainable Systems, Wind Energy Factsheet",
+    "url": "https://css.umich.edu/publications/factsheets/energy/wind-energy-factsheet",
+    "quote": "average annual wind speeds of 6.0 m/s or greater at hub height are considered commercially viable",
+    "scope": "US hub heights near 100 m; compared here with the toolkit's wind speed at 100 m."
+  },
+  "turbine_cut_in_ms": {
+    "value": 4.0, "unit": "m/s", "status": "sourced",
+    "source": "Bortolotti et al., IEA Wind Task 37 reference turbine 3.4-130, NREL/TP-73492, 2019",
+    "url": "https://docs.nlr.gov/docs/fy19osti/73492.pdf",
+    "quote": "Cut-in Wind Speed [m/s] 4.0 Cut-out Wind Speed [m/s] 25.0 ... Rated Wind Speed [m/s] 9.8",
+    "scope": "Land-based, 130 m rotor, 110 m hub, 3.37 MW."
+  },
+  "turbine_rated_ms": {
+    "value": 9.8, "unit": "m/s", "status": "sourced",
+    "source": "Bortolotti et al. 2019, same table", "url": "https://docs.nlr.gov/docs/fy19osti/73492.pdf",
+    "quote": "Rated Wind Speed [m/s] 9.8", "scope": "As above."
+  },
+  "turbine_cut_out_ms": {
+    "value": 25.0, "unit": "m/s", "status": "sourced",
+    "source": "Bortolotti et al. 2019, same table", "url": "https://docs.nlr.gov/docs/fy19osti/73492.pdf",
+    "quote": "Cut-out Wind Speed [m/s] 25.0", "scope": "As above."
+  },
+  "pv_max_slope_deg": {
+    "value": 1.72, "unit": "degrees", "status": "derived",
+    "source": "Lopez et al., U.S. Renewable Energy Technical Potentials, NREL/TP-6A20-51946, 2012, Tables A-1 and A-3",
+    "url": "https://docs.nlr.gov/docs/fy12osti/51946.pdf",
+    "quote": "Slope Exclusion > 3%",
+    "scope": "A screening rule of a US study, not an engineering limit. Derived: atan(0.03) = 1.72 degrees, applied to the cell's mean slope."
+  },
+  "wind_max_slope_deg": {
+    "value": 11.31, "unit": "degrees", "status": "derived",
+    "source": "Lopez et al. 2012, Table A-5", "url": "https://docs.nlr.gov/docs/fy12osti/51946.pdf",
+    "quote": "Slope Exclusion > 20%", "scope": "As above. Derived: atan(0.20) = 11.31 degrees."
+  },
+  "battery_round_trip": {
+    "value": 0.85, "unit": "share", "status": "sourced",
+    "source": "NREL Annual Technology Baseline 2024, utility-scale battery storage",
+    "url": "https://atb.nlr.gov/electricity/2024/utility-scale_battery_storage",
+    "quote": "Based on Cole and Karmakar, the 2024 ATB assumes a round-trip efficiency of 85%.",
+    "scope": "A modelling assumption of the ATB for a 4-hour lithium-ion system, not a measured fleet average."
+  },
+  "ac_seasonal_cop": {
+    "value": 4.2, "unit": "kWh of cooling per kWh of electricity", "status": "sourced",
+    "source": "IEA, The Future of Cooling, 2018",
+    "url": "https://iea.blob.core.windows.net/assets/0bb45525-277f-4c9c-8d0c-9c0cb5e7d525/The_Future_of_Cooling.pdf",
+    "quote": "sales reached 4.2 in 2016",
+    "scope": "Global sales-weighted seasonal efficiency of air conditioners sold in 2016; the installed stock was at 3.9 (homes) and 3.7 (commercial). Country values are charts only and were not read."
+  },
+  "electricity_kwh_per_capita": {
+    "value": {"US": 13061, "JP": 8366, "DE": 6188, "PT": 5805}, "unit": "kWh per person per year", "status": "sourced",
+    "source": "Ember (2026) and Energy Institute Statistical Review (2026) via Our World in Data, per-capita electricity demand, year 2025",
+    "url": "https://ourworldindata.org/grapher/electricity-mix.csv?v=1&csvType=full&useColumnShortNames=false&frequency=annual&metric=demand_per_capita&source=total",
+    "quote": "United States,USA,2025,13061.117",
+    "scope": "A national figure with industry in it, not the city's own consumption. The file does not state the unit; kWh per person is read from the metric name. 2025 may be provisional."
+  },
+  "floor_m2_per_person": {
+    "value": {"US": 62.4, "JP": 40.0}, "unit": "m2 of residential floor per person", "status": "assumption",
+    "source": "US: Ma et al. 2025, Building floorspace and stock measurement (a review, arXiv 2503.05824): 'ranging from 35.8 square meters (m2, South Korea) to 62.4 m2 (US) in 2022'. JP: no source read; 40 is our assumption inside that range.",
+    "url": "https://arxiv.org/pdf/2503.05824",
+    "scope": "Residential floor only; shops, offices and industry are not counted. The whole entry is labelled assumption because the Japanese value has no source and the US value comes from a review."
+  },
+  "cooling_kwh_th_per_m2_cdd": {
+    "value": 0.0605, "unit": "kWh of cooling per m2 of floor per cooling degree day (base 18 C)", "status": "derived",
+    "source": "US homes in 2020, three EIA tables. RECS 2020 Table CE8.3.M: household site electricity for cooling, all homes, 866.1 trillion Btu (253.8 TWh). RECS 2020 Table HC10.1: total square footage of U.S. homes 224.62 billion square feet (20.87 billion m2; 164.87 billion of it cooled). Monthly Energy Review, November 2026, Table 1.12: 1,519 population-weighted cooling degree days in 2020, base 65 F (843.9 in Celsius degree days).",
+    "url": "https://www.eia.gov/consumption/residential/data/2020/c&e/pdf/CE8.3.M.2020.TotalSpaceCoolingElectricityConsumption.pdf",
+    "more_urls": ["https://www.eia.gov/consumption/residential/data/2020/hc/pdf/HC%2010.1.pdf", "https://www.eia.gov/totalenergy/data/monthly/pdf/sec1_25.pdf"],
+    "quote": "All homes 123.53 866.1 (Total site electricity cooling consumption, trillion Btu, Annual); All homes 123.53 224.62 199.32 164.87 (Total, Heated, Cooled, billion square feet); 2020 Total ... United States 1,519",
+    "scope": "Derived: 253.8 TWh / 20.87 billion m2 = 12.16 kWh of electricity per m2 of home a year; / 843.9 degree days = 0.0144 kWh of electricity per m2 per degree day; times ac_seasonal_cop (4.2) = 0.0605 kWh of cooling, so that the model's electricity equals the measured US figure. Per m2 of all floor, cooled or not (73% of US floor is cooled, 88% of homes use air conditioning), so it carries the US share of cooled homes. Base 65 F is 18.3 C against the toolkit's 18 C. US homes only; used for every city. The earlier value was an assumption of 0.05."
+  },
+  "nonresidential_floor_m2_per_person": {
+    "value": {"US": 27.4}, "unit": "m2 of commercial floor per person", "status": "derived",
+    "source": "EIA CBECS 2018, Table B2: all commercial buildings, 96,423 million square feet (8.96 billion m2) in 5,918 thousand buildings. Divided by 326.7 million residents (US population in 2018; the population figure was not read from a source here).",
+    "url": "https://www.eia.gov/consumption/commercial/data/2018/bc/html/b2.php",
+    "quote": "All buildings 5,918 96,423",
+    "scope": "Recorded, not used: the cooling demand still counts homes only, because the cooling intensity of commercial floor (CBECS end-use tables) was not read. With it, offices and shops would add about 44% to the floor area (27.4 on 62.4 m2 per person)."
+  },
+  "cdd_base_c": {
+    "value": 18.0, "unit": "C", "status": "toolkit",
+    "source": "Unit of the toolkit layer cooling_degree_days: 'degree days per year (base 18 C)', NASA NEX-GDDP-CMIP6, 2041 to 2060"
+  },
+  "design_day_tmax_c": {
+    "value": 35.0, "unit": "C", "status": "toolkit",
+    "source": "The threshold of the toolkit layer hot_days (days a year above 35 C, 2041 to 2060, SSP5-8.5). The design day is a day that reaches it."
+  },
+  "diurnal_range_k": {
+    "value": 8.0, "unit": "K between the day's low and high", "status": "assumption",
+    "source": "Our assumption; the toolkit has no hourly temperature. With it the design day has a mean of 31 C and 13 degree days."
+  },
+  "wind_setback_m": {
+    "value": 500.0, "unit": "m from any cell with residents", "status": "assumption",
+    "source": "Our assumption; setback rules differ by country and were not researched."
+  },
+  "field_min_ha": {
+    "value": 1.0, "unit": "ha", "status": "assumption",
+    "source": "Our assumption: smaller patches of open ground are not counted as a solar field."
+  }
+}

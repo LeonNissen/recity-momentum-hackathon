@@ -1,0 +1,210 @@
+# Group 4 fact sheets: slope, fire and heat cities (Hong Kong, Rio de Janeiro, Los Angeles, Athens)
+
+Research note: WebSearch returned thin, summary-level results. Numbers are labelled with the source I saw; anything else is "(from memory)" or "not found".
+
+---
+
+## Hong Kong, China (SAR)
+- **Residents / area**: about 7.4 million (from memory, ~2023) / about 1,110 km² land area (from memory). Not verified in a source I saw.
+- **Toolkit hazards present**:
+  - **landslide**: Severe. 1972 Sau Mau Ping and Po Shan landslides killed 71 and 67 (search summary of GEO material, https://www.cedd.gov.hk). GEO paper cites "over 470" landslide deaths (2016 GEO paper via search summary; period unclear); an ICE profile says "more than 480 since the 1940s". 8 June 2008 rainstorm: over 1,000 natural-hillside landslides (CEDD LPMitP page).
+  - **storm tide**: Severe and rising. Typhoon Mangkhut (Sept 2018): surge raised water levels by more than 2 m generally, five of six tide stations recorded record surges, flooding in low-lying coastal and riverside areas (HKO Mangkhut report). Tai O reached about 3.73 mPD against a protection level of about 3.8 mPD (HKO/DSD research forum slides, ambiguous).
+  - **sea level**: Rising, tied to storm tide design levels; no sourced figure found.
+  - **heat**: Present (urban heat island, hot nights); not found in sources I saw. (from memory)
+  - river flood: pluvial flooding exists (from memory); quake/liquefaction low; wildfire hillfires minor (from memory).
+- **Measures**:
+  - [Hazard-proof] DEFENCE: Slope Safety System run by the Geotechnical Engineering Office (GEO) since 1977. About 60,000 man-made slopes registered in the Slope Catalogue (about 40,000 government, 20,000 private) (HK Development Bureau / SCMP summary). Landslip Prevention and Mitigation Programme (LPMitP) since 2010 covers man-made slopes and natural hillsides; as at 31 March 2025 about HK$30.3 billion spent and about 6,852 government man-made slopes upgraded (CEDD/GEO page). Works are retrofit and defence of existing slopes, not relocation.
+  - [Hazard-proof] LOCATION and rules: private owners are legally liable for slope maintenance, building-works enforcement targets unauthorised structures on slopes (Development Bureau LCQ8). Some squatter/hillside housing clearance happened historically (from memory).
+  - [Smart] Landslip Warning issued by GEO/HKO based on rainfall forecasts; Slope Information System and slope catalogue (from memory for the warning; catalogue sourced above). Typhoon signal system and storm-surge forecast (HKO).
+  - [Sustainable] Greening of upgraded slopes ("green" slope treatment policy) (from memory). Not verified.
+  - [Flair] Slope works designed with landscape treatment; no sourced detail.
+- **Tested by a real event?** Yes. 2008 rainstorm (1,000+ natural landslides) led to adding natural hillsides to the programme (CEDD). Mangkhut 2018: surge defences partly worked (Tai O near design level), but flooding in low coastal districts occurred (HKO). Sept 2023 Redhill Peninsula landslide forced evacuations and exposed illegal structures on a private slope (SCMP, HKFP).
+- **GOOD**:
+  - Landslide deaths fell markedly after 1977 (HKO blog; CEDD: "declining casualty rate"; 2017 GEO review). Exact post-1977 series not found.
+  - Systematic, funded, long-running programme: HK$30.3 billion and about 6,852 government slopes upgraded by March 2025 (CEDD/GEO page).
+  - Learns from failures: 2008 storm led to natural-hillside inclusion (CEDD LPMitP page).
+  - Whole-inventory approach: a catalogue of about 60,000 slopes with government and private owners assigned responsibility (Development Bureau).
+  - ICE profile claims LPMit reduced landslide chance by 75% (secondary claim, treat with caution).
+- **BAD**:
+  - Illegal structures on private slopes and slack enforcement: Redhill Peninsula landslide Sept 2023 exposed illegal works; SCMP editorials cite "slack enforcement action" over the years (SCMP; info.gov.hk).
+  - Mangkhut 2018: record surges, more than expected; commentators say Hong Kong has "not implemented any plans" for climate effects (SCMP opinion, advocacy) and government faced transport chaos (SCMP).
+  - Tai O defence margin was thin: 3.73 mPD surge against 3.8 mPD protection (HKO/DSD slides).
+  - Retrofit is defence, not relocation: 60,000 slopes need permanent maintenance; private owners carry liability for repairs (RTHK Sept 2023). Cost is large (HK$30.3 billion and ongoing).
+  - Heat island/hot nights criticism: not found.
+- **Transferable lesson**: Give every slope and every sea wall a named owner, a register and a funded inspection-and-upgrade cycle, because a slope programme works only if enforcement and maintenance continue for decades.
+- **Proposed scores 0-3**:
+  - Hazard-proof 3: built over decades, tested by 2008 rainstorm and Mangkhut, deaths fell; but by defence, with gaps (illegal structures, surge margin).
+  - Smart 2: warnings, catalogue and signals work; no sourced evidence of hazard-mapped shelter or transit placement.
+  - Sustainable 1: green slope treatment (from memory), no sourced renewables or nature-based result.
+  - Flair 1: not found in sources.
+- **Fit as a hackathon pick**:
+  - >=100k residents? Yes (about 7.4 million, from memory).
+  - >=2 toolkit hazards affecting >=10,000 residents? Yes: landslide, storm tide, heat.
+  - Safe ground to rehouse? Limited: steep terrain, most flat land is reclaimed and surge-exposed; new towns on reclamation (from memory).
+  - Sun/wind resource: moderate sun, limited wind onshore (from memory).
+  - 3D flythrough: Very strong (dense towers, harbour, steep slopes).
+- **Sources**:
+  - https://www.cedd.gov.hk/filemanager/eng/content_450/SlopeSafety_in_HongKong.pdf
+  - https://hkss.cedd.gov.hk/hkss/en/prevention-of-landslide-hazards/landslip-prevention-and-mitigation-programme/index.html
+  - https://www.hko.gov.hk/en/publica/tc/tc2018/section3_5rpt.html
+  - https://www.hko.gov.hk/en/research_forum/files/RF2019_DSD.pdf
+  - https://www.hko.gov.hk/en/blog/00000216.htm
+  - https://www.devb.gov.hk/en/sdev/press/index_id_13893.html
+  - https://www.scmp.com/comment/opinion/article/3235370/public-safety-must-no-longer-be-put-risk-illegal-structures
+  - https://news.rthk.hk/rthk/en/component/k2/1717958-20230912.htm
+  - https://www.scmp.com/comment/insight-opinion/hong-kong/article/2167998/critics-hong-kongs-response-typhoon-mangkhut-have
+  - https://ice.org.uk/what-is-civil-engineering/infrastructure-projects/landslip-mitigation-hong-kong
+
+---
+
+## Rio de Janeiro, Brazil
+- **Residents / area**: about 6.2 million city, 13 million metro (from memory, IBGE) / about 1,200 km² (from memory). Not verified.
+- **Toolkit hazards present**:
+  - **landslide**: Severe. January 2011 Serrana (mountain region of Rio state: Nova Friburgo, Teresopolis, Petropolis): sources give 902 to 947 dead (Al Jazeera 902; others 916/918/947). 2010 Niterói/Angra dos Reis landslides: figures not found. Petropolis Feb 2022: at least 120 dead per AP early report, 235 dead and 2 missing per later article (acessa.com 2023).
+  - **river flood**: Frequent flash floods in the same storms (Al Jazeera 2011).
+  - **heat**: Increasing extreme heat and violent storms (Mongabay 2025 headline); no figure found.
+  - storm tide / sea level: Present on the coast (from memory), no sourced event. quake: not applicable. wildfire: minor.
+- **Measures**:
+  - [Hazard-proof] Mixed. DEFENCE: Geo-Rio slope stabilisation. LOCATION: demolition and resettlement of houses in risk areas (municipal agencies per one source), Morar Carioca favela upgrading (city calls it the country's largest favela urbanisation programme). City self-reports only; no independent outcome evaluation found.
+  - [Smart] Centro de Operações Rio (COR, created after 2010 landslides, opened 2010): 24-hour operation, reported around 500 professionals and about 2,500 cameras (undated municipal source). Sirenes/alarm system started 2011: 162 sound stations in 103 high-risk areas mapped by Geo-Rio (acessa.com 2023; COR staff trigger them remotely).
+  - [Sustainable] Not found for hazard context.
+  - [Flair] Not found.
+- **Tested by a real event?** Yes. After sirens were installed, Civil Defense reports 4 landslide deaths in monitored areas as of Feb 2023 (acessa.com). The latest, a 2-year-old girl on 7 Feb 2023; residents said the siren sounded afterwards, Civil Defense said it sounded four times. Petropolis 2022 (outside the city) killed 235 despite state sirens being in place in parts of the region (acessa.com).
+- **GOOD**:
+  - Early warning dramatically lowered deaths in covered favelas: 4 deaths in monitored areas since 2011 vs hundreds regionally in 2011 (acessa.com; the comparison is mine, causation not proven).
+  - COR integrates agencies and cameras into one command room, now a reference internationally (Centre for Public Impact; a 2026 academic study).
+  - Community-based alert design, 162 stations in 103 areas, with hazard mapping by Geo-Rio (acessa.com; AGU landslide blog 2019).
+  - Rio state announced 70 new sirens for Petropolis and others after 2022, R$11.1 million (acessa.com).
+- **BAD**:
+  - Sirens are triggered by rain gauges, not groundwater piezometers, and only after human sign-off by Civil Defense and COR leadership (RioOnWatch).
+  - A 2024 Ambiental investigation: fewer sirens operating now than in 2011 (Mongabay-cited summary via search).
+  - Sirens without escape routes or drainage leave people nowhere to go; critics demand relocation and housing (acessa.com).
+  - Trust is low in government and warning systems in favelas (ASU student report); resettlement is contested and has been called eviction (World Nomads writing, RioOnWatch).
+  - Resettlement in Petropolis: state plans 350 units, no delivery date (acessa.com). Only 15% of Brazilian municipalities have rain alert systems (2020 data, acessa.com).
+  - Expert: "a political problem, not an engineering problem" (search summary of Pulitzer/Mongabay pieces, exact source not opened).
+- **Transferable lesson**: Pair every alarm with a nearby, signed, drained escape route and a rehousing option, because a siren alone only warns people into the same danger.
+- **Proposed scores 0-3**:
+  - Hazard-proof 1: warnings and some defence, but people remain on the slopes; resettlement unfinished.
+  - Smart 3: COR plus sirens built, event-tested, 4 deaths in covered areas since 2011; trigger and maintenance weaknesses noted under BAD.
+  - Sustainable 1: no sourced evidence.
+  - Flair 1: not found.
+- **Fit as a hackathon pick**:
+  - >=100k residents? Yes.
+  - >=2 hazards >=10,000 residents? Likely yes (landslide, flood, heat), numbers in risk areas not found.
+  - Safe ground inside boundary? Limited: slopes and floodplains dominate; (from memory) some flat zones.
+  - Sun/wind: strong sun (from memory).
+  - 3D flythrough: Very strong (Sugarloaf, favela hillsides, bay).
+- **Sources**:
+  - https://www.acessa.com/noticias/2023/02/amp/132112-sirenes-reduzem-risco-de-mortes-em-favelas-do-rio-mas-desastres-desafiam-apos-12-anos.html
+  - https://www.aljazeera.com/amp/news/2011/1/13/hundreds-dead-in-brazil-floods
+  - https://blogs.agu.org/landslideblog/2019/10/16/rio-de-janeiro-1/
+  - https://rioonwatch.org/?p=54009
+  - https://www.centreforpublicimpact.org/case-study/ioe-based-rio-operations-center/
+  - https://www.pbs.org/newshour/world/experts-say-brazils-deadly-mudslides-reflect-poor-planning-in-the-face-of-climate-change
+  - https://www.aljazeera.com/news/2022/2/18/brazil-climate-change-neglect-contribute-deadly-mudslides
+  - https://news.mongabay.com/2025/05/extreme-heat-violent-storms-how-rio-de-janeiro-is-facing-its-new-climate-reality/
+  - https://humanities.lab.asu.edu/sites/default/files/2023-05/Report%20-%20Rio%20de%20Janeiro.pdf
+
+---
+
+## Los Angeles, USA
+- **Residents / area**: about 3.9 million city, about 10 million county (from memory) / about 1,300 km² city (from memory). Not verified.
+- **Toolkit hazards present**:
+  - **wildfire**: Severe. January 2025 Palisades and Eaton fires: "more than 30" dead and thousands of homes destroyed (NPR); more than 12,000 structures destroyed, Eaton alone more than 6,500 homes in Altadena (search summaries). No single official final death count seen.
+  - **quake/liquefaction**: Severe. 1994 Northridge earthquake collapsed soft-story buildings (search summary of retrofit literature); 1989 Loma Prieta likewise. Deaths for Northridge about 57 (from memory).
+  - **heat**: Present; cool pavement on over 175 lane miles, since 2017 (Streets LA via NBC LA).
+  - **landslide**: post-fire debris flows (from memory). river flood, storm tide: minor to moderate (from memory).
+- **Measures**:
+  - [Hazard-proof] DEFENCE: Mandatory soft-story retrofit ordinance, adopted October 2015 for wood-framed buildings with open tuck-under parking. Modelled benefit: cost $1.3 billion, avoids $41 billion losses, 28,000 deaths and injuries, 65,000 lost housing units (study, modelled). Also LA cool roof rule. LOCATION: after 2025, rebuilding in the same footprints, with talk of updating Fire Hazard Severity Zone maps (NPR; LA County commission); no relocation or buy-out sourced.
+  - [Smart] Wireless Emergency Alerts and evacuation zones; found to have delayed or missing alerts (see BAD).
+  - [Sustainable] Cool roofs and cool pavement: Downtown LA study: albedo 0.08 to 0.26, max neighbourhood surface and air temperature reductions of up to 5 C (surface; peer-reviewed study via search summary, text cut off); Pacoima study found cooling over a year (Smart Cities Dive).
+  - [Flair] Not found.
+- **Tested by a real event?** Yes for fire, and it failed in parts: January 2025 fires. Quake retrofit has not been tested by a large event since the 2015 ordinance (no source otherwise).
+- **GOOD**:
+  - Soft-story ordinance is mandatory with a published modelled benefit-cost of about 1:30 ($1.3 billion vs $41 billion) (study via search summary; modelled, not measured).
+  - Cool pavement shows measured cooling in studies: albedo 0.08 to 0.26, up to 5 C surface cooling (peer-reviewed, downtown LA).
+  - Cool pavement scale: 175+ lane miles, about 600 segments since 2017 (Streets LA via NBC LA).
+  - The County report credited the Palisades fire with strong interagency coordination, pre-positioned resources and tested evacuation strategies (county AAR as summarised by LAIST/NPR). Mixed with audit findings below.
+- **BAD**:
+  - State audit: some zones never received wireless evacuation alerts, or only when fire was within half a mile (NBC LA).
+  - Altadena: more than 40 minutes to confirm fire location, alert went out more than an hour later (LAist).
+  - Water: DWP did not tell firefighters it would drain a reservoir; LAFD did not tell the utility about 1,200+ hydrants needing repair, 9 in the Palisades; hydrants "ran dry" (LAist, LAFD report).
+  - County review (McChrystal Group, Sept 2025): "outdated policies, inconsistent practices and communications vulnerabilities", staffing shortages (NPR). Audit: no comprehensive public action plans for after-action recommendations.
+  - Hazard maps missed the fire: most Eaton-burned neighbourhoods were not in state high-risk zones (NPR/analysis); insurance premiums up 33% real in the Palisades ($5,025 to $6,689), 26% in Altadena ($1,485 to $1,873); FAIR Plan about 40% in parts of the Palisades (search summaries).
+  - Inequity: recovery slow and uneven (UCLA Luskin one-year review); soft-story retrofit rates negatively linked to social vulnerability (study via search).
+  - Cool pavement may make streets feel hotter for pedestrians per some research (NBC LA).
+- **Transferable lesson**: Do not trust a static hazard map or a single alert channel: put hydrants, water storage and evacuation alerts on one tested system, and map fire risk for ember-driven urban spread, not only for the wildland edge.
+- **Proposed scores 0-3**:
+  - Hazard-proof 1: retrofit mandated but fire defence failed in January 2025, no location policy.
+  - Smart 1: alerts and agencies existed but failed under test.
+  - Sustainable 2: cool roofs and pavement built, measured benefit; green cover not sourced.
+  - Flair 1: not found.
+- **Fit as a hackathon pick**:
+  - >=100k residents? Yes.
+  - >=2 hazards >=10,000 residents? Yes (wildfire, quake, heat).
+  - Safe ground inside boundary? Plausible on flat basin, but liquefaction zones and fire zones both present (from memory).
+  - Sun/wind: excellent solar (from memory); offshore/Santa Ana wind drives fire.
+  - 3D flythrough: Strong (hills, grid, coast).
+- **Sources**:
+  - https://www.npr.org/2025/09/26/nx-s1-5554173/la-county-response-fires
+  - https://www.nbclosangeles.com/news/local/audit-finds-delayed-alerts-in-palisades-eaton-fires/3977779/
+  - https://laist.com/news/climate-environment/state-audit-response-eaton-and-palisades-fires
+  - https://laist.com/news/climate-environment/l-a-county-report-about-eaton-and-palisades-fires-finds-failings-in-emergency-response
+  - https://www.npr.org/2025/02/20/nx-s1-5276153/la-recovers-from-wildfires-high-risk-areas
+  - https://luskin.ucla.edu/one-year-after-the-fires-recovery-remains-uneven
+  - https://www.preventionweb.net/quick/102188 (30 years of LA retrofit)
+  - https://www.iccsafe.org/building-safety-journal/press-releases/icc-a-valuable-resource-as-l-a-property-owners-comply-with-historic-seismic-retrofit-ordinance/
+  - https://nbclosangeles.com/news/local/how-effective-is-cool-pavement-in-la/3248308
+  - https://www.smartcitiesdive.com/news/los-anageles-cool-reflective-pavement-study-results-pacoima-extreme-heat/714420
+
+---
+
+## Athens, Greece
+- **Residents / area**: about 640,000 municipality, about 3.1 million Attica urban area (from memory); area not found. Not verified.
+- **Toolkit hazards present**:
+  - **wildfire**: Severe. 23 July 2018 Mati: 104 dead, more than 140 injured, more than 3,000 homes destroyed or damaged, about 14.31 km² burned; winds up to 124 km/h; fire started 4:41 pm, reached Mati about 14 km away shortly after 6 pm, town engulfed in about two hours (To Vima). August 2024 Varnavas/Pentelis fire reached suburbs Vrilissia and Chalandri, 45 areas evacuated (Wikipedia, civil protection summaries).
+  - **heat**: Severe. Acropolis closed midday to 5 pm in June 2024 heatwave, six tourist deaths that month reported (Fortune); July 2025 closures again. Heat-health warning system covers six municipalities including Athens (One Billion Resilient).
+  - quake: high seismic hazard (from memory). river flood: flash floods, e.g. Mandra 2017 (from memory). sea level: low relevance.
+- **Measures**:
+  - [Hazard-proof] Mostly LOCATION/forest policy and civil protection: Law 4662/2020 restructured the National Civil Protection System (MDPI review via search). Systematic evacuation policy when fires break out (Kathimerini-based report). Pocket parks, car removal and demolishing buildings to create green space (Myrivili interview, Yale e360 via search).
+  - [Smart] 112 emergency alert service expanded; in August 2024, 26 112 messages issued by 12 Aug evening (Fire Service). Heat warning system; app suggesting coolest walking routes; drones with thermal cameras (ABC/AP). Cooling centres in each of seven districts (One Billion Resilient).
+  - [Sustainable] Green corridors and pocket parks (ten pocket parks, one source); Hadrian aqueduct water used for green space and shade (One Billion Resilient); about 130,000 trees in Athens (World Bank case, not new under the plan).
+  - [Flair] Not found beyond pocket parks.
+- **Tested by a real event?** Yes. Mati 2018 failed; Attica 2024 fire: 45 areas evacuated with 112, major damage in the north-east suburbs but no sourced death count (civil protection summaries). Heat: closures and warnings in 2023-2025 held operationally; six tourist deaths in June 2024 (Fortune).
+- **GOOD**:
+  - After Mati, systematic early evacuation and 112 alerts: 45 areas evacuated in August 2024 (Wikipedia / civil protection), and I found no death count for that fire (not verified).
+  - First Chief Heat Officer in Europe (2021), with three pillars: awareness, preparedness, redesign (Myrivili interviews; Eurocities).
+  - Heat-health early warning in six municipalities and cooling centres in all seven districts (One Billion Resilient).
+  - Operational heat protocols: Acropolis midday closures and outdoor work bans (NBC, AP, Al Jazeera 2024-2025).
+- **BAD**:
+  - Mati: prosecutors' 292-page report (March 2019) cited "criminal mistakes and omissions" by state services (To Vima).
+  - Accountability weak: June 2025 appeal court found only 10 of 21 defendants guilty, all on misdemeanour charges; families still seeking justice eight years later (To Vima; Greek Reporter 2026).
+  - Mati layout: narrow streets, one main exit road, no signs to the beach; many victims got no warning (To Vima, 2018 analysis via search).
+  - WWF Hellas 10 months later: "nothing has changed in forest protection" (protothema 2019). To Vima opinion: "sending a message does not in itself amount to civil protection".
+  - Heat: six tourist deaths in June 2024 despite measures (Fortune); no measured temperature reduction or tree count from the heat plan found (search summary).
+  - Dense city makes tree planting hard (Myrivili); 2024 fire still reached deep inside the residential core, a first (Wikipedia).
+- **Transferable lesson**: In fire-prone suburbs, design roads, exits and refuge areas for evacuation before the first fire, and pair every alert with a pre-planned route, because Mati's victims died in a dead-end grid.
+- **Proposed scores 0-3**:
+  - Hazard-proof 1: reforms and evacuation policy, little sourced built defence or relocation; Mati failed.
+  - Smart 2: 112 alerts, heat warning and cooling centres work in part; the 2024 test went better.
+  - Sustainable 1: pocket parks and green corridors, no measured result.
+  - Flair 1: pocket parks, aqueduct water for green space; no iconic evidence.
+- **Fit as a hackathon pick**:
+  - >=100k residents? Yes.
+  - >=2 hazards >=10,000 residents? Yes (wildfire, heat; quake likely).
+  - Safe ground inside boundary? Central basin and southern coast plausible (from memory).
+  - Sun/wind: excellent solar, strong summer winds (meltemi) (from memory).
+  - 3D flythrough: Strong (Acropolis, hills, dense white grid).
+- **Sources**:
+  - https://www.tovima.com/society/2018-attica-wildfires-a-nation-still-in-mourning/
+  - https://greekreporter.com/2026/07/23/mati-wildfire-eight-years-families-seek-justice/
+  - https://en.protothema.gr/2019/05/30/wwf-hellas-10-months-after-the-mati-fire-there-nothing-has-changed-in-forest-protection/
+  - https://www.mdpi.com/2413-8851/9/9/362
+  - https://www.tovima.com/opinions/the-country-evacuated-every-summer/amp/
+  - https://onebillionresilient.org/2023/11/21/athens-designing-a-cooler-future/
+  - https://e360.yale.edu/features/eleni-myrivili-interview
+  - https://thedocs.worldbank.org/en/doc/9e5105a293323cddf54df62da2e9e862-0070012022/original/D-Athens-Heat-Case.pdf
+  - https://fortune.com/2024/07/19/greece-shuts-acropolis-record-heat
+  - https://www.aljazeera.com/news/2024/6/13/greece-shuts-acropolis-schools-as-it-braces-for-43c-heatwave
+  - https://en.protothema.gr/2024/08/11/fire-near-houses-in-varnavas-messages-from-112-for-evacuations-better-picture-in-megara
+  - https://www.wikiwand.com/en/articles/2024_Attica_wildfires

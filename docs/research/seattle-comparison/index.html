@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  />
+  <title>Seattle 2080 · Field review</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background: #f4f3ed;
+      color: #17362f;
+      font:
+        16px/1.5 system-ui,
+        sans-serif;
+    }
+    main {
+      width: min(1200px, 95vw);
+      margin: 2rem auto;
+    }
+    header,
+    footer,
+    .row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    h1 {
+      font:
+        normal clamp(30px, 4vw, 50px)/1.1 Georgia,
+        serif;
+      letter-spacing: -0.03em;
+      margin: 0;
+    }
+    small {
+      font-weight: 650;
+      letter-spacing: 0.1em;
+    }
+    select,
+    button,
+    a {
+      font: inherit;
+      color: inherit;
+    }
+    select,
+    button {
+      max-width: 100%;
+      border: 1px solid #90a49a;
+      background: white;
+      padding: 0.5em 0.8em;
+      border-radius: 0.4rem;
+    }
+    button {
+      cursor: pointer;
+    }
+    figure {
+      margin: 1rem 0;
+    }
+    #frame {
+      position: relative;
+      background: #ddd;
+      aspect-ratio: 3/2;
+      overflow: hidden;
+      touch-action: pan-y;
+      cursor: ew-resize;
+      --cut: 50%;
+    }
+    img {
+      width: 100%;
+      height: 100%;
+      position: absolute;
+      inset: 0;
+      object-fit: contain;
+      user-select: none;
+      pointer-events: none;
+    }
+    #old {
+      clip-path: inset(0 calc(100% - var(--cut)) 0 0);
+    }
+    #line {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: var(--cut);
+      border-left: 2px solid white;
+      box-shadow: 0 0 4px #17362f;
+    }
+    #line:after {
+      content: "↔";
+      position: absolute;
+      top: 50%;
+      background: white;
+      border-radius: 50%;
+      padding: 0.35em 0.6em;
+      transform: translate(-50%, -50%);
+    }
+    b {
+      position: absolute;
+      top: 1rem;
+      padding: 0.35em 0.75em;
+      background: #15372deb;
+      color: white;
+      border-radius: 0.3em;
+      font-size: 0.8rem;
+    }
+    b:first-of-type {
+      left: 1rem;
+    }
+    b:last-of-type {
+      right: 1rem;
+    }
+    input {
+      flex: 1;
+      min-width: 100px;
+      accent-color: #236458;
+    }
+    p {
+      max-width: 80ch;
+    }
+    footer {
+      border-top: 1px solid #bbc7bd;
+      padding-top: 1rem;
+    }
+    a {
+      font-weight: 600;
+    }
+    figcaption {
+      margin: 0.7rem 0;
+    }
+    @media (min-width: 1000px) {
+      main {
+        max-width: max(820px, 108vh);
+      }
+    }
+  </style>
+  <main>
+    <header>
+      <div>
+        <small>COMPACT SPONGE &nbsp; / &nbsp; DESIGN REVIEW</small>
+        <h1>Seattle 2080</h1>
+      </div>
+      <label>View &nbsp;<select id="view"></select></label>
+    </header>
+    <p>
+      Drag across the image or use the slider to compare two proposals from the
+      same camera. Both sides show 2080. The four site comparisons isolate the
+      most recent park and terrain changes.
+    </p>
+    <label
+      >Compare with
+      <select id="revision">
+        <option value="combined">Citywide architecture</option>
+        <option value="after">Earlier public space revision</option>
+      </select>
+    </label>
+    <figure>
+      <div id="frame">
+        <img id="next" alt="Revised proposal" /><img
+          id="old"
+          alt="Original proposal"
+        />
+        <div id="line"></div>
+        <b>Before</b><b>After</b>
+      </div>
+      <div class="row">
+        <button onclick="slide(100)">Before</button
+        ><input
+          type="range"
+          aria-label="Percentage of original proposal visible"
+          id="split"
+          value="50"
+        /><button onclick="slide(0)">After</button>
+      </div>
+      <figcaption id="note" aria-live="polite"></figcaption>
+    </figure>
+    <footer>
+      <a id="left">Full original screenshot</a
+      ><a id="right">Full revised screenshot</a
+      ><a href="README.md">Queen Anne, boundary repairs and camera guide</a>
+    </footer>
+    <p>
+      The starting proposal is ab7e752a. The public space revision is f5e3c519.
+      The citywide architecture views show 2c6d85ca with the optional Ring City
+      layer off. See the
+      <a href="../seattle-2080-model.md">model guide</a> for the spatial checks,
+      inherited conflicts and limits of the analysis.
+    </p>
+  </main>
+  <script>
+    const notes = {
+      South:
+        "South Seattle. Compare the long parallel channels with the bends, side pools and green banks in the revised catchment.",
+      Lookout:
+        "The public space revision widens the timber walk over water. Switch to citywide architecture to see where the crossing moved.",
+      Housing:
+        "Central Seattle. Compare roof shapes, courtyard openings and the spacing of windows along the street.",
+      Waterfront:
+        "Downtown waterfront. Follow the transition from the piers through restored ground to occupied city blocks.",
+      North:
+        "North Seattle. At district scale, compare how the new buildings read together.",
+      Banks:
+        "Duwamish valley. Look at the edges between working streets, open water and planting.",
+      Estuary:
+        "Duwamish valley from above. Rail and industrial access constrain the room available for restoration.",
+      Valley:
+        "The rail corridor remains a major barrier. Water and woodland occupy the land beside it.",
+      Lakeside:
+        "Lake Washington. Compare the transition from housing to open ground at the water.",
+      Downtown:
+        "Central streets. Follow the routes through the restoration area and compare the skyline behind them.",
+      City: "Citywide context. The analytical population and hazard plan stays fixed.",
+      Grove:
+        "SoDo. Water is routed around the seven Rain Grove foundations and the lift landing.",
+      Marsh: "Northwest shoreline. Compare the open marsh and wooded edges.",
+
+      Woodland:
+        "West Seattle. Look for taller evergreens and uneven openings through the hillside.",
+      Bridge: "A timber crossing joins routes on opposite sides of a wetland.",
+      Garden:
+        "These cameras mark gardens in the public space revision. The rebuilt blocks change where paths and shared gardens fit.",
+      Crossing:
+        "Compare the street edges. Two of these three locations retain a marked crossing in the citywide revision.",
+    };
+    const $ = (id) => document.getElementById(id),
+      frame = $("frame"),
+      select = $("view");
+    for (const key of [
+      "Estuary",
+      "Valley",
+      "Housing",
+      "Waterfront",
+      "North",
+      "Lakeside",
+      "Downtown",
+      "City",
+      "Banks",
+      "Grove",
+      "Marsh",
+      "South",
+      "Woodland",
+      "Bridge",
+      "Bridge1",
+      "Bridge2",
+      "Lookout",
+      "Lookout1",
+      "Lookout2",
+      "Garden",
+      "Garden1",
+      "Garden2",
+      "Crossing",
+      "Crossing1",
+      "Crossing2",
+    ])
+      if (!notes[key]) notes[key] = notes[key.replace(/\d+$/, "")];
+    const sites = {
+      hill: [
+        "Queen Anne hillside",
+        "Woodland and open meadows frame a chain of lakes on the hillside.",
+      ],
+      lake: [
+        "Island lake",
+        "Follow the loop around the lake and the short spur to the water.",
+      ],
+      overlook: [
+        "Timber overlook",
+        "A boardwalk leads from the woodland path to a deck above the lake.",
+      ],
+      edge: [
+        "Northern boundary",
+        "The grey surface on the left is coarse regional terrain that covered the neighbourhood. The repaired join reveals the houses, street and entrance walk.",
+      ],
+    };
+    const group = (label) => {
+      const el = document.createElement("optgroup");
+      el.label = label;
+      select.append(el);
+      return el;
+    };
+    const local = group("Site comparisons");
+    for (const [key, [label]] of Object.entries(sites))
+      local.append(new Option(label, key));
+    const city = group("Citywide comparisons");
+    for (const key of Object.keys(notes))
+      city.append(new Option(key.replace(/(\d+)$/, " $1"), key));
+    function show() {
+      const k = select.value;
+      const site = sites[k];
+      $("revision").parentElement.hidden = Boolean(site);
+      $("old").src = $("left").href = site
+        ? "sites/" + k + "-before.webp"
+        : "before/" + k + ".webp";
+      $("next").src = $("right").href = site
+        ? "sites/" + k + "-after.webp"
+        : $("revision").value + "/" + k + ".webp";
+      $("note").textContent = site ? site[1] : notes[k];
+      location.hash = k;
+    }
+    function slide(v) {
+      const labels = frame.querySelectorAll("b");
+      labels[0].hidden = v < 20;
+      labels[1].hidden = v > 80;
+      $("split").value = v;
+      frame.style.setProperty("--cut", $("split").value + "%");
+    }
+    $("split").oninput = (e) => slide(e.target.value);
+    select.onchange = show;
+    $("revision").onchange = show;
+    function move(e) {
+      slide(
+        (100 * (e.clientX - frame.getBoundingClientRect().left)) /
+          frame.clientWidth,
+      );
+    }
+    frame.onpointerdown = (e) => {
+      frame.setPointerCapture(e.pointerId);
+      move(e);
+    };
+    frame.onpointermove = (e) => {
+      if (frame.hasPointerCapture(e.pointerId)) move(e);
+    };
+    function load() {
+      const key = location.hash.slice(1);
+      select.value =
+        Object.hasOwn(notes, key) || Object.hasOwn(sites, key) ? key : "hill";
+      show();
+    }
+    onhashchange = load;
+    load();
+  </script>
+</html>

@@ -1,0 +1,80 @@
+{
+  "label": "Our screening assumptions, not a Seattle building LCA or a toolkit score",
+  "sources_checked": "2026-12-06",
+  "construction_a1_a5_kgco2e_m2": {
+    "concrete": [226.0, 281.4],
+    "mass_timber": [129.1, 167.3],
+    "source": "Puettmann et al. 2021, Sustainability 13, 13987, Table 5, PNW 8/12/18-storey designs; min/max across designs, NOT confidence intervals",
+    "url": "https://corrim.org/wp-content/uploads/2021/12/sustainability-13-13987-v2.pdf#page=10",
+    "doi": "https://doi.org/10.3390/su132413987",
+    "scope": "A1-A5 only, excludes B/C/D; biogenic storage separate, no negative timber credit. Applying 8-18-storey cases to current <=8-storey plan is our transfer assumption"
+  },
+  "construction_a_c_kgco2e_m2": {
+    "concrete": [307.0, 618.0],
+    "mass_timber": [196.0, 590.0],
+    "source": "Robati and Oldfield 2022, Building and Environment 214, 108944, abstract: uncertainty ranges over A-C, structure/substructure/facade/finishes, Australian mid-rise designs",
+    "url": "https://doi.org/10.1016/j.buildenv.2022.108944",
+    "scope": "Separate broader life-cycle sensitivity, REPLACES A1-A5 factor rather than adding to it. Includes uncertain biogenic emissions and end-of-life; not Seattle inventory. Future embodied costs charged at year zero conservatively for budget-equivalent payback"
+  },
+  "clf_crosscheck_kgco2e_m2": {
+    "a1_a5": [290.0, 490.0],
+    "a_c": [410.0, 620.0],
+    "source": "CLF Embodied Carbon Benchmark Report April 2025, Table 1: multifamily 25th-75th percentile, structure/enclosure/interiors, A-C with A5, 60-year reference life; not material-specific; excludes MEP and biogenic carbon",
+    "url": "https://static1.squarespace.com/static/65b3f498e829cb3ebab8ccd0/t/69c7056ea2ba2c13d296d501/1774650745954/The-Embodied-Carbon-Benchmark-Report_2025-04-23.pdf#page=5",
+    "scope": "Independent cross-check, not stacked with material-specific factors"
+  },
+  "demolition_kgco2e_m2": {
+    "range": [17.5, 52.5],
+    "benchmark": 35.0,
+    "source": "RICS WLCA 2nd edition September 2023, section 5.1.4, printed p81, A5.1: UK pre-construction demolition including waste transport/processing/disposal 35 kgCO2e per m2 GIA",
+    "url": "https://www.rics.org/content/dam/ricsglobal/documents/standards/Whole_life_carbon_assessment_PS_Sept23.pdf.#page=89",
+    "scope": "Our +/-50% sensitivity around a UK default transferred to Seattle; NOT a sourced range or use of obsolete C1-only 3.4 factor. No recycling benefit or extra C1-C4 added"
+  },
+  "existing_freed_storeys": {
+    "range": [1.0, 3.0],
+    "source": "Our assumption: no floor inventory in style outputs; one-to-three equivalent storeys on freed footprint, not an inventory bound",
+    "scope": "Source footprint: current style freed_built_ha. Receiving-site existing residential area separately uses residents_today times plan floor_m2_per_person; commercial receiving demolition is unquantified"
+  },
+  "pv_lifecycle_gco2e_kwh": {
+    "range": [25.2, 43.6],
+    "reference_lifetime_years": 30,
+    "reference_lifetime_average_yield_kwh_kwp_year": 976.0,
+    "annual_linear_degradation": 0.007,
+    "source": "IEA PVPS May 2024 fact sheet, 2023 data update, slides 4/7: residential rooftop technologies CdTe/mono-Si/CIS/multi-Si span 25.2-43.6 gCO2e/kWh; reference lifetime-average yield 976 kWh/kWp/year including 0.7%/year linear degradation, 30-year panels, 15-year inverter",
+    "url": "https://iea-pvps.org/wp-content/uploads/2024/05/Slides_IEA-PVPS-T12_Fact-Sheet-update-2023_v2.0.pdf#page=7",
+    "scope": "Transfer assumption: derive total PV life-cycle debt per kWp from reference yield/life, then use Seattle potential for generation. Includes future PV/inverter/end-of-life costs at year zero; no battery included"
+  },
+  "grid_kgco2e_kwh": {
+    "seattle_low": {
+      "range": [0.0098952107357, 0.0197904214714],
+      "source": "Seattle Ordinance 126959, Table B for 22.925.070, printed p18: City Light baseline 0.0058 and provisional 2031-35 0.0029 kgCO2e/kBtu, multiplied by 3.412141633 kBtu/kWh",
+      "url": "https://clerk.seattle.gov/~archives/Ordinances/Ord_126959.pdf#page=18",
+      "scope": "Frozen accounting-factor sensitivity, not measured marginal avoided emissions, current legal advice or future grid forecast"
+    },
+    "unspecified_supply_sensitivity": {
+      "range": [0.2185, 0.437],
+      "source": "Washington Ecology 2025 rule text, WAC 173-424-630(3): unspecified electricity 0.437 tCO2e/MWh. Our sensitivity allows 0-50% reduction from that benchmark",
+      "url": "https://lawfilesext.leg.wa.gov/law/wsr/2025/21/25-21-106.htm",
+      "scope": "Higher-emissions counterfactual ONLY; not Seattle supply or verified marginal displacement"
+    },
+    "zero_carbon_supply": {
+      "range": [0.0, 0.0],
+      "source": "Our limiting-case assumption: generation displaces zero-carbon supply",
+      "scope": "No avoided operational emissions, no carbon payback"
+    }
+  },
+  "deployment_share": {
+    "range": [0.5, 1.0],
+    "source": "Our sensitivity, not a commitment: half to all of current plan dry-roof PV potential installed, additional to a no-new-PV baseline, all output displaces the selected supply; zero deployment is reported separately",
+    "scope": "Uses power.rooftop_gwh_outside_flood_zones and rooftop_mwp_outside_flood_zones in data/styles, not today's README potential and not proposed plan generation"
+  },
+  "biomass_release_share": {
+    "range": [0.0, 1.0],
+    "source": "Our release sensitivity: zero to all of current data/landcarbon biomass.lost_upper_bound_mgc oxidises; t C times 44/12 molecular mass ratio gives t CO2",
+    "scope": "Carbon-stock loss is not measured atmospheric flux; no soil/canopy offset, methane or timber-storage credit"
+  },
+  "start_year": {
+    "value": 2030,
+    "source": "Our illustration only: all works and PV costs charged before first full generation year 2030; no construction or deployment schedule agreed"
+  }
+}

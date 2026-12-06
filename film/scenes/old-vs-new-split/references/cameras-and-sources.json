@@ -1,0 +1,125 @@
+{
+  "status": "parked for Florian at Felix request; no final-current-plan clip rendered",
+  "accepted_higgsfield_start_frames": [],
+  "shared_export": "/Users/felix/Code/momentum-resilient-city/runs/film/v4-scenes/prompt-reveal/shared-current-plan-0f29bc5e",
+  "producer_commit": "0f29bc5ef65ac5963fcf021b7543e0bd56d770ba",
+  "model_id": "143201c2bd3d4142e02b459c3515f5e386350f65fb3e63a61281df12dad927ee",
+  "plan_id": "72d209a458f6fc3ad3e1ecbe7059af397e79f5aec3129a390266af516b3844af",
+  "model_sha256": {
+    "seattle-2080.glb": "8e1261eb3d42555942fb2d235df414ff1e0ce705e8cf924f020e82a16947505c",
+    "seattle-today-delta.glb": "97301b1516aac6c88888f1f889e565ec7c7dc6ef13bce6f216488a011a8f799f",
+    "seattle-ring-city.glb": "b3ed0f857c6e20ef3f962a1178f440b50bdaa264ae16ae3b0eb4a8bc5c4a76b0"
+  },
+  "camera_notes": "Validated source coordinates only; current-plan occlusion/lighting pilot still required. Both halves use identical camera/dolly and simulation index.",
+  "cameras": {
+    "river": {
+      "eye": [
+        1502.398,
+        -6864.187,
+        90.261
+      ],
+      "target": [
+        1812.398,
+        -6474.187,
+        12.261
+      ],
+      "lens": 36,
+      "start_index": 8,
+      "end_index": 72,
+      "cell": "r206c157",
+      "plan_sha256": "d3461518a1c6ff99e71cd8ccb37fd061092981692f673f227e4ee3b1e790622d"
+    },
+    "wildfire": {
+      "eye": [
+        -1903.273,
+        -8640.068,
+        203.44
+      ],
+      "target": [
+        -1553.273,
+        -8200.068,
+        85.44
+      ],
+      "lens": 36,
+      "start_index": 22,
+      "end_index": 29,
+      "cell": "r223c107",
+      "plan_sha256": "d3461518a1c6ff99e71cd8ccb37fd061092981692f673f227e4ee3b1e790622d"
+    },
+    "landslide": {
+      "eye": [
+        -2757.8199012231034,
+        -2245.861834853349,
+        67.30861282348633
+      ],
+      "target": [
+        -2942.8199012231034,
+        -2060.861834853349,
+        24.308612823486328
+      ],
+      "lens": 40,
+      "start_index": 0,
+      "end_index": 20,
+      "cell": "r162c87",
+      "plan_sha256": "d3461518a1c6ff99e71cd8ccb37fd061092981692f673f227e4ee3b1e790622d"
+    }
+  },
+  "current_tracked_inputs": {
+    "river": [
+      "data/hazards/seattle/physical_river.json",
+      "data/hazards/seattle/physical_river.npz"
+    ],
+    "landslide": [
+      "data/hazards/seattle/landslide_runout.json",
+      "data/hazards/seattle/landslide/r162c87_high.npz"
+    ],
+    "wildfire": [
+      "data/hazards/seattle/wildfire_spread.json",
+      "data/hazards/seattle/wildfire_spread.npz"
+    ]
+  },
+  "look_helper": "film/modal_render/look.py",
+  "terrain_provenance": "film/modal_render/terrain-provenance.json",
+  "quality_target": {
+    "source_frame_pixels": [
+      1920,
+      1080
+    ],
+    "samples_minimum": 64,
+    "fps": 24,
+    "seconds": 5,
+    "panel_crop_xywh": [
+      480,
+      0,
+      960,
+      1080
+    ],
+    "delivery_pixels": [
+      1920,
+      1080
+    ],
+    "delivery_fps": 60
+  },
+  "reference_images": {
+    "historical-river-layout.jpg": {
+      "sha256": "36d848b0e04bd4e5ee88755f985cc25b95cbad1841c56da66b3ba8ff273db429",
+      "use": "Historical layout/debug reference only; not a Higgsfield start frame or final visual"
+    },
+    "historical-wildfire-layout.jpg": {
+      "sha256": "a5ceae0d86d5a5627fad0bf438708f6ef4cd5441bef24e59e1df9a14c1c9aa41",
+      "use": "Historical layout/debug reference only; not a Higgsfield start frame or final visual"
+    },
+    "rejected-native-optical-test.jpg": {
+      "sha256": "87d7beee66d9db1ec791f5892857f4be322f05740eac4174d64adc8e0ce7b64f",
+      "use": "Historical layout/debug reference only; not a Higgsfield start frame or final visual"
+    },
+    "historical-landslide-layout.jpg": {
+      "sha256": "207152af30839b6c40b155b929e310929e4d1efe7796ad11912d4309febea4a8",
+      "use": "Historical layout/debug reference only; not a Higgsfield start frame or final visual"
+    }
+  },
+  "historical_reference_model": "6f700dcd /33cb8543... for layout JPEGs;1788abd9 for rejected native optical test",
+  "optical_test": "Native1920x1080/64sample Metal frame saved, then process exited139. Downward water winding was later corrected and evaluated-source-top equality validated, but not re-rendered.",
+  "own_cloud_render_invocations": 0,
+  "own_cloud_render_spend_usd": 0
+}

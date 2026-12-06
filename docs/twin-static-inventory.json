@@ -1,0 +1,580 @@
+{
+  "source_commit": "24b65070bdb4fcaa09f5512a2248f68ff5af3a1d",
+  "source_tree_dirty": true,
+  "model": {
+    "seattle-browser.json": {
+      "schema": 1,
+      "version": "ece2d7e2c541a84e04f8eacb8d8cf2a3d68f70128083d87a9ee04a2f426e6434",
+      "planId": "2638d3c9bef0edefd67fe3de30efb1cf4d63a018e15fe37a727607c8f237da3a",
+      "modelId": "2fa595972d50ef72c2b4bf04c0d593e2ece8dec3c5f2694e89bd8695ffad1741",
+      "sourceBytes": 1133794852,
+      "sourceTriangles": 26478309
+    },
+    "seattle-today-stream.json": {
+      "schema": 1,
+      "version": "d7d14ebf38789d0b07a25ebe1fcd505f48c024d3ad9b1f7a751f0b3d7a57828a",
+      "planId": "2638d3c9bef0edefd67fe3de30efb1cf4d63a018e15fe37a727607c8f237da3a",
+      "modelId": "2fa595972d50ef72c2b4bf04c0d593e2ece8dec3c5f2694e89bd8695ffad1741",
+      "sourceBytes": 474139956,
+      "sourceTriangles": 9600978
+    }
+  },
+  "catalog_sha256": "24ab024ad7669a2dd4a3bf5bc91d20e2fc76f4a07249e40f29a8452c8426d2d8",
+  "generated_utc": "2026-12-06T10:05:12Z",
+  "full": {
+    "files": 13708,
+    "total_bytes": 2458267952,
+    "largest": [
+      {
+        "path": "data/seattle/seattle-2080-browser.glb",
+        "bytes": 523565432
+      },
+      {
+        "path": "data/seattle/seattle-today-browser.glb",
+        "bytes": 240401292
+      },
+      {
+        "path": "data/hamburg/buildings_city.geojson",
+        "bytes": 119226831
+      },
+      {
+        "path": "data/seattle/buildings_city.geojson",
+        "bytes": 117269593
+      },
+      {
+        "path": "data/san_francisco/buildings_city.geojson",
+        "bytes": 72945475
+      },
+      {
+        "path": "data/hamburg/buildings_city.pmtiles",
+        "bytes": 54010143
+      },
+      {
+        "path": "data/seattle/buildings_city.pmtiles",
+        "bytes": 39322748
+      },
+      {
+        "path": "data/hamburg/roads.geojson",
+        "bytes": 39015865
+      },
+      {
+        "path": "data/kochi/buildings_city.geojson",
+        "bytes": 33554864
+      },
+      {
+        "path": "data/seattle/roads.geojson",
+        "bytes": 30603541
+      },
+      {
+        "path": "data/seattle/seattle-plan.json",
+        "bytes": 26415698
+      },
+      {
+        "path": "data/waterfront-2080/waterfront-2080.glb",
+        "bytes": 26148852
+      },
+      {
+        "path": "data/seattle/browser-ece2d7e2c541/tile--1_-3-detail.glb",
+        "bytes": 23440628
+      },
+      {
+        "path": "data/san_francisco/buildings_city.pmtiles",
+        "bytes": 20374434
+      },
+      {
+        "path": "data/seattle/browser-ece2d7e2c541/tile-0_-3-detail.glb",
+        "bytes": 19698816
+      },
+      {
+        "path": "data/lisbon/buildings_city.geojson",
+        "bytes": 16879815
+      },
+      {
+        "path": "data/seattle/seattle-ring-city.glb",
+        "bytes": 16366012
+      },
+      {
+        "path": "data/seattle/browser-ece2d7e2c541/tile--1_2-detail.glb",
+        "bytes": 15660104
+      },
+      {
+        "path": "data/seattle/browser-ece2d7e2c541/tile--1_-2-detail.glb",
+        "bytes": 14805288
+      },
+      {
+        "path": "data/seattle/browser-ece2d7e2c541/tile-0_-4-detail.glb",
+        "bytes": 14771424
+      }
+    ],
+    "limits_bytes": {
+      "cloudflare_25_mib": 26214400,
+      "github_git_100_mib": 104857600
+    },
+    "exceeds": {
+      "cloudflare_25_mib": [
+        {
+          "path": "data/hamburg/buildings_city.geojson",
+          "bytes": 119226831
+        },
+        {
+          "path": "data/hamburg/buildings_city.pmtiles",
+          "bytes": 54010143
+        },
+        {
+          "path": "data/hamburg/roads.geojson",
+          "bytes": 39015865
+        },
+        {
+          "path": "data/kochi/buildings_city.geojson",
+          "bytes": 33554864
+        },
+        {
+          "path": "data/san_francisco/buildings_city.geojson",
+          "bytes": 72945475
+        },
+        {
+          "path": "data/seattle/buildings_city.geojson",
+          "bytes": 117269593
+        },
+        {
+          "path": "data/seattle/buildings_city.pmtiles",
+          "bytes": 39322748
+        },
+        {
+          "path": "data/seattle/roads.geojson",
+          "bytes": 30603541
+        },
+        {
+          "path": "data/seattle/seattle-2080-browser.glb",
+          "bytes": 523565432
+        },
+        {
+          "path": "data/seattle/seattle-plan.json",
+          "bytes": 26415698
+        },
+        {
+          "path": "data/seattle/seattle-today-browser.glb",
+          "bytes": 240401292
+        }
+      ],
+      "github_git_100_mib": [
+        {
+          "path": "data/hamburg/buildings_city.geojson",
+          "bytes": 119226831
+        },
+        {
+          "path": "data/seattle/buildings_city.geojson",
+          "bytes": 117269593
+        },
+        {
+          "path": "data/seattle/seattle-2080-browser.glb",
+          "bytes": 523565432
+        },
+        {
+          "path": "data/seattle/seattle-today-browser.glb",
+          "bytes": 240401292
+        }
+      ]
+    },
+    "github_pages_1gb_fits": false
+  },
+  "lite": {
+    "files": 13701,
+    "total_bytes": 1317909390,
+    "largest": [
+      {
+        "path": "data/hamburg/buildings_city.pmtiles",
+        "bytes": 54010143
+      },
+      {
+        "path": "data/seattle/buildings_city.pmtiles",
+        "bytes": 39322748
+      },
+      {
+        "path": "data/hamburg/roads.geojson",
+        "bytes": 39015865
+      },
+      {
+        "path": "data/seattle/roads.geojson",
+        "bytes": 30603541
+      },
+      {
+        "path": "data/waterfront-2080/waterfront-2080.glb",
+        "bytes": 26148852
+      },
+      {
+        "path": "data/seattle/browser-ece2d7e2c541/tile--1_-3-detail.glb",
+        "bytes": 23440628
+      },
+      {
+        "path": "data/san_francisco/buildings_city.pmtiles",
+        "bytes": 20374434
+      },
+      {
+        "path": "data/seattle/browser-ece2d7e2c541/tile-0_-3-detail.glb",
+        "bytes": 19698816
+      },
+      {
+        "path": "data/seattle/seattle-ring-city.glb",
+        "bytes": 16366012
+      },
+      {
+        "path": "data/seattle/browser-ece2d7e2c541/tile--1_2-detail.glb",
+        "bytes": 15660104
+      },
+      {
+        "path": "data/seattle/browser-ece2d7e2c541/tile--1_-2-detail.glb",
+        "bytes": 14805288
+      },
+      {
+        "path": "data/seattle/browser-ece2d7e2c541/tile-0_-4-detail.glb",
+        "bytes": 14771424
+      },
+      {
+        "path": "data/seattle/browser-ece2d7e2c541/tile-0_-2-detail.glb",
+        "bytes": 14455152
+      },
+      {
+        "path": "data/seattle/browser-ece2d7e2c541/tile-0_-1-detail.glb",
+        "bytes": 14419428
+      },
+      {
+        "path": "data/san_francisco/roads.geojson",
+        "bytes": 13418431
+      },
+      {
+        "path": "data/seattle/browser-ece2d7e2c541/tile-1_-3-detail.glb",
+        "bytes": 11947560
+      },
+      {
+        "path": "data/seattle/browser-d7d14ebf3878/tile--1_-3-detail.glb",
+        "bytes": 11627060
+      },
+      {
+        "path": "data/seattle/browser-ece2d7e2c541/tile-1_1-detail.glb",
+        "bytes": 11573792
+      },
+      {
+        "path": "data/kochi/buildings_city.pmtiles",
+        "bytes": 11185055
+      },
+      {
+        "path": "data/seattle/browser-ece2d7e2c541/tile-0_0-detail.glb",
+        "bytes": 10924276
+      }
+    ],
+    "limits_bytes": {
+      "cloudflare_25_mib": 26214400,
+      "github_git_100_mib": 104857600
+    },
+    "exceeds": {
+      "cloudflare_25_mib": [
+        {
+          "path": "data/hamburg/buildings_city.pmtiles",
+          "bytes": 54010143
+        },
+        {
+          "path": "data/hamburg/roads.geojson",
+          "bytes": 39015865
+        },
+        {
+          "path": "data/seattle/buildings_city.pmtiles",
+          "bytes": 39322748
+        },
+        {
+          "path": "data/seattle/roads.geojson",
+          "bytes": 30603541
+        }
+      ],
+      "github_git_100_mib": []
+    },
+    "github_pages_1gb_fits": false
+  },
+  "removed_from_lite": [
+    {
+      "path": "data/hamburg/buildings_city.geojson",
+      "bytes": 119226831
+    },
+    {
+      "path": "data/kochi/buildings_city.geojson",
+      "bytes": 33554864
+    },
+    {
+      "path": "data/lisbon/buildings_city.geojson",
+      "bytes": 16879815
+    },
+    {
+      "path": "data/san_francisco/buildings_city.geojson",
+      "bytes": 72945475
+    },
+    {
+      "path": "data/seattle/buildings_city.geojson",
+      "bytes": 117269593
+    },
+    {
+      "path": "data/seattle/seattle-2080-browser.glb",
+      "bytes": 523565432
+    },
+    {
+      "path": "data/seattle/seattle-today-browser.glb",
+      "bytes": 240401292
+    }
+  ],
+  "archive": {
+    "bytes": 629017785,
+    "sha256": "6759287fe65a75858c31989f8f55216882fa8f0d2b8d8635fcd54f483be7ceac"
+  },
+  "data_origin": "relative local data/",
+  "folder_totals_including_inventories": {
+    "full": {
+      "files": 13710,
+      "bytes": 2459179850,
+      "inventory_files": [
+        {
+          "path": "assets.csv",
+          "bytes": 908248
+        },
+        {
+          "path": "inventory.json",
+          "bytes": 3650
+        }
+      ]
+    },
+    "lite": {
+      "files": 13703,
+      "bytes": 1318819882,
+      "inventory_files": [
+        {
+          "path": "assets.csv",
+          "bytes": 907840
+        },
+        {
+          "path": "inventory.json",
+          "bytes": 2652
+        }
+      ]
+    }
+  },
+  "cloudflare_split": {
+    "data_origin": "http://127.0.0.1:5487/twin-static-cloudflare/r2/data/",
+    "rewritten": [
+      "future.html",
+      "waterfront-2080.html",
+      "assets/main-JlZ2N_52.js",
+      "assets/autocity-DxKP9RRD.js",
+      "assets/future-DHOs84-q.js"
+    ],
+    "renamed_assets": {
+      "main-JlZ2N_52.js": "main-JlZ2N_52-r2-2f03c01d2fca.js",
+      "autocity-DxKP9RRD.js": "autocity-DxKP9RRD-r2-2f03c01d2fca.js",
+      "future-DHOs84-q.js": "future-DHOs84-q-r2-2f03c01d2fca.js"
+    },
+    "pages": {
+      "files": 12876,
+      "total_bytes": 203014187,
+      "largest": [
+        {
+          "path": "hazard-ml/forecast-curves.json",
+          "bytes": 5747995
+        },
+        {
+          "path": "hazard-ml/damage_scale/data.json",
+          "bytes": 3700728
+        },
+        {
+          "path": "assets/main-JlZ2N_52-r2-2f03c01d2fca.js",
+          "bytes": 1827325
+        },
+        {
+          "path": "landmarks/waterfront-2080/gateway-pair-bridges.glb",
+          "bytes": 1736752
+        },
+        {
+          "path": "landuse-v2/data.json",
+          "bytes": 994204
+        },
+        {
+          "path": "landmarks/waterfront-2080/tower-1-gateway.glb",
+          "bytes": 877096
+        },
+        {
+          "path": "hazard-ml/damage/data.json",
+          "bytes": 853587
+        },
+        {
+          "path": "landmarks/waterfront-2080/tower-2-gateway.glb",
+          "bytes": 818836
+        },
+        {
+          "path": "landmarks/waterfront-2080/tower-7-spire.glb",
+          "bytes": 777324
+        },
+        {
+          "path": "assets/waterfront-before-DKHOViYO.jpg",
+          "bytes": 768194
+        },
+        {
+          "path": "assets/waterfront-after-BdxqI4Va.jpg",
+          "bytes": 753367
+        },
+        {
+          "path": "assets/draco_decoder-fzg4nYZr.js",
+          "bytes": 719410
+        },
+        {
+          "path": "landmarks/waterfront-2080/tower-8-sail.glb",
+          "bytes": 709300
+        },
+        {
+          "path": "landmarks/waterfront-2080/tower-5-sail.glb",
+          "bytes": 692476
+        },
+        {
+          "path": "assets/GLTFLoader-DeLl57YL.js",
+          "bytes": 662618
+        },
+        {
+          "path": "landmarks/waterfront-2080/tower-9-terraces.glb",
+          "bytes": 643976
+        },
+        {
+          "path": "landmarks/waterfront-2080/tower-3-spire.glb",
+          "bytes": 643928
+        },
+        {
+          "path": "landmarks/waterfront-2080/tower-6-terraces.glb",
+          "bytes": 571640
+        },
+        {
+          "path": "satellite/lisbon/2025_rgb.jpg",
+          "bytes": 543271
+        },
+        {
+          "path": "satellite/new_orleans/2021_rgb.jpg",
+          "bytes": 542339
+        }
+      ],
+      "limits_bytes": {
+        "cloudflare_25_mib": 26214400,
+        "github_git_100_mib": 104857600
+      },
+      "exceeds": {
+        "cloudflare_25_mib": [],
+        "github_git_100_mib": []
+      },
+      "github_pages_1gb_fits": true
+    },
+    "r2": {
+      "files": 825,
+      "total_bytes": 1114895527,
+      "largest": [
+        {
+          "path": "data/hamburg/buildings_city.pmtiles",
+          "bytes": 54010143
+        },
+        {
+          "path": "data/seattle/buildings_city.pmtiles",
+          "bytes": 39322748
+        },
+        {
+          "path": "data/hamburg/roads.geojson",
+          "bytes": 39015865
+        },
+        {
+          "path": "data/seattle/roads.geojson",
+          "bytes": 30603541
+        },
+        {
+          "path": "data/waterfront-2080/waterfront-2080.glb",
+          "bytes": 26148852
+        },
+        {
+          "path": "data/seattle/browser-ece2d7e2c541/tile--1_-3-detail.glb",
+          "bytes": 23440628
+        },
+        {
+          "path": "data/san_francisco/buildings_city.pmtiles",
+          "bytes": 20374434
+        },
+        {
+          "path": "data/seattle/browser-ece2d7e2c541/tile-0_-3-detail.glb",
+          "bytes": 19698816
+        },
+        {
+          "path": "data/seattle/seattle-ring-city.glb",
+          "bytes": 16366012
+        },
+        {
+          "path": "data/seattle/browser-ece2d7e2c541/tile--1_2-detail.glb",
+          "bytes": 15660104
+        },
+        {
+          "path": "data/seattle/browser-ece2d7e2c541/tile--1_-2-detail.glb",
+          "bytes": 14805288
+        },
+        {
+          "path": "data/seattle/browser-ece2d7e2c541/tile-0_-4-detail.glb",
+          "bytes": 14771424
+        },
+        {
+          "path": "data/seattle/browser-ece2d7e2c541/tile-0_-2-detail.glb",
+          "bytes": 14455152
+        },
+        {
+          "path": "data/seattle/browser-ece2d7e2c541/tile-0_-1-detail.glb",
+          "bytes": 14419428
+        },
+        {
+          "path": "data/san_francisco/roads.geojson",
+          "bytes": 13418431
+        },
+        {
+          "path": "data/seattle/browser-ece2d7e2c541/tile-1_-3-detail.glb",
+          "bytes": 11947560
+        },
+        {
+          "path": "data/seattle/browser-d7d14ebf3878/tile--1_-3-detail.glb",
+          "bytes": 11627060
+        },
+        {
+          "path": "data/seattle/browser-ece2d7e2c541/tile-1_1-detail.glb",
+          "bytes": 11573792
+        },
+        {
+          "path": "data/kochi/buildings_city.pmtiles",
+          "bytes": 11185055
+        },
+        {
+          "path": "data/seattle/browser-ece2d7e2c541/tile-0_0-detail.glb",
+          "bytes": 10924276
+        }
+      ],
+      "limits_bytes": {
+        "cloudflare_25_mib": 26214400,
+        "github_git_100_mib": 104857600
+      },
+      "exceeds": {
+        "cloudflare_25_mib": [
+          {
+            "path": "data/hamburg/buildings_city.pmtiles",
+            "bytes": 54010143
+          },
+          {
+            "path": "data/hamburg/roads.geojson",
+            "bytes": 39015865
+          },
+          {
+            "path": "data/seattle/buildings_city.pmtiles",
+            "bytes": 39322748
+          },
+          {
+            "path": "data/seattle/roads.geojson",
+            "bytes": 30603541
+          }
+        ],
+        "github_git_100_mib": []
+      },
+      "github_pages_1gb_fits": false
+    }
+  }
+}

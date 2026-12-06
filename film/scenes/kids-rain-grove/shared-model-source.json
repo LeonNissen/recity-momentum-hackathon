@@ -1,0 +1,145 @@
+{
+  "producer_model_commit": "0f29bc5ef65ac5963fcf021b7543e0bd56d770ba",
+  "export_exit_code": 0,
+  "fresh_prep": true,
+  "export_attempts": 1,
+  "guard_bypass": false,
+  "modelId": "143201c2bd3d4142e02b459c3515f5e386350f65fb3e63a61281df12dad927ee",
+  "planId": "72d209a458f6fc3ad3e1ecbe7059af397e79f5aec3129a390266af516b3844af",
+  "origin_utm": [
+    549454.2532220489,
+    5272894.036786707
+  ],
+  "files": {
+    "seattle-2080.glb": {
+      "path": "/Users/felix/Code/momentum-resilient-city/runs/film/v4-scenes/prompt-reveal/shared-current-plan-0f29bc5e/seattle-2080.glb",
+      "bytes": 1275362048,
+      "sha256": "8e1261eb3d42555942fb2d235df414ff1e0ce705e8cf924f020e82a16947505c",
+      "modelId": "143201c2bd3d4142e02b459c3515f5e386350f65fb3e63a61281df12dad927ee",
+      "planId": "72d209a458f6fc3ad3e1ecbe7059af397e79f5aec3129a390266af516b3844af"
+    },
+    "seattle-today-delta.glb": {
+      "path": "/Users/felix/Code/momentum-resilient-city/runs/film/v4-scenes/prompt-reveal/shared-current-plan-0f29bc5e/seattle-today-delta.glb",
+      "bytes": 616107068,
+      "sha256": "97301b1516aac6c88888f1f889e565ec7c7dc6ef13bce6f216488a011a8f799f",
+      "modelId": "143201c2bd3d4142e02b459c3515f5e386350f65fb3e63a61281df12dad927ee",
+      "planId": "72d209a458f6fc3ad3e1ecbe7059af397e79f5aec3129a390266af516b3844af"
+    },
+    "seattle-ring-city.glb": {
+      "path": "/Users/felix/Code/momentum-resilient-city/runs/film/v4-scenes/prompt-reveal/shared-current-plan-0f29bc5e/seattle-ring-city.glb",
+      "bytes": 16762352,
+      "sha256": "b3ed0f857c6e20ef3f962a1178f440b50bdaa264ae16ae3b0eb4a8bc5c4a76b0",
+      "modelId": "143201c2bd3d4142e02b459c3515f5e386350f65fb3e63a61281df12dad927ee",
+      "planId": "72d209a458f6fc3ad3e1ecbe7059af397e79f5aec3129a390266af516b3844af"
+    }
+  },
+  "source_input_checks": [
+    {
+      "path": "data/flair/seattle-sites.json",
+      "match": true,
+      "sha256": "1bc8c5160048b71535eac3de259625c0f6d6307e015e9d97379840409068feef"
+    },
+    {
+      "path": "data/flair/seattle.json",
+      "match": true,
+      "sha256": "3a0d157b5c401f9a0c0acc206a1fb1e6e0c968a0c8bc2bd08fcde9f6fb235dd7"
+    },
+    {
+      "path": "data/hazards/seattle/grid_design.json",
+      "match": true,
+      "sha256": "1ebad11808ac77ac27dac4f2d86130a19ee8688c3096febeb999ed32eac912bd"
+    },
+    {
+      "path": "data/hazards/seattle/grid_outage.json",
+      "match": true,
+      "sha256": "f7f6ec672cf49f457cfc30a09d56e3938cd4bd1b760a2fe2ea127cc06674a325"
+    },
+    {
+      "path": "data/heritage/seattle-districts.geojson",
+      "match": true,
+      "sha256": "7647fb699fbec6227dbd6050fdbcf61566d61038e69d329ddd65043698fe23fb"
+    },
+    {
+      "path": "data/model3d/seattle-study.json",
+      "match": true,
+      "sha256": "269519def2036094640e022c0431d7cc57498c827943ce5a9a1b1a8e59859cca"
+    },
+    {
+      "path": "data/shapes/seattle-compact_sponge.geojson",
+      "match": true,
+      "sha256": "6353584e8ed52613af6d8b52490a598ffc190629ce538b07aaaee0ec999db6c2"
+    },
+    {
+      "path": "data/siting/seattle-shelters.geojson",
+      "match": true,
+      "sha256": "f3fd5cb15729d9a1711c3e1265d539390dafd318d1b73815dc601347dd32f879"
+    },
+    {
+      "path": "data/siting/seattle-stops.geojson",
+      "match": true,
+      "sha256": "01d319fac8f60439c1b601380e4a8cf1b4005964b9451f640ceedcf5b23f4adb"
+    },
+    {
+      "path": "data/siting/seattle.json",
+      "match": true,
+      "sha256": "a2064880e7e91d1ad36d4bfee2e482dadf869ba925d775c0151df9a1cb4537d7"
+    },
+    {
+      "path": "data/styles/seattle-compact_sponge.geojson",
+      "match": true,
+      "sha256": "0287c9ea82e50ef9c5dbb66a6598958c146211b3bcfe113b2b82891c5e61adde"
+    },
+    {
+      "path": "data/styles/seattle.json",
+      "match": true,
+      "sha256": "5d5d34c2435cb9340101e6b3ac2bef25d56fb7e410f6ac1b14840a4a83ec6aaa"
+    },
+    {
+      "path": "data/toolkit/20261206T021012Z-export_grid-2dc372/grid_100m_53b88e35.tif",
+      "match": true,
+      "sha256": "53b88e3520e482cfa50c0eb98a316011a7aa2fd35a17687139f6c66b1847bcf1"
+    },
+    {
+      "path": "data/toolkit/20261206T021014Z-export_grid-bb0e24/grid_100m_3040dc4d.tif",
+      "match": true,
+      "sha256": "3040dc4dc5e13a989b45c3f509decaa4c77c3c34d442c805960bea1badc1374d"
+    },
+    {
+      "path": "data/toolkit/20261206T024811Z-export_features-4b790d/protected_areas_45187022.geojson",
+      "match": true,
+      "sha256": "451870225d71c5cecbfd0e2f52e8825977ed2397d2d069c583a4947ed704d5f2"
+    },
+    {
+      "path": "data/toolkit/20261206T025003Z-export_grid-b5bea0/grid_100m_072491dc.tif",
+      "match": true,
+      "sha256": "072491dc4340cd1618e49ed9daef813c0a7cc67931beef5b3b3bfebb07605245"
+    },
+    {
+      "path": "data/toolkit/20261206T025009Z-export_grid-315799/grid_100m_2428dfe4.tif",
+      "match": true,
+      "sha256": "2428dfe45d2b036b7a4f7bc0ee4a1ba8b339cbaf8cca44620268ed138d07e058"
+    },
+    {
+      "path": "response_agent/results/seattle/landslide.json",
+      "match": true,
+      "sha256": "c04fd5a1d51a2dededcfa162bc5bce1a483e7458f922a4da1c53b67794e2f14c"
+    },
+    {
+      "path": "response_agent/results/seattle/quake.json",
+      "match": true,
+      "sha256": "f77c2197dd03be114470f7b945487941771c7d834e39d2fb9836ddfe3133101b"
+    },
+    {
+      "path": "response_agent/results/seattle/quake_docks.geojson",
+      "match": true,
+      "sha256": "40731612d393519f9ce8894e0a22139bce972cb36b00166016106230d200d110"
+    },
+    {
+      "path": "response_agent/results/seattle/slopes.geojson",
+      "match": true,
+      "sha256": "40731612d393519f9ce8894e0a22139bce972cb36b00166016106230d200d110"
+    }
+  ],
+  "detail": "current canonical browser original geometry; no separate full-detail film export",
+  "log": "/Users/felix/Code/momentum-resilient-city/runs/film/v4-scenes/prompt-reveal/shared-current-plan-0f29bc5e/export.log"
+}

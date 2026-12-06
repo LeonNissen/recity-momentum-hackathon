@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>Seattle 2080 · Elliott Bay</title>
+    <link rel="stylesheet" href="/future/waterfront-2080/view.css" />
+  </head>
+  <body>
+    <canvas aria-label="Seattle waterfront model. Drag to orbit, scroll to zoom, right-drag to pan"></canvas>
+    <header>
+      <a class="back" href="/explorer.html">← Map explorer</a>
+      <div class="actions">
+        <button id="sun">Daylight</button>
+        <a class="download" href="/data/waterfront-2080/waterfront-2080.glb" download>Download GLB ↓</a>
+      </div>
+    </header>
+    <section>
+      <div class="kicker">Elliott Bay &nbsp; / &nbsp; Concept model</div>
+      <h1>Seattle <span>2080</span></h1>
+      <p id="caption"></p>
+    </section>
+    <div role="status">Loading the waterfront…</div>
+    <footer>
+      <nav aria-label="Camera views">
+        <button>Skyline</button><button>Sky gardens</button><button>Bay line</button
+        ><button>Space Needle</button><button>Plan</button>
+      </nav>
+      <small>Drag to orbit &nbsp; · &nbsp; Scroll to zoom &nbsp; · &nbsp; Right-drag to pan</small>
+    </footer>
+    <script type="module" src="/future/waterfront-2080/view.js"></script>
+  </body>
+</html>

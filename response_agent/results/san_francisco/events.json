@@ -1,0 +1,1216 @@
+{
+  "city": "san_francisco",
+  "events": 10,
+  "worst_case_level_m": 2.8,
+  "what": "residents of evacuation zones by outcome of their order, summed over the replayed events",
+  "residents_by_policy": {
+    "lightgbm": {
+      "late": 5095,
+      "in time": 28593
+    },
+    "lightgbm_q99": {
+      "in time": 30079,
+      "late": 3609
+    },
+    "tide_table": {
+      "late": 33688
+    },
+    "persistence": {
+      "in time": 27862,
+      "late": 5826
+    },
+    "perfect": {
+      "in time": 33688
+    },
+    "chronos_bolt_small": {
+      "late": 8704,
+      "in time": 24984
+    }
+  },
+  "per_event": [
+    {
+      "peak_time_utc": "2019-02-14 10:00:00+00:00",
+      "observed_peak_m": 1.286,
+      "observed_surge_peak_m": 0.677,
+      "surge_factor": 3.65,
+      "assets_already_wet_at_start": 9,
+      "policies": {
+        "lightgbm": {
+          "zone": {
+            "late": 1,
+            "in time": 3
+          },
+          "substation": {
+            "in time": 22,
+            "false alarm": 5,
+            "late": 1
+          },
+          "roads": {
+            "in time": 9,
+            "false alarm": 1,
+            "not needed": 1
+          },
+          "residents": {
+            "late": 100,
+            "in time": 3606
+          },
+          "zone_lead_h_mean": 2.0
+        },
+        "lightgbm_q99": {
+          "zone": {
+            "in time": 4
+          },
+          "substation": {
+            "in time": 23,
+            "false alarm": 5
+          },
+          "roads": {
+            "in time": 9,
+            "false alarm": 1,
+            "not needed": 1
+          },
+          "residents": {
+            "in time": 3706
+          },
+          "zone_lead_h_mean": 2.5
+        },
+        "tide_table": {
+          "zone": {
+            "late": 4
+          },
+          "substation": {
+            "late": 23,
+            "not needed": 5
+          },
+          "roads": {
+            "late": 9,
+            "not needed": 2
+          },
+          "residents": {
+            "late": 3706
+          },
+          "zone_lead_h_mean": 0.0
+        },
+        "persistence": {
+          "zone": {
+            "in time": 4
+          },
+          "substation": {
+            "in time": 23,
+            "false alarm": 5
+          },
+          "roads": {
+            "in time": 9,
+            "false alarm": 1,
+            "not needed": 1
+          },
+          "residents": {
+            "in time": 3706
+          },
+          "zone_lead_h_mean": 3.0
+        },
+        "perfect": {
+          "zone": {
+            "in time": 4
+          },
+          "substation": {
+            "in time": 23,
+            "not needed": 5
+          },
+          "roads": {
+            "in time": 9,
+            "not needed": 2
+          },
+          "residents": {
+            "in time": 3706
+          },
+          "zone_lead_h_mean": 3.0
+        },
+        "chronos_bolt_small": {
+          "zone": {
+            "late": 1,
+            "in time": 3
+          },
+          "substation": {
+            "in time": 23,
+            "false alarm": 5
+          },
+          "roads": {
+            "in time": 9,
+            "false alarm": 1,
+            "not needed": 1
+          },
+          "residents": {
+            "late": 100,
+            "in time": 3606
+          },
+          "zone_lead_h_mean": 3.0
+        }
+      }
+    },
+    {
+      "peak_time_utc": "2023-03-28 18:00:00+00:00",
+      "observed_peak_m": 0.701,
+      "observed_surge_peak_m": 0.495,
+      "surge_factor": 7.3,
+      "assets_already_wet_at_start": 7,
+      "policies": {
+        "lightgbm": {
+          "zone": {
+            "in time": 1,
+            "late": 3
+          },
+          "substation": {
+            "late": 16,
+            "not needed": 5,
+            "in time": 8
+          },
+          "roads": {
+            "in time": 5,
+            "late": 5,
+            "not needed": 2
+          },
+          "residents": {
+            "in time": 100,
+            "late": 3606
+          },
+          "zone_lead_h_mean": 0.8
+        },
+        "lightgbm_q99": {
+          "zone": {
+            "in time": 2,
+            "late": 2
+          },
+          "substation": {
+            "late": 16,
+            "false alarm": 5,
+            "in time": 8
+          },
+          "roads": {
+            "in time": 8,
+            "late": 2,
+            "false alarm": 1,
+            "not needed": 1
+          },
+          "residents": {
+            "in time": 1486,
+            "late": 2220
+          },
+          "zone_lead_h_mean": 4.0
+        },
+        "tide_table": {
+          "zone": {
+            "late": 4
+          },
+          "substation": {
+            "late": 23,
+            "not needed": 5,
+            "in time": 1
+          },
+          "roads": {
+            "in time": 1,
+            "late": 9,
+            "not needed": 2
+          },
+          "residents": {
+            "late": 3706
+          },
+          "zone_lead_h_mean": 0.0
+        },
+        "persistence": {
+          "zone": {
+            "in time": 2,
+            "late": 2
+          },
+          "substation": {
+            "late": 16,
+            "false alarm": 5,
+            "in time": 8
+          },
+          "roads": {
+            "in time": 6,
+            "late": 4,
+            "false alarm": 1,
+            "not needed": 1
+          },
+          "residents": {
+            "in time": 1486,
+            "late": 2220
+          },
+          "zone_lead_h_mean": 15.8
+        },
+        "perfect": {
+          "zone": {
+            "in time": 4
+          },
+          "substation": {
+            "in time": 24,
+            "not needed": 5
+          },
+          "roads": {
+            "in time": 10,
+            "not needed": 2
+          },
+          "residents": {
+            "in time": 3706
+          },
+          "zone_lead_h_mean": 3.0
+        },
+        "chronos_bolt_small": {
+          "zone": {
+            "in time": 2,
+            "late": 2
+          },
+          "substation": {
+            "late": 16,
+            "false alarm": 5,
+            "in time": 8
+          },
+          "roads": {
+            "in time": 9,
+            "late": 1,
+            "false alarm": 1,
+            "not needed": 1
+          },
+          "residents": {
+            "in time": 1486,
+            "late": 2220
+          },
+          "zone_lead_h_mean": 2.2
+        }
+      }
+    },
+    {
+      "peak_time_utc": "2019-01-17 02:00:00+00:00",
+      "observed_peak_m": 1.117,
+      "observed_surge_peak_m": 0.479,
+      "surge_factor": 5.62,
+      "assets_already_wet_at_start": 21,
+      "policies": {
+        "lightgbm": {
+          "zone": {
+            "in time": 3
+          },
+          "substation": {
+            "in time": 16,
+            "false alarm": 5
+          },
+          "roads": {
+            "in time": 5,
+            "not needed": 2
+          },
+          "residents": {
+            "in time": 3606
+          },
+          "zone_lead_h_mean": 9.3
+        },
+        "lightgbm_q99": {
+          "zone": {
+            "in time": 3
+          },
+          "substation": {
+            "in time": 16,
+            "false alarm": 5
+          },
+          "roads": {
+            "in time": 5,
+            "false alarm": 1,
+            "not needed": 1
+          },
+          "residents": {
+            "in time": 3606
+          },
+          "zone_lead_h_mean": 15.7
+        },
+        "tide_table": {
+          "zone": {
+            "late": 3
+          },
+          "substation": {
+            "late": 16,
+            "not needed": 5
+          },
+          "roads": {
+            "late": 5,
+            "not needed": 2
+          },
+          "residents": {
+            "late": 3606
+          },
+          "zone_lead_h_mean": 0.0
+        },
+        "persistence": {
+          "zone": {
+            "in time": 2,
+            "late": 1
+          },
+          "substation": {
+            "in time": 16,
+            "false alarm": 5
+          },
+          "roads": {
+            "in time": 4,
+            "late": 1,
+            "false alarm": 1,
+            "not needed": 1
+          },
+          "residents": {
+            "in time": 2775,
+            "late": 831
+          },
+          "zone_lead_h_mean": 2.3
+        },
+        "perfect": {
+          "zone": {
+            "in time": 3
+          },
+          "substation": {
+            "in time": 16,
+            "not needed": 5
+          },
+          "roads": {
+            "in time": 5,
+            "not needed": 2
+          },
+          "residents": {
+            "in time": 3606
+          },
+          "zone_lead_h_mean": 3.0
+        },
+        "chronos_bolt_small": {
+          "zone": {
+            "in time": 2,
+            "late": 1
+          },
+          "substation": {
+            "in time": 16,
+            "false alarm": 5
+          },
+          "roads": {
+            "in time": 4,
+            "late": 1,
+            "false alarm": 1,
+            "not needed": 1
+          },
+          "residents": {
+            "in time": 2775,
+            "late": 831
+          },
+          "zone_lead_h_mean": 10.0
+        }
+      }
+    },
+    {
+      "peak_time_utc": "2019-03-06 14:00:00+00:00",
+      "observed_peak_m": 0.961,
+      "observed_surge_peak_m": 0.478,
+      "surge_factor": 6.67,
+      "assets_already_wet_at_start": 21,
+      "policies": {
+        "lightgbm": {
+          "zone": {
+            "in time": 3
+          },
+          "substation": {
+            "in time": 5,
+            "false alarm": 5,
+            "late": 11
+          },
+          "roads": {
+            "in time": 4,
+            "late": 1,
+            "false alarm": 1,
+            "not needed": 1
+          },
+          "residents": {
+            "in time": 3606
+          },
+          "zone_lead_h_mean": 20.3
+        },
+        "lightgbm_q99": {
+          "zone": {
+            "in time": 3
+          },
+          "substation": {
+            "in time": 16,
+            "false alarm": 5
+          },
+          "roads": {
+            "in time": 5,
+            "false alarm": 2
+          },
+          "residents": {
+            "in time": 3606
+          },
+          "zone_lead_h_mean": 21.7
+        },
+        "tide_table": {
+          "zone": {
+            "late": 3
+          },
+          "substation": {
+            "late": 16,
+            "not needed": 5
+          },
+          "roads": {
+            "late": 5,
+            "not needed": 2
+          },
+          "residents": {
+            "late": 3606
+          },
+          "zone_lead_h_mean": 0.0
+        },
+        "persistence": {
+          "zone": {
+            "in time": 3
+          },
+          "substation": {
+            "in time": 16,
+            "false alarm": 5
+          },
+          "roads": {
+            "in time": 5,
+            "false alarm": 2
+          },
+          "residents": {
+            "in time": 3606
+          },
+          "zone_lead_h_mean": 41.0
+        },
+        "perfect": {
+          "zone": {
+            "in time": 3
+          },
+          "substation": {
+            "in time": 16,
+            "not needed": 5
+          },
+          "roads": {
+            "in time": 5,
+            "not needed": 2
+          },
+          "residents": {
+            "in time": 3606
+          },
+          "zone_lead_h_mean": 3.0
+        },
+        "chronos_bolt_small": {
+          "zone": {
+            "in time": 3
+          },
+          "substation": {
+            "in time": 16,
+            "false alarm": 5
+          },
+          "roads": {
+            "in time": 5,
+            "false alarm": 2
+          },
+          "residents": {
+            "in time": 3606
+          },
+          "zone_lead_h_mean": 23.0
+        }
+      }
+    },
+    {
+      "peak_time_utc": "2019-02-02 15:00:00+00:00",
+      "observed_peak_m": 1.293,
+      "observed_surge_peak_m": 0.461,
+      "surge_factor": 4.32,
+      "assets_already_wet_at_start": 20,
+      "policies": {
+        "lightgbm": {
+          "zone": {
+            "in time": 3
+          },
+          "substation": {
+            "in time": 16,
+            "not needed": 5
+          },
+          "roads": {
+            "in time": 6,
+            "not needed": 2
+          },
+          "residents": {
+            "in time": 3606
+          },
+          "zone_lead_h_mean": 2.7
+        },
+        "lightgbm_q99": {
+          "zone": {
+            "in time": 3
+          },
+          "substation": {
+            "in time": 16,
+            "false alarm": 5
+          },
+          "roads": {
+            "in time": 6,
+            "false alarm": 1,
+            "not needed": 1
+          },
+          "residents": {
+            "in time": 3606
+          },
+          "zone_lead_h_mean": 16.7
+        },
+        "tide_table": {
+          "zone": {
+            "late": 3
+          },
+          "substation": {
+            "late": 16,
+            "not needed": 5
+          },
+          "roads": {
+            "late": 6,
+            "not needed": 2
+          },
+          "residents": {
+            "late": 3606
+          },
+          "zone_lead_h_mean": 0.0
+        },
+        "persistence": {
+          "zone": {
+            "in time": 3
+          },
+          "substation": {
+            "in time": 16,
+            "not needed": 5
+          },
+          "roads": {
+            "in time": 6,
+            "not needed": 2
+          },
+          "residents": {
+            "in time": 3606
+          },
+          "zone_lead_h_mean": 3.7
+        },
+        "perfect": {
+          "zone": {
+            "in time": 3
+          },
+          "substation": {
+            "in time": 16,
+            "not needed": 5
+          },
+          "roads": {
+            "in time": 6,
+            "not needed": 2
+          },
+          "residents": {
+            "in time": 3606
+          },
+          "zone_lead_h_mean": 3.0
+        },
+        "chronos_bolt_small": {
+          "zone": {
+            "in time": 3
+          },
+          "substation": {
+            "in time": 16,
+            "false alarm": 5
+          },
+          "roads": {
+            "in time": 6,
+            "false alarm": 1,
+            "not needed": 1
+          },
+          "residents": {
+            "in time": 3606
+          },
+          "zone_lead_h_mean": 3.7
+        }
+      }
+    },
+    {
+      "peak_time_utc": "2019-02-27 09:00:00+00:00",
+      "observed_peak_m": 0.895,
+      "observed_surge_peak_m": 0.451,
+      "surge_factor": 6.4,
+      "assets_already_wet_at_start": 7,
+      "policies": {
+        "lightgbm": {
+          "zone": {
+            "in time": 3,
+            "late": 1
+          },
+          "substation": {
+            "late": 5,
+            "not needed": 5,
+            "in time": 19
+          },
+          "roads": {
+            "in time": 10,
+            "not needed": 2
+          },
+          "residents": {
+            "in time": 2317,
+            "late": 1389
+          },
+          "zone_lead_h_mean": 7.2
+        },
+        "lightgbm_q99": {
+          "zone": {
+            "in time": 3,
+            "late": 1
+          },
+          "substation": {
+            "in time": 24,
+            "false alarm": 5
+          },
+          "roads": {
+            "in time": 10,
+            "false alarm": 1,
+            "not needed": 1
+          },
+          "residents": {
+            "in time": 2317,
+            "late": 1389
+          },
+          "zone_lead_h_mean": 13.5
+        },
+        "tide_table": {
+          "zone": {
+            "late": 4
+          },
+          "substation": {
+            "late": 23,
+            "not needed": 5,
+            "in time": 1
+          },
+          "roads": {
+            "in time": 1,
+            "late": 9,
+            "not needed": 2
+          },
+          "residents": {
+            "late": 3706
+          },
+          "zone_lead_h_mean": 0.0
+        },
+        "persistence": {
+          "zone": {
+            "in time": 4
+          },
+          "substation": {
+            "in time": 24,
+            "false alarm": 5
+          },
+          "roads": {
+            "in time": 10,
+            "false alarm": 2
+          },
+          "residents": {
+            "in time": 3706
+          },
+          "zone_lead_h_mean": 14.2
+        },
+        "perfect": {
+          "zone": {
+            "in time": 4
+          },
+          "substation": {
+            "in time": 24,
+            "not needed": 5
+          },
+          "roads": {
+            "in time": 10,
+            "not needed": 2
+          },
+          "residents": {
+            "in time": 3706
+          },
+          "zone_lead_h_mean": 3.0
+        },
+        "chronos_bolt_small": {
+          "zone": {
+            "in time": 3,
+            "late": 1
+          },
+          "substation": {
+            "in time": 24,
+            "false alarm": 5
+          },
+          "roads": {
+            "in time": 9,
+            "late": 1,
+            "false alarm": 1,
+            "not needed": 1
+          },
+          "residents": {
+            "in time": 2317,
+            "late": 1389
+          },
+          "zone_lead_h_mean": 13.5
+        }
+      }
+    },
+    {
+      "peak_time_utc": "2026-10-30 03:00:00+00:00",
+      "observed_peak_m": 1.43,
+      "observed_surge_peak_m": 0.428,
+      "surge_factor": 4.63,
+      "assets_already_wet_at_start": 21,
+      "policies": {
+        "lightgbm": {
+          "zone": {
+            "in time": 3
+          },
+          "substation": {
+            "in time": 16,
+            "not needed": 5
+          },
+          "roads": {
+            "in time": 5,
+            "not needed": 2
+          },
+          "residents": {
+            "in time": 3606
+          },
+          "zone_lead_h_mean": 2.7
+        },
+        "lightgbm_q99": {
+          "zone": {
+            "in time": 3
+          },
+          "substation": {
+            "in time": 16,
+            "false alarm": 5
+          },
+          "roads": {
+            "in time": 5,
+            "false alarm": 1,
+            "not needed": 1
+          },
+          "residents": {
+            "in time": 3606
+          },
+          "zone_lead_h_mean": 6.7
+        },
+        "tide_table": {
+          "zone": {
+            "late": 3
+          },
+          "substation": {
+            "late": 16,
+            "not needed": 5
+          },
+          "roads": {
+            "late": 5,
+            "not needed": 2
+          },
+          "residents": {
+            "late": 3606
+          },
+          "zone_lead_h_mean": 0.0
+        },
+        "persistence": {
+          "zone": {
+            "in time": 2,
+            "late": 1
+          },
+          "substation": {
+            "in time": 16,
+            "not needed": 5
+          },
+          "roads": {
+            "in time": 5,
+            "not needed": 2
+          },
+          "residents": {
+            "in time": 2217,
+            "late": 1389
+          },
+          "zone_lead_h_mean": 2.3
+        },
+        "perfect": {
+          "zone": {
+            "in time": 3
+          },
+          "substation": {
+            "in time": 16,
+            "not needed": 5
+          },
+          "roads": {
+            "in time": 5,
+            "not needed": 2
+          },
+          "residents": {
+            "in time": 3606
+          },
+          "zone_lead_h_mean": 3.0
+        },
+        "chronos_bolt_small": {
+          "zone": {
+            "in time": 2,
+            "late": 1
+          },
+          "substation": {
+            "late": 5,
+            "not needed": 5,
+            "in time": 11
+          },
+          "roads": {
+            "in time": 3,
+            "late": 2,
+            "not needed": 2
+          },
+          "residents": {
+            "in time": 2217,
+            "late": 1389
+          },
+          "zone_lead_h_mean": 5.0
+        }
+      }
+    },
+    {
+      "peak_time_utc": "2021-10-24 21:00:00+00:00",
+      "observed_peak_m": 1.094,
+      "observed_surge_peak_m": 0.395,
+      "surge_factor": 5.31,
+      "assets_already_wet_at_start": 17,
+      "policies": {
+        "lightgbm": {
+          "zone": {
+            "in time": 4
+          },
+          "substation": {
+            "in time": 17,
+            "not needed": 5
+          },
+          "roads": {
+            "in time": 7,
+            "not needed": 2
+          },
+          "residents": {
+            "in time": 3706
+          },
+          "zone_lead_h_mean": 3.0
+        },
+        "lightgbm_q99": {
+          "zone": {
+            "in time": 4
+          },
+          "substation": {
+            "in time": 17,
+            "false alarm": 5
+          },
+          "roads": {
+            "in time": 7,
+            "false alarm": 1,
+            "not needed": 1
+          },
+          "residents": {
+            "in time": 3706
+          },
+          "zone_lead_h_mean": 16.8
+        },
+        "tide_table": {
+          "zone": {
+            "late": 4
+          },
+          "substation": {
+            "late": 17,
+            "not needed": 5
+          },
+          "roads": {
+            "late": 7,
+            "not needed": 2
+          },
+          "residents": {
+            "late": 3706
+          },
+          "zone_lead_h_mean": 0.0
+        },
+        "persistence": {
+          "zone": {
+            "in time": 3,
+            "late": 1
+          },
+          "substation": {
+            "in time": 17,
+            "not needed": 5
+          },
+          "roads": {
+            "in time": 7,
+            "not needed": 2
+          },
+          "residents": {
+            "in time": 2320,
+            "late": 1386
+          },
+          "zone_lead_h_mean": 3.5
+        },
+        "perfect": {
+          "zone": {
+            "in time": 4
+          },
+          "substation": {
+            "in time": 17,
+            "not needed": 5
+          },
+          "roads": {
+            "in time": 7,
+            "not needed": 2
+          },
+          "residents": {
+            "in time": 3706
+          },
+          "zone_lead_h_mean": 3.0
+        },
+        "chronos_bolt_small": {
+          "zone": {
+            "in time": 3,
+            "late": 1
+          },
+          "substation": {
+            "in time": 17,
+            "not needed": 5
+          },
+          "roads": {
+            "in time": 7,
+            "not needed": 2
+          },
+          "residents": {
+            "in time": 2320,
+            "late": 1386
+          },
+          "zone_lead_h_mean": 3.0
+        }
+      }
+    },
+    {
+      "peak_time_utc": "2023-05-29 21:00:00+00:00",
+      "observed_peak_m": 0.825,
+      "observed_surge_peak_m": 0.383,
+      "surge_factor": 8.81,
+      "assets_already_wet_at_start": 35,
+      "policies": {
+        "lightgbm": {
+          "zone": {
+            "in time": 2
+          },
+          "substation": {
+            "in time": 5,
+            "not needed": 5
+          },
+          "roads": {
+            "in time": 3,
+            "not needed": 2
+          },
+          "residents": {
+            "in time": 2220
+          },
+          "zone_lead_h_mean": 9.5
+        },
+        "lightgbm_q99": {
+          "zone": {
+            "in time": 2
+          },
+          "substation": {
+            "in time": 5,
+            "false alarm": 5
+          },
+          "roads": {
+            "in time": 3,
+            "false alarm": 2
+          },
+          "residents": {
+            "in time": 2220
+          },
+          "zone_lead_h_mean": 29.0
+        },
+        "tide_table": {
+          "zone": {
+            "late": 2
+          },
+          "substation": {
+            "late": 5,
+            "not needed": 5
+          },
+          "roads": {
+            "late": 3,
+            "not needed": 2
+          },
+          "residents": {
+            "late": 2220
+          },
+          "zone_lead_h_mean": 0.0
+        },
+        "persistence": {
+          "zone": {
+            "in time": 2
+          },
+          "substation": {
+            "in time": 5,
+            "false alarm": 5
+          },
+          "roads": {
+            "in time": 3,
+            "false alarm": 2
+          },
+          "residents": {
+            "in time": 2220
+          },
+          "zone_lead_h_mean": 34.5
+        },
+        "perfect": {
+          "zone": {
+            "in time": 2
+          },
+          "substation": {
+            "in time": 5,
+            "not needed": 5
+          },
+          "roads": {
+            "in time": 3,
+            "not needed": 2
+          },
+          "residents": {
+            "in time": 2220
+          },
+          "zone_lead_h_mean": 3.0
+        },
+        "chronos_bolt_small": {
+          "zone": {
+            "in time": 2
+          },
+          "substation": {
+            "in time": 5,
+            "false alarm": 5
+          },
+          "roads": {
+            "in time": 2,
+            "late": 1,
+            "false alarm": 1,
+            "not needed": 1
+          },
+          "residents": {
+            "in time": 2220
+          },
+          "zone_lead_h_mean": 14.5
+        }
+      }
+    },
+    {
+      "peak_time_utc": "2026-10-11 19:00:00+00:00",
+      "observed_peak_m": 1.27,
+      "observed_surge_peak_m": 0.373,
+      "surge_factor": 5.11,
+      "assets_already_wet_at_start": 23,
+      "policies": {
+        "lightgbm": {
+          "zone": {
+            "in time": 2
+          },
+          "substation": {
+            "in time": 16,
+            "not needed": 5
+          },
+          "roads": {
+            "in time": 4,
+            "not needed": 2
+          },
+          "residents": {
+            "in time": 2220
+          },
+          "zone_lead_h_mean": 27.0
+        },
+        "lightgbm_q99": {
+          "zone": {
+            "in time": 2
+          },
+          "substation": {
+            "in time": 16,
+            "false alarm": 5
+          },
+          "roads": {
+            "in time": 4,
+            "false alarm": 1,
+            "not needed": 1
+          },
+          "residents": {
+            "in time": 2220
+          },
+          "zone_lead_h_mean": 33.5
+        },
+        "tide_table": {
+          "zone": {
+            "late": 2
+          },
+          "substation": {
+            "late": 16,
+            "not needed": 5
+          },
+          "roads": {
+            "late": 4,
+            "not needed": 2
+          },
+          "residents": {
+            "late": 2220
+          },
+          "zone_lead_h_mean": 0.0
+        },
+        "persistence": {
+          "zone": {
+            "in time": 2
+          },
+          "substation": {
+            "in time": 16,
+            "not needed": 5
+          },
+          "roads": {
+            "in time": 4,
+            "not needed": 2
+          },
+          "residents": {
+            "in time": 2220
+          },
+          "zone_lead_h_mean": 28.0
+        },
+        "perfect": {
+          "zone": {
+            "in time": 2
+          },
+          "substation": {
+            "in time": 16,
+            "not needed": 5
+          },
+          "roads": {
+            "in time": 4,
+            "not needed": 2
+          },
+          "residents": {
+            "in time": 2220
+          },
+          "zone_lead_h_mean": 3.0
+        },
+        "chronos_bolt_small": {
+          "zone": {
+            "in time": 1,
+            "late": 1
+          },
+          "substation": {
+            "in time": 16,
+            "not needed": 5
+          },
+          "roads": {
+            "in time": 3,
+            "late": 1,
+            "not needed": 2
+          },
+          "residents": {
+            "in time": 831,
+            "late": 1389
+          },
+          "zone_lead_h_mean": 13.5
+        }
+      }
+    }
+  ]
+}

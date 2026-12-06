@@ -1,0 +1,416 @@
+{
+  "schema": 1,
+  "build_source_commit": "24b65070bdb4fcaa09f5512a2248f68ff5af3a1d",
+  "model_snapshot": {
+    "seattle-browser.json": {
+      "schema": 1,
+      "version": "ece2d7e2c541a84e04f8eacb8d8cf2a3d68f70128083d87a9ee04a2f426e6434",
+      "planId": "2638d3c9bef0edefd67fe3de30efb1cf4d63a018e15fe37a727607c8f237da3a",
+      "modelId": "2fa595972d50ef72c2b4bf04c0d593e2ece8dec3c5f2694e89bd8695ffad1741",
+      "sourceBytes": 1133794852,
+      "sourceTriangles": 26478309
+    },
+    "seattle-today-stream.json": {
+      "schema": 1,
+      "version": "d7d14ebf38789d0b07a25ebe1fcd505f48c024d3ad9b1f7a751f0b3d7a57828a",
+      "planId": "2638d3c9bef0edefd67fe3de30efb1cf4d63a018e15fe37a727607c8f237da3a",
+      "modelId": "2fa595972d50ef72c2b4bf04c0d593e2ece8dec3c5f2694e89bd8695ffad1741",
+      "sourceBytes": 474139956,
+      "sourceTriangles": 9600978
+    }
+  },
+  "scope": "All eight final pages checked with cold HTTP cache and external requests blocked. Exact bytes are encoded CDP transfer chunks, including in-flight bodies and reconciled finished-response overhead.",
+  "limits": "Shared local Chrome, loopback, two background validation tabs. GPU/OS caches were not cleared. These are not remote availability, foreground pitch timing or spoken-rehearsal results. Rebuild after later model/plan changes.",
+  "gates": [
+    {
+      "command": "make check twin-static",
+      "python_tests": 559,
+      "python_skipped": 3,
+      "js_tests": 118,
+      "receipt_used_values": 3576,
+      "errors": 0,
+      "model_regenerated": true
+    },
+    {
+      "command": "make check twin-static -o twin-data",
+      "python_tests": 573,
+      "python_skipped": 3,
+      "js_tests": 125,
+      "receipt_used_values": 3576,
+      "errors": 0,
+      "model_regenerated": false,
+      "note": "Integrated newer runtime harbour, original waterfront and landmark-library pages; retained the verified city GLB snapshot and separately built the standalone waterfront GLB"
+    },
+    {
+      "command": "make check -o twin-data",
+      "python_tests": 588,
+      "python_skipped": 3,
+      "js_tests": 126,
+      "receipt_used_values": 3576,
+      "errors": 0,
+      "model_regenerated": false,
+      "note": "Final rebase integration; retained the already browser-verified static/model snapshot, including current runtime harbour compatibility"
+    }
+  ],
+  "zip_integrity": {
+    "members": 13703,
+    "bad_member": null
+  },
+  "earlier_authored_speed_check": {
+    "date": "2026-12-06T09:52:28.329Z",
+    "note": "Same model/camera route before the runtime harbour and two new pages were integrated; final eight-page runs below use 4x",
+    "pitch": {
+      "authoredSeconds": 180,
+      "completedAt": 180,
+      "playbackSpeed": 1,
+      "wallSeconds": 198.182,
+      "finalSimulation": {
+        "id": "river",
+        "time": 1,
+        "playing": true
+      }
+    }
+  },
+  "root_from_extracted_zip": {
+    "base": "http://127.0.0.1:5488/",
+    "date": "2026-12-06T10:06:43.733Z",
+    "browser": "158.0.8127.108",
+    "profile": "local loopback, HTTP cache disabled each navigation, no bandwidth throttle, 1440\u00d7900",
+    "byteMethod": "CDP encoded dataReceived chunks include in-flight bodies; loadingFinished reconciles completed-response totals/overhead",
+    "externalRequestsBlocked": true,
+    "playbackSpeed": 4,
+    "pages": [
+      {
+        "page": "autocity.html",
+        "checkSeconds": 0.242,
+        "transferredBytes": 752649,
+        "localTransferredBytes": 752649,
+        "loadReadyTransferredBytes": 752649,
+        "requests": 5,
+        "errors": [],
+        "failures": [],
+        "loadReadySeconds": 0.23420000000018626,
+        "savedCityLinks": 5,
+        "serverActions": false
+      },
+      {
+        "page": "satellite.html?city=seattle",
+        "checkSeconds": 0.3,
+        "transferredBytes": 927825,
+        "localTransferredBytes": 927825,
+        "loadReadyTransferredBytes": 301094,
+        "requests": 16,
+        "errors": [],
+        "failures": [],
+        "loadReadySeconds": 0.2958999999994412,
+        "imagesLoaded": 3
+      },
+      {
+        "page": "landuse.html",
+        "checkSeconds": 0.965,
+        "transferredBytes": 2191698,
+        "localTransferredBytes": 2191698,
+        "loadReadyTransferredBytes": 1422302,
+        "requests": 42,
+        "errors": [],
+        "failures": [],
+        "loadReadySeconds": 0.3872000000001863,
+        "expanded": "568 of 568 held-out images",
+        "initial": "300 of 300 held-out images"
+      },
+      {
+        "page": "ml.html",
+        "checkSeconds": 2.656,
+        "transferredBytes": 12342902,
+        "localTransferredBytes": 12342902,
+        "loadReadyTransferredBytes": 11349134,
+        "requests": 119,
+        "errors": [],
+        "failures": [],
+        "loadReadySeconds": 0.45480000000074505,
+        "tabsOpened": 6
+      },
+      {
+        "page": "waterfront-2080.html",
+        "checkSeconds": 0.473,
+        "transferredBytes": 26839908,
+        "localTransferredBytes": 26839908,
+        "loadReadyTransferredBytes": 26839908,
+        "requests": 7,
+        "errors": [],
+        "failures": [],
+        "loadReadySeconds": 0.46920000000018625,
+        "modelLoaded": true
+      },
+      {
+        "page": "waterfront-landmark.html",
+        "checkSeconds": 2.016,
+        "transferredBytes": 2369007,
+        "localTransferredBytes": 2369007,
+        "loadReadyTransferredBytes": 1575344,
+        "requests": 14,
+        "errors": [],
+        "failures": [],
+        "loadReadySeconds": 1.1557000000001862,
+        "landmarkChoices": 13,
+        "finalLandmarkLoaded": "pier-ring-great-wheel"
+      },
+      {
+        "page": "?city=seattle",
+        "checkSeconds": 42.077,
+        "transferredBytes": 56917052,
+        "localTransferredBytes": 56917052,
+        "loadReadyTransferredBytes": 49285381,
+        "requests": 109,
+        "errors": [],
+        "failures": [],
+        "loadReadySeconds": 3.9802000000001865,
+        "worstCaseLayers": 7,
+        "floodSteps": "last/worst river and coast",
+        "wavePlayback": {
+          "advancingTime": 0.68,
+          "time": 60,
+          "end": 60
+        },
+        "pmtilesLoaded": true
+      },
+      {
+        "page": "future.html?path=seattle-pitch-2080&autoplay=0",
+        "checkSeconds": 187.321,
+        "transferredBytes": 373082154,
+        "localTransferredBytes": 373082154,
+        "requests": 292,
+        "errors": [],
+        "failures": [],
+        "firstFrameSeconds": 3.4399000000003723,
+        "firstFrameTransferredBytes": 11437990,
+        "overviewSeconds": 13.925200000000187,
+        "overviewTransferredBytes": 106929616,
+        "stream": {
+          "coarseLoaded": 63,
+          "coarseTotal": 63,
+          "detailLoaded": 4,
+          "nearComplete": true,
+          "coarseComplete": true,
+          "detailResident": 4,
+          "renderTriangles": 5730799,
+          "renderCalls": 578,
+          "coarseCompleteMs": 13925.200000000186,
+          "nearCompleteMs": 16546
+        },
+        "todayStream": {
+          "coarseLoaded": 36,
+          "coarseTotal": 36,
+          "detailLoaded": 18,
+          "nearComplete": true,
+          "coarseComplete": true,
+          "detailResident": 12,
+          "coarseCompleteMs": 22452.900000000373,
+          "nearCompleteMs": 23976.900000000373
+        },
+        "severityChecks": [
+          {
+            "id": "sea",
+            "notch": 10,
+            "caption": "+3.52 m still watercomputed\n\nsea-level rise by 2100 plus 1-in-1000-year storm tide (the toolkit's worst case). At this level the model joins Lake Union and Lake Washington to the sea across the Ballard Locks; #i123 checks that connection\n\nResidents in water today\n2,727\nResidents in water, new city\n934\nBuildings in water today\n2,183\nBuildings in water, new city\n1,419\n\nOur scenario, for showing, not the score: the judges count the toolkit's fixed worst-case zones.\n\nown model (bathtub) on toolkit elevation, checked against the toolkit's zone. 0-10 is linear from 0 m to the toolkit's worst case. Source data/hazards/seattle/coast_flood.json, receipt 20261206T055015Z-own-e2c380"
+          },
+          {
+            "id": "river",
+            "notch": 10,
+            "caption": "1 in 500 yearscomputed\n\ntoolkit depth map flood_river, deepest 9.27 m\n\nResidents in water today\n11,872\nResidents in water, new city\n8\nBuildings in water today\n8,883\nBuildings in water, new city\n3,466\n\nOur scenario, for showing, not the score: the judges count the toolkit's fixed worst-case zones.\n\ntoolkit maps in sequence, no model of ours. 0 dry, 3 the 1-in-10-year map, 7 the 1-in-100, 10 the 1-in-500; drawn blended between. Source data/hazards/seattle/river_flood.json, receipt 20261206T055009Z-own-674376"
+          }
+        ],
+        "pitch": {
+          "authoredSeconds": 180,
+          "completedAt": 180,
+          "playbackSpeed": 4,
+          "wallSeconds": 162.799,
+          "finalSimulation": {
+            "id": "river",
+            "time": 1,
+            "playing": true
+          }
+        },
+        "monolithicDownloaded": false
+      }
+    ],
+    "directPathAutoplay": {
+      "url": "http://127.0.0.1:5488/future.html?path=seattle-pitch-2080",
+      "time": 1.1345000000000036,
+      "playing": true,
+      "errors": [],
+      "failures": []
+    }
+  },
+  "split_subpath": {
+    "base": "http://127.0.0.1:5487/twin-static-cloudflare/pages/",
+    "date": "2026-12-06T10:06:33.059Z",
+    "browser": "158.0.8127.108",
+    "profile": "local loopback, HTTP cache disabled each navigation, no bandwidth throttle, 1440\u00d7900",
+    "byteMethod": "CDP encoded dataReceived chunks include in-flight bodies; loadingFinished reconciles completed-response totals/overhead",
+    "externalRequestsBlocked": true,
+    "playbackSpeed": 4,
+    "pages": [
+      {
+        "page": "autocity.html",
+        "checkSeconds": 0.269,
+        "transferredBytes": 752711,
+        "localTransferredBytes": 752711,
+        "loadReadyTransferredBytes": 752711,
+        "requests": 5,
+        "errors": [],
+        "failures": [],
+        "loadReadySeconds": 0.25259999999962746,
+        "savedCityLinks": 5,
+        "serverActions": false
+      },
+      {
+        "page": "satellite.html?city=seattle",
+        "checkSeconds": 0.106,
+        "transferredBytes": 927825,
+        "localTransferredBytes": 927825,
+        "loadReadyTransferredBytes": 844556,
+        "requests": 16,
+        "errors": [],
+        "failures": [],
+        "loadReadySeconds": 0.10309999999962748,
+        "imagesLoaded": 3
+      },
+      {
+        "page": "landuse.html",
+        "checkSeconds": 0.691,
+        "transferredBytes": 2191698,
+        "localTransferredBytes": 2191698,
+        "loadReadyTransferredBytes": 1231127,
+        "requests": 42,
+        "errors": [],
+        "failures": [],
+        "loadReadySeconds": 0.293,
+        "expanded": "568 of 568 held-out images",
+        "initial": "300 of 300 held-out images"
+      },
+      {
+        "page": "ml.html",
+        "checkSeconds": 2.381,
+        "transferredBytes": 12342902,
+        "localTransferredBytes": 12342902,
+        "loadReadyTransferredBytes": 11349134,
+        "requests": 119,
+        "errors": [],
+        "failures": [],
+        "loadReadySeconds": 0.27720000000018624,
+        "tabsOpened": 6
+      },
+      {
+        "page": "waterfront-2080.html",
+        "checkSeconds": 1.019,
+        "transferredBytes": 26839954,
+        "localTransferredBytes": 26839954,
+        "loadReadyTransferredBytes": 26839954,
+        "requests": 7,
+        "errors": [],
+        "failures": [],
+        "loadReadySeconds": 1.0032999999998138,
+        "modelLoaded": true
+      },
+      {
+        "page": "waterfront-landmark.html",
+        "checkSeconds": 0.753,
+        "transferredBytes": 2369007,
+        "localTransferredBytes": 2369007,
+        "loadReadyTransferredBytes": 1575344,
+        "requests": 14,
+        "errors": [],
+        "failures": [],
+        "loadReadySeconds": 0.353,
+        "landmarkChoices": 13,
+        "finalLandmarkLoaded": "pier-ring-great-wheel"
+      },
+      {
+        "page": "?city=seattle",
+        "checkSeconds": 39.158,
+        "transferredBytes": 56917114,
+        "localTransferredBytes": 56917114,
+        "loadReadyTransferredBytes": 49285443,
+        "requests": 109,
+        "errors": [],
+        "failures": [],
+        "loadReadySeconds": 3.714,
+        "worstCaseLayers": 7,
+        "floodSteps": "last/worst river and coast",
+        "wavePlayback": {
+          "advancingTime": 0.68,
+          "time": 60,
+          "end": 60
+        },
+        "pmtilesLoaded": true
+      },
+      {
+        "page": "future.html?path=seattle-pitch-2080&autoplay=0",
+        "checkSeconds": 175.599,
+        "transferredBytes": 370493848,
+        "localTransferredBytes": 370493848,
+        "requests": 290,
+        "errors": [],
+        "failures": [],
+        "firstFrameSeconds": 2.3835,
+        "firstFrameTransferredBytes": 11438144,
+        "overviewSeconds": 17.092800000000747,
+        "overviewTransferredBytes": 106929770,
+        "stream": {
+          "coarseLoaded": 63,
+          "coarseTotal": 63,
+          "detailLoaded": 4,
+          "nearComplete": true,
+          "coarseComplete": true,
+          "detailResident": 4,
+          "renderTriangles": 5730799,
+          "renderCalls": 578,
+          "coarseCompleteMs": 17092.800000000745,
+          "nearCompleteMs": 23431.400000000373
+        },
+        "todayStream": {
+          "coarseLoaded": 36,
+          "coarseTotal": 36,
+          "detailLoaded": 17,
+          "nearComplete": true,
+          "coarseComplete": true,
+          "detailResident": 12,
+          "coarseCompleteMs": 30698.400000000373,
+          "nearCompleteMs": 32691.200000000186
+        },
+        "severityChecks": [
+          {
+            "id": "sea",
+            "notch": 10,
+            "caption": "+3.52 m still watercomputed\n\nsea-level rise by 2100 plus 1-in-1000-year storm tide (the toolkit's worst case). At this level the model joins Lake Union and Lake Washington to the sea across the Ballard Locks; #i123 checks that connection\n\nResidents in water today\n2,727\nResidents in water, new city\n934\nBuildings in water today\n2,183\nBuildings in water, new city\n1,419\n\nOur scenario, for showing, not the score: the judges count the toolkit's fixed worst-case zones.\n\nown model (bathtub) on toolkit elevation, checked against the toolkit's zone. 0-10 is linear from 0 m to the toolkit's worst case. Source data/hazards/seattle/coast_flood.json, receipt 20261206T055015Z-own-e2c380"
+          },
+          {
+            "id": "river",
+            "notch": 10,
+            "caption": "1 in 500 yearscomputed\n\ntoolkit depth map flood_river, deepest 9.27 m\n\nResidents in water today\n11,872\nResidents in water, new city\n8\nBuildings in water today\n8,883\nBuildings in water, new city\n3,466\n\nOur scenario, for showing, not the score: the judges count the toolkit's fixed worst-case zones.\n\ntoolkit maps in sequence, no model of ours. 0 dry, 3 the 1-in-10-year map, 7 the 1-in-100, 10 the 1-in-500; drawn blended between. Source data/hazards/seattle/river_flood.json, receipt 20261206T055009Z-own-674376"
+          }
+        ],
+        "pitch": {
+          "authoredSeconds": 180,
+          "completedAt": 180,
+          "playbackSpeed": 4,
+          "wallSeconds": 142.313,
+          "finalSimulation": {
+            "id": "river",
+            "time": 1,
+            "playing": true
+          }
+        },
+        "monolithicDownloaded": false
+      }
+    ],
+    "directPathAutoplay": {
+      "url": "http://127.0.0.1:5487/twin-static-cloudflare/pages/future.html?path=seattle-pitch-2080",
+      "time": 1.1233999999999942,
+      "playing": true,
+      "errors": [],
+      "failures": []
+    }
+  }
+}

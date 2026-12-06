@@ -1,0 +1,25 @@
+# Never in the Autocity image (#i174): secrets, git history, local sessions and caches, private files, film sources,
+# and the data the containers mount from the host checkout instead (compose.yaml).
+.env
+.env.*
+.git
+.claude
+private
+runs
+data
+twin/public/data
+**/node_modules
+**/.venv
+**/__pycache__
+twin/.vite
+twin/dist
+pangeai-video
+data/raw
+*.mp4
+*.mov
+# Research material Autocity does not read at runtime (bonus_model/results stays: build_twin_data reads it).
+hazard_ml
+bonus_model/data
+!bonus_model/data/manifest.json
+bonus_model/landuse
+claude-state

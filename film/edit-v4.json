@@ -1,0 +1,19 @@
+{
+  "name": "seattle-60s-v4-trailer",
+  "fps": 60,
+  "render_fps": 8,
+  "shots": [
+    {"id": "intro", "seconds": 3, "brand": "intro.mp4"},
+    {"id": "night", "seconds": 3, "frames": "night", "title": "6 h warning", "note": "Historical forecast / alert illustrated"},
+    {"id": "morning", "seconds": 5, "frames": "morning", "title": "", "note": "Illustrative park / CC0 characters"},
+    {"id": "connected", "seconds": 5, "frames": "cameo", "title": "", "note": "Response and evacuation illustrated / historical forecast insert"},
+    {"id": "transformation", "seconds": 12, "frames": "transformation", "title": "Nearby, within Seattle", "note": "Long-term 2080 proposal / cell allocations and paths illustrated"},
+    {"id": "storm", "seconds": 3, "frames": "storm", "title": "", "note": "Illustrative weather"},
+    {"id": "park", "seconds": 4, "frames": "river", "title": "", "note": "Toolkit 500-year river depth / arrival illustrated"},
+    {"id": "landslide", "seconds": 6, "frames": "landslide", "title": "Almost nobody on mapped slopes", "subtitle": "{slide_today} today  ->  {slide_after} in the plan", "note": "LANDSLIDE ILLUSTRATION / mapped residential counts, not all risk"},
+    {"id": "stress", "seconds": 5, "frames": "stress", "title": "", "note": "Five separate mapped zones / outlines illustrated / not zero risk"},
+    {"id": "aftermath", "seconds": 4, "frames": "aftermath", "title": "The Earth gets room.\nSeattle stays home.", "note": "2080 proposal / illustrative park bookend"},
+    {"id": "cities", "seconds": 5, "card": "cities", "title": "One reusable pipeline", "note": "20-city input / exposure benchmark, not redesign outcomes"},
+    {"id": "outro", "seconds": 5, "brand": "outro.mp4"}
+  ]
+}

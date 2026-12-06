@@ -1,0 +1,36 @@
+{
+  "status": "Parked for Florian; video generation handed over, no new render started after handover",
+  "stills": [
+    {
+      "file": "rain-grove-plan-0f29bc5e-frame45.jpg",
+      "sha256": "b82d9f70b3f2563a06543892d45dc0cbe1f125ce04354ada46fdcb035aeae752",
+      "bytes": 174383,
+      "source_png_sha256": "4f33a20011b151e55c4906c2169ed1a9b18d1125ab6082d2974e8bd224797af3",
+      "native_resolution": [
+        1920,
+        1080
+      ],
+      "samples": 64,
+      "native_frame": 45,
+      "producer_model_commit": "0f29bc5ef65ac5963fcf021b7543e0bd56d770ba",
+      "purpose": "Current-plan CG layout/style image; may seed Higgsfield"
+    },
+    {
+      "file": "wide-historical-look-frame62.jpg",
+      "sha256": "644264e1d2a9158ab745c5a6035ff311f6a1c6d041d43330560646ba2b3df29d",
+      "bytes": 176793,
+      "source_png_sha256": "7a95e14fea321d4b062b5c5e26a259895d8c061b283460234b604a95a6afb1bf",
+      "native_resolution": [
+        1920,
+        1080
+      ],
+      "samples": 64,
+      "native_frame": 62,
+      "producer_model_commit": "1788abd986283f56e315165dc73e4074fa8b4ea6",
+      "purpose": "Historical-plan light/camera reference only; render the revised-plan wide blend for current geometry"
+    }
+  ],
+  "packed_scenes": "close-camera-and-look.json and wide-camera-and-look.json describe current-plan packed scenes on Felix Mac",
+  "current_plan_wide_still_rendered": false,
+  "current_plan_close_still_rendered": true
+}

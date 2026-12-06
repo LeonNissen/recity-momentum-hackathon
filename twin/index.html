@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <link rel="icon" href="data:," />
+    <!-- Old explorer links (/?city=…) go to the explorer, which moved to /explorer.html (#i171). -->
+    <script>
+      { const q = new URLSearchParams(location.search);
+        if (!q.has('job') && ['city', 'style', 'view', 'basemap', 'path'].some((k) => q.has(k))) location.replace('./explorer.html' + location.search + location.hash); }
+    </script>
+    <title>Recity · make any city safer</title>
+  </head>
+  <body data-view="pick">
+    <header id="app-header">
+      <div class="identity">
+        <h1 class="wordmark" aria-label="Recity">
+          <span class="first-word" aria-hidden="true">
+            <svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18M5 20V11l4-3v12M9 20V6l5-3v17M14 20v-9l5 2v7" /></svg>
+            <span class="prefix">Re<span class="window"><span class="reel">
+              <span>laxed</span><span>newable</span><span>generated</span><span>imagined</span><span>silient</span>
+            </span></span></span>
+          </span><span aria-hidden="true"><span class="initial"><span class="capital">C</span><span class="lowercase">c</span></span>ity</span>
+        </h1>
+        <button id="city-switch" popovertarget="cities" hidden>
+          <span id="city-name">Seattle</span>
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
+        </button>
+      </div>
+      <nav id="cities" popover aria-label="Cities">
+        <div id="city-list"></div>
+        <a class="create" href="/new"><span aria-hidden="true">+</span> Improve another city</a>
+      </nav>
+      <button id="plan-toggle" aria-label="City plan" aria-controls="improvements" aria-expanded="false" hidden>
+        <svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2" y="3" width="16" height="14" rx="3"/><path d="M12 3v14"/></svg>
+        <span>City plan</span>
+      </button>
+      <nav id="generator-nav">
+        <a href="/">← Seattle map</a>
+        <a id="new-city" href="/new" hidden>New city</a>
+      </nav>
+    </header>
+    <main>
+      <section id="hero">
+        <h2>Which city should we make safer?</h2>
+      </section>
+      <div id="stage">
+        <div id="map"></div>
+        <section id="job" hidden aria-live="polite">
+          <h2 id="job-title"></h2>
+          <ol id="stages"></ol>
+          <p id="activity"><span class="spinner" aria-hidden="true"></span><span id="activity-text"></span> <small id="activity-time"></small></p>
+          <p id="cost" class="hint"></p>
+          <div id="result"></div>
+          <details id="log"><summary>Details: every step and tool call</summary><ol></ol></details>
+        </section>
+        <iframe id="twin" title="The city in 3D, today and proposed" hidden></iframe>
+        <section id="improvements" aria-label="City plan" tabindex="-1" hidden></section>
+      </div>
+      <section id="candidates" hidden>
+        <ul></ul>
+        <button id="go" class="primary" disabled>Improve this city</button>
+      </section>
+      <form id="search" autocomplete="off">
+        <div class="box">
+          <input name="q" required maxlength="160" placeholder="Name a city, e.g. Tacoma, US" aria-label="City, optionally followed by a comma and the country" />
+          <button type="submit" aria-label="Find the city" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5" /></svg></button>
+        </div>
+      </form>
+      <section id="known">
+                <ul></ul>
+      </section>
+    </main>
+    <script type="module" src="/src/autocity.js"></script>
+  </body>
+</html>

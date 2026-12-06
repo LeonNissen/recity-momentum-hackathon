@@ -1,0 +1,65 @@
+{
+  "run_id": "hazards-storm-look-proof-v1-20261206T042702-684000",
+  "frames": 3,
+  "width": 1920,
+  "height": 1080,
+  "samples": 64,
+  "fps": 24,
+  "wall_seconds": 80.17562887500026,
+  "compute_ceiling_usd": 1.6414666666666669,
+  "batches": [
+    {
+      "batch": 0,
+      "blender": "4.5.17 LTS",
+      "backend": "OPTIX",
+      "denoiser": "OPENIMAGEDENOISE",
+      "devices": [
+        "NVIDIA H100 80GB HBM3"
+      ],
+      "hardware": "NVIDIA H100 80GB HBM3, 81559 MiB",
+      "build_seconds": 3.908334738,
+      "objects": 3844,
+      "frames": [
+        {
+          "frame": 1,
+          "seconds": 26.441295372000003,
+          "sha256": "3dc420a9df3da23ac06d228a1d524037423a773b16e4824e0e27a726faeb78ca",
+          "bytes": 2121407
+        },
+        {
+          "frame": 60,
+          "seconds": 14.580553385999998,
+          "sha256": "72b6cc710f18cc349a056d33d1ee40c0bd774782cd57fa5c4f501ecf39c670a2",
+          "bytes": 2099269
+        },
+        {
+          "frame": 120,
+          "seconds": 14.617272165000003,
+          "sha256": "1a871ee832f95f3c29bdb0b2085e6befbae4e0e48793a60bf329ffb4098a3955",
+          "bytes": 2113610
+        }
+      ],
+      "shared_look": {
+        "model_commit": "1788abd986283f56e315165dc73e4074fa8b4ea6",
+        "mode": "storm",
+        "water_materials": [
+          "pond",
+          "water"
+        ],
+        "terrain": {
+          "object": "Georeferenced Olympics Cascades Rainier / USGS via Mapzen",
+          "faces": 585385,
+          "heading_degrees_clockwise_from_UTM_north": 25.55996383222103,
+          "geography": "Olympics west, Cascades east, Rainier southeast; all fixed at surveyed lon/lat, no camera-relative mountains"
+        },
+        "near_camera_meshes_smoothed": 0,
+        "fuller_tree_instances_at_original_centres": 0,
+        "aa": "Blackman-Harris 1.5px, >=64 full samples, Cycles denoising",
+        "samples": 64
+      },
+      "model_source_commit": "1788abd986283f56e315165dc73e4074fa8b4ea6",
+      "batch_wall_seconds": 63.068,
+      "kernel_cache_snapshot": "/vol/kernel-cache/opening-forecast-crt-proof-20261206T043251-744000-0"
+    }
+  ]
+}

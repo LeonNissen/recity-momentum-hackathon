@@ -1,0 +1,44 @@
+# Autocity on one Docker machine (#i174, docs/deploy.md). Works in two places with the same layout:
+# - a folder filled by deploy/ship.sh (Mac Studio): image loaded with `docker load`, then `docker compose up -d`
+# - a checkout: `docker compose up -d --build`
+# Everything that persists is a plain folder next to this file, readable and writable from the host.
+services:
+  autocity:
+    image: autocity:latest
+    build: .
+    restart: unless-stopped
+    environment:
+      CLAUDE_CODE_OAUTH_TOKEN: ${CLAUDE_CODE_OAUTH_TOKEN:-}
+      AUTOCITY_HOSTS: all                           # only Caddy reaches Vite; Caddy checks the name and the password
+      AUTOCITY_MODEL: ${AUTOCITY_MODEL:-}
+      AUTOCITY_MAX_TRIALS: ${AUTOCITY_MAX_TRIALS:-6}
+    volumes:
+      - ./claude-state:/home/node/.claude           # Claude Code state and the PangeAI toolkit sign-in
+      - ./data:/app/data                            # receipts, toolkit exports, cities, plans
+      - ./twin/public/data:/app/twin/public/data    # what the viewer reads, Seattle's 3D model included
+      - ./runs:/app/runs                            # job status, agent transcripts, trials
+    ports: ["127.0.0.1:5273:5273"]                # the Mac itself only, without password: http://localhost:5273
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    depends_on: [autocity]
+    ports: ["80:80", "443:443"]
+    environment:
+      AUTOCITY_DOMAIN: ${AUTOCITY_DOMAIN:-localhost}
+      AUTOCITY_USER: ${AUTOCITY_USER:-team}
+      AUTOCITY_PASSWORD_HASH: ${AUTOCITY_PASSWORD_HASH:?set AUTOCITY_PASSWORD_HASH, see docs/deploy.md}
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy:/data                                 # Caddy's certificates
+  # Cloudflare Tunnel (docs/deploy.md): Cloudflare gives the public HTTPS address and forwards it to caddy:80, so the
+  # Mac needs no open ports. Start with `docker compose --profile tunnel up -d`; set AUTOCITY_DOMAIN=':80' with it.
+  cloudflared:
+    image: cloudflare/cloudflared:latest
+    profiles: [tunnel]
+    restart: unless-stopped
+    depends_on: [caddy]
+    command: tunnel --no-autoupdate run
+    environment:
+      TUNNEL_TOKEN: ${CLOUDFLARE_TUNNEL_TOKEN:-}
+volumes:
+  caddy: {}

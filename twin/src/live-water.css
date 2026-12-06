@@ -1,0 +1,12 @@
+.live-water-card { margin: 1.6rem 0 2rem; padding: clamp(1rem, 3vw, 2rem); border: 1px solid #437f7a; border-radius: 18px; background: linear-gradient(135deg,#102b30,#161f32); }
+.live-water-card h2 { margin: 0 0 .65rem; font-size: clamp(1.2rem, 3vw, 1.8rem); }
+.live-water-card svg { display: block; width: 100%; height: auto; margin: .8rem 0; }
+.live-water-status { color: #81e3ce; }
+.live-water-card[data-status="stale"] { border-color: #bb975c; }
+.live-water-card[data-status="stale"] .live-water-status { color: #ffcf84; }
+.live-water-targets { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1rem; }
+.live-water-targets div { padding: .9rem; border-radius: 10px; background: #ffffff09; }
+.live-water-targets strong,.live-water-targets span,.live-water-targets small { display: block; margin-bottom: .4rem; }
+.live-water-targets span { color: #dccbfa; }
+.live-water-card details { color: #bdced8; font-size: .85rem; overflow-wrap: anywhere; }
+@media(max-width:580px) { .live-water-targets { grid-template-columns: 1fr; gap: .5rem; } }

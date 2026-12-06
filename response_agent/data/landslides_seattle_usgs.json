@@ -1,0 +1,10 @@
+{
+  "city": "seattle",
+  "source": "USGS Open-File Report 2006-1064, Table 1",
+  "source_url": "https://pubs.usgs.gov/of/2006/1064/pdf/of2006-1064.pdf",
+  "source_pdf_sha256": "25d6d91f3469986a2b21a60b8f11f08d44e92fd7eedfdddf9288ebc05eedaf82",
+  "landslides": 577,
+  "days": 172,
+  "report_says": "577 landslides on 172 days",
+  "read_with": "pdftotext -layout, then every MM/DD/YY after the heading of Table 1 (rain.usgs_table_1)"
+}

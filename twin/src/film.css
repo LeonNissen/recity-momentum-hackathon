@@ -1,0 +1,22 @@
+/* The text block of a film frame (filmscene.js). Top left, out of the way of the captions demoreel adds. */
+#film-hud { display: none; }
+.film-look #film-hud {
+  display: block; position: absolute; left: 44px; top: 40px; max-width: 640px; pointer-events: none;
+  padding: 26px 34px 28px 30px; border-radius: 18px; border-left: 3px solid rgb(255 255 255 / 30%);
+  background: linear-gradient(120deg, rgb(7 11 18 / 86%), rgb(7 11 18 / 62%)); backdrop-filter: blur(10px);
+  font-family: -apple-system, 'Helvetica Neue', 'Segoe UI', sans-serif; color: #eef2f8;
+  text-shadow: 0 1px 12px rgb(5 8 14 / 90%), 0 0 2px rgb(5 8 14 / 80%);
+}
+#film-hud .hud-place { font-size: 19px; letter-spacing: 0.22em; text-transform: uppercase; color: #9fb0c8; }
+#film-hud .hud-place span { color: #62748e; margin-left: 8px; }
+#film-hud .hud-title { font-size: 60px; font-weight: 650; letter-spacing: -0.01em; line-height: 1.1; margin-top: 8px; }
+#film-hud .hud-sub { font-size: 25px; color: #c5d0e0; margin-top: 8px; }
+#film-hud .hud-stages { position: relative; display: flex; width: 440px; margin-top: 22px; padding-top: 10px; font-size: 18px; color: #9fb0c8; border-top: 2px solid rgb(255 255 255 / 18%); }
+#film-hud .hud-stages span { flex: 1; text-align: right; }
+#film-hud .hud-stages i { position: absolute; left: 0; top: -2px; height: 2px; background: #6cc4ff; }
+#film-hud .hud-number { font-size: 27px; margin-top: 22px; color: #c5d0e0; }
+#film-hud .hud-number b { font-size: 44px; font-weight: 650; color: #fff; margin-right: 6px; font-variant-numeric: tabular-nums; }
+#film-hud .hud-receipt { font: 17px ui-monospace, 'SF Mono', Menlo, monospace; color: #8fa3bf; margin-top: 4px; }
+#film-hud .hud-massing { font-size: 16px; color: #8fa3bf; margin-top: 6px; }
+#film-hud .hud-note { font-size: 18px; color: #a3b4cc; margin-top: 16px; max-width: 520px; line-height: 1.35; }
+.film-look .maplibregl-ctrl-attrib { opacity: 0.55; }

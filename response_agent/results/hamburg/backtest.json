@@ -1,0 +1,454 @@
+{
+  "city": "hamburg",
+  "gauge": {
+    "city": "hamburg",
+    "uhslc_id": 825,
+    "station": "Cuxhaven, Steubenhoeft",
+    "distance_note": "about 100 km down the Elbe; the surge reaches Hamburg hours later and higher",
+    "source_url": "https://uhslc.soest.hawaii.edu/data/csv/fast/hourly/h825.csv",
+    "source_sha256": "5e0d3eaa9d1a2729262fbbfc9a1267a3e12a1890ada46fd38360da5cb415c112",
+    "source_bytes": 16922747,
+    "kept": "rows from 1990 on",
+    "rows": 322776,
+    "gaps": 69554,
+    "first": "1990-1-1",
+    "last": "2026-10-31",
+    "unit": "mm above the station datum, hourly, UTC"
+  },
+  "split": {
+    "train": "up to 2015",
+    "validation": "2016 to 2018",
+    "test": "2019 onwards"
+  },
+  "train_hours": 148733,
+  "test_origins": 21314,
+  "test_origin_step_hours": 3,
+  "test_span": [
+    "2019-01-01 00:00:00+00:00",
+    "2026-10-10 22:00:00+00:00"
+  ],
+  "lead_hours": [
+    1,
+    3,
+    6,
+    12,
+    24
+  ],
+  "residual_std_test_m": 0.3989,
+  "all_hours": {
+    "tide_only": {
+      "mae_m": [
+        0.2858,
+        0.286,
+        0.286,
+        0.2859,
+        0.2855
+      ],
+      "rmse_m": [
+        0.399,
+        0.3985,
+        0.3985,
+        0.3985,
+        0.3978
+      ],
+      "skill_vs_persistence": [
+        -1.971,
+        -0.555,
+        -0.136,
+        -0.417,
+        -0.033
+      ]
+    },
+    "persistence": {
+      "mae_m": [
+        0.1027,
+        0.191,
+        0.2617,
+        0.1911,
+        0.2706
+      ],
+      "rmse_m": [
+        0.1343,
+        0.2563,
+        0.3509,
+        0.2812,
+        0.3851
+      ],
+      "skill_vs_persistence": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "lightgbm": {
+      "mae_m": [
+        0.0403,
+        0.1015,
+        0.1459,
+        0.17,
+        0.2208
+      ],
+      "rmse_m": [
+        0.0574,
+        0.1479,
+        0.2171,
+        0.2497,
+        0.3174
+      ],
+      "skill_vs_persistence": [
+        0.573,
+        0.423,
+        0.381,
+        0.112,
+        0.176
+      ]
+    },
+    "chronos_bolt_small": {
+      "mae_m": [
+        0.0962,
+        0.1584,
+        0.1978,
+        0.1985,
+        0.2565
+      ],
+      "rmse_m": [
+        0.1256,
+        0.2106,
+        0.2667,
+        0.283,
+        0.3586
+      ],
+      "skill_vs_persistence": [
+        0.065,
+        0.178,
+        0.24,
+        -0.006,
+        0.069
+      ]
+    }
+  },
+  "high_water_threshold_m": 2.011,
+  "high_water": {
+    "tide_only": {
+      "1": {
+        "n": 197,
+        "mae_m": 1.0453,
+        "bias_m": -1.0453
+      },
+      "3": {
+        "n": 210,
+        "mae_m": 1.0754,
+        "bias_m": -1.0754
+      },
+      "6": {
+        "n": 210,
+        "mae_m": 1.0754,
+        "bias_m": -1.0754
+      },
+      "12": {
+        "n": 210,
+        "mae_m": 1.0754,
+        "bias_m": -1.0754
+      },
+      "24": {
+        "n": 208,
+        "mae_m": 1.0756,
+        "bias_m": -1.0756
+      }
+    },
+    "persistence": {
+      "1": {
+        "n": 197,
+        "mae_m": 0.11,
+        "bias_m": -0.0048
+      },
+      "3": {
+        "n": 210,
+        "mae_m": 0.2681,
+        "bias_m": 0.0579
+      },
+      "6": {
+        "n": 210,
+        "mae_m": 0.4038,
+        "bias_m": -0.0051
+      },
+      "12": {
+        "n": 210,
+        "mae_m": 0.5544,
+        "bias_m": -0.4375
+      },
+      "24": {
+        "n": 208,
+        "mae_m": 0.8268,
+        "bias_m": -0.7303
+      }
+    },
+    "lightgbm": {
+      "1": {
+        "n": 197,
+        "mae_m": 0.0855,
+        "bias_m": -0.0218
+      },
+      "3": {
+        "n": 210,
+        "mae_m": 0.2615,
+        "bias_m": -0.1793
+      },
+      "6": {
+        "n": 210,
+        "mae_m": 0.4487,
+        "bias_m": -0.4124
+      },
+      "12": {
+        "n": 210,
+        "mae_m": 0.6505,
+        "bias_m": -0.6386
+      },
+      "24": {
+        "n": 208,
+        "mae_m": 0.9169,
+        "bias_m": -0.9152
+      }
+    },
+    "chronos_bolt_small": {
+      "1": {
+        "n": 197,
+        "mae_m": 0.1296,
+        "bias_m": 0.0297
+      },
+      "3": {
+        "n": 210,
+        "mae_m": 0.2647,
+        "bias_m": 0.0206
+      },
+      "6": {
+        "n": 210,
+        "mae_m": 0.3978,
+        "bias_m": -0.1452
+      },
+      "12": {
+        "n": 210,
+        "mae_m": 0.6066,
+        "bias_m": -0.5171
+      },
+      "24": {
+        "n": 208,
+        "mae_m": 0.8203,
+        "bias_m": -0.769
+      }
+    }
+  },
+  "lightgbm_rounds": {
+    "1": 600,
+    "3": 600,
+    "6": 489,
+    "12": 135,
+    "24": 136
+  },
+  "margin_validation_m": {
+    "0.5": [
+      -0.0014,
+      -0.0053,
+      -0.0119,
+      -0.0226,
+      -0.0324
+    ],
+    "0.9": [
+      0.0571,
+      0.1323,
+      0.1942,
+      0.2479,
+      0.327
+    ],
+    "0.99": [
+      0.1505,
+      0.39,
+      0.5994,
+      0.7723,
+      1.0026
+    ]
+  },
+  "margin_q90_coverage_test": [
+    0.892,
+    0.879,
+    0.885,
+    0.891,
+    0.889
+  ],
+  "alerts": {
+    "threshold_m_above_mean": 2.848,
+    "rule": "warn when forecast + q90 validation margin >= threshold",
+    "tide_only": {
+      "1": {
+        "events": 21,
+        "hits": 0,
+        "misses": 21,
+        "false_alarms": 0,
+        "hit_rate": 0.0,
+        "false_alarm_ratio": 0.0
+      },
+      "3": {
+        "events": 15,
+        "hits": 0,
+        "misses": 15,
+        "false_alarms": 0,
+        "hit_rate": 0.0,
+        "false_alarm_ratio": 0.0
+      },
+      "6": {
+        "events": 15,
+        "hits": 0,
+        "misses": 15,
+        "false_alarms": 0,
+        "hit_rate": 0.0,
+        "false_alarm_ratio": 0.0
+      },
+      "12": {
+        "events": 15,
+        "hits": 0,
+        "misses": 15,
+        "false_alarms": 0,
+        "hit_rate": 0.0,
+        "false_alarm_ratio": 0.0
+      },
+      "24": {
+        "events": 15,
+        "hits": 0,
+        "misses": 15,
+        "false_alarms": 0,
+        "hit_rate": 0.0,
+        "false_alarm_ratio": 0.0
+      }
+    },
+    "persistence": {
+      "1": {
+        "events": 21,
+        "hits": 18,
+        "misses": 3,
+        "false_alarms": 3,
+        "hit_rate": 0.857,
+        "false_alarm_ratio": 0.143
+      },
+      "3": {
+        "events": 15,
+        "hits": 12,
+        "misses": 3,
+        "false_alarms": 31,
+        "hit_rate": 0.8,
+        "false_alarm_ratio": 0.721
+      },
+      "6": {
+        "events": 15,
+        "hits": 10,
+        "misses": 5,
+        "false_alarms": 57,
+        "hit_rate": 0.667,
+        "false_alarm_ratio": 0.851
+      },
+      "12": {
+        "events": 15,
+        "hits": 5,
+        "misses": 10,
+        "false_alarms": 37,
+        "hit_rate": 0.333,
+        "false_alarm_ratio": 0.881
+      },
+      "24": {
+        "events": 15,
+        "hits": 2,
+        "misses": 13,
+        "false_alarms": 48,
+        "hit_rate": 0.133,
+        "false_alarm_ratio": 0.96
+      }
+    },
+    "lightgbm": {
+      "1": {
+        "events": 21,
+        "hits": 18,
+        "misses": 3,
+        "false_alarms": 2,
+        "hit_rate": 0.857,
+        "false_alarm_ratio": 0.1
+      },
+      "3": {
+        "events": 15,
+        "hits": 7,
+        "misses": 8,
+        "false_alarms": 11,
+        "hit_rate": 0.467,
+        "false_alarm_ratio": 0.611
+      },
+      "6": {
+        "events": 15,
+        "hits": 4,
+        "misses": 11,
+        "false_alarms": 3,
+        "hit_rate": 0.267,
+        "false_alarm_ratio": 0.429
+      },
+      "12": {
+        "events": 15,
+        "hits": 2,
+        "misses": 13,
+        "false_alarms": 3,
+        "hit_rate": 0.133,
+        "false_alarm_ratio": 0.6
+      },
+      "24": {
+        "events": 15,
+        "hits": 0,
+        "misses": 15,
+        "false_alarms": 0,
+        "hit_rate": 0.0,
+        "false_alarm_ratio": 0.0
+      }
+    },
+    "chronos_bolt_small": {
+      "1": {
+        "events": 21,
+        "hits": 18,
+        "misses": 3,
+        "false_alarms": 11,
+        "hit_rate": 0.857,
+        "false_alarm_ratio": 0.379
+      },
+      "3": {
+        "events": 15,
+        "hits": 12,
+        "misses": 3,
+        "false_alarms": 28,
+        "hit_rate": 0.8,
+        "false_alarm_ratio": 0.7
+      },
+      "6": {
+        "events": 15,
+        "hits": 7,
+        "misses": 8,
+        "false_alarms": 34,
+        "hit_rate": 0.467,
+        "false_alarm_ratio": 0.829
+      },
+      "12": {
+        "events": 15,
+        "hits": 4,
+        "misses": 11,
+        "false_alarms": 22,
+        "hit_rate": 0.267,
+        "false_alarm_ratio": 0.846
+      },
+      "24": {
+        "events": 15,
+        "hits": 2,
+        "misses": 13,
+        "false_alarms": 26,
+        "hit_rate": 0.133,
+        "false_alarm_ratio": 0.929
+      }
+    }
+  },
+  "chronos_seconds": 11.4,
+  "seconds": 93.8
+}

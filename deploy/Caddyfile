@@ -1,0 +1,8 @@
+# Public entry of Autocity (#i174): HTTPS and a team password in front of the twin. Without the password anyone with
+# the address could start agent runs on the team's Claude Code subscription.
+{$AUTOCITY_DOMAIN:localhost} {
+	basic_auth {
+		{$AUTOCITY_USER:team} {$AUTOCITY_PASSWORD_HASH}
+	}
+	reverse_proxy autocity:5273
+}

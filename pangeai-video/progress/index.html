@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Film progress</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; padding: 40px; background: #0A0B0B; color: #fff; font: 15px/1.4 -apple-system, system-ui, sans-serif; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  .sub { color: #9aa; margin-bottom: 28px; }
+  .row { display: grid; grid-template-columns: 70px 1fr 110px; gap: 14px; align-items: center; margin: 10px 0; max-width: 760px; }
+  .name { font-weight: 600; }
+  .cap { color: #9aa; font-size: 13px; }
+  .bar { height: 8px; background: #1d2222; border-radius: 4px; overflow: hidden; margin-top: 6px; }
+  .fill { height: 100%; width: 0; background: linear-gradient(90deg, #37E1FB, #ACC893); transition: width .6s ease-out; }
+  .state { font-size: 13px; text-align: right; font-variant-numeric: tabular-nums; }
+  .waiting { color: #667; } .loading { color: #c9b26b; } .failed { color: #f27b6b; } .recording { color: #37E1FB; } .recorded, .cut { color: #ACC893; }
+  pre { background: #121515; padding: 12px 14px; border-radius: 8px; color: #bcc; font-size: 12px; max-width: 732px; white-space: pre-wrap; }
+  video { margin-top: 24px; width: 760px; max-width: 100%; border-radius: 8px; }
+  h2 { font-size: 14px; color: #9aa; font-weight: 500; margin: 28px 0 6px; }
+</style>
+</head>
+<body>
+<h1 id="title">Film progress</h1>
+<div class="sub" id="sub">Updates every 2 seconds</div>
+<div id="clips"></div>
+<h2>Log</h2>
+<pre id="log">nothing yet</pre>
+<div id="film"></div>
+<script>
+  const label = { loading: 'loading app…', failed: 'failed', waiting: 'waiting', recording: 'recording', recorded: 'recorded', cut: 'cut ✓' };
+  let shown = null;
+  async function tick() {
+    try {
+      const s = await (await fetch('/status', { cache: 'no-store' })).json();
+      document.getElementById('title').textContent = `${s.project}: film progress`;
+      document.getElementById('clips').innerHTML = s.clips.map((c) => `
+        <div class="row">
+          <div class="name">${c.name}</div>
+          <div><div class="cap">${c.caption}</div><div class="bar"><div class="fill" style="width:${c.pct}%"></div></div></div>
+          <div class="state ${c.state}">${c.state === 'recording' ? `${c.pct}% · ${c.frames}/${c.want}` : label[c.state]}</div>
+        </div>`).join('');
+      document.getElementById('log').textContent = s.log.length ? s.log.join('\n') : 'nothing yet';
+      if (s.film && s.film !== shown) {
+        shown = s.film;
+        document.getElementById('film').innerHTML = `<h2>Film: ${s.film}</h2><video controls src="/out/${encodeURIComponent(s.film)}"></video>`;
+      }
+      document.getElementById('sub').textContent = `Updated ${new Date().toLocaleTimeString()}`;
+    } catch (e) {
+      document.getElementById('sub').textContent = 'Progress server not reachable';
+    }
+  }
+  tick();
+  setInterval(tick, 2000);
+</script>
+</body>
+</html>

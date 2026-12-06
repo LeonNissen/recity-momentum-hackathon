@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seattle shoreline comparison</title>
+<style>
+  * { box-sizing: border-box }
+  body { margin: auto; padding: clamp(16px, 3vw, 42px); max-width: 1510px; background: #f6f7f2;
+    color: #143934; font: 16px/1.5 system-ui }
+  h1 { margin: 0; font-size: clamp(28px, 4vw, 46px); letter-spacing: -.04em }
+  p { max-width: 83ch }
+  nav { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 20px 0 14px }
+  button, select { padding: 9px 14px; font: inherit; color: inherit; background: white;
+    border: 1px solid #839792; border-radius: 7px; cursor: pointer; max-width: 100% }
+  button[aria-pressed=true] { background: #114942; color: white }
+  img { display: block; width: 100%; height: auto; border-radius: 8px }
+  a { color: inherit }
+</style>
+<main>
+  <h1>Seattle shoreline comparison</h1>
+  <p>Choose one of 23 cameras. Switch between the existing city, the earlier design and the revised proposal without moving the camera. Select the image to see it at full size.</p>
+  <nav aria-label="Compare designs">
+    <select aria-label="Camera">
+      <option value="ElliottTrail" data-pose="-2140,2520,630,-1780,1540,0">Elliott Bay shoreline</option>
+      <option value="LowBank" data-pose="-1740,1320,58,-1530,1360,4">Elliott Bay at street level</option>
+      <option value="Shore" data-pose="-1920,720,470,-1120,1030,4">Waterfront park</option>
+      <option value="Downtown" data-pose="-525,-440,273,25,-63,14">Central piers</option>
+      <option value="Wheel" data-pose="-161,-269,79,-34,-149,18">Great Wheel</option>
+      <option value="Pier62" data-pose="-362,-61,130,-128,84,6">Pier 62</option>
+      <option value="Aquarium" data-pose="-340,55,139,-38,7,10">Aquarium</option>
+      <option value="Colman" data-pose="-215,-765,178,232,-570,8">Colman Dock</option>
+      <option value="Bell" data-pose="-1160,110,251,-540,345,12">Bell Harbor</option>
+      <option value="Park" data-pose="-1310,747,151,-1050,1010,15">Olympic Sculpture Park</option>
+      <option value="Marina" data-pose="-3980,1520,335,-3720,2410,7">Smith Cove</option>
+      <option value="Slips" data-pose="-3880,2110,97,-3770,2330,3">Marina landing</option>
+      <option value="Terminals" data-pose="-900,-1420,655,-570,-2770,15">Container terminals</option>
+      <option value="Berth" data-pose="-86,-2745,123,-295,-2920,24">Container berth</option>
+      <option value="Duwamish" data-pose="230,-4900,480,-565,-3610,10">Duwamish River</option>
+      <option value="West" data-pose="-3930,-1000,590,-2340,-2420,12">West Seattle</option>
+      <option value="Alki" data-pose="-6700,-2850,385,-5530,-3660,3">Alki Point</option>
+      <option value="Golden" data-pose="-6400,8450,450,-4610,9040,5">Northwest shore</option>
+      <option value="Canal" data-pose="-4100,5460,480,-3060,5990,8">Ship Canal</option>
+      <option value="LakeUnion" data-pose="1500,2800,520,450,3520,3">Lake Union</option>
+      <option value="GreenLake" data-pose="890,6850,460,190,7830,48">Green Lake</option>
+      <option value="Rainier" data-pose="6580,-5680,685,5580,-4950,4">Lake Washington</option>
+      <option value="Bay" data-pose="-8800,-2300,6100,-1150,-830,0">Elliott Bay overview</option>
+    </select>
+    <button data-mode="today">Existing</button>
+    <button data-mode="prior">Earlier proposal</button>
+    <button data-mode="plan">Revised proposal</button>
+  </nav>
+  <a id="full"><img width="1500" height="940" alt="Seattle waterfront"></a>
+  <p><a id="live">Open this camera in the local 3D viewer</a> (requires the twin on port 5273).</p>
+  <p>The proposal reserves 35, 55 or 80 metres along the shore. It moves housing capacity for about 5,556 people to additional floors inland. The city total stays near 709,946. The competition scores use the earlier allocation.</p>
+  <p>Paths can break at rail lines, working yards and wetlands. Shed use is inferred. Public access and hydraulic performance need local verification.</p>
+  <p>See the <a href="../../../twin/README.md#proposed-shoreline-and-housing-balance">methods and checks</a>.
+  The earlier proposal is Compact Sponge at commit bb112a98. Both exports use the same aerial imagery. The revised skyline also includes the Cascade towers from ea8c250d. Shoreline data courtesy of the
+  <a href="https://services.arcgis.com/ZOyb2t4B0UYuYNYH/ArcGIS/rest/services/Shoreline/FeatureServer">City of Seattle</a>.
+  Imagery includes 2023 USDA NAIP and modified 2025 Copernicus Sentinel data.</p>
+</main>
+<script>
+  const select = document.querySelector('select');
+  const buttons = document.querySelectorAll('button');
+  const image = document.querySelector('img');
+  let mode = 'plan';
+  function show() {
+    const camera = select.selectedOptions[0];
+    for (const button of buttons) {
+      const active = button.dataset.mode === mode;
+      button.setAttribute('aria-pressed', String(active));
+      if (active) image.alt = camera.text + ' · ' + button.textContent;
+    }
+    const file = mode + '-' + camera.value + '.webp';
+    image.src = document.querySelector('#full').href = file;
+    document.querySelector('#live').href = 'http://localhost:5273/future.html#camera=' + camera.dataset.pose;
+  }
+  select.onchange = show;
+  for (const button of buttons) button.onclick = () => { mode = button.dataset.mode; show(); };
+  show();
+</script>
+</html>

@@ -1,0 +1,19 @@
+{
+  "terrain_sha256": "1312bb873dca3117b147f25278b1b39dfb9af79e3975967fc336411a050435d7",
+  "exclude_over_mapped_water": [
+    {
+      "row": 341,
+      "column": 401,
+      "raw_elevation_m": 292,
+      "local_xy_m": [6917.6978, 7620.1855],
+      "lonlat": [-122.248993, 47.675560],
+      "source_tile": "9-82-178.png",
+      "source_pixel": [34, 170],
+      "source_rgb": [129, 36, 0],
+      "native_terrain_check": "Nearest project terrain sample 8.53m away and all nine surrounding cells are mapped wet; native z=-3.9m, water level=0m",
+      "action": "Omit the four added background DEM quads touching this isolated spike; preserve underlying water and every original city mesh"
+    }
+  ],
+  "validation": "Ray/object/vertex inspection in diagnostics/wedge-rays.json; in-memory mask probe removed all 21 sampled near-wedge DEM hits and retained real distant terrain; no render was launched",
+  "scope": "Render-only distant context correction; no change to source DEM, city geometry, houses, trees, hazards or mountain positions"
+}

@@ -1,0 +1,87 @@
+{
+  "project": "FFL Resilient City",
+  "team": [
+    "Felix",
+    "Florian",
+    "Leon"
+  ],
+  "one_liner": "A 3D twin that shows who lives in harm's way, from PangeAI data",
+  "event": "MomenTUM Hackathon",
+  "music": "music/winter-sports.mp3",
+  "music_start": "auto",
+  "beats": [
+    {
+      "id": "hook",
+      "kind": "title",
+      "dur": 4,
+      "text": "Where will the next disaster *hit hardest*?"
+    },
+    {
+      "id": "problem",
+      "kind": "title",
+      "dur": 5,
+      "eyebrow": "The problem",
+      "text": "San Francisco: *832,183 people*, all in quake shaking"
+    },
+    {
+      "id": "name",
+      "kind": "title",
+      "dur": 3,
+      "eyebrow": "Meet",
+      "text": "*FFL Resilient City*",
+      "sub": "A 3D twin that shows who lives in harm's way, from PangeAI data"
+    },
+    {
+      "id": "demo1",
+      "kind": "clip",
+      "src": "clips/demo1.mp4",
+      "dur": 6,
+      "caption": "The whole city, *building by building*",
+      "sketch": "3D buildings of downtown SF, camera orbits and tilts"
+    },
+    {
+      "id": "demo2",
+      "kind": "clip",
+      "src": "clips/demo2.mp4",
+      "dur": 6,
+      "caption": "Quake shaking, *across every block*",
+      "sketch": "click Quake shaking: the map fills with the shaking layer"
+    },
+    {
+      "id": "demo3",
+      "kind": "clip",
+      "src": "clips/demo3.mp4",
+      "dur": 6,
+      "caption": "*92,675 residents* on liquefying ground",
+      "sketch": "click Liquefaction, then In the zone: the risky cells light up"
+    },
+    {
+      "id": "demo4",
+      "kind": "clip",
+      "src": "clips/demo4.mp4",
+      "dur": 6,
+      "caption": "Buildings coloured by *landslide risk*",
+      "sketch": "Landslide layer, buildings switch to the layer's colours"
+    },
+    {
+      "id": "demo5",
+      "kind": "clip",
+      "src": "clips/demo5.mp4",
+      "dur": 6,
+      "caption": "Four cities, *compared side by side*",
+      "sketch": "the comparison table of Hamburg, Kochi, Lisbon, San Francisco"
+    },
+    {
+      "id": "result",
+      "kind": "title",
+      "dur": 5,
+      "eyebrow": "The result",
+      "text": "Every number backed by *a toolkit receipt*"
+    },
+    {
+      "id": "team",
+      "kind": "team",
+      "dur": 5
+    }
+  ]
+}

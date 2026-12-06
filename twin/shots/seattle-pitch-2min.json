@@ -1,0 +1,1023 @@
+{
+  "version": 1,
+  "name": "Seattle · continuous city tour · 112s",
+  "city": "seattle",
+  "coordinates": "local-enu",
+  "note": "One uncut bounded Hermite spline, no shot jumps; zero interior holds, eased fast and slow legs. Architecture and source maps illustrative. Floating PV absent: roof solar shown instead. Five individual source zones shown sequentially, all five together in final hold; not a coupled physical failure simulation. Current analytical counts belong to results/numbers.json and data/relocation-proof/summary.json, not cached model population.",
+  "keyframes": [
+    {
+      "name": "01 · Seattle, mountains and skyline",
+      "position": [
+        -1800,
+        9200,
+        1200
+      ],
+      "target": [
+        1600,
+        1500,
+        120
+      ],
+      "fov": 48,
+      "hold": 0,
+      "easing": "smoother",
+      "caption": "",
+      "act": 0,
+      "state": {
+        "phase": "plan",
+        "layers": {
+          "moves": false,
+          "zones": false,
+          "ring": false,
+          "photos": true,
+          "court": true
+        },
+        "hazard": "",
+        "markers": "",
+        "simulation": {
+          "id": "off",
+          "time": 0,
+          "playing": false
+        },
+        "weather": "sunny",
+        "allHazards": false,
+        "moveLights": false
+      },
+      "duration": 6
+    },
+    {
+      "name": "North approach",
+      "position": [
+        1800,
+        7300,
+        650
+      ],
+      "target": [
+        2100,
+        6500,
+        100
+      ],
+      "fov": 48,
+      "hold": 0,
+      "easing": "smoother",
+      "caption": "",
+      "act": 0,
+      "state": {
+        "phase": "plan",
+        "layers": {
+          "moves": false,
+          "zones": false,
+          "ring": true,
+          "photos": true,
+          "court": true
+        },
+        "hazard": "",
+        "markers": "",
+        "simulation": {
+          "id": "off",
+          "time": 0,
+          "playing": false
+        },
+        "weather": "sunny",
+        "allHazards": false,
+        "moveLights": false
+      },
+      "duration": 4
+    },
+    {
+      "name": "02 · SkyTrain approach",
+      "position": [
+        2050,
+        6800,
+        170
+      ],
+      "target": [
+        2021,
+        6561,
+        101
+      ],
+      "fov": 48,
+      "hold": 0,
+      "easing": "smoother",
+      "caption": "",
+      "act": 0,
+      "state": {
+        "phase": "plan",
+        "layers": {
+          "moves": false,
+          "zones": false,
+          "ring": true,
+          "photos": true,
+          "court": true
+        },
+        "hazard": "",
+        "markers": "",
+        "simulation": {
+          "id": "off",
+          "time": 0,
+          "playing": false
+        },
+        "weather": "sunny",
+        "allHazards": false,
+        "moveLights": false
+      },
+      "duration": 7
+    },
+    {
+      "name": "SkyTrain platform pass",
+      "position": [
+        2170,
+        6490,
+        160
+      ],
+      "target": [
+        2021,
+        6510,
+        101
+      ],
+      "fov": 48,
+      "hold": 0,
+      "easing": "smoother",
+      "caption": "",
+      "act": 0,
+      "state": {
+        "phase": "plan",
+        "layers": {
+          "moves": false,
+          "zones": false,
+          "ring": true,
+          "photos": true,
+          "court": true
+        },
+        "hazard": "",
+        "markers": "",
+        "simulation": {
+          "id": "off",
+          "time": 0,
+          "playing": false
+        },
+        "weather": "sunny",
+        "allHazards": false,
+        "moveLights": false
+      },
+      "duration": 5
+    },
+    {
+      "name": "Safe transit to receiving district",
+      "position": [
+        3100,
+        4800,
+        650
+      ],
+      "target": [
+        2950,
+        2500,
+        120
+      ],
+      "fov": 48,
+      "hold": 0,
+      "easing": "smoother",
+      "caption": "",
+      "act": 0,
+      "state": {
+        "phase": "plan",
+        "layers": {
+          "moves": false,
+          "zones": false,
+          "ring": true,
+          "photos": true,
+          "court": true
+        },
+        "hazard": "",
+        "markers": "",
+        "simulation": {
+          "id": "off",
+          "time": 0,
+          "playing": false
+        },
+        "weather": "sunny",
+        "allHazards": false,
+        "moveLights": false
+      },
+      "duration": 5
+    },
+    {
+      "name": "03 · Receiving homes and roof solar",
+      "position": [
+        2950,
+        3000,
+        330
+      ],
+      "target": [
+        2700,
+        2700,
+        150
+      ],
+      "fov": 48,
+      "hold": 0,
+      "easing": "smoother",
+      "caption": "",
+      "act": 0,
+      "state": {
+        "phase": "plan",
+        "layers": {
+          "moves": false,
+          "zones": false,
+          "ring": true,
+          "photos": true,
+          "court": true
+        },
+        "hazard": "",
+        "markers": "",
+        "simulation": {
+          "id": "off",
+          "time": 0,
+          "playing": false
+        },
+        "weather": "sunny",
+        "allHazards": false,
+        "moveLights": false
+      },
+      "duration": 6
+    },
+    {
+      "name": "Receiving courtyard pass",
+      "position": [
+        2950,
+        2630,
+        310
+      ],
+      "target": [
+        2700,
+        2700,
+        150
+      ],
+      "fov": 48,
+      "hold": 0,
+      "easing": "smoother",
+      "caption": "",
+      "act": 0,
+      "state": {
+        "phase": "plan",
+        "layers": {
+          "moves": false,
+          "zones": false,
+          "ring": true,
+          "photos": true,
+          "court": true
+        },
+        "hazard": "",
+        "markers": "",
+        "simulation": {
+          "id": "off",
+          "time": 0,
+          "playing": false
+        },
+        "weather": "sunny",
+        "allHazards": false,
+        "moveLights": false
+      },
+      "duration": 4
+    },
+    {
+      "name": "04 · Cascade towers low approach",
+      "position": [
+        401,
+        1650,
+        310
+      ],
+      "target": [
+        688,
+        1281,
+        300
+      ],
+      "fov": 60,
+      "hold": 0,
+      "easing": "smoother",
+      "caption": "",
+      "act": 0,
+      "state": {
+        "phase": "plan",
+        "layers": {
+          "moves": false,
+          "zones": false,
+          "ring": true,
+          "photos": true,
+          "court": true
+        },
+        "hazard": "",
+        "markers": "",
+        "simulation": {
+          "id": "off",
+          "time": 0,
+          "playing": false
+        },
+        "weather": "sunny",
+        "allHazards": false,
+        "moveLights": false
+      },
+      "duration": 8
+    },
+    {
+      "name": "Cascade gardens and skybridge",
+      "position": [
+        300,
+        1050,
+        235
+      ],
+      "target": [
+        688,
+        1281,
+        310
+      ],
+      "fov": 60,
+      "hold": 0,
+      "easing": "smoother",
+      "caption": "",
+      "act": 0,
+      "state": {
+        "phase": "plan",
+        "layers": {
+          "moves": false,
+          "zones": false,
+          "ring": true,
+          "photos": true,
+          "court": true
+        },
+        "hazard": "",
+        "markers": "",
+        "simulation": {
+          "id": "off",
+          "time": 0,
+          "playing": false
+        },
+        "weather": "sunny",
+        "allHazards": false,
+        "moveLights": false
+      },
+      "duration": 4
+    },
+    {
+      "name": "Downtown transit above roofs",
+      "position": [
+        1100,
+        900,
+        520
+      ],
+      "target": [
+        1527,
+        691,
+        124
+      ],
+      "fov": 48,
+      "hold": 0,
+      "easing": "smoother",
+      "caption": "",
+      "act": 0,
+      "state": {
+        "phase": "plan",
+        "layers": {
+          "moves": false,
+          "zones": false,
+          "ring": true,
+          "photos": true,
+          "court": true
+        },
+        "hazard": "",
+        "markers": "",
+        "simulation": {
+          "id": "off",
+          "time": 0,
+          "playing": false
+        },
+        "weather": "sunny",
+        "allHazards": false,
+        "moveLights": false
+      },
+      "duration": 3
+    },
+    {
+      "name": "05 · Commons and resilience hall",
+      "position": [
+        1770,
+        850,
+        220
+      ],
+      "target": [
+        1527,
+        691,
+        124
+      ],
+      "fov": 48,
+      "hold": 0,
+      "easing": "smoother",
+      "caption": "",
+      "act": 0,
+      "state": {
+        "phase": "plan",
+        "layers": {
+          "moves": false,
+          "zones": false,
+          "ring": true,
+          "photos": true,
+          "court": true
+        },
+        "hazard": "",
+        "markers": "shelter",
+        "simulation": {
+          "id": "off",
+          "time": 0,
+          "playing": false
+        },
+        "weather": "sunny",
+        "allHazards": false,
+        "moveLights": false
+      },
+      "duration": 4
+    },
+    {
+      "name": "Commons pass",
+      "position": [
+        1690,
+        660,
+        200
+      ],
+      "target": [
+        1527,
+        691,
+        124
+      ],
+      "fov": 48,
+      "hold": 0,
+      "easing": "smoother",
+      "caption": "",
+      "act": 0,
+      "state": {
+        "phase": "plan",
+        "layers": {
+          "moves": false,
+          "zones": false,
+          "ring": true,
+          "photos": true,
+          "court": true
+        },
+        "hazard": "",
+        "markers": "shelter",
+        "simulation": {
+          "id": "off",
+          "time": 0,
+          "playing": false
+        },
+        "weather": "sunny",
+        "allHazards": false,
+        "moveLights": false
+      },
+      "duration": 4
+    },
+    {
+      "name": "06 · Rain court",
+      "position": [
+        1785,
+        410,
+        170
+      ],
+      "target": [
+        1634,
+        398,
+        111
+      ],
+      "fov": 48,
+      "hold": 0,
+      "easing": "smoother",
+      "caption": "",
+      "act": 0,
+      "state": {
+        "phase": "plan",
+        "layers": {
+          "moves": false,
+          "zones": false,
+          "ring": true,
+          "photos": true,
+          "court": true
+        },
+        "hazard": "",
+        "markers": "",
+        "simulation": {
+          "id": "off",
+          "time": 0,
+          "playing": false
+        },
+        "weather": "sunny",
+        "allHazards": false,
+        "moveLights": false
+      },
+      "duration": 5
+    },
+    {
+      "name": "Waterfront turn above roofs",
+      "position": [
+        -550,
+        300,
+        560
+      ],
+      "target": [
+        350,
+        -400,
+        70
+      ],
+      "fov": 48,
+      "hold": 0,
+      "easing": "smoother",
+      "caption": "",
+      "act": 0,
+      "state": {
+        "phase": "plan",
+        "layers": {
+          "moves": false,
+          "zones": false,
+          "ring": true,
+          "photos": true,
+          "court": true
+        },
+        "hazard": "",
+        "markers": "",
+        "simulation": {
+          "id": "off",
+          "time": 0,
+          "playing": false
+        },
+        "weather": "sunny",
+        "allHazards": false,
+        "moveLights": false
+      },
+      "duration": 5
+    },
+    {
+      "name": "07 · Heritage and harbour",
+      "position": [
+        -450,
+        -750,
+        360
+      ],
+      "target": [
+        450,
+        -1000,
+        55
+      ],
+      "fov": 48,
+      "hold": 0,
+      "easing": "smoother",
+      "caption": "",
+      "act": 0,
+      "state": {
+        "phase": "plan",
+        "layers": {
+          "moves": false,
+          "zones": false,
+          "ring": true,
+          "photos": true,
+          "court": true
+        },
+        "hazard": "",
+        "markers": "",
+        "simulation": {
+          "id": "off",
+          "time": 0,
+          "playing": false
+        },
+        "weather": "sunny",
+        "allHazards": false,
+        "moveLights": false
+      },
+      "duration": 5
+    },
+    {
+      "name": "SoDo approach",
+      "position": [
+        650,
+        -2200,
+        320
+      ],
+      "target": [
+        1204,
+        -2698,
+        29
+      ],
+      "fov": 48,
+      "hold": 0,
+      "easing": "smoother",
+      "caption": "",
+      "act": 0,
+      "state": {
+        "phase": "plan",
+        "layers": {
+          "moves": false,
+          "zones": false,
+          "ring": true,
+          "photos": true,
+          "court": true
+        },
+        "hazard": "",
+        "markers": "",
+        "simulation": {
+          "id": "off",
+          "time": 0,
+          "playing": false
+        },
+        "weather": "sunny",
+        "allHazards": false,
+        "moveLights": false
+      },
+      "duration": 4
+    },
+    {
+      "name": "08 · Rain Grove timber collectors",
+      "position": [
+        1030,
+        -2600,
+        75
+      ],
+      "target": [
+        1204,
+        -2698,
+        38
+      ],
+      "fov": 48,
+      "hold": 0,
+      "easing": "smoother",
+      "caption": "",
+      "act": 0,
+      "state": {
+        "phase": "plan",
+        "layers": {
+          "moves": false,
+          "zones": false,
+          "ring": true,
+          "photos": true,
+          "court": true
+        },
+        "hazard": "",
+        "markers": "",
+        "simulation": {
+          "id": "off",
+          "time": 0,
+          "playing": false
+        },
+        "weather": "sunny",
+        "allHazards": false,
+        "moveLights": false
+      },
+      "duration": 7
+    },
+    {
+      "name": "Rain Grove skywalk pass",
+      "position": [
+        1080,
+        -2810,
+        70
+      ],
+      "target": [
+        1204,
+        -2698,
+        38
+      ],
+      "fov": 48,
+      "hold": 0,
+      "easing": "smoother",
+      "caption": "",
+      "act": 0,
+      "state": {
+        "phase": "plan",
+        "layers": {
+          "moves": false,
+          "zones": false,
+          "ring": true,
+          "photos": true,
+          "court": true
+        },
+        "hazard": "",
+        "markers": "",
+        "simulation": {
+          "id": "off",
+          "time": 0,
+          "playing": false
+        },
+        "weather": "sunny",
+        "allHazards": false,
+        "moveLights": false
+      },
+      "duration": 4
+    },
+    {
+      "name": "09 · Restored slopes and sponge valley",
+      "position": [
+        -1400,
+        -4300,
+        1250
+      ],
+      "target": [
+        -1000,
+        -4170,
+        120
+      ],
+      "fov": 48,
+      "hold": 0,
+      "easing": "smoother",
+      "caption": "",
+      "act": 0,
+      "state": {
+        "phase": "plan",
+        "layers": {
+          "moves": false,
+          "zones": false,
+          "ring": true,
+          "photos": true,
+          "court": true
+        },
+        "hazard": "",
+        "markers": "",
+        "simulation": {
+          "id": "off",
+          "time": 0,
+          "playing": false
+        },
+        "weather": "sunny",
+        "allHazards": false,
+        "moveLights": false
+      },
+      "duration": 4
+    },
+    {
+      "name": "10 · Worst river map on",
+      "position": [
+        -2500,
+        -5800,
+        4200
+      ],
+      "target": [
+        500,
+        -2000,
+        0
+      ],
+      "fov": 48,
+      "hold": 0,
+      "easing": "smoother",
+      "caption": "",
+      "act": 0,
+      "state": {
+        "phase": "plan",
+        "layers": {
+          "moves": false,
+          "zones": true,
+          "ring": false,
+          "photos": true,
+          "court": true
+        },
+        "hazard": "flood_river",
+        "markers": "",
+        "simulation": {
+          "id": "river",
+          "time": 1,
+          "playing": false
+        },
+        "weather": "sunny",
+        "allHazards": false,
+        "moveLights": false
+      },
+      "duration": 3
+    },
+    {
+      "name": "Worst coast map on",
+      "position": [
+        -3300,
+        -7000,
+        7000
+      ],
+      "target": [
+        500,
+        -1000,
+        0
+      ],
+      "fov": 48,
+      "hold": 0,
+      "easing": "smoother",
+      "caption": "",
+      "act": 0,
+      "state": {
+        "phase": "plan",
+        "layers": {
+          "moves": false,
+          "zones": true,
+          "ring": false,
+          "photos": true,
+          "court": true
+        },
+        "hazard": "flood_coast",
+        "markers": "",
+        "simulation": {
+          "id": "off",
+          "time": 0,
+          "playing": false
+        },
+        "weather": "sunny",
+        "allHazards": false,
+        "moveLights": false
+      },
+      "duration": 3
+    },
+    {
+      "name": "Worst landslide zone on",
+      "position": [
+        -3900,
+        -8200,
+        10500
+      ],
+      "target": [
+        500,
+        0,
+        0
+      ],
+      "fov": 48,
+      "hold": 0,
+      "easing": "smoother",
+      "caption": "",
+      "act": 0,
+      "state": {
+        "phase": "plan",
+        "layers": {
+          "moves": false,
+          "zones": true,
+          "ring": false,
+          "photos": true,
+          "court": true
+        },
+        "hazard": "landslide",
+        "markers": "",
+        "simulation": {
+          "id": "off",
+          "time": 0,
+          "playing": false
+        },
+        "weather": "sunny",
+        "allHazards": false,
+        "moveLights": false
+      },
+      "duration": 3
+    },
+    {
+      "name": "Worst liquefaction zone on",
+      "position": [
+        -4400,
+        -9400,
+        14500
+      ],
+      "target": [
+        500,
+        0,
+        0
+      ],
+      "fov": 48,
+      "hold": 0,
+      "easing": "smoother",
+      "caption": "",
+      "act": 0,
+      "state": {
+        "phase": "plan",
+        "layers": {
+          "moves": false,
+          "zones": true,
+          "ring": false,
+          "photos": true,
+          "court": true
+        },
+        "hazard": "liquefaction",
+        "markers": "",
+        "simulation": {
+          "id": "off",
+          "time": 0,
+          "playing": false
+        },
+        "weather": "sunny",
+        "allHazards": false,
+        "moveLights": false
+      },
+      "duration": 3
+    },
+    {
+      "name": "Worst wildfire zone on",
+      "position": [
+        -4800,
+        -10300,
+        18000
+      ],
+      "target": [
+        500,
+        0,
+        0
+      ],
+      "fov": 48,
+      "hold": 0,
+      "easing": "smoother",
+      "caption": "",
+      "act": 0,
+      "state": {
+        "phase": "plan",
+        "layers": {
+          "moves": false,
+          "zones": true,
+          "ring": false,
+          "photos": true,
+          "court": true
+        },
+        "hazard": "wildfire",
+        "markers": "",
+        "simulation": {
+          "id": "off",
+          "time": 0,
+          "playing": false
+        },
+        "weather": "sunny",
+        "allHazards": false,
+        "moveLights": false
+      },
+      "duration": 3
+    },
+    {
+      "name": "11 · All five scored zones held",
+      "position": [
+        -5000,
+        -11000,
+        22000
+      ],
+      "target": [
+        500,
+        0,
+        0
+      ],
+      "fov": 48,
+      "hold": 0,
+      "easing": "smoother",
+      "caption": "",
+      "act": 3,
+      "state": {
+        "phase": "plan",
+        "layers": {
+          "moves": false,
+          "zones": true,
+          "ring": false,
+          "photos": true,
+          "court": true
+        },
+        "hazard": "wildfire",
+        "markers": "",
+        "simulation": {
+          "id": "off",
+          "time": 0,
+          "playing": false
+        },
+        "weather": "sunny",
+        "allHazards": true,
+        "moveLights": false
+      },
+      "duration": 3
+    },
+    {
+      "name": "Finish · all five remain on",
+      "position": [
+        -5200,
+        -11600,
+        23000
+      ],
+      "target": [
+        500,
+        0,
+        0
+      ],
+      "fov": 48,
+      "hold": 0,
+      "easing": "smoother",
+      "caption": "",
+      "act": 3,
+      "state": {
+        "phase": "plan",
+        "layers": {
+          "moves": false,
+          "zones": true,
+          "ring": false,
+          "photos": true,
+          "court": true
+        },
+        "hazard": "wildfire",
+        "markers": "",
+        "simulation": {
+          "id": "off",
+          "time": 0,
+          "playing": false
+        },
+        "weather": "sunny",
+        "allHazards": true,
+        "moveLights": false
+      },
+      "duration": 0
+    }
+  ]
+}

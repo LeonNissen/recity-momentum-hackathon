@@ -1,0 +1,75 @@
+{
+  "handoff": "Florian owns video; Felix retains opening forecast only, relayed 04:35 PT 6 December",
+  "reference_stills": [
+    {
+      "file": "before.png",
+      "source_relative_to_primary_runs_film": "v4-frames/transformation/0001.png",
+      "sha256": "03eddfa53d07f31541e0afdbfeba1703bb67c60fb80a584e6eeaaa9dd9ed86fc",
+      "bytes": 418807,
+      "use": "Historical look/camera reference only; not a #i134 final start frame",
+      "boundary": "Actual Today crop, older #i176 plan/export, not current final"
+    },
+    {
+      "file": "after.png",
+      "source_relative_to_primary_runs_film": "v4-frames/transformation/0096.png",
+      "sha256": "bcf793892ee02cb9a93bd560139a3efb350bbcf195f075339134bf68ceba43f0",
+      "bytes": 414364,
+      "use": "Historical look/camera reference only; not a #i134 final start frame",
+      "boundary": "Actual Proposed crop, older #i176 plan/export, not current final"
+    },
+    {
+      "file": "water.png",
+      "source_relative_to_primary_runs_film": "v4-frames/river/0032.png",
+      "sha256": "8c46e832358280679d7e3e744c99fbf478b08c99052d4a1c83791545e09d14cd",
+      "bytes": 274776,
+      "use": "Historical look/camera reference only; not a #i134 final start frame",
+      "boundary": "Toolkit RP500 map surface; arrival illustrated; older export"
+    },
+    {
+      "file": "storm.png",
+      "source_relative_to_primary_runs_film": "v4-frames/storm/0012.png",
+      "sha256": "3b3686df933b480601c464f713daa776a89e2aafae84cc5d45c1d7272b375045",
+      "bytes": 263826,
+      "use": "Historical look/camera reference only; not a #i134 final start frame",
+      "boundary": "Weather look on older actual-city wetland"
+    },
+    {
+      "file": "landslide.png",
+      "source_relative_to_primary_runs_film": "v3-slope-final/landslide/0048.png",
+      "sha256": "48cf484699527e3661a461c8d62f35ba3dda9dc923eafb26ba9e08cd937f11d3",
+      "bytes": 635075,
+      "use": "Historical look/camera reference only; not a #i134 final start frame",
+      "boundary": "Actual sampled bluff; authored solid-soil failure, downloaded foliage; older export"
+    }
+  ],
+  "current_export": {
+    "relative_to_primary": "runs/film/v4-scenes/prompt-reveal/shared-current-plan-0f29bc5e",
+    "producer_commit": "0f29bc5ef65ac5963fcf021b7543e0bd56d770ba",
+    "modelId": "143201c2bd3d4142e02b459c3515f5e386350f65fb3e63a61281df12dad927ee",
+    "planId": "72d209a458f6fc3ad3e1ecbe7059af397e79f5aec3129a390266af516b3844af",
+    "verified_embedded_inputs": 21,
+    "files": {
+      "seattle-2080.glb": {
+        "sha256": "8e1261eb3d42555942fb2d235df414ff1e0ce705e8cf924f020e82a16947505c",
+        "bytes": 1275362048
+      },
+      "seattle-today-delta.glb": {
+        "sha256": "97301b1516aac6c88888f1f889e565ec7c7dc6ef13bce6f216488a011a8f799f",
+        "bytes": 616107068
+      },
+      "seattle-ring-city.glb": {
+        "sha256": "b3ed0f857c6e20ef3f962a1178f440b50bdaa264ae16ae3b0eb4a8bc5c4a76b0",
+        "bytes": 16762352
+      }
+    },
+    "inputs_checked_against_commit": "edb1897b2b50fe7b4289a0bf2a41d4c886dcecb3",
+    "input_mismatches_at_final_check": []
+  },
+  "rendering": "No new local or Modal render; no new film assembly",
+  "current_plan_start_cue": {
+    "file": "film/modal_render/reference/rain-grove-current-plan-start.jpg",
+    "provenance": "film/modal_render/reference/provenance.json",
+    "producer_commit": "0f29bc5ef65ac5963fcf021b7543e0bd56d770ba",
+    "rendered_by": "Codex: Modal render farm; reused link only, no new render by this workspace"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "note": "The response agent's storm replay of San Francisco as a film shot (#i44): 85 hours of the 2019-02-14 storm in 12 seconds, with the caption bar. A replay city is an example, not a city decision.",
+  "city": "san_francisco",
+  "seconds": 12,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "ease": "linear",
+  "labels": false,
+  "show": {
+    "buildingSet": "sample",
+    "showBuildings": false,
+    "showScene": false,
+    "showRaster": false
+  },
+  "replay": {
+    "from": 0,
+    "to": 85
+  },
+  "keys": [
+    {
+      "t": 0,
+      "center": [
+        -122.4349,
+        37.77
+      ],
+      "zoom": 11.34,
+      "pitch": 35,
+      "bearing": -8
+    },
+    {
+      "t": 12,
+      "center": [
+        -122.4349,
+        37.77
+      ],
+      "zoom": 11.59,
+      "pitch": 42,
+      "bearing": 8
+    }
+  ]
+}

@@ -1,0 +1,310 @@
+[
+ {
+  "city": "seattle",
+  "date": "2026-12-05",
+  "next_drill": "2026-12-12",
+  "scenario": "landslide",
+  "scenario_title": "Wet-season storm: the landslide guardian orders an evacuation of the slopes",
+  "style": "compact_sponge",
+  "summary": {
+   "pass": 10,
+   "fail": 3,
+   "untested": 3
+  },
+  "checks": [
+   {
+    "system": "data",
+    "check": "the chain has been run: response_agent/results/seattle/landslide.json",
+    "status": "pass",
+    "measured": "file present",
+    "source": "response_agent/results/seattle/landslide.json",
+    "failed": []
+   },
+   {
+    "system": "data",
+    "check": "the chain has been run: response_agent/results/seattle/slopes.geojson",
+    "status": "pass",
+    "measured": "file present",
+    "source": "response_agent/results/seattle/slopes.geojson",
+    "failed": []
+   },
+   {
+    "system": "data",
+    "check": "the chain has been run: response_agent/results/seattle/quake.json",
+    "status": "pass",
+    "measured": "file present",
+    "source": "response_agent/results/seattle/quake.json",
+    "failed": []
+   },
+   {
+    "system": "data",
+    "check": "the chain has been run: data/siting/seattle.json",
+    "status": "pass",
+    "measured": "file present",
+    "source": "data/siting/seattle.json",
+    "failed": []
+   },
+   {
+    "system": "data",
+    "check": "the chain has been run: data/escape/seattle.json",
+    "status": "pass",
+    "measured": "file present",
+    "source": "data/escape/seattle.json",
+    "failed": []
+   },
+   {
+    "system": "data",
+    "check": "the chain has been run: data/hazards/seattle/grid_outage.json",
+    "status": "pass",
+    "measured": "file present",
+    "source": "data/hazards/seattle/grid_outage.json",
+    "failed": []
+   },
+   {
+    "system": "alerts",
+    "check": "the rain record is at most 2 days old",
+    "status": "fail",
+    "measured": "last day 2026-11-22, 13 days before the drill",
+    "source": "response_agent/data/rain_<city>.json",
+    "failed": []
+   },
+   {
+    "system": "orders",
+    "check": "every slope has a named steward",
+    "status": "pass",
+    "measured": "0 of 0 slopes",
+    "source": "response_agent/results/<city>/slopes.geojson",
+    "failed": []
+   },
+   {
+    "system": "orders",
+    "check": "every slope was inspected within 365 days",
+    "status": "pass",
+    "measured": "0 of 0 slopes",
+    "source": "response_agent/results/<city>/slopes.geojson",
+    "failed": []
+   },
+   {
+    "system": "shelters",
+    "check": "every slope has a shelter within 800 m",
+    "status": "pass",
+    "measured": "0 of 0 slopes; 0 residents beyond reach",
+    "source": "response_agent/results/<city>/slopes.geojson, data/siting/<city>.json",
+    "failed": []
+   },
+   {
+    "system": "shelters",
+    "check": "every shelter stands outside all five zones",
+    "status": "pass",
+    "measured": "86 of 86 shelters",
+    "source": "data/siting/<city>.json",
+    "failed": []
+   },
+   {
+    "system": "shelters",
+    "check": "every shelter has room for the residents nearest to it",
+    "status": "untested",
+    "measured": "0 of 86 shelters have a capacity on record; the largest load is 32,752 residents",
+    "source": "data/siting/<city>.json",
+    "failed": []
+   },
+   {
+    "system": "routes",
+    "check": "every new block has two ways out and a refuge",
+    "status": "fail",
+    "measured": "99.7% of arriving residents; 730 residents on 13 cells do not",
+    "source": "data/escape/<city>.json",
+    "failed": [
+     "data/escape/seattle-compact_sponge-fail.geojson"
+    ]
+   },
+   {
+    "system": "power",
+    "check": "no substation stands in the landslide zone",
+    "status": "fail",
+    "measured": "6 substations in the zone; 142,487 residents dark in the plan (146,005 today) if they are lost",
+    "source": "data/hazards/<city>/grid_outage.json",
+    "failed": [
+     "unnamed 823058",
+     "unnamed 823112",
+     "North Broadway Rectifier Sub. No. 13",
+     "unnamed 823128",
+     "Delridge Substation",
+     "Creston-Nelson Substation"
+    ]
+   },
+   {
+    "system": "power",
+    "check": "the substations the pumps need stay on",
+    "status": "untested",
+    "measured": "no pump or pump-to-substation data in the toolkit",
+    "source": "none",
+    "failed": []
+   },
+   {
+    "system": "water",
+    "check": "hydrants and water pressure hold",
+    "status": "untested",
+    "measured": "no hydrant or water-network data in the toolkit",
+    "source": "none",
+    "failed": []
+   }
+  ],
+  "sources": [
+   "response_agent/results/seattle/landslide.json",
+   "response_agent/results/seattle/slopes.geojson",
+   "response_agent/results/seattle/quake.json",
+   "data/siting/seattle.json",
+   "data/escape/seattle.json",
+   "data/hazards/seattle/grid_outage.json"
+  ]
+ },
+ {
+  "city": "seattle",
+  "date": "2026-12-05",
+  "next_drill": "2026-12-12",
+  "scenario": "quake",
+  "scenario_title": "Deep quake under Puget Sound: early-warning message, then liquefaction",
+  "style": "compact_sponge",
+  "summary": {
+   "pass": 7,
+   "fail": 4,
+   "untested": 3
+  },
+  "checks": [
+   {
+    "system": "data",
+    "check": "the chain has been run: response_agent/results/seattle/landslide.json",
+    "status": "pass",
+    "measured": "file present",
+    "source": "response_agent/results/seattle/landslide.json",
+    "failed": []
+   },
+   {
+    "system": "data",
+    "check": "the chain has been run: response_agent/results/seattle/slopes.geojson",
+    "status": "pass",
+    "measured": "file present",
+    "source": "response_agent/results/seattle/slopes.geojson",
+    "failed": []
+   },
+   {
+    "system": "data",
+    "check": "the chain has been run: response_agent/results/seattle/quake.json",
+    "status": "pass",
+    "measured": "file present",
+    "source": "response_agent/results/seattle/quake.json",
+    "failed": []
+   },
+   {
+    "system": "data",
+    "check": "the chain has been run: data/siting/seattle.json",
+    "status": "pass",
+    "measured": "file present",
+    "source": "data/siting/seattle.json",
+    "failed": []
+   },
+   {
+    "system": "data",
+    "check": "the chain has been run: data/escape/seattle.json",
+    "status": "pass",
+    "measured": "file present",
+    "source": "data/escape/seattle.json",
+    "failed": []
+   },
+   {
+    "system": "data",
+    "check": "the chain has been run: data/hazards/seattle/grid_outage.json",
+    "status": "pass",
+    "measured": "file present",
+    "source": "data/hazards/seattle/grid_outage.json",
+    "failed": []
+   },
+   {
+    "system": "alerts",
+    "check": "every quake type leaves usable seconds",
+    "status": "fail",
+    "measured": "2 of 3 quake types leave any",
+    "source": "response_agent/results/<city>/quake.json",
+    "failed": [
+     "Shallow crustal quake under the city (Seattle Fault, about M7)"
+    ]
+   },
+   {
+    "system": "orders",
+    "check": "every automated action has its assets listed",
+    "status": "fail",
+    "measured": "3 of 5 actions have a list or need none",
+    "source": "response_agent/quake.py ACTIONS",
+    "failed": [
+     "open_fire_station_doors",
+     "close_gas_valves"
+    ]
+   },
+   {
+    "system": "shelters",
+    "check": "every shelter stands outside all five zones",
+    "status": "pass",
+    "measured": "86 of 86 shelters",
+    "source": "data/siting/<city>.json",
+    "failed": []
+   },
+   {
+    "system": "shelters",
+    "check": "every shelter has room for the residents nearest to it",
+    "status": "untested",
+    "measured": "0 of 86 shelters have a capacity on record; the largest load is 32,752 residents",
+    "source": "data/siting/<city>.json",
+    "failed": []
+   },
+   {
+    "system": "routes",
+    "check": "every new block has two ways out and a refuge",
+    "status": "fail",
+    "measured": "99.7% of arriving residents; 730 residents on 13 cells do not",
+    "source": "data/escape/<city>.json",
+    "failed": [
+     "data/escape/seattle-compact_sponge-fail.geojson"
+    ]
+   },
+   {
+    "system": "power",
+    "check": "no substation stands in the liquefaction zone",
+    "status": "fail",
+    "measured": "5 substations in the zone; 46,331 residents dark in the plan (75,006 today) if they are lost",
+    "source": "data/hazards/<city>/grid_outage.json",
+    "failed": [
+     "Union Street Substation",
+     "Waterfront Streetcar Rectifier Sub. No. 20",
+     "Massachusetts Substation",
+     "South Substation",
+     "Creston-Nelson Substation"
+    ]
+   },
+   {
+    "system": "power",
+    "check": "the substations the pumps need stay on",
+    "status": "untested",
+    "measured": "no pump or pump-to-substation data in the toolkit",
+    "source": "none",
+    "failed": []
+   },
+   {
+    "system": "water",
+    "check": "hydrants and water pressure hold",
+    "status": "untested",
+    "measured": "no hydrant or water-network data in the toolkit",
+    "source": "none",
+    "failed": []
+   }
+  ],
+  "sources": [
+   "response_agent/results/seattle/landslide.json",
+   "response_agent/results/seattle/slopes.geojson",
+   "response_agent/results/seattle/quake.json",
+   "data/siting/seattle.json",
+   "data/escape/seattle.json",
+   "data/hazards/seattle/grid_outage.json"
+  ]
+ }
+]
