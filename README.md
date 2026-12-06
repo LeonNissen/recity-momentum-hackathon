@@ -40,6 +40,7 @@ A wall or a dike does not change a hazard map, so we move people instead. The 24
 |---|---|
 | Digital twin (3D, fly-through, clickable, every worst case switches on) | [`twin/`](twin/README.md), see "See it" below |
 | Film | https://youtu.be/aHB9nYJ4v60 |
+| Link | https://recity.nissen.im |
 | Plan shapes | `save_shapes` ref **`bf2c887a917aec3a`**; the same shapes as GeoJSON: [`data/shapes/seattle-compact_sponge.geojson`](data/shapes/seattle-compact_sponge.geojson) |
 | City boundary | `find_place` ref `c5eb1ec14f218590` ([call](data/calls/20261206T015539Z-find_place-17fcdb.json)) |
 | Tool-call log, one receipt per number | [`data/calls/`](data/calls/), with the downloads in [`data/toolkit/`](data/toolkit/) |
