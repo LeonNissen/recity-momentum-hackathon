@@ -101,7 +101,11 @@ def ref_owners(records: list[dict]) -> dict[str, str]:
     An export over the feature limit is refused with `children`, refs that cut the
     area into parts. The refused call is in the log, so the parts are found there.
     """
-    owners = {city["ref"]: city["id"] for city in CITIES}
+    owners: dict[str, str] = {}
+    for city in CITIES:
+        # A built-in city keeps its boundary ref: an Autocity entry for the same place (seattle_us)
+        # must not take it, or the built-in city loses its split exports and buildings_city.geojson.
+        owners.setdefault(city["ref"], city["id"])
     for record in sorted(records, key=lambda r: r.get("time_utc", "")):  # a parent comes before its parts
         ref = ((record.get("arguments") or {}).get("area") or {}).get("shapes_ref")
         if ref not in owners:

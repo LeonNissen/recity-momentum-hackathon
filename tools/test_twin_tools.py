@@ -393,6 +393,20 @@ class SplitExports(unittest.TestCase):
         self.assertEqual(build.city_of({"shapes_ref": "cccc"}, owners)["id"], "hamburg")
         self.assertIsNone(build.city_of({"shapes_ref": "cccc"}))
 
+    def test_a_built_in_city_keeps_a_ref_an_autocity_duplicate_shares(self):
+        # Autocity's seattle_us uses Seattle's boundary ref; Seattle's split building exports stay Seattle's
+        duplicate = {"id": "seattle_us", "name": "Seattle", "ref": "c5eb1ec14f218590", "centre": [-122.33, 47.61]}
+        records = [{"time_utc": "1", "arguments": {"area": {"shapes_ref": "c5eb1ec14f218590"}, "kind": "buildings"},
+                    "response": {"code": "too_many_features", "extras": {"children": [{"shapes_ref": "part"}]}}}]
+        saved = list(build.CITIES)
+        try:
+            build.CITIES[:] = [c for c in saved if c["id"] != "seattle_us"] + [duplicate]
+            owners = build.ref_owners(records)
+        finally:
+            build.CITIES[:] = saved
+        self.assertEqual(owners["c5eb1ec14f218590"], "seattle")
+        self.assertEqual(owners["part"], "seattle")
+
     def test_parts_are_merged_and_a_feature_counts_once(self):
         line = {"type": "LineString", "coordinates": [[0, 0], [0, 1]]}
         with tempfile.TemporaryDirectory() as folder:
